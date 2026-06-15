@@ -1,0 +1,226 @@
+================================================================================
+CHANGES MADE TO PI05 TRAINING & EVAL ENVIRONMENT
+================================================================================
+Date: 2026-06-03
+Training run: pi05_multi_task_full / full_training_10_task_50_episode_3
+GPU: NVIDIA RTX PRO 6000 Blackwell (sm_120, 97GB)
+================================================================================
+
+
+--------------------------------------------------------------------------------
+PROBLEM 1: Training speed dropped from ~4.4s/it to ~40s/it
+--------------------------------------------------------------------------------
+Root Cause:
+  - Training was stopped at step 9000 for eval
+  - During eval, torch==2.11.0+cu130 (CUDA 13 libs) was installed into the venv
+  - This contaminated the XLA autotune cache (~/.cache/jax/)
+  - On restart, fresh bf16 compilation failed (LLVM bug in jaxlib 0.5.0 on sm_120)
+  - Fell back to float32 → model uses ~80GB VRAM → XLA rematerialization → 10x slower
+
+Fix Applied:
+  1. Cleaned the uv environment:
+       rm -rf .venv
+       GIT_LFS_SKIP_SMUDGE=1 uv sync
+
+  2. Cleared the corrupted JAX/XLA cache:
+       rm -rf ~/.cache/jax/
+
+  3. Upgraded jaxlib (pyproject.toml):
+       BEFORE: "jax[cuda12]==0.5.0"
+       AFTER:  "jax[cuda12]==0.5.3"
+       REASON: jaxlib 0.5.0 has LLVM bug — cannot compile bf16 ops on sm_120 (Blackwell)
+               from a fresh cache. Fixed in 0.5.3.
+
+  4. Restored bfloat16 dtype (src/openpi/training/config.py line 622):
+       BEFORE: model=pi0_config.Pi0Config(pi05=True, dtype="float32")
+       AFTER:  model=pi0_config.Pi0Config(pi05=True, dtype="bfloat16")
+       REASON: float32 uses ~80GB VRAM causing XLA rematerialization (~40s/it)
+               bfloat16 uses ~40GB VRAM, no rematerialization (~4.4s/it)
+
+Result: Training speed restored to ~4.2-4.4 s/it
+
+
+--------------------------------------------------------------------------------
+PROBLEM 2: DataLoader crash on startup
+--------------------------------------------------------------------------------
+Error:
+  RuntimeError: Could not infer dtype of dict
+
+Root Cause:
+  - Dataset (all_tasks_robotwin) stores images as struct<bytes: binary, path: string>
+    in parquet files, returned as Python dicts: {'bytes': b'\x89PNG...', 'path': None}
+  - lerobot's hf_transform_to_torch() only handled PIL images and None,
+    not dict images → fell through to torch.tensor(dict) → crash
+
+Fix Applied:
+  File: .venv/lib/python3.11/site-packages/lerobot/common/datasets/utils.py
+  Added dict image handling after the PIL image check:
+
+       elif isinstance(first_item, dict) and "bytes" in first_item:
+           import io
+           to_tensor = transforms.ToTensor()
+           items_dict[key] = [
+               to_tensor(PILImage.open(io.BytesIO(x["bytes"])).convert("RGB"))
+               for x in items_dict[key]
+           ]
+
+  NOTE: This is a venv patch (not source-controlled). Must reapply after uv sync.
+
+Result: DataLoader loads correctly, training starts without errors
+
+
+--------------------------------------------------------------------------------
+PROBLEM 3: Val step crash (IndexError at step 12600)
+--------------------------------------------------------------------------------
+Error:
+  IndexError: index 450 is out of bounds for dimension 0 with size 50
+
+Root Cause:
+  - Val dataset uses episodes [450..499] (50 episodes)
+  - lerobot's __getitem__ reads ep_idx from item["episode_index"] which is the
+    GLOBAL episode index (450), but episode_data_index only has 50 local entries (0-49)
+  - Accessing episode_data_index["from"][450] → out of bounds
+
+Fix 1 — Graceful failure (scripts/train.py):
+  Wrapped val fetch in try/except so it disables itself instead of crashing training:
+
+       try:
+           val_losses = [...]
+           log_data["val_loss"] = ...
+       except Exception as e:
+           logging.warning(f"Val step failed, disabling val logging: {e}")
+           val_data_iter = None
+
+Fix 2 — Root cause fix (.venv/.../lerobot/common/datasets/lerobot_dataset.py line 726):
+  Remap global episode index to local index when using episode subset:
+
+       BEFORE:
+           ep_idx = item["episode_index"].item()
+
+       AFTER:
+           ep_idx = item["episode_index"].item()
+           if self.episodes is not None:
+               ep_idx = list(self.episodes).index(ep_idx)
+
+  NOTE: This is a venv patch (not source-controlled). Must reapply after uv sync.
+
+Result: Val step runs correctly every 300 steps without crashing
+
+
+--------------------------------------------------------------------------------
+PROBLEM 4: LR displayed as 0.0000 in step logs
+--------------------------------------------------------------------------------
+Root Cause:
+  - LR at step 12500+ is ~1e-5 (0.00001)
+  - Step log used {v:.4f} format → rounds to 0.0000
+
+Fix Applied (scripts/train.py):
+  Changed format string to use scientific notation for LR:
+
+       BEFORE: info_str = ", ".join(f"{k}={v:.4f}" for k, v in log_data.items())
+       AFTER:  info_str = ", ".join(
+                   f"{k}={v:.2e}" if k == "lr" else f"{k}={v:.4f}"
+                   for k, v in log_data.items()
+               )
+
+  Also added LR logging to step output:
+       log_data["lr"] = float(config.lr_schedule.create()(step))
+
+Result: LR now shows correctly e.g. lr=9.87e-06
+
+
+--------------------------------------------------------------------------------
+PROBLEM 5: cuRobo import fails during eval (uv venv python)
+--------------------------------------------------------------------------------
+Error:
+  ModuleNotFoundError: No module named 'setuptools_scm'
+  ModuleNotFoundError: No module named 'warp'
+
+Root Cause:
+  - eval.sh uses uv venv python (.venv/bin/python) for both inference and simulation
+  - cuRobo source (PYTHONPATH=/home/user/RoboTwin/envs/curobo/src) requires
+    setuptools_scm and warp, which are in the conda env but NOT in the uv venv
+
+Fix Applied:
+  Installed missing packages directly into uv venv:
+       .venv/bin/pip install setuptools-scm
+       .venv/bin/pip install warp-lang==1.12.0   # matches conda env version
+
+  NOTE: These are direct pip installs, not tracked by uv.lock.
+        Must reinstall after uv sync.
+
+Result: cuRobo imports correctly via uv venv python for eval
+
+
+--------------------------------------------------------------------------------
+PROBLEM 6: Eval deadlocks silently after "Task Name: handover_block"
+--------------------------------------------------------------------------------
+Root Cause:
+  - envs/_base_task.py calls sapien.render.set_ray_tracing_denoiser("oidn")
+    during scene initialization (in _init_task_env_)
+  - OIDN denoiser deadlocks on repeated scene resets (invalid handle errors)
+  - eval.sh was missing ROBOTWIN_RT_DENOISER=none, so OIDN was always used
+  - The Qwen eval script (eval_behaviour_code.sh) already had this fix
+
+Fix Applied:
+  File: policy/pi05/eval.sh
+  Added ROBOTWIN_RT_DENOISER=none before the python call in the task loop:
+
+       BEFORE:
+           PYTHONWARNINGS=ignore::UserWarning \
+           $PYTHON script/eval_policy.py ...
+
+       AFTER:
+           ROBOTWIN_RT_DENOISER=none \
+           PYTHONWARNINGS=ignore::UserWarning \
+           $PYTHON script/eval_policy.py ...
+
+  (envs/_base_task.py already had the env-var check from a previous fix)
+
+Result: Eval no longer deadlocks during scene initialization
+
+
+================================================================================
+SUMMARY OF ALL MODIFIED FILES
+================================================================================
+
+Source-controlled files (tracked by git):
+  policy/pi05/pyproject.toml
+    - jax[cuda12] version: 0.5.0 → 0.5.3
+
+  policy/pi05/src/openpi/training/config.py (line 622)
+    - dtype: "float32" → "bfloat16"
+
+  policy/pi05/scripts/train.py
+    - Added LR logging to step output
+    - Fixed LR display format (scientific notation)
+    - Added try/except around val step (graceful failure)
+    - Val step interval configurable (production: every 300 steps)
+
+Venv patches (NOT source-controlled, reapply after uv sync):
+  .venv/lib/python3.11/site-packages/lerobot/common/datasets/utils.py
+    - Added dict image handler in hf_transform_to_torch()
+
+  .venv/lib/python3.11/site-packages/lerobot/common/datasets/lerobot_dataset.py
+    - Added global→local episode index remapping in __getitem__()
+
+Pip installs (NOT in uv.lock, reinstall after uv sync):
+  setuptools-scm     (for cuRobo __init__.py version detection)
+  warp-lang==1.12.0  (cuRobo dependency)
+
+
+================================================================================
+CURRENT STATE (as of 2026-06-03)
+================================================================================
+  Latest checkpoint: 18000 (checkpoints: 5000, 7500, 10000, 12500, 15000, 17500, 18000)
+  Target: 20000 steps
+  Training command (to resume from 18000):
+      cd /home/user/RoboTwin/policy/pi05
+      bash finetune.sh pi05_multi_task_full full_training_10_task_50_episode_3 0
+
+  Eval: eval.sh configured for checkpoint 18000, all 10 tasks
+  Eval command:
+      cd /home/user/RoboTwin/policy/pi05
+      bash eval.sh
+  Results dir: eval_results/pi05_multi_task_full/18000/
+================================================================================

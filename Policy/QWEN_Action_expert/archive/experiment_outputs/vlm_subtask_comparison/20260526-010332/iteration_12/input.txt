@@ -1,0 +1,9 @@
+Iteration:   12
+Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_03/episode_18390.parquet
+Episode:     episode_18390
+Frame index: 25
+Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
+Instruction: position the arm above the stapler and slowly press on the stapler
+GT subtask:  Approach the stapler
+State:       [ 0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ,  0.3754,
+  1.8968,  1.6744, -1.1165,  0.0022, -0.0384,  1.    ]

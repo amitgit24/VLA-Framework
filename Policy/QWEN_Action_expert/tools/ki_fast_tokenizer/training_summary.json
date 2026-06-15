@@ -1,0 +1,35 @@
+{
+  "convention": "delta (arm=action_t+i - state_t, gripper=absolute)",
+  "delta_mask": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "action_dim": 14,
+  "chunk_size": 30,
+  "vocab_size": 1024,
+  "scale": 10.0,
+  "datasets": [
+    "RoboTwin",
+    "Cobot_magic_dataset",
+    "Split_aloha_dataset"
+  ],
+  "n_chunks_per_embodiment": {
+    "RoboTwin": 50000,
+    "Cobot_magic_dataset": 50000,
+    "Split_aloha_dataset": 50000
+  },
+  "n_chunks_total": 150000,
+  "normalization": "per-embodiment global q01/q99 on delta space \u2192 [-1, 1]"
+}

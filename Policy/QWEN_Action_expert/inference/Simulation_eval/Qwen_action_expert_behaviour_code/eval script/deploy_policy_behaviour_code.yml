@@ -1,0 +1,59 @@
+# Behavioral trick configuration for separate model architecture
+policy_name: ""
+task_name: null
+task_config: ""
+ckpt_setting: null
+seed: null
+instruction_type: unseen
+
+# Model paths
+# Point these to the desired checkpoint containing model.safetensors, action_expert.pth, and mixed_transform.pth
+model_path: ""
+action_expert_path: ""
+mixed_transform_path: ""
+
+# Stats path must contain dataset_stats.json, action_correlation_cholesky.npy, action_mu.npy, action_sigma.npy
+stats_path: "/mnt/3466ADC766AD8A66/Accenture_Project/Policy/QWEN_Action_expert/inference/Simulation_eval/data_stats/Robotwin_handover_block/norm_stats_delta"
+### shortrun variant:
+### stats_path: "/mnt/3466ADC766AD8A66/Accenture_Project/Policy/QWEN_Action_expert/inference/Simulation_eval/data_stats/Robotwin_handover_block/norm_stats_delta_shortrun"
+
+# Inference parameters
+num_denoise_steps: 20
+action_horizon: 30
+action_step: 20  # Base action step (ignored if using behavioral tricks)
+action_type: "delta"
+use_ema: false
+custom_instruction: ""
+
+
+# Behavioral Evaluation Tricks
+actions_to_execute: 26    # Number of raw actions to chunk (H_e)
+execute_in_n_steps: 10    # Number of real-world steps to compress H_e into
+actions_to_keep: 4       # Number of future actions to keep for soft-inpainting (n_fixed)
+time_threshold_inpaint: 0.3
+gripper_var_threshold: 0.3  # max abs single-step gripper change above which spline compression is skipped
+
+# Eval output directory
+eval_result_dir: ""
+
+# R↔B channel swap: set true to swap Red and Blue channels before passing images to the model
+swap_rb_channels: false
+# Debug video: path to save an mp4 of the swapped frames (3 cameras side-by-side). Leave empty to skip.
+debug_video_path: ""
+
+
+
+
+
+
+
+## open laptop
+##custom_instruction: "use one of the arm to open the laptop lid"
+
+## lift pot
+##custom_instruction: "Lift the round kitchen-pot with handles carefully using both the arms"
+## grab roller
+##custom_instruction: "Grasp the roller with smooth and shiny texture with both hand is kept on the table."
+
+## handover_block
+## Grasp the block in your left arm, pass it into the right, and place it onto the blue pad.

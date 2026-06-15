@@ -1,0 +1,17 @@
+Timestamp:        2026-05-26T01:12:54.457753
+Base model dir:   /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/qwen_checkpoint/checkpoint-30000
+Dataset root:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin
+Dataset name:     Robotwin
+Num samples:      20
+Seed:             42
+Use linear patch: False
+max_new_tokens:   100
+do_sample:        False
+temperature:      1.0
+top_p:            1.0
+Checkpoints:
+  [checkpoint-16000] /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/checkpoints/qwen_ki_joint__jointattn_fullrobotwin_nofast_nostate_12may/checkpoint-16000
+  [checkpoint-20000] /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/checkpoints/qwen_ki_joint__jointattn_fullrobotwin_nofast_nostate_12may/checkpoint-20000
+  [checkpoint-26000] /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/checkpoints/qwen_ki_joint__jointattn_fullrobotwin_nofast_nostate_12may/checkpoint-26000
+  [checkpoint-32000] /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/checkpoints/qwen_ki_joint__jointattn_fullrobotwin_nofast_nostate_12may/checkpoint-32000
+  [checkpoint-36000] /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/checkpoints/qwen_ki_joint__jointattn_fullrobotwin_nofast_nostate_12may/checkpoint-36000

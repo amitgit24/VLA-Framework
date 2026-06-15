@@ -1,0 +1,448 @@
+================================================================================
+  CODEBASE DIAGRAM — File Connections & Training Relationships
+================================================================================
+  Legend:
+    ──►  uses / calls / reads
+    ═══► provides checkpoint to (training chain)
+    ···►  optional / inferred at runtime
+    [ ]  file   { }  directory   ( )  external / HuggingFace
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TRAINING CHAIN  (must run in order A → B → C)
+════════════════════════════════════════════════════════════════════════════════
+
+  ┌─────────────────────┐      ┌──────────────────────┐      ┌─────────────────────┐
+  │  MODE A             │      │  MODE B              │      │  MODE C             │
+  │  QWEN Pretraining   │═════►│  Joint / Frozen VLM  │═════►│  KI Joint Training  │
+  │                     │ ckpt │                      │ ckpt │                     │
+  │  VLM learns to      │─30k→ │  Action Expert added │─any→ │  VLM + Expert       │
+  │  output action      │      │  on top of VLM.      │      │  trained jointly    │
+  │  tokens (BPE/DCT)   │      │  VLM frozen or joint │      │  with stop-gradient │
+  └─────────────────────┘      └──────────────────────┘      └─────────────────────┘
+        checkpoint-30000 ──────────────────────────────────────────────────────►
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MODE A — QWEN PRETRAINING
+════════════════════════════════════════════════════════════════════════════════
+
+  HOW TO LAUNCH
+  ─────────────
+  [scripts/launch_pretrain.sh]
+        ──► sets conda, NCCL env vars
+        ──► [scripts/run_pretrain.py]
+                  ──► reads config from [src/configs/pretrain_config.py]
+                  ──► loads [src/train_pretrain.py]  (via importlib)
+                  ──► converts config → argparse.Namespace
+                  ──► calls train_pretrain.train(args)
+
+  TRAINING SCRIPT
+  ───────────────
+  [src/train_pretrain.py]
+        ──► [src/dataset_pretrain.py]          dataset for Mode A
+                ──► create_processed_dataloader()
+                      reads:  {Dataset_Subtask, Dataset_Action, Dataset_web}
+                      parquet files + video frames + WebDataset tars
+        ──► [src/tokenizer/action_processor.py]  encodes actions → BPE tokens
+        ──► (Qwen3VLForConditionalGeneration)     HuggingFace model
+        ──► (accelerate)                          distributed training
+
+  CONFIG
+  ──────
+  [src/configs/pretrain_config.py]
+        defines: PretrainConfig dataclass
+        CONFIGS dict with named experiments:
+          "pretrain_mixed"          full mixed dataset run
+          "pretrain_mixed_resume"   resume from checkpoint
+          "pretrain_debug"          quick 100-step test
+
+  DATA PIPELINE
+  ─────────────
+  [src/data/pretrain_pipeline.py]   (standalone wrapper — not used by train_pretrain.py directly)
+        ──► [src/dataset_pretrain.py]
+        accepts PretrainConfig, returns (train_loader, val_loader)
+
+  WHAT IS TRAINED
+  ───────────────
+  Qwen3VL-2B backbone only.
+  Loss: CE on predicted action tokens.
+  Output: checkpoint with VLM that speaks "action language".
+
+  INFERENCE
+  ─────────
+  [inference/qwen_analysis/]
+        inference_single_sample.py    ──► sanity check one frame
+        inference_episode_rollout.py  ──► full episode stability check
+        inference_vlm_query.py        ──► verify VLM capability preserved
+        inference_checkpoint_compare.py ──► pick best checkpoint
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MODE B — JOINT / FROZEN-VLM TRAINING
+════════════════════════════════════════════════════════════════════════════════
+
+  HOW TO LAUNCH
+  ─────────────
+  [scripts/launch_joint.sh]
+        ──► sets conda, NCCL env vars
+        ──► [scripts/run_joint.py]
+                  ──► reads config from [src/configs/joint_config.py]
+                  ──► loads [src/train.py]  (via importlib)
+                  ──► converts config → argparse.Namespace
+                  ──► calls train.train(args)
+
+  TRAINING SCRIPT
+  ───────────────
+  [src/train.py]
+        ──► [src/dataset_robotwin.py]        dataset for Mode B
+                ──► create_processed_dataloader()
+                      reads: {Robotwin}/data/chunk_XX/episode_YYYYY.parquet
+                              + videos/observation.images.*/
+                ──► from [src/dataset.py]    uses collate_processed_batch
+        ──► [src/action_expert.py]           FlowMatchingActionExpert, KVMixedLayerTransform
+        ──► [src/kv_capture.py]              KVCapture (hooks on VLM decoder layers)
+        ──► [src/qwen_mrope.py]              apply_mrope_to_k_stack, build positions
+        ──► [src/tokenizer/action_processor.py]  ···► if action tokens needed
+
+  CONFIG
+  ──────
+  [src/configs/joint_config.py]
+        defines: JointTrainConfig dataclass
+        Key field:  freeze_vlm = True   →  only Expert + Transform trained
+                    freeze_vlm = False  →  VLM + Expert trained together
+        CONFIGS dict:
+          "joint_frozen_robotwin"         VLM frozen (recommended first run)
+          "joint_frozen_robotwin_subset"  episodes 4500-4999 only
+          "joint_full_robotwin"           full joint (VLM + Expert)
+          "joint_debug"                   10-step test
+
+  DATA PIPELINE
+  ─────────────
+  [src/data/joint_pipeline.py]   (standalone wrapper)
+        ──► [src/dataset_robotwin.py]
+        accepts JointTrainConfig, returns (train_loader, val_loader)
+
+  MODEL COMPONENTS TRAINED
+  ────────────────────────
+  freeze_vlm=True:
+    [src/action_expert.py]  FlowMatchingActionExpert     (trained from scratch)
+    [src/action_expert.py]  KVMixedLayerTransform        (trained from scratch)
+    Qwen3VL backbone                                     (frozen — not updated)
+
+  freeze_vlm=False:
+    [src/action_expert.py]  FlowMatchingActionExpert     (trained)
+    [src/action_expert.py]  KVMixedLayerTransform        (trained)
+    Qwen3VL backbone                                     (trained — joint)
+
+  DATA FLOW INSIDE TRAIN.PY
+  ─────────────────────────
+  batch (images + tokens)
+    ──► Qwen3VL forward  ──► [src/kv_capture.py] captures K/V from all 28 layers
+    ──► [src/qwen_mrope.py] apply_mrope_to_k_stack  (post-norm post-RoPE K)
+    ──► [src/action_expert.py] KVMixedLayerTransform  (weighted cross-layer mix)
+    ──► [src/action_expert.py] FlowMatchingActionExpert.compute_loss
+    ──► FM loss  (+ optional CE loss if freeze_vlm=False)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  MODE C — KI JOINT TRAINING
+════════════════════════════════════════════════════════════════════════════════
+
+  HOW TO LAUNCH
+  ─────────────
+  [scripts/launch_ki.sh]
+        ──► sets conda, NCCL env vars
+        ──► [scripts/run_ki.py]
+                  ──► reads config from [src/configs/ki_config.py]
+                  ──► loads [src/train_ki.py]  (via importlib)
+                  ──► converts config → argparse.Namespace
+                  ──► calls train_ki.train(args)
+
+  TRAINING SCRIPT
+  ───────────────
+  [src/train_ki.py]
+        ──► [src/data/ki_dataset.py]         dataset for Mode C
+                ──► build_ki_datasets()
+                      Stream A (subtask):  KISubtaskDataset  →  CE + FM loss
+                      Stream B (action):   KIActionDataset   →  FM loss only
+                      Stream C (web):      KIWebDataset      →  CE loss only
+                ──► [src/data/_web_helpers.py]    tar shard iteration
+                ──► [src/data/_gripper_convention.py]  canonicalise gripper
+        ──► [src/action_expert.py]           FlowMatchingActionExpert, KVMixedLayerTransform
+        ──► [src/kv_capture.py]              KVCapture (.detach() = KI stop-gradient)
+        ──► [src/qwen_mrope.py]              MRoPE for action positions
+
+  CONFIG
+  ──────
+  [src/configs/ki_config.py]
+        defines: KITrainConfig dataclass
+        Key fields:
+          subtask/action/web weights       mix ratio of three data streams
+          embodiment_id_map                maps dataset name → int id
+          embodiment_cholesky_paths        per-embodiment correlated noise matrices
+          lr_action / lr_vision / lr_vlm   3 separate learning rates
+          norm_stats_subdir                "norm_stats_delta" or "_shortrun"
+        CONFIGS dict:
+          "ki_robotwin_full"        full production run
+          "ki_robotwin_shortrun"    episodes 4500-4999, shortrun Cholesky
+          "ki_robotwin_full_resume" resume from checkpoint
+          "ki_debug"                10-step test
+
+  DATA PIPELINE
+  ─────────────
+  [src/data/ki_pipeline.py]   (standalone wrapper)
+        ──► [src/data/ki_dataset.py]
+        accepts KITrainConfig, returns (train_loader, val_loader | None)
+
+  MODEL COMPONENTS TRAINED
+  ────────────────────────
+  [src/action_expert.py]  FlowMatchingActionExpert    (FM loss — no VLM gradient)
+  [src/action_expert.py]  KVMixedLayerTransform       (FM loss — no VLM gradient)
+  Qwen3VL vision encoder                              (CE loss only)
+  Qwen3VL language decoder                            (CE loss only)
+
+  KI STOP-GRADIENT MECHANISM
+  ──────────────────────────
+  [src/kv_capture.py]  KVCapture.stack()
+        calls .detach() on captured K/V tensors
+        → FM backward cannot reach VLM weights
+        → VLM updated only by CE loss path
+
+  OPTIMIZER PARAM GROUPS
+  ──────────────────────
+  group "action"  →  FlowMatchingActionExpert + KVMixedLayerTransform  →  lr_action
+  group "vision"  →  model.model.visual.*                               →  lr_vision
+  group "vlm"     →  all other Qwen3VL params                           →  lr_vlm
+
+  INFERENCE
+  ─────────
+  [inference/inference_ki.py]            ──► [src/policy_ki.py]  Qwen3RobotPolicyKI
+  [inference/inference_vlm_ki_trained.py] ──► post-KI VLM analysis
+  [inference/inference.py]                ──► basic inference (shared)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  SHARED MODEL MODULES  (used by Mode B and Mode C)
+════════════════════════════════════════════════════════════════════════════════
+
+  [src/action_expert.py]
+  ──────────────────────
+        FlowMatchingActionExpert
+              28-layer GQA transformer (16Q / 8KV × 128 head_dim)
+              action_dim=14, chunk_size=30
+              compute_loss() → flow-matching loss (rectified flow)
+              AdaRMSNorm → zero-init (adaRMS-Zero)
+              load_stats() / load_per_embodiment_cholesky() → noise Σ
+
+        KVMixedLayerTransform
+              k_coeffs [num_vlm_layers, num_expert_layers]
+              v_coeffs [num_vlm_layers, num_expert_layers]
+              weighted sum of K/V across VLM layers → conditioned expert input
+
+        RMSNorm, AdaRMSNorm, SwiGLU, JointAttentionBlock
+              building blocks of the action expert
+
+  [src/kv_capture.py]
+  ────────────────────
+        KVCapture
+              registers forward hooks on all 28 Qwen3VL decoder layers
+              captures pre-norm pre-RoPE K and V at each layer
+              .stack() → [28, B, seq, kv_dim]   (returns detached in KI mode)
+              .cos_sin() → (cos, sin) from rotary embedding
+              .k_norms → list of RMSNorm modules for post-norm correction
+
+  [src/qwen_mrope.py]
+  ────────────────────
+        apply_mrope_to_k_stack()
+              reproduces Qwen3VL's post-k_norm post-RoPE K
+              (bit-equivalent to model internal; verified by tests)
+        build_action_mrope_position_ids()
+              position IDs for action tokens (continues from VLM prefix)
+        compute_action_cos_sin()
+              RoPE cos/sin for action positions
+
+  [src/tokenizer/action_processor.py]
+  ─────────────────────────────────────
+        UniversalActionProcessor
+              encode_to_string()   continuous actions → DCT → BPE string
+              decode()             BPE IDs → continuous actions
+              Used by Mode A training and all qwen_analysis inference scripts
+
+  [src/data/_gripper_convention.py]
+  ──────────────────────────────────
+        canonicalise()
+              flips gripper values for Cobot/Split-ALOHA (ship with 1=closed)
+              to canonical convention 0=closed, 1=open
+        action_column_name() / state_column_name()
+              per-embodiment column selection (26-dim Split-ALOHA → 14-dim)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  DATA ASSETS (on disk — not code)
+════════════════════════════════════════════════════════════════════════════════
+
+  Dataset_QWen_actionexpert/
+  ──────────────────────────
+  Robotwin/
+    data/chunk_XX/episode_YYYYY.parquet     ←── Modes B and C (subtask stream)
+    videos/<cam_name>/chunk_XX/episode.mp4  ←── image loading in all modes
+    dataset_stats.json                      ←── p01/p99/mean/std for state+action
+    norm_stats_delta/
+        delta_mu.npy                        ←── per-(timestep,dim) FM targets
+        delta_sigma.npy
+        action_correlation_cholesky.npy     ←── correlated noise matrix (Mode C)
+    norm_stats_delta_shortrun/              ←── same but for episode subset
+
+  Pre-Training_dataset/                     ←── Mode A dataset root
+    Dataset_Subtask/  RoboTwin, Cobot_magic_dataset, Split_aloha_dataset
+    Dataset_Action/   Bridge, Droid, Fanuc, Stanford_hydra, VIOLA
+    Dataset_web/      Cambrian, Capsfusion, Coco, OpenImages, Pixmo, VQA (tars)
+
+  Checkpoints/
+    QWEN_pretraining_checkpoint/checkpoint-30000/   ←── Modes B and C start here
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TOOLS  (not part of training loop — run separately)
+════════════════════════════════════════════════════════════════════════════════
+
+  tools/correlation_analysis/
+        compute_per_embodiment_cholesky.py    must run before Mode C
+              reads:  dataset parquet files
+              writes: norm_stats_delta/delta_mu.npy
+                      norm_stats_delta/delta_sigma.npy
+                      norm_stats_delta/action_correlation_cholesky.npy
+        compute_shortrun_cholesky.py          for ki_robotwin_shortrun config
+        compute_full_random_cholesky.py       pooled single-Cholesky (legacy)
+        compare_stats.py                      diagnostic comparison
+
+  tools/ki_fast_tokenizer/
+        train_ki_fast_tokenizer.py            trains the BPE action tokenizer
+              used by Mode A via src/tokenizer/action_processor.py
+
+  tools/smoke_test_ki_pipeline.py             integration test for Mode C
+  tools/smoke_test_ki_web_dataloader.py       test web stream loading
+  tools/count_params.py                       count model parameters
+  tools/inspect_kv_mix.py                     inspect KVMixedLayerTransform weights
+  tools/shuffle_diagnostic.py                 check dataset shuffle quality
+  tools/check_image_integrity.py              verify video frame decoding
+
+
+════════════════════════════════════════════════════════════════════════════════
+  TESTS  (validation scripts — run with pytest or directly)
+════════════════════════════════════════════════════════════════════════════════
+
+  tests/
+    test_correctness_suite.py      end-to-end numeric correctness checks
+    test_joint_attn_forward.py     joint attention forward pass test
+    test_mrope_consistency.py      verifies apply_mrope_to_k_stack matches
+                                   Qwen internal MRoPE bit-for-bit
+    test_real_qwen_smoke.py        smoke test with real Qwen3VL weights
+    test_rgb_channel_check.py      R↔B channel swap verification (RoboTwin)
+
+
+════════════════════════════════════════════════════════════════════════════════
+  CONFIGS  (hyperparameters and accelerate settings)
+════════════════════════════════════════════════════════════════════════════════
+
+  configs/accelerate_config.yaml         ←── used by all three launch scripts
+  configs/hyperparameters.yml            ←── documentation reference (not read by code)
+  src/configs/pretrain_config.py         ←── all Mode A named configs
+  src/configs/joint_config.py            ←── all Mode B named configs
+  src/configs/ki_config.py               ←── all Mode C named configs
+
+
+════════════════════════════════════════════════════════════════════════════════
+  INFERENCE FILES
+════════════════════════════════════════════════════════════════════════════════
+
+  inference/
+  ──────────
+  inference_ki.py
+        ──► [src/policy_ki.py]   Qwen3RobotPolicyKI
+                  ──► loads Qwen3VL + KVCapture + KVMixedLayerTransform + FlowMatchingActionExpert
+                  ──► select_action(): runs FM ODE denoising → continuous joint values
+        ──► [src/data/_gripper_convention.py]
+        Used with Mode C (KI-trained) checkpoints
+
+  inference_vlm_ki_trained.py
+        Analysis of VLM subtask quality after KI training
+        Used with Mode C checkpoints
+
+  inference.py
+        Basic Qwen3VL inference (raw model, no expert)
+        Used with any checkpoint
+
+  inference/qwen_analysis/          ←── Mode A specific analysis
+  ─────────────────────────
+  inference_single_sample.py
+        ──► Qwen3VLForConditionalGeneration
+        ──► [src/tokenizer/action_processor.py]
+        One frame → predicted action vs GT, token accuracy
+        Use: sanity check each checkpoint
+
+  inference_episode_rollout.py
+        ──► Qwen3VLForConditionalGeneration
+        ──► [src/tokenizer/action_processor.py]
+        Full episode → drift detection + predictions.npy
+        Use: before handing checkpoint to KI training
+
+  inference_vlm_query.py
+        ──► Qwen3VLForConditionalGeneration
+        Free-form VLM text query — no action decoding
+        Use: VLM regression check (did training hurt language?)
+
+  inference_checkpoint_compare.py
+        ──► Qwen3VLForConditionalGeneration (×2, sequentially)
+        ──► [src/tokenizer/action_processor.py]
+        Same N frames on ckpt_A vs ckpt_B → winner table
+        Use: pick checkpoint for KI training
+
+
+════════════════════════════════════════════════════════════════════════════════
+  FILE OWNERSHIP MATRIX
+  (which file belongs to which training mode)
+════════════════════════════════════════════════════════════════════════════════
+
+  File                                  Mode A   Mode B   Mode C
+  ─────────────────────────────────────────────────────────────────
+  src/train_pretrain.py                   ●
+  src/dataset_pretrain.py                 ●
+  src/dataset.py                          ●        ●
+  src/dataset_robotwin.py                          ●
+  src/data/ki_dataset.py                                    ●
+  src/data/_web_helpers.py                ●                 ●
+  src/data/_gripper_convention.py                  ●        ●
+  src/train.py                                     ●
+  src/train_ki.py                                           ●
+  src/action_expert.py                             ●        ●
+  src/kv_capture.py                                ●        ●
+  src/qwen_mrope.py                                ●        ●
+  src/fast_tokenizer.py                            ●        ●
+  src/tokenizer/action_processor.py       ●        ···      ···
+  src/policy.py                                    ●        ●
+  src/policy_ki.py                                          ●
+  src/configs/pretrain_config.py          ●
+  src/configs/joint_config.py                      ●
+  src/configs/ki_config.py                                  ●
+  src/data/pretrain_pipeline.py           ●
+  src/data/joint_pipeline.py                       ●
+  src/data/ki_pipeline.py                                   ●
+  scripts/launch_pretrain.sh              ●
+  scripts/launch_joint.sh                          ●
+  scripts/launch_ki.sh                                      ●
+  scripts/run_pretrain.py                 ●
+  scripts/run_joint.py                             ●
+  scripts/run_ki.py                                         ●
+  inference/qwen_analysis/*               ●
+  inference/inference_ki.py                                 ●
+  inference/inference_vlm_ki_trained.py                     ●
+  inference/inference.py                  ●        ●        ●
+  ─────────────────────────────────────────────────────────────────
+  ●  = primary owner   ···  = optional / not always needed
+
+
+================================================================================
+  END OF DIAGRAM
+================================================================================

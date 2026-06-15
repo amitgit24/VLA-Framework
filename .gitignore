@@ -1,0 +1,52 @@
+# ───────────────────────────────────────────────────────────────
+# Large assets — hosted on Hugging Face / transferred by SSD.
+# NOT stored in git. Restore into these exact folders separately.
+# ───────────────────────────────────────────────────────────────
+Dataset/
+**/checkpoints/
+**/checkpoint_robotwin/
+**/checkpoint-*/
+**/downloaded_datasets/
+**/robottwin2_dataset/
+**/bak/
+**/abot_model/
+**/Qwen3-VL-*/
+
+# Model weight / data file types (anywhere)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.hdf5
+*.h5
+*.zip
+*.tar
+*.tar.gz
+*.orbax-checkpoint-tmp-*
+
+# ───────────────────────────────────────────────────────────────
+# Environments & build artifacts — regenerated via pip install.
+# ───────────────────────────────────────────────────────────────
+**/wandb/
+**/.hf_datasets_cache/
+Policy/HRDT/Test DAta/
+Policy/HRDT/datasets/
+**/.venv/
+**/.venv_eval/
+**/venv/
+**/__pycache__/
+*.egg-info/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# ───────────────────────────────────────────────────────────────
+# Inner .git directories of vendored repos must be removed (not
+# ignored) so their files are tracked. See VENDOR_INFO.md in each.
+# ───────────────────────────────────────────────────────────────
+
+# OS / editor cruft
+.DS_Store
+*.swp
+.vscode/

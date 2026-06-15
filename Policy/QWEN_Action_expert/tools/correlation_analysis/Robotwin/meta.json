@@ -1,0 +1,35 @@
+{
+  "n_chunks": 50000,
+  "n_episodes": 688,
+  "n_frames_total": 269412,
+  "hours_estimate_fps25": 2.99,
+  "files_used": 24500,
+  "roundtrip_rel_err": 2.161676064815765e-07,
+  "sigma_diag_mean": 1.0000687837600708,
+  "sigma_diag_max": 1.000788927078247,
+  "top5_eigvals": [
+    117.10662841796875,
+    83.94853210449219,
+    44.166770935058594,
+    36.75175094604492,
+    31.78864097595215
+  ],
+  "convention": "delta (arm = action_t+1+i - state_t; gripper = absolute)",
+  "delta_mask": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    false
+  ],
+  "norm_stats_delta_dir": "/data/post_training/Full_training_dataset/Dataset_Subtask/Robotwin/norm_stats_delta"
+}

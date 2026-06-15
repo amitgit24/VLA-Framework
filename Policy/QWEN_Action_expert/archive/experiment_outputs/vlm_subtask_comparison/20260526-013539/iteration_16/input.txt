@@ -1,0 +1,9 @@
+Iteration:   16
+Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_00/episode_00212.parquet
+Episode:     episode_00212
+Frame index: 97
+Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
+Instruction: Pick up the smooth bottle up from the table with the one arm and ensuring it stays head-up on the table.
+GT subtask:  Move the bottle
+State:       [-0.7269,  2.3515,  2.104 , -1.3313,  0.0264,  0.5728,  0.    ,  0.    ,
+  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

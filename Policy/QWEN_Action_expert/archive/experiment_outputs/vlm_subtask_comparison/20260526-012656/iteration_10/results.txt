@@ -1,0 +1,10 @@
+Episode:     episode_07623
+Frame index: 64
+Instruction: Move the playing-cards box as seen on the table outward (out of sight) either left or right based on location.
+GT subtask:  Move the playing-cards box to the left
+============================================================
+[checkpoint-16000] -> <load failed: Error while serializing: I/O error: No space left on device (os error 28)>
+[checkpoint-20000] -> <load failed: Error while serializing: I/O error: No space left on device (os error 28)>
+[checkpoint-26000] -> <load failed: Error while serializing: I/O error: No space left on device (os error 28)>
+[checkpoint-32000] -> <load failed: Error while serializing: I/O error: No space left on device (os error 28)>
+[checkpoint-36000] -> <load failed: [Errno 28] No space left on device: '/tmp/vlm_ckpt_merge_bg1o9hhl'>

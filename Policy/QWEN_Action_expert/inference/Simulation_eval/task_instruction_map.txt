@@ -1,0 +1,369 @@
+================================================================================
+TASK — INSTRUCTION MAPPING
+Dataset: QWEN Action Expert KI Training
+Generated: 2026-05-21
+================================================================================
+
+Notes:
+  - Each task spans 500 episodes
+  - All frames within a single episode share the same instruction
+  - "Unique per-episode" means each episode has its own instruction from a JSON file
+  - Only the `instruction` column was modified; all other columns are untouched
+
+================================================================================
+SINGLE INSTRUCTION PER TASK (all episodes share one instruction)
+================================================================================
+
+Task            : adjust_bottle
+Episodes        : 00000 – 00499  (chunk_00)
+Instruction     : "Pick up the smooth bottle up from the table with the one arm and ensuring it stays head-up on the table."
+
+--------------------------------------------------------------------------------
+
+Task            : assemble_battery
+Episodes        : 00500 – 00999  (chunk_00)
+Instruction     : "Use both arm to sequentially pick up the six yellow cylindrical cell and place them into the slots of the battery holder."
+
+--------------------------------------------------------------------------------
+
+Task            : beet_block_hammer
+Episodes        : 01000 – 01499  (chunk_00)
+Instruction     : "Take the grippy handle of the hammer using the one of the arm, and hit the block."
+
+--------------------------------------------------------------------------------
+
+Task            : blocks_ranking_rgb
+Episodes        : 01500 – 01999  (chunk_00)
+Instruction     : "Arrange red block, green block, and blue block side by side, starting with red block on the left, green block in the center and blue block on the right."
+
+--------------------------------------------------------------------------------
+
+Task            : blocks_ranking_size
+Episodes        : 02000 – 02499  (chunk_00)
+Instruction     : "Arrange the three blocks in the order of their size, from small size block to the right end, medium size block to the center and large size block to the left end."
+
+--------------------------------------------------------------------------------
+
+Task            : click_alaramclock
+Episodes        : 02500 – 02999  (chunk_00)
+Instruction     : "Click the top center of the round square-shaped alarm clock"
+
+--------------------------------------------------------------------------------
+
+Task            : click_bell
+Episodes        : 03000 – 03499  (chunk_00)
+Instruction     : "Tap the top button on the bell with round base using one of the arm."
+
+--------------------------------------------------------------------------------
+
+Task            : dumb_bin_bigbin
+Episodes        : 03500 – 03999  (chunk_00)
+Instruction     : "Use arm to grab the small trash-bin on the table, and dump the content on the big bin on the left"
+
+--------------------------------------------------------------------------------
+
+Task            : grab_roller
+Episodes        : 04000 – 04499  (chunk_00)
+Instruction     : "Grasp the roller with smooth and shiny texture with both hand is kept on the table."
+
+--------------------------------------------------------------------------------
+
+Task            : handover_block
+Episodes        : 04500 – 04999  (chunk_00)
+Instruction     : "Grasp the block in your left arm, pass it into the right, and place it onto the blue pad."
+
+--------------------------------------------------------------------------------
+
+Task            : handover_mic
+Episodes        : 05000 – 05499  (chunk_01)
+Instruction     : "Use one arm to pick up the microphone with the rounded mesh head and transfer it to the other."
+
+--------------------------------------------------------------------------------
+
+Task            : hanging_mug
+Episodes        : 05500 – 05999  (chunk_01)
+Instruction     : "Pick the smooth ceramic mug using your left arm, turn it, set it on the table, and hang it on the mug stand."
+
+--------------------------------------------------------------------------------
+
+Task            : move_can_pot
+Episodes        : 06500 – 06999  (chunk_01)
+Instruction     : "Lift the cylindrical container field with sauce, and place it by the medium-sized kitchen-pot"
+
+--------------------------------------------------------------------------------
+
+Task            : move_pillbottle_pad
+Episodes        : 07000 – 07499  (chunk_01)
+Instruction     : "Use one of the hand to pick and place the cylindrical bottle onto the blue pad."
+
+--------------------------------------------------------------------------------
+
+Task            : move_stapler_pad
+Episodes        : 08000 – 08499  (chunk_01)
+Instruction     : "Use one arm to lift the small handheld stapler and place it onto mat"
+
+--------------------------------------------------------------------------------
+
+Task            : open_laptop
+Episodes        : 08500 – 08999  (chunk_01)
+Instruction     : "Use one of the arm to open the laptop lid with foldable screen design"
+
+--------------------------------------------------------------------------------
+
+Task            : pick_diverse_bottles
+Episodes        : 09500 – 09999  (chunk_01)
+Instruction     : "Use both arms to pick up both the different bottles kept on the table."
+
+--------------------------------------------------------------------------------
+
+Task            : pick_dual_bottles
+Episodes        : 10000 – 10499  (chunk_02)
+Instruction     : "Use both arms to pick up both the bottles kept on the table."
+
+--------------------------------------------------------------------------------
+
+Task            : place_bread_basket
+Episodes        : 10500 – 10999  (chunk_02)
+Instruction     : "Grab the small breads on the table and place in the breadbasket."
+
+--------------------------------------------------------------------------------
+
+Task            : place_bread_skillet
+Episodes        : 11000 – 11499  (chunk_02)
+Instruction     : "Use the one arm to grab the bread and other to grab the handle of the skillet and put the bread into the skillet."
+
+--------------------------------------------------------------------------------
+
+Task            : place_burger_fries
+Episodes        : 11500 – 11999  (chunk_02)
+Instruction     : "Use left arms to place the hamburg with light brown top and use right arm to place the Golden fries into the tray."
+
+--------------------------------------------------------------------------------
+
+Task            : place_can_basket
+Episodes        : 12000 – 12499  (chunk_02)
+Instruction     : "Grab the lightweight cylindrical metal can, drop it in the yellow rectangular basket with dual grip handles."
+
+--------------------------------------------------------------------------------
+
+Task            : place_container_plate
+Episodes        : 13000 – 13499  (chunk_02)
+Instruction     : "pick up the cup with round base and place it on to the round plate"
+
+--------------------------------------------------------------------------------
+
+Task            : place_dual_shoes
+Episodes        : 13500 – 13999  (chunk_02)
+Instruction     : "Arrange the both the shoes inside the cardboard shoe box, such that there tips point leftward direction."
+
+--------------------------------------------------------------------------------
+
+Task            : place_empty_cup
+Episodes        : 14000 – 14499  (chunk_02)
+Instruction     : "Pick up the cylindrical cup and drop it on the round coaster on the table."
+
+--------------------------------------------------------------------------------
+
+Task            : place_fan
+Episodes        : 14500 – 14999  (chunk_02)
+Instruction     : "Grab the small rounded fan from the top and position it on the mat such that fan face the robot."
+
+--------------------------------------------------------------------------------
+
+Task            : place_mouse_pad
+Episodes        : 15000 – 15499  (chunk_03)
+Instruction     : "pick up the computer mouse and place it on the mouse pad."
+
+--------------------------------------------------------------------------------
+
+Task            : place_phone_stand
+Episodes        : 17000 – 17499  (chunk_03)
+Instruction     : "Lift the compact rectangular phone correctly and place it up-right on the phone-stand for holding phones."
+
+--------------------------------------------------------------------------------
+
+Task            : press_stapler
+Episodes        : 18000 – 18499  (chunk_03)
+Instruction     : "position the arm above the stapler and slowly press on the stapler"
+
+--------------------------------------------------------------------------------
+
+Task            : put_bottles_dustbin
+Episodes        : 18500 – 18999  (chunk_03)
+Instruction     : "Take all the bottles on the table sequentially and drop it in the dustbin with lid."
+
+--------------------------------------------------------------------------------
+
+Task            : put_object_cabinet
+Episodes        : 19000 – 19499  (chunk_03)
+Instruction     : "Pull the light wood cabinet's drawer open with one arm and transfer the object into it with the other."
+
+--------------------------------------------------------------------------------
+
+Task            : rotate_qrcode
+Episodes        : 19500 – 19999  (chunk_03)
+Instruction     : "Take the rectangular plastic payment-sign, raise it, and make or rotate the qr-code face you."
+
+--------------------------------------------------------------------------------
+
+Task            : stack_blocks_three
+Episodes        : 21500 – 21999  (chunk_04)
+Instruction     : "Grab red block, set it in the center, then bring the green block to stack over it and at last stack the blue block on the green block."
+
+--------------------------------------------------------------------------------
+
+Task            : stack_blocks_two
+Episodes        : 22000 – 22499  (chunk_04)
+Instruction     : "Grab red block, set it in the center, then bring the green block and stack it on the red."
+
+--------------------------------------------------------------------------------
+
+Task            : stack_bowls_three
+Episodes        : 22500 – 22999  (chunk_04)
+Instruction     : "Stack all the three bowls sequentially at the center of the table."
+
+--------------------------------------------------------------------------------
+
+Task            : turn_switch
+Episodes        : 24000 – 24499  (chunk_04)
+Instruction     : "Use one of the hand to turn on the switch carefully"
+
+================================================================================
+SPLIT INSTRUCTIONS (sub-ranges within a task have different instructions)
+================================================================================
+
+Task            : lift_pot
+Episodes        : 06000 – 06199  (chunk_01)
+Instruction     : "Lift the round kitchen-pot with handles carefully using both the arms"
+
+Episodes        : 06200 – 06400  (chunk_01)  [CHANGED]
+Instruction     : "Use both the arms in coordination to grab the handles of the round kitchen-pot placed on the table and lift it up"
+
+Episodes        : 06401 – 06499  (chunk_01)
+Instruction     : "Lift the round kitchen-pot with handles carefully using both the arms"
+
+--------------------------------------------------------------------------------
+
+Task            : move_playingcard_away
+Episodes        : 07500 – 07700  (chunk_01)  [CHANGED]
+Instruction     : "Move the playing-cards box as seen on the table outward (out of sight) either left or right based on location."
+
+Episodes        : 07701 – 07800  (chunk_01)  [CHANGED]
+Instruction     : "Pickup the playing-cards box and move it left or right based on its location, if picked with left hand then left and if picked using right hand then move towards right."
+
+Episodes        : 07801 – 07919  (chunk_01)  [CHANGED]
+Instruction     : "Move the playing-cards box as seen on the table outward (out of sight) either left or right based on location."
+
+Episodes        : 07920 – 07999  (chunk_01)  [CHANGED]
+Instruction     : "Pickup the playing-cards box and move it left or right based on its location, if picked with left hand then left and if picked using right hand then move towards right."
+
+--------------------------------------------------------------------------------
+
+Task            : open_microwave
+Episodes        : 09000 – 09299  (chunk_01)
+Instruction     : "Grab the handle and open the microwave gate/door."
+
+Episodes        : 09300 – 09499  (chunk_01)  [CHANGED]
+Instruction     : "Grab the handle of microwave with left arm and open the microwave door carefully."
+
+--------------------------------------------------------------------------------
+
+Task            : place_cans_plasticbox
+Episodes        : 12500 – 12799  (chunk_02)  [CHANGED]
+Instruction     : "Use both arms to pick up the cylindrical can from left and right side of the plastic box and place them in the plastic box safely one after other."
+
+Episodes        : 12800 – 12999  (chunk_02)  [CHANGED]
+Instruction     : "Take both the cylindrical can placed on the left and the right side of the plastic box and place them in the plastic box safely."
+
+--------------------------------------------------------------------------------
+
+Task            : place_shoe
+Episodes        : 17500 – 17799  (chunk_03)  [CHANGED]
+Instruction     : "Grab the shoe with thick ribbed sole from the table with one of the arm and place it on the mat pointing leftward."
+
+Episodes        : 17800 – 17999  (chunk_03)  [CHANGED]
+Instruction     : "Pick up the shoe from the table with one of the arm and rotate it to point left and place it on the mat."
+
+--------------------------------------------------------------------------------
+
+Task            : scan_object
+Episodes        : 20000 – 20299  (chunk_04)  [CHANGED]
+Instruction     : "Take up the scanner with blue scanning area with one arm, with other arm grab and hold the object (box), and position the object and scanner using hand coordination to scan it."
+
+Episodes        : 20300 – 20499  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the object (box) and the scanner from the table and scan the bottom of the object using the scanner."
+
+--------------------------------------------------------------------------------
+
+Task            : shake_bottle
+Episodes        : 20500 – 20699  (chunk_04)  [CHANGED]
+Instruction     : "Grab the horizontally lying bottle kept on the table, and shake it by keeping it upright."
+
+Episodes        : 20700 – 20899  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the horizontally lying bottle from the table with one of the arm and then shake it."
+
+Episodes        : 20900 – 20999  (chunk_04)  [CHANGED]
+Instruction     : "Take up the horizontally lying bottle from the table with one of the arm and then shake it with steady arm."
+
+--------------------------------------------------------------------------------
+
+Task            : shake_bottle_horizontally
+Episodes        : 21000 – 21199  (chunk_04)
+Instruction     : "Grab the horizontally lying bottle to lift it up and shake it horizontally."
+
+Episodes        : 21200 – 21399  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the horizontally lying bottle from the table with one of the arm and then shake it horizontally."
+
+Episodes        : 21400 – 21499  (chunk_04)  [CHANGED]
+Instruction     : "Take up the horizontally lying bottle from the table with one of the arm and then shake it horizontally with steady arm."
+
+--------------------------------------------------------------------------------
+
+Task            : stack_bowls_two
+Episodes        : 23000 – 23299  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the ceramic bowl, and carefully position it at the center of the table, and place the other remaining ceramic bowl over it."
+
+Episodes        : 23300 – 23499  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the first near ceramic bowl, and position it at the center of the table, and then take the other remaining ceramic bowl and carefully stack it over the first one."
+
+--------------------------------------------------------------------------------
+
+Task            : stamp_seal
+Episodes        : 23500 – 23799  (chunk_04)  [CHANGED]
+Instruction     : "Pick up the seal carefully using one of the arm and press onto plate"
+
+Episodes        : 23800 – 23999  (chunk_04)  [CHANGED]
+Instruction     : "Take up the seal from the table using one of the arm and press onto plate."
+
+================================================================================
+UNIQUE PER-EPISODE INSTRUCTIONS (each episode has its own instruction from JSON)
+================================================================================
+
+Task            : place_object_basket
+Episodes        : 15500 – 15999  (chunk_03)
+Source          : place_object_basket/episode{0–499}.json → seen[0]
+Note            : 500 unique instructions, one per episode
+
+--------------------------------------------------------------------------------
+
+Task            : place_object_scale
+Episodes        : 16000 – 16399  (chunk_03)
+Source          : place_object_scale/episode{0–399}.json → seen[0]
+Note            : 400 unique instructions, one per episode
+
+Episodes        : 16400 – 16499  (chunk_03)  [UNCHANGED]
+Instruction     : "Grab the object with one of the arm and put it on the electronic-scale with digital screen"
+
+--------------------------------------------------------------------------------
+
+Task            : place_object_stand
+Episodes        : 16500 – 16949  (chunk_03)
+Source          : place_object_stand/episode{0–449}.json → seen[0]
+Note            : 450 unique instructions, one per episode
+
+Episodes        : 16950 – 16999  (chunk_03)  [UNCHANGED]
+Instruction     : "With any arm, pick the object and position it on the rectangular medium black displaystand"
+
+================================================================================
+END OF FILE
+================================================================================

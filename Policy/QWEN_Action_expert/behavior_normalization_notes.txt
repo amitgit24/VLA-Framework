@@ -1,0 +1,322 @@
+================================================================================
+BEHAVIOUR CODE — NORMALIZATION NOTES
+Sourced directly from behavior-1k-solution/
+================================================================================
+
+
+PART 1 — Normalization used for Cholesky / Correlation matrix computation
+--------------------------------------------------------------------------
+File: behavior-1k-solution/scripts/compute_norm_stats.py
+
+INPUT DATA
+  Raw delta action chunks, shape [N, H, D] = [N, 30, 23]
+    N = number of chunks sampled across all episodes
+    H = 30 = action_horizon
+    D = 23 = actual robot action dimensions
+
+STEP 1 — Padding (lines 280–287)
+  Pad D from 23 → 32 (model action_dim) by appending zeros.
+  Shape becomes [N, 30, 32].
+
+STEP 2 — Flatten (line 290)
+  flattened_chunks = all_corr_chunks_padded.reshape(-1, action_horizon * target_action_dim)
+  shape: [N, 960]   (960 = 30 * 32)
+  Position t*32 + d in the flat array = timestep t, dimension d.
+
+STEP 3 — Per-(timestep, dim) z-score normalization (lines 304–315)
+
+  chunk_mean = np.mean(flattened_chunks, axis=0)   # shape [960]
+  chunk_std  = np.std(flattened_chunks, axis=0)    # shape [960]
+
+  constant_dims = chunk_std < 1e-6   # padded zero dims have std=0
+
+  normalized_chunks[:, ~constant_dims] = (
+      flattened_chunks[:, ~constant_dims] - chunk_mean[~constant_dims]
+  ) / chunk_std[~constant_dims]
+  # constant dims (padded zeros) stay at 0
+
+  chunk_mean[t*32 + d] = mean of dimension d at timestep t across all N samples.
+  This is per-(timestep, dim) z-score — NOT a single global scalar.
+
+STEP 4 — Empirical covariance = correlation matrix (line 320)
+  cov_matrix = np.cov(normalized_chunks, rowvar=False)  # shape [960, 960]
+  Because data is z-scored, covariance of z-scored data = correlation.
+
+STEP 5 — Enforce diagonal = 1 (lines 334–343)
+  normalizer = np.sqrt(diag_vals_safe[:, None] @ diag_vals_safe[None, :])
+  cov_matrix = cov_matrix / normalizer
+  cov_matrix[constant_mask, :] = 0.0
+  cov_matrix[:, constant_mask] = 0.0
+  np.fill_diagonal(cov_matrix, 1.0)
+
+STEP 6 — Regularization + Cholesky (lines 349–368)
+  cov_matrix_reg = cov_matrix + 1e-6 * np.eye(cov_matrix.shape[0])
+  chol_lower = np.linalg.cholesky(cov_matrix_reg)   # shape [960, 960]
+  Stored in NormStats.action_correlation_cholesky.
+
+STEP 7 — Beta shrinkage at model load time
+  File: behavior-1k-solution/src/b1k/models/pi_behavior.py  lines 336–356
+
+  Sigma     = L @ L.T                          # reconstruct covariance from stored Cholesky
+  Sigma_reg = beta * Sigma + (1 - beta) * I    # shrink toward identity
+  L_reg     = jnp.linalg.cholesky(Sigma_reg)   # re-Cholesky
+
+  correlation_beta = 0.5  (active config: pi_behavior_b1k_fast, config.py line 341)
+  So: Sigma_reg = 0.5 * C + 0.5 * I
+
+STEP 8 — Noise generation
+  File: behavior-1k-solution/src/b1k/models/pi_behavior.py  lines 396–400
+
+  standard_normal = jax.random.normal(rng, (batch_size, H * D))   # N(0, I), shape [B, 960]
+  correlated_flat = standard_normal @ L_reg.T                       # shape [B, 960]
+  noise = correlated_flat.reshape(batch_size, H, D)                 # shape [B, 30, 32]
+
+  noise ~ N(0, L_reg @ L_reg.T) = N(0, 0.5*C + 0.5*I)
+
+
+PART 2 — Normalization used for actions in target computation
+-------------------------------------------------------------
+
+CONFIG FLAGS (active config: pi_behavior_b1k_fast)
+  File: behavior-1k-solution/src/b1k/training/config.py
+
+  Line 139: use_quantile_norm = False
+            Hardcoded for ALL B1K configs.
+            Comment: "Always use z-score normalization for B1K"
+            Quantile normalization is NEVER used.
+
+  Line 359: use_per_timestamp_norm = True
+            Set in base_config of pi_behavior_b1k_fast.
+
+APPLIED IN DATA LOADER
+  File: behavior-1k-solution/src/b1k/training/data_loader.py  lines 161–165
+
+  NormalizeWithPerTimestamp(
+      norm_stats,
+      use_quantiles=False,     # quantile norm OFF
+      use_per_timestamp=True   # per-timestamp z-score ON
+  )
+
+EXACT FORMULA APPLIED TO ACTIONS
+  File: behavior-1k-solution/src/b1k/transforms_normalize.py  lines 41–43
+
+  mean = stats.per_timestamp_mean[..., : x.shape[-2], : x.shape[-1]]   # shape [H, D]
+  std  = stats.per_timestamp_std[..., : x.shape[-2], : x.shape[-1]]    # shape [H, D]
+  return (x - mean) / (std + 1e-6)
+
+  per_timestamp_mean[t, d] = mean of dimension d at timestep t across all N training chunks.
+
+HOW per_timestamp_mean/std IS COMPUTED
+  File: behavior-1k-solution/scripts/compute_norm_stats.py  lines 248–251
+
+  for t in range(action_horizon):
+      timestep_data = all_chunks[:, t, :]              # shape [N, D]
+      per_timestamp_mean[t] = np.mean(timestep_data, axis=0)
+      per_timestamp_std[t]  = np.std(timestep_data, axis=0)
+
+
+PART 3 — Target computation
+----------------------------
+File: behavior-1k-solution/src/b1k/models/pi_behavior.py  lines 809–818
+
+  noise = self.generate_correlated_noise(noise_rng, batch_size)
+  time  = jax.random.beta(time_rng, 1.5, 1, (batch_size,)) * 0.999 + 0.001
+
+  time_expanded = time[:, None, None]
+  x_t = time_expanded * noise + (1 - time_expanded) * actions   # MODEL INPUT
+  u_t = noise - actions                                           # TARGET (velocity field)
+
+  actions = already normalized by per-timestamp z-score upstream in data loader.
+  noise   = from N(0, 0.5*C + 0.5*I) in the same per-(timestep,dim) z-score space.
+  Model receives x_t and time, is trained to predict u_t via MSE loss (v_t - u_t)^2.
+
+
+PART 4 — Consistency between Cholesky normalization and action normalization
+----------------------------------------------------------------------------
+
+The normalization inside the Cholesky computation (chunk_mean/std) and the
+normalization applied to training actions (per_timestamp_mean/std) are
+mathematically identical:
+
+  chunk_mean[t * 32 + d]  ==  per_timestamp_mean[t, d]
+  chunk_std[t * 32 + d]   ==  per_timestamp_std[t, d]
+
+Both = mean/std of (timestep t, dimension d) across all N training samples.
+
+They are consistent. Both noise and normalized actions live in the same
+per-(timestep, dim) z-score space when u_t = noise - actions is computed.
+
+Minor numerical difference only possible if correlation computation subsamples
+(max_correlation_samples cap, compute_norm_stats.py line 294), but method is identical.
+
+
+PART 5 — Why per-timestamp normalization matters
+-------------------------------------------------
+File: behavior-1k-solution/src/b1k/training/data_loader.py  line 146
+
+  "wensi-ai's version doesn't support per-timestamp normalization
+   which causes huge action losses!"
+
+Reason: different timesteps in a 30-step action chunk have different distributions.
+t=0 is near-future (small delta), t=29 is far-future (large cumulative delta).
+A single global mean/std cannot account for the variance difference per timestep,
+leaving high residual variance that directly inflates MSE loss (v_t - u_t)^2.
+
+
+================================================================================
+PART 6 — FAST Tokenizer Training (behavior-1k-solution/scripts/train_fast_tokenizer.py)
+================================================================================
+
+This section documents how the FAST tokenizer is trained in the behavior code,
+from that script ONLY. This is the authoritative reference for aligning KI
+training's FAST path.
+
+
+6.1 INPUT DATA
+--------------
+- Dataset : B1K behavior dataset (BEHAVIOR-1K).
+- Files   : sorted glob of `data/task-*/episode_*.parquet` under
+            `data_config.behavior_dataset_root`.
+- Default : ALL episodes; optionally limited by `max_episodes`.
+- NOTE    : Files are loaded in sorted (alphabetical) order. There is NO global
+            shuffle before applying `max_episodes`. This creates a task-alphabetic
+            bias when the limit is smaller than the full dataset — alphabetically
+            early task-folders are over-represented.
+- Per-episode sampling: `sample_fraction=0.1` (default) of chunks per episode,
+  seeded by `hash(str(episode_file)) % (2**31)` for deterministic sampling.
+- Parallelism: `ProcessPoolExecutor` with up to `min(32, n_episodes)` workers.
+
+
+6.2 DELTA CALCULATION
+---------------------
+- Anchor: `current_state = states[i]` = `observation.state` at the START of
+  each chunk (index i). NOT `action[i]` (the commanded position).
+- All chunk timesteps t=0..horizon-1 are relative to this SAME anchor:
+      delta_chunk[t, d] = action[i+t, d] - state[i, d]   if mask[d] is True
+                        = action[i+t, d]                  otherwise
+- The mask is extracted from the `DeltaActions` transform inside the training
+  config (`get_delta_transform_from_config`). For B1K: arm joints are delta,
+  gripper dims (6, 13 in 14-dim; dim 6 in 22-dim encoded slice) are absolute.
+- Encoded dims: `"0:6,7:23"` → dims 0-5 + 7-22 = 22 dimensions total.
+  Dim 6 (left gripper) is explicitly SKIPPED.
+
+
+6.3 NORMALIZATION SCHEME FOR FAST
+-----------------------------------
+Type: QUANTILE normalization. Distinct from FM's per-timestamp z-score.
+
+Source: `data_config.norm_stats['actions']` — from pre-computed stats stored
+        in the config's assets directory.
+
+Stats:
+  q01[D_encoded]  — 1st percentile of delta values, per encoded dimension
+  q99[D_encoded]  — 99th percentile of delta values, per encoded dimension
+  Computed globally: across all chunks, all timesteps, per dimension.
+
+Formula applied in train_fast_tokenizer.py (lines 319–321):
+  clipped    = clip(delta, q01, q99)
+  normalized = 2.0 * (clipped - q01) / max(q99 - q01, 1e-6) - 1.0
+  Result: all values in [-1, 1].
+
+Fallback: if `norm_stats is None`, raw delta actions are used unchanged.
+
+
+6.4 ALIGNMENT WITH FLOW MATCHING
+----------------------------------
+SHARED (both FM and FAST in behavior code):
+  - Both operate on DELTA actions (same delta_mask, same observation.state anchor).
+  - Both exclude gripper dims from delta computation (mask-based).
+
+DIFFERS:
+  - FM:   per-timestep z-score → mean=0, std=1 at each step, per dim.
+  - FAST: global quantile clipping + linear rescale → range in [-1, 1].
+  - FM normalization targets unit-variance noise matching (required for FM MSE).
+  - FAST normalization targets uniform coverage of DCT quantization grid.
+
+CONCLUSION: The two normalizations are deliberately different and this is
+CORRECT. The critical shared property is that both operate on the SAME
+DELTA SPACE. KI training was corrected to enforce this (see KI_TRAINING.txt
+§10 items 8 and 13).
+
+
+6.5 FAST TOKENIZER TRAINING PROCEDURE
+---------------------------------------
+Step 1 — Collect delta chunks:
+  - Load all episodes, compute delta chunks [N, H, D_encoded] ([N, 30, 22]).
+
+Step 2 — Normalize to [-1, 1] using quantile stats (section 6.3 above).
+
+Step 3 — Initialize tokenizer class:
+  base_tokenizer = AutoProcessor.from_pretrained(
+      "physical-intelligence/fast", trust_remote_code=True
+  )
+  This downloads the FAST processor CLASS from HuggingFace. The pre-trained
+  weights are discarded; BPE is trained fresh on our data.
+
+Step 4 — Train BPE:
+  action_data_list = [chunks[i] for i in range(N)]   # list of [H, D] arrays
+  tokenizer = base_tokenizer.fit(
+      action_data_list,
+      scale=10.0,
+      vocab_size=1024,
+      time_horizon=H,
+      action_dim=D_encoded,
+  )
+  Internally (UniversalActionProcessor.fit):
+    a. DCT each [H, D] chunk along axis=0 (time axis), norm="ortho".
+    b. Multiply by scale (10.0), round to integers.
+    c. Compute min_token = global min over all rounded DCT coefficients.
+    d. Per chunk: subtract min_token → convert each int to chr() → join string.
+    e. Train ByteLevelBPE on these Unicode strings with vocab_size merges.
+
+Step 5 — Save:
+  tokenizer.save_pretrained(output_dir)
+  Writes:
+    output_dir/bpe_tokenizer/tokenizer.json   (BPE merges + vocab)
+    output_dir/processor_config.json          (scale, min_token, vocab_size, etc.)
+  IMPORTANT: BPE is saved to the `bpe_tokenizer/` SUBDIRECTORY, not root.
+  FastActionTokenizer.load() reads root `tokenizer.json`. The KI training
+  script handles this mismatch by copying after save_pretrained():
+    shutil.copy2(bpe_tokenizer/tokenizer.json, tokenizer.json)
+
+
+6.6 QWEN VOCABULARY ADAPTATION
+--------------------------------
+- FAST BPE IDs → Qwen vocab at encode time (not at train time).
+- Mapping formula (src/fast_tokenizer.py, encode_to_qwen_ids):
+    mapping_anchor = qwen_vocab_size - 1 - anchor_offset = 151936 - 1 - 295 = 151640
+    qwen_id = mapping_anchor - bpe_id
+  BPE id 0 → Qwen 151640, BPE id 1023 → Qwen 150617.
+  All FAST tokens occupy Qwen vocab region [150617, 151640].
+- No embedding resize needed: Qwen3-VL's 151936-row table covers this range.
+- <|action_start|> = Qwen token 151669 (pre-existing special token).
+  KI training warm-starts embed_tokens[151669] from embed_tokens[<|im_end|>]
+  on fresh start (src/train_ki.py `_warm_start_action_start`).
+
+
+6.7 KEY DIFFERENCES: BEHAVIOR (22-dim) vs KI (14-dim)
+-------------------------------------------------------
+Behavior FAST tokenizer:
+  - Action dim: 22 (dims "0:6,7:23" — left gripper dim 6 skipped)
+  - Dataset: B1K single embodiment
+  - Files: sorted order, NO global shuffle
+  - Norm stats: pre-computed per config assets dir
+  - Tokenizer class: physical-intelligence/fast via AutoProcessor (remote code)
+
+KI FAST tokenizer (tools/ki_fast_tokenizer/train_ki_fast_tokenizer.py):
+  - Action dim: 14 (ALL dims including both grippers)
+  - Datasets: 3 embodiments (Robotwin, Cobot_magic_dataset, Split_aloha_dataset)
+  - Files: SHUFFLED with RandomState(42) before limiting — avoids task-alphabetic
+    bias that caused zero-range stats on gripper dims (Cobot) and left-arm dims
+    (Split_aloha) when files[:100] was used on sorted alphabetical order
+  - Norm stats: computed on-the-fly; saved to norm_stats_delta/fast_q01.npy
+    and norm_stats_delta/fast_q99.npy per embodiment
+  - Tokenizer class: local src/tokenizer/action_processor.py UniversalActionProcessor
+  - Pooling: per-embodiment q01/q99 computed separately, then ALL normalized
+    chunks from all 3 embodiments pooled to train ONE shared BPE tokenizer
+
+The two tokenizers are INCOMPATIBLE (different action_dim, different data
+distribution). KI training requires the KI-trained tokenizer in src/tokenizer/.
+Never copy behavior-1k's tokenizer.json to src/tokenizer/ for KI use.
+
+================================================================================

@@ -1,0 +1,9 @@
+Iteration:   18
+Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_02/episode_13848.parquet
+Episode:     episode_13848
+Frame index: 87
+Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
+Instruction: Arrange the both the shoes inside the cardboard shoe box, such that there tips point leftward direction.
+GT subtask:  Move/Position the left shoe to the cardboard shoe box
+State:       [-0.0622,  1.8782,  1.247 , -0.9565, -0.0486,  1.3868,  0.    ,  0.0687,
+  2.1303,  1.6113, -0.9736, -0.0114, -0.1805,  0.    ]

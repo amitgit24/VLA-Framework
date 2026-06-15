@@ -1,0 +1,9 @@
+Iteration:   3
+Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_01/episode_09012.parquet
+Episode:     episode_09012
+Frame index: 250
+Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
+Instruction: Grab the handle and open the microwave gate/door.
+GT subtask:  Open the microwave door
+State:       [-0.6355,  2.0866,  1.4355, -0.2225, -0.1709, -0.2425,  0.    ,  0.    ,
+  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

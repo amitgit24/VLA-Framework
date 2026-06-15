@@ -1,0 +1,26 @@
+diff --git a/ABot/model/framework/base_framework.py b/ABot/model/framework/base_framework.py
+index 5665420..314c017 100755
+--- a/ABot/model/framework/base_framework.py
++++ b/ABot/model/framework/base_framework.py
+@@ -186,7 +186,8 @@ class baseframework(PreTrainedModel):
+         mask = action_norm_stats.get("mask", np.ones_like(action_norm_stats["q01"], dtype=bool))
+         action_high, action_low = np.array(action_norm_stats["q99"]), np.array(action_norm_stats["q01"])
+         normalized_actions = np.clip(normalized_actions, -1, 1)
+-        normalized_actions[:, 6] = np.where(normalized_actions[:, 6] < 0.5, 0, 1)
++        normalized_actions[:, 12] = np.where(normalized_actions[:, 12] < 0.5, 0, 1)
++        normalized_actions[:, 13] = np.where(normalized_actions[:, 13] < 0.5, 0, 1)
+         actions = np.where(
+             mask,
+             0.5 * (normalized_actions + 1) * (action_high - action_low) + action_low,
+diff --git a/ABot/model/modules/vlm/QWen3.py b/ABot/model/modules/vlm/QWen3.py
+index 9368b93..90f7104 100755
+--- a/ABot/model/modules/vlm/QWen3.py
++++ b/ABot/model/modules/vlm/QWen3.py
+@@ -59,6 +59,7 @@ class _QWen3_VL_Interface(nn.Module):
+             model_id,
+             attn_implementation="flash_attention_2",
+             dtype=torch.bfloat16,
++            ignore_mismatched_sizes=True,
+         )
+         processor = AutoProcessor.from_pretrained(model_id)
+         processor.tokenizer.padding_side = "left"

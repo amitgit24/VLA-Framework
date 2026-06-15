@@ -1,0 +1,8 @@
+{
+  "action_dim": 14,
+  "min_token": -55,
+  "processor_class": "UniversalActionProcessor",
+  "scale": 10.0,
+  "time_horizon": 30,
+  "vocab_size": 1024
+}

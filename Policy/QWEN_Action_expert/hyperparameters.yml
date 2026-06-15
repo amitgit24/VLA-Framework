@@ -1,0 +1,352 @@
+# =============================================================================
+# Hyperparameter Reference — All Three Training Modes
+# =============================================================================
+#
+# THIS FILE IS DOCUMENTATION ONLY — it is not read by any training script.
+# Actual values live in the Python config files listed below.
+#
+# To change a value: edit the corresponding Python config file.
+# To run training:   use the corresponding launch script.
+#
+# ┌─────────────────────┬────────────────────────────────────────────────┬──────────────────────────────┐
+# │ Training Mode       │ Python Config File                             │ Launch Script                │
+# ├─────────────────────┼────────────────────────────────────────────────┼──────────────────────────────┤
+# │ A: QWEN Pretrain    │ src/configs/pretrain_config.py                 │ scripts/launch_pretrain.sh   │
+# │                     │ (training code: src/train_pretrain.py)         │                              │
+# │ B: Joint / Frozen   │ src/configs/joint_config.py                    │ scripts/launch_joint.sh      │
+# │ C: KI Joint         │ src/configs/ki_config.py                       │ scripts/launch_ki.sh         │
+# └─────────────────────┴────────────────────────────────────────────────┴──────────────────────────────┘
+#
+# Mode legend used in this file:
+#   [A]      = Pretrain only
+#   [B]      = Joint / Frozen-VLM only
+#   [C]      = KI Joint only
+#   [A B]    = Pretrain + Joint
+#   [B C]    = Joint + KI
+#   [A B C]  = All three modes
+# =============================================================================
+
+
+# =============================================================================
+# SECTION 1 — PATHS
+# =============================================================================
+paths:
+  # All machine-specific paths are set via environment variables (see paths.env.example).
+  # No source file needs editing when moving to a new machine.
+  #
+  # Set these environment variables before running any training script:
+  #   source paths.env          (copy paths.env.example → paths.env and fill in your values)
+  #
+  # Variable        Config key           Description
+  # ─────────────   ──────────────────   ──────────────────────────────────────────────────
+  # QWEN_BASE_MODEL      pretrain_model_path   Qwen3-VL-2B-Instruct base weights directory
+  # QWEN_PRETRAIN_DATA   pretrain_data_path    Pre-training dataset root
+  #                                             (subdirs: Dataset_Subtask/, Dataset_Action/, Dataset_web/)
+  # QWEN_ACTION_DATA     joint/ki_data_path    Action-expert dataset root
+  #                                             (subdirs: Robotwin/, Cobot_magic_dataset/, ...)
+  # QWEN_OUTPUT_DIR      *_output_dir          Checkpoint base (default: <project_root>/checkpoints)
+
+  # [B C] Starting checkpoint — output of Mode A (step 30000); derived from QWEN_OUTPUT_DIR
+  finetuning_model_path: "$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000"
+
+  # [C] Optional: cross-embodiment action-only dataset root (leave blank to disable)
+  ki_action_data_root: ""
+
+  # [C] Web-data root — contains tar shards for VLM CE loss (leave blank for robot-only runs)
+  ki_web_data_root: ""
+
+  # [A B C] Output subdirectories (relative to QWEN_OUTPUT_DIR)
+  pretrain_output_dir:  "QWEN_pretraining_checkpoint"
+  joint_output_dir:     "qwen_action_expert_frozen_vlm"
+  ki_output_dir:        "qwen_ki_joint__robotwin_full"
+
+
+# =============================================================================
+# SECTION 2 — LEARNING RATES
+# =============================================================================
+learning_rates:
+
+  # [A] Single AdamW LR — trains the full Qwen3-VL model on action tokens
+  pretrain_lr: 2.0e-5
+
+  # [B] Single AdamW LR — trains Action Expert + KVMixedTransform only (freeze_vlm=True)
+  #     or all params jointly (freeze_vlm=False)
+  joint_lr: 1.0e-4
+
+  # [C] Three separate param groups with independent LRs (KI training)
+  #
+  #   ki_lr_action  → FlowMatchingActionExpert + KVMixedLayerTransform params
+  #                   Typically 5-10x higher than VLM LRs because these modules
+  #                   are trained from random init (not pretrained).
+  ki_lr_action: 1.0e-4
+
+  #   ki_lr_vision  → model.model.visual.* (vision encoder params)
+  #                   Low LR: vision encoder is already well-pretrained.
+  ki_lr_vision: 1.0e-5
+
+  #   ki_lr_vlm     → all other Qwen3-VL params (language decoder, embeddings)
+  #                   Low LR: preserve VLM knowledge acquired during pretraining.
+  ki_lr_vlm: 1.0e-5
+
+  # [A B C] AdamW weight decay — applied to all param groups
+  weight_decay: 0.01
+
+  # [A B C] Cosine warmup steps — linear ramp from 0 to peak LR
+  #   Pretrain:  1000 steps  (longer — starting from scratch)
+  #   Joint:     600  steps  (shorter — fine-tuning from pretrained ckpt)
+  #   KI:        3000 steps  (longer — three param groups need careful ramp-up)
+  pretrain_warmup_steps: 1000
+  joint_warmup_steps:    600
+  ki_warmup_steps:       3000
+
+  # [A B C] Total training steps (cosine decay endpoint)
+  pretrain_max_steps: 30_000
+  joint_max_steps:    30_000
+  ki_max_steps:       200_000
+
+  # [A B C] Gradient clipping max norm
+  max_grad_norm: 1.0
+
+
+# =============================================================================
+# SECTION 3 — BATCH SIZE & GRADIENT ACCUMULATION
+# =============================================================================
+batch:
+
+  # [A] Pretrain: larger batch — no action expert overhead
+  pretrain_batch_size: 8
+  pretrain_grad_accumulation: 16
+  # Effective batch = 8 x 2 GPUs x 16 accum = 256
+
+  # [B] Joint / Frozen-VLM: moderate batch
+  joint_batch_size: 8
+  joint_grad_accumulation: 8
+  # Effective batch = 8 x 2 GPUs x 8 accum = 128
+
+  # [C] KI: smaller per-GPU batch — full VLM forward + expert forward on same GPU
+  ki_batch_size: 4
+  ki_grad_accumulation: 16
+  # Effective batch = 4 x 2 GPUs x 16 accum = 128
+
+
+# =============================================================================
+# SECTION 4 — DATASET MIX (KI TRAINING ONLY)
+# =============================================================================
+# [C] Controls what fraction of each training step comes from each data stream.
+# Weights are normalised internally so they don't need to sum to 1.
+ki_data_mix:
+
+  # subtask stream: robot episodes with both text subtask labels AND action trajectories
+  # → contributes CE loss on subtask text + FM loss on actions
+  subtask_weight: 1.0
+
+  # action stream: robot episodes with action trajectories but no text labels
+  # → contributes FM loss only  (set to 0.0 to disable)
+  action_weight: 0.0
+
+  # web stream: image/text pairs (VQA, captions, etc.) — no robot actions
+  # → contributes CE loss only  (set to 0.0 for robot-only runs)
+  web_weight: 0.0
+
+  # Per-embodiment child weights within the subtask stream.
+  # All on-disk subdirectories must be listed; set to 0 to exclude.
+  # Format: "Name=weight,Name2=weight2"
+  subtask_child_weights: "Robotwin=1.0"
+  # Full multi-embodiment example (restore when using all three datasets):
+  #   subtask_child_weights: "Robotwin=0.45,Cobot_magic_dataset=0.35,Split_aloha_dataset=0.2"
+
+
+# =============================================================================
+# SECTION 5 — LOSS WEIGHTS
+# =============================================================================
+loss_weights:
+
+  # [A] Pretrain: CE loss only — no action expert loss
+  # (no separate loss weights; loss = cross_entropy(predicted_tokens, target_tokens))
+
+  # [B] Joint / Frozen-VLM loss weights
+  #   vlm_weight:    weight on VLM CE loss (0.0 when freeze_vlm=True, 0.1 when False)
+  #   action_weight: weight on flow-matching loss
+  joint_vlm_loss_weight:    0.1   # only active when freeze_vlm=False
+  joint_action_loss_weight: 1.0
+
+  # [C] KI training loss weights
+  #   text_loss_weight:   CE loss on subtask/web text tokens
+  #   action_loss_weight: FM loss on robot action trajectories
+  #   Note: FM gradients CANNOT reach VLM (stop-grad in KVCapture).
+  #         These weights scale the terms of: loss = text_w * CE + action_w * FM
+  ki_text_loss_weight:   1.0
+  ki_action_loss_weight: 10.0
+
+  # [C] Number of flow-matching noise samples per training step
+  #     1 = standard; >1 increases variance estimate quality but costs VRAM
+  ki_num_fm_samples: 1
+
+
+# =============================================================================
+# SECTION 6 — ACTION EXPERT ARCHITECTURE
+# =============================================================================
+# [B C] These fields define FlowMatchingActionExpert and KVMixedLayerTransform.
+# Must match between training and inference — do NOT change mid-run.
+action_expert:
+
+  # Output dimensionality of robot actions
+  # 14 = 6 left-arm joints + 1 left gripper + 6 right-arm joints + 1 right gripper
+  action_dim: 14
+
+  # Number of action timesteps predicted per forward pass (action chunk length)
+  chunk_size: 30
+
+  # Number of transformer layers in the action expert.
+  # None = match VLM depth (28 for Qwen3-VL-2B).
+  # Fewer layers = smaller model; must also match KVMixedLayerTransform depth.
+  num_expert_layers: 28
+
+  # [B] Flow-matching time sampler distribution Beta(alpha, beta)  (pi0 recipe)
+  # alpha=1.5, beta=1.0 concentrates samples near t=1 (noisy end).
+  time_beta_alpha: 1.5
+  time_beta_beta:  1.0
+
+  # [B] If true: use standard isotropic Gaussian noise instead of correlated noise.
+  # Faster to set up (no Cholesky computation) but ignores action correlations.
+  use_gaussian_noise: true   # set false to enable Cholesky correlated noise
+
+
+# =============================================================================
+# SECTION 7 — PER-EMBODIMENT CHOLESKY CORRELATED NOISE  (KI ONLY)
+# =============================================================================
+# [C] Each robot embodiment has its own action covariance structure.
+# The Cholesky matrix L satisfies Σ = LLᵀ; noise ε ~ N(0, Σ) is drawn
+# as ε = L · z  where z ~ N(0, I).
+# Generated by: tools/correlation_analysis/compute_per_embodiment_cholesky.py
+ki_cholesky:
+
+  # Maps dataset folder name → integer embodiment id used at training time.
+  # Order of ids must match order of keys in embodiment_cholesky_paths.
+  embodiment_id_map: "Robotwin=0"
+  # Full multi-embodiment example:
+  #   embodiment_id_map: "Robotwin=0,Cobot_magic_dataset=1,Split_aloha_dataset=2"
+
+  # Maps embodiment name → path to .npy file containing the Cholesky factor L.
+  # Paths are built automatically in full_training_config.py from QWEN_ACTION_DATA.
+  # Leave empty to use a single (pooled) Cholesky for all embodiments.
+  embodiment_cholesky_paths: >
+    Robotwin=$QWEN_ACTION_DATA/Robotwin/norm_stats_delta/action_correlation_cholesky.npy
+  # Full multi-embodiment example:
+  #   embodiment_cholesky_paths: >
+  #     Robotwin=$QWEN_ACTION_DATA/Robotwin/norm_stats_delta/action_correlation_cholesky.npy,
+  #     Cobot_magic_dataset=$QWEN_ACTION_DATA/Cobot_magic_dataset/norm_stats_delta/action_correlation_cholesky.npy,
+  #     Split_aloha_dataset=$QWEN_ACTION_DATA/Split_aloha_dataset/norm_stats_delta/action_correlation_cholesky.npy
+
+  # Shrinkage coefficient β applied when loading: Σ_reg = β·Σ + (1-β)·I
+  # 0.5 = strong regularisation; 1.0 = use raw Cholesky as-is.
+  # Use a lower value (0.3) for short-run / small-episode-count Cholesky.
+  cholesky_shrink_beta: 0.5
+
+  # Subdirectory inside each dataset root containing delta_mu/sigma stats.
+  # "norm_stats_delta"         → full-training stats (all episodes)
+  # "norm_stats_delta_shortrun" → subset stats (e.g. episodes 4500–4999)
+  norm_stats_subdir: "norm_stats_delta"
+
+
+# =============================================================================
+# SECTION 8 — DATA LOADING
+# =============================================================================
+data_loading:
+
+  # [A B C] DataLoader worker processes per GPU
+  pretrain_workers: 8
+  joint_workers:    20
+  ki_workers:       12
+
+  # [A B] Shuffle buffer size (number of episodes buffered before sampling)
+  pretrain_buffer_size: 100
+  joint_buffer_size:    100
+
+  # [C] KI shuffle buffer (larger = better mixing, more RAM)
+  ki_buffer_size: 300
+
+  # [A B C] Fraction of data held out for validation
+  #   0.0 = no validation (faster training; use for final runs)
+  pretrain_val_ratio: 0.05
+  joint_val_ratio:    0.0
+  ki_val_ratio:       0.10
+
+  # [C] Run validation every N gradient steps
+  ki_val_steps: 500
+
+  # [C] Number of batches per validation pass
+  ki_val_batches: 600
+
+  # [A] Number of frames sampled per episode per batch item
+  pretrain_frames_per_episode: 1
+
+  # [A B C] Maximum token sequence length fed to Qwen3-VL
+  max_seq_length: 2048
+
+  # [C] Episode range filter — limits dataset to [start, end] indices
+  # None = use all episodes; set both to restrict to a subset for short-run experiments
+  start_episode: null   # e.g. 4500
+  end_episode:   null   # e.g. 4999
+
+
+# =============================================================================
+# SECTION 9 — CHECKPOINTING & LOGGING
+# =============================================================================
+checkpointing:
+
+  # [A B C] Save a checkpoint every N gradient steps
+  pretrain_save_steps: 1000
+  joint_save_steps:    500
+  ki_save_steps:       500
+
+  # [A B C] Log training metrics every N gradient steps
+  pretrain_log_freq: 10
+  joint_log_freq:    1
+  ki_log_freq:       1
+
+  # [C] Print step summary to stdout every N gradient steps (0 = every step)
+  ki_print_freq: 1
+
+  # [C] Run CUDA-synchronised per-op profiler for N grad steps then exit
+  # 0 = disabled; 5 = good diagnostic snapshot (~1 min of training)
+  ki_profile_steps: 0
+
+
+# =============================================================================
+# SECTION 10 — OPTIMISATIONS & FLAGS
+# =============================================================================
+optimizations:
+
+  # [A B C] Mixed precision training
+  # bf16 = bfloat16 for forward + backward; fp32 for optimizer master weights
+  bf16: true
+
+  # [A B C] Flash Attention 2 — requires flash-attn package
+  # ~2x faster attention, lower VRAM; disable if not installed
+  use_flash_attention: true
+
+  # [A B C] Replace Conv3d patch embedding with equivalent Linear GEMM
+  # ~10x faster vision encoder forward; mathematically identical
+  # Checkpoint format is automatically converted back to Conv3d on save
+  use_linear_patch: true
+
+  # [A] Gradient checkpointing — recompute activations during backward
+  # Saves ~4-5 GiB VRAM at cost of ~20% extra compute
+  # Only useful for Pretrain (full VLM backward); not used in B/C frozen paths
+  gradient_checkpointing: true   # [A] only
+
+  # [B] Instruction / subtask / state dropout (A6 ablation)
+  # Forces action expert to rely on vision tokens, not text shortcuts.
+  # 0.0 = original behaviour (no dropout)
+  instruction_dropout_rate: 0.0
+  subtask_dropout_rate:     0.0
+  state_dropout_rate:       0.0
+
+  # [C] Image augmentation (random crop + rotation)
+  # Slightly improves generalisation; adds ~5% DataLoader overhead
+  use_image_augmentation: false
+
+  # [C] Profile steps — print CUDA-timed breakdown of training bottlenecks
+  # Set to 5 to diagnose the slowest operation, then set back to 0
+  profile_steps: 0

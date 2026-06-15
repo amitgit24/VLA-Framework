@@ -1,0 +1,876 @@
+diff --git a/.gitignore b/.gitignore
+old mode 100644
+new mode 100755
+diff --git a/LICENSE b/LICENSE
+old mode 100644
+new mode 100755
+diff --git a/README.md b/README.md
+old mode 100644
+new mode 100755
+diff --git a/assets/h-rdt.jpg b/assets/h-rdt.jpg
+old mode 100644
+new mode 100755
+diff --git a/configs/hrdt_finetune.yaml b/configs/hrdt_finetune.yaml
+old mode 100644
+new mode 100755
+diff --git a/configs/hrdt_pretrain.yaml b/configs/hrdt_pretrain.yaml
+old mode 100644
+new mode 100755
+diff --git a/configs/zero1.json b/configs/zero1.json
+old mode 100644
+new mode 100755
+diff --git a/configs/zero2.json b/configs/zero2.json
+old mode 100644
+new mode 100755
+diff --git a/datasets/dataset.py b/datasets/dataset.py
+old mode 100644
+new mode 100755
+index 32342f7..39827bf
+--- a/datasets/dataset.py
++++ b/datasets/dataset.py
+@@ -11,7 +11,7 @@ import torch
+ from torch.utils.data import Dataset
+ import transformers
+ from utils.image_corrupt import image_corrupt
+-from datasets.robotwin2.robotwin_agilex_dataset import RobotwinAgilexDataset
++from datasets.handoverblock.robotwin_agilex_dataset import RobotwinAgilexDataset
+ from datasets.pretrain.egodex_dataset import EgoDexDataset
+ from datasets.multi_hdf5_vla_dataset import MultiHDF5VLADataset
+ import h5py
+@@ -40,11 +40,11 @@ class VLAConsumerDataset(Dataset):
+         use_precomp_lang_embed=True,
+         upsample_rate=None,
+         val=False,
+-        task_name="open_laptop",
+-        dataset_name="test_robotwin",  # Add dataset_name parameter
++        task_name="handover_block", ## edit here for task name
++        dataset_name="HRDT_handover_block",  # Add dataset_name parameter
+     ):
+         super(VLAConsumerDataset, self).__init__()
+-        self.dataset_name = dataset_name
++        self.dataset_name = "HRDT_handover_block" ## edit here for name 
+         DATASET_NAMES = {self.dataset_name}
+         
+         # Create the mapping between dataset name and id
+@@ -67,7 +67,8 @@ class VLAConsumerDataset(Dataset):
+                 # data_root="/path/to/egodex",
+                 # stat_path="/path/to/custom/egodex_stat.json",
+             )
+-        elif self.dataset_name == "robotwin_agilex":
++        elif self.dataset_name == "HRDT_handover_block":
++            '''
+             self.hdf5_dataset = RobotwinAgilexDataset(
+                 mode="multi_task",
+                 config=config,
+@@ -75,16 +76,18 @@ class VLAConsumerDataset(Dataset):
+                 multi_task_root_dir="/path/to/robotwin2",
+             )
+             '''
++            
+             self.hdf5_dataset = RobotwinAgilexDataset(
+                 mode="single_task",
+                 task_name=task_name,
+-                hdf5_folder="Aloha-AgileX/data",
+-                max_episodes=50,
+-                config=config
++                hdf5_folder="data", # e.g., "demo_clean/data"
++                max_episodes=None,
++                config=config,
++                val=False,
+                 # Note: override default paths
+-                # single_task_root_dir="/path/to/your/robotwin2/single",
++                single_task_root_dir="/mnt/3466ADC766AD8A66/Accenture_Project/h_rdt_model/H_RDT/datasets/handoverblock/",
+             )
+-            '''
++            
+         else:
+             raise ValueError(f"Unknown dataset_name: {self.dataset_name}")
+             
+@@ -303,4 +306,4 @@ class DataCollatorForVLAConsumerDataset(object):
+             batch["lang_embeds"] = lang_embeds
+             batch["lang_attn_mask"] = input_lang_attn_mask
+ 
+-        return batch
+\ No newline at end of file
++        return batch
+diff --git a/datasets/multi_hdf5_vla_dataset.py b/datasets/multi_hdf5_vla_dataset.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/README.md b/datasets/pretrain/README.md
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/calc_stat.py b/datasets/pretrain/calc_stat.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/egodex_dataset.py b/datasets/pretrain/egodex_dataset.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/egodex_stat.json b/datasets/pretrain/egodex_stat.json
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/encode_lang_batch.py b/datasets/pretrain/encode_lang_batch.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/pretrain/precompute_48d_actions.py b/datasets/pretrain/precompute_48d_actions.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/README.md b/datasets/robotwin2/README.md
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/calc_stat.py b/datasets/robotwin2/calc_stat.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/encode_lang_batch.py b/datasets/robotwin2/encode_lang_batch.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/lang_embeddings/adjust_bottle.pt b/datasets/robotwin2/lang_embeddings/adjust_bottle.pt
+old mode 100644
+new mode 100755
+index 596cabd..c5d46fa
+Binary files a/datasets/robotwin2/lang_embeddings/adjust_bottle.pt and b/datasets/robotwin2/lang_embeddings/adjust_bottle.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/beat_block_hammer.pt b/datasets/robotwin2/lang_embeddings/beat_block_hammer.pt
+old mode 100644
+new mode 100755
+index ebe1334..c8f335b
+Binary files a/datasets/robotwin2/lang_embeddings/beat_block_hammer.pt and b/datasets/robotwin2/lang_embeddings/beat_block_hammer.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/blocks_ranking_rgb.pt b/datasets/robotwin2/lang_embeddings/blocks_ranking_rgb.pt
+old mode 100644
+new mode 100755
+index 12277aa..45942ed
+Binary files a/datasets/robotwin2/lang_embeddings/blocks_ranking_rgb.pt and b/datasets/robotwin2/lang_embeddings/blocks_ranking_rgb.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/blocks_ranking_size.pt b/datasets/robotwin2/lang_embeddings/blocks_ranking_size.pt
+old mode 100644
+new mode 100755
+index 77e793e..ea06bfe
+Binary files a/datasets/robotwin2/lang_embeddings/blocks_ranking_size.pt and b/datasets/robotwin2/lang_embeddings/blocks_ranking_size.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/click_alarmclock.pt b/datasets/robotwin2/lang_embeddings/click_alarmclock.pt
+old mode 100644
+new mode 100755
+index 03d78f0..ee6ac1f
+Binary files a/datasets/robotwin2/lang_embeddings/click_alarmclock.pt and b/datasets/robotwin2/lang_embeddings/click_alarmclock.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/click_bell.pt b/datasets/robotwin2/lang_embeddings/click_bell.pt
+old mode 100644
+new mode 100755
+index 84c2119..30bdef4
+Binary files a/datasets/robotwin2/lang_embeddings/click_bell.pt and b/datasets/robotwin2/lang_embeddings/click_bell.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/dump_bin_bigbin.pt b/datasets/robotwin2/lang_embeddings/dump_bin_bigbin.pt
+old mode 100644
+new mode 100755
+index 76b6fa1..6ec9a29
+Binary files a/datasets/robotwin2/lang_embeddings/dump_bin_bigbin.pt and b/datasets/robotwin2/lang_embeddings/dump_bin_bigbin.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/grab_roller.pt b/datasets/robotwin2/lang_embeddings/grab_roller.pt
+old mode 100644
+new mode 100755
+index 30621ce..b64991f
+Binary files a/datasets/robotwin2/lang_embeddings/grab_roller.pt and b/datasets/robotwin2/lang_embeddings/grab_roller.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/handover_block.pt b/datasets/robotwin2/lang_embeddings/handover_block.pt
+old mode 100644
+new mode 100755
+index ff3ffec..d7c6499
+Binary files a/datasets/robotwin2/lang_embeddings/handover_block.pt and b/datasets/robotwin2/lang_embeddings/handover_block.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/handover_mic.pt b/datasets/robotwin2/lang_embeddings/handover_mic.pt
+old mode 100644
+new mode 100755
+index 373add3..7d15e76
+Binary files a/datasets/robotwin2/lang_embeddings/handover_mic.pt and b/datasets/robotwin2/lang_embeddings/handover_mic.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/hanging_mug.pt b/datasets/robotwin2/lang_embeddings/hanging_mug.pt
+old mode 100644
+new mode 100755
+index 17085bc..58585b1
+Binary files a/datasets/robotwin2/lang_embeddings/hanging_mug.pt and b/datasets/robotwin2/lang_embeddings/hanging_mug.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/lift_pot.pt b/datasets/robotwin2/lang_embeddings/lift_pot.pt
+old mode 100644
+new mode 100755
+index 0e3f8c7..319f6ee
+Binary files a/datasets/robotwin2/lang_embeddings/lift_pot.pt and b/datasets/robotwin2/lang_embeddings/lift_pot.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/move_can_pot.pt b/datasets/robotwin2/lang_embeddings/move_can_pot.pt
+old mode 100644
+new mode 100755
+index 617d034..08375ec
+Binary files a/datasets/robotwin2/lang_embeddings/move_can_pot.pt and b/datasets/robotwin2/lang_embeddings/move_can_pot.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/move_pillbottle_pad.pt b/datasets/robotwin2/lang_embeddings/move_pillbottle_pad.pt
+old mode 100644
+new mode 100755
+index 9c020f2..074ad17
+Binary files a/datasets/robotwin2/lang_embeddings/move_pillbottle_pad.pt and b/datasets/robotwin2/lang_embeddings/move_pillbottle_pad.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/move_playingcard_away.pt b/datasets/robotwin2/lang_embeddings/move_playingcard_away.pt
+old mode 100644
+new mode 100755
+index 14540f7..e6e90e5
+Binary files a/datasets/robotwin2/lang_embeddings/move_playingcard_away.pt and b/datasets/robotwin2/lang_embeddings/move_playingcard_away.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/move_stapler_pad.pt b/datasets/robotwin2/lang_embeddings/move_stapler_pad.pt
+old mode 100644
+new mode 100755
+index 07568c2..b7f69ae
+Binary files a/datasets/robotwin2/lang_embeddings/move_stapler_pad.pt and b/datasets/robotwin2/lang_embeddings/move_stapler_pad.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/open_laptop.pt b/datasets/robotwin2/lang_embeddings/open_laptop.pt
+old mode 100644
+new mode 100755
+index dc0e6e0..85931a8
+Binary files a/datasets/robotwin2/lang_embeddings/open_laptop.pt and b/datasets/robotwin2/lang_embeddings/open_laptop.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/open_microwave.pt b/datasets/robotwin2/lang_embeddings/open_microwave.pt
+old mode 100644
+new mode 100755
+index 1e086cb..d72e13c
+Binary files a/datasets/robotwin2/lang_embeddings/open_microwave.pt and b/datasets/robotwin2/lang_embeddings/open_microwave.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/pick_diverse_bottles.pt b/datasets/robotwin2/lang_embeddings/pick_diverse_bottles.pt
+old mode 100644
+new mode 100755
+index 11a6c1a..0b048cc
+Binary files a/datasets/robotwin2/lang_embeddings/pick_diverse_bottles.pt and b/datasets/robotwin2/lang_embeddings/pick_diverse_bottles.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/pick_dual_bottles.pt b/datasets/robotwin2/lang_embeddings/pick_dual_bottles.pt
+old mode 100644
+new mode 100755
+index 16d0b7f..fc54ca3
+Binary files a/datasets/robotwin2/lang_embeddings/pick_dual_bottles.pt and b/datasets/robotwin2/lang_embeddings/pick_dual_bottles.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_a2b_left.pt b/datasets/robotwin2/lang_embeddings/place_a2b_left.pt
+old mode 100644
+new mode 100755
+index 171bea1..d7c4c60
+Binary files a/datasets/robotwin2/lang_embeddings/place_a2b_left.pt and b/datasets/robotwin2/lang_embeddings/place_a2b_left.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_a2b_right.pt b/datasets/robotwin2/lang_embeddings/place_a2b_right.pt
+old mode 100644
+new mode 100755
+index df4ecdf..c72b7f0
+Binary files a/datasets/robotwin2/lang_embeddings/place_a2b_right.pt and b/datasets/robotwin2/lang_embeddings/place_a2b_right.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_bread_basket.pt b/datasets/robotwin2/lang_embeddings/place_bread_basket.pt
+old mode 100644
+new mode 100755
+index c0458ee..0a798f5
+Binary files a/datasets/robotwin2/lang_embeddings/place_bread_basket.pt and b/datasets/robotwin2/lang_embeddings/place_bread_basket.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_bread_skillet.pt b/datasets/robotwin2/lang_embeddings/place_bread_skillet.pt
+old mode 100644
+new mode 100755
+index 4cca518..8a6bf25
+Binary files a/datasets/robotwin2/lang_embeddings/place_bread_skillet.pt and b/datasets/robotwin2/lang_embeddings/place_bread_skillet.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_burger_fries.pt b/datasets/robotwin2/lang_embeddings/place_burger_fries.pt
+old mode 100644
+new mode 100755
+index fd8eb2f..e131cd0
+Binary files a/datasets/robotwin2/lang_embeddings/place_burger_fries.pt and b/datasets/robotwin2/lang_embeddings/place_burger_fries.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_can_basket.pt b/datasets/robotwin2/lang_embeddings/place_can_basket.pt
+old mode 100644
+new mode 100755
+index 082fcf2..400db13
+Binary files a/datasets/robotwin2/lang_embeddings/place_can_basket.pt and b/datasets/robotwin2/lang_embeddings/place_can_basket.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_cans_plasticbox.pt b/datasets/robotwin2/lang_embeddings/place_cans_plasticbox.pt
+old mode 100644
+new mode 100755
+index 29c8bc7..3756952
+Binary files a/datasets/robotwin2/lang_embeddings/place_cans_plasticbox.pt and b/datasets/robotwin2/lang_embeddings/place_cans_plasticbox.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_container_plate.pt b/datasets/robotwin2/lang_embeddings/place_container_plate.pt
+old mode 100644
+new mode 100755
+index 6a448eb..69db291
+Binary files a/datasets/robotwin2/lang_embeddings/place_container_plate.pt and b/datasets/robotwin2/lang_embeddings/place_container_plate.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_dual_shoes.pt b/datasets/robotwin2/lang_embeddings/place_dual_shoes.pt
+old mode 100644
+new mode 100755
+index 2bc97f9..8f7dc9a
+Binary files a/datasets/robotwin2/lang_embeddings/place_dual_shoes.pt and b/datasets/robotwin2/lang_embeddings/place_dual_shoes.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_empty_cup.pt b/datasets/robotwin2/lang_embeddings/place_empty_cup.pt
+old mode 100644
+new mode 100755
+index 9e5a2f4..5a57a9e
+Binary files a/datasets/robotwin2/lang_embeddings/place_empty_cup.pt and b/datasets/robotwin2/lang_embeddings/place_empty_cup.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_fan.pt b/datasets/robotwin2/lang_embeddings/place_fan.pt
+old mode 100644
+new mode 100755
+index 0dc6d6e..048cdca
+Binary files a/datasets/robotwin2/lang_embeddings/place_fan.pt and b/datasets/robotwin2/lang_embeddings/place_fan.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_mouse_pad.pt b/datasets/robotwin2/lang_embeddings/place_mouse_pad.pt
+old mode 100644
+new mode 100755
+index 292e47b..e932aeb
+Binary files a/datasets/robotwin2/lang_embeddings/place_mouse_pad.pt and b/datasets/robotwin2/lang_embeddings/place_mouse_pad.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_object_basket.pt b/datasets/robotwin2/lang_embeddings/place_object_basket.pt
+old mode 100644
+new mode 100755
+index 23b957a..9796242
+Binary files a/datasets/robotwin2/lang_embeddings/place_object_basket.pt and b/datasets/robotwin2/lang_embeddings/place_object_basket.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_object_scale.pt b/datasets/robotwin2/lang_embeddings/place_object_scale.pt
+old mode 100644
+new mode 100755
+index 158d469..0cb93c8
+Binary files a/datasets/robotwin2/lang_embeddings/place_object_scale.pt and b/datasets/robotwin2/lang_embeddings/place_object_scale.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_object_stand.pt b/datasets/robotwin2/lang_embeddings/place_object_stand.pt
+old mode 100644
+new mode 100755
+index 4707070..64f0137
+Binary files a/datasets/robotwin2/lang_embeddings/place_object_stand.pt and b/datasets/robotwin2/lang_embeddings/place_object_stand.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_phone_stand.pt b/datasets/robotwin2/lang_embeddings/place_phone_stand.pt
+old mode 100644
+new mode 100755
+index 76b1718..bec9f5d
+Binary files a/datasets/robotwin2/lang_embeddings/place_phone_stand.pt and b/datasets/robotwin2/lang_embeddings/place_phone_stand.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/place_shoe.pt b/datasets/robotwin2/lang_embeddings/place_shoe.pt
+old mode 100644
+new mode 100755
+index ca2ea80..a3a370a
+Binary files a/datasets/robotwin2/lang_embeddings/place_shoe.pt and b/datasets/robotwin2/lang_embeddings/place_shoe.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/press_stapler.pt b/datasets/robotwin2/lang_embeddings/press_stapler.pt
+old mode 100644
+new mode 100755
+index 9eba527..6c313ec
+Binary files a/datasets/robotwin2/lang_embeddings/press_stapler.pt and b/datasets/robotwin2/lang_embeddings/press_stapler.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/put_bottles_dustbin.pt b/datasets/robotwin2/lang_embeddings/put_bottles_dustbin.pt
+old mode 100644
+new mode 100755
+index 556dd45..a99b0e9
+Binary files a/datasets/robotwin2/lang_embeddings/put_bottles_dustbin.pt and b/datasets/robotwin2/lang_embeddings/put_bottles_dustbin.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/put_object_cabinet.pt b/datasets/robotwin2/lang_embeddings/put_object_cabinet.pt
+old mode 100644
+new mode 100755
+index 3889b56..fa5ef17
+Binary files a/datasets/robotwin2/lang_embeddings/put_object_cabinet.pt and b/datasets/robotwin2/lang_embeddings/put_object_cabinet.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/rotate_qrcode.pt b/datasets/robotwin2/lang_embeddings/rotate_qrcode.pt
+old mode 100644
+new mode 100755
+index 54bbf75..bbebd72
+Binary files a/datasets/robotwin2/lang_embeddings/rotate_qrcode.pt and b/datasets/robotwin2/lang_embeddings/rotate_qrcode.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/shake_bottle.pt b/datasets/robotwin2/lang_embeddings/shake_bottle.pt
+old mode 100644
+new mode 100755
+index 4897d73..31ef086
+Binary files a/datasets/robotwin2/lang_embeddings/shake_bottle.pt and b/datasets/robotwin2/lang_embeddings/shake_bottle.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/shake_bottle_horizontally.pt b/datasets/robotwin2/lang_embeddings/shake_bottle_horizontally.pt
+old mode 100644
+new mode 100755
+index ac62995..03c517e
+Binary files a/datasets/robotwin2/lang_embeddings/shake_bottle_horizontally.pt and b/datasets/robotwin2/lang_embeddings/shake_bottle_horizontally.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/stack_blocks_three.pt b/datasets/robotwin2/lang_embeddings/stack_blocks_three.pt
+old mode 100644
+new mode 100755
+index 5b7bb86..5aacebd
+Binary files a/datasets/robotwin2/lang_embeddings/stack_blocks_three.pt and b/datasets/robotwin2/lang_embeddings/stack_blocks_three.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/stack_blocks_two.pt b/datasets/robotwin2/lang_embeddings/stack_blocks_two.pt
+old mode 100644
+new mode 100755
+index bf94c00..4505cd8
+Binary files a/datasets/robotwin2/lang_embeddings/stack_blocks_two.pt and b/datasets/robotwin2/lang_embeddings/stack_blocks_two.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/stack_bowls_three.pt b/datasets/robotwin2/lang_embeddings/stack_bowls_three.pt
+old mode 100644
+new mode 100755
+index 1ea356c..a0da965
+Binary files a/datasets/robotwin2/lang_embeddings/stack_bowls_three.pt and b/datasets/robotwin2/lang_embeddings/stack_bowls_three.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/stack_bowls_two.pt b/datasets/robotwin2/lang_embeddings/stack_bowls_two.pt
+old mode 100644
+new mode 100755
+index 8fd6c13..e75d14c
+Binary files a/datasets/robotwin2/lang_embeddings/stack_bowls_two.pt and b/datasets/robotwin2/lang_embeddings/stack_bowls_two.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/stamp_seal.pt b/datasets/robotwin2/lang_embeddings/stamp_seal.pt
+old mode 100644
+new mode 100755
+index dabfdcf..f05804e
+Binary files a/datasets/robotwin2/lang_embeddings/stamp_seal.pt and b/datasets/robotwin2/lang_embeddings/stamp_seal.pt differ
+diff --git a/datasets/robotwin2/lang_embeddings/turn_switch.pt b/datasets/robotwin2/lang_embeddings/turn_switch.pt
+old mode 100644
+new mode 100755
+index af438dd..bf8e130
+Binary files a/datasets/robotwin2/lang_embeddings/turn_switch.pt and b/datasets/robotwin2/lang_embeddings/turn_switch.pt differ
+diff --git a/datasets/robotwin2/robotwin_agilex_dataset.py b/datasets/robotwin2/robotwin_agilex_dataset.py
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/run_robotwin2_pipeline.sh b/datasets/robotwin2/run_robotwin2_pipeline.sh
+index 86dc812..3eb2d04 100755
+--- a/datasets/robotwin2/run_robotwin2_pipeline.sh
++++ b/datasets/robotwin2/run_robotwin2_pipeline.sh
+@@ -1,11 +1,18 @@
+ #!/bin/bash
+ 
++##This script automates the RobotWin2 data processing pipeline.
++
+ # H-RDT RobotWin2 Data Processing Pipeline
+ # This script runs the complete RobotWin2 data processing pipeline
+ 
+ # Configuration: Set to "true" to enable steps, "false" to skip
+-ENABLE_STATS_CALCULATION=${ENABLE_STATS_CALCULATION:-false}
+-ENABLE_LANGUAGE_ENCODING=${ENABLE_LANGUAGE_ENCODING:-false}
++ENABLE_STATS_CALCULATION=${ENABLE_STATS_CALCULATION:-true}
++ENABLE_LANGUAGE_ENCODING=${ENABLE_LANGUAGE_ENCODING:-true}
++
++##'''Statistics calculation (parse dataset, extract action ranges, detect outliers, etc.)
++##Language embeddings encoding (convert natural language instructions into embeddings using a T5 model).'''
++
++
+ 
+ # Setup environment (source the setup script if not already done)
+ if [ -z "$ROBOTWIN2_DATA_ROOT" ]; then
+diff --git a/datasets/robotwin2/setup_robotwin2.sh b/datasets/robotwin2/setup_robotwin2.sh
+index 3901802..cd4a066 100755
+--- a/datasets/robotwin2/setup_robotwin2.sh
++++ b/datasets/robotwin2/setup_robotwin2.sh
+@@ -4,17 +4,17 @@
+ # Set your paths here
+ 
+ # Required paths - modify these according to your environment
+-export ROBOTWIN2_DATA_ROOT="/share/hongzhe/datasets/robotwin2/dataset/aloha-agilex"
+-export T5_MODEL_PATH="/data/lingxuan/weights/t5-v1_1-xxl"
++export ROBOTWIN2_DATA_ROOT="/home/amit/Accenture_Project/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/"
++export T5_MODEL_PATH="/home/amit/Accenture_Project/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/instructions/"
+ 
+ # Project structure (auto-detected)
+ export HRDT_PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ export HRDT_CONFIG_PATH="${HRDT_PROJECT_ROOT}/configs/hrdt_finetune.yaml"
+-export HRDT_OUTPUT_DIR="${HRDT_PROJECT_ROOT}/datasets/robotwin2"
++export HRDT_OUTPUT_DIR="${HRDT_PROJECT_ROOT}/datasets/robotwin2_example"
+ 
+ # Processing parameters
+ export NUM_PROCESSES=64
+-export NUM_GPUS=8
++export NUM_GPUS=1
+ export PROCESSES_PER_GPU=6
+ 
+ # Create output directory
+@@ -26,4 +26,4 @@ export PYTHONPATH="${HRDT_PROJECT_ROOT}:${PYTHONPATH}"
+ echo "RobotWin2 environment setup completed"
+ echo "Data Root: $ROBOTWIN2_DATA_ROOT"
+ echo "T5 Model: $T5_MODEL_PATH"
+-echo "Output Dir: $HRDT_OUTPUT_DIR" 
+\ No newline at end of file
++echo "Output Dir: $HRDT_OUTPUT_DIR" 
+diff --git a/datasets/robotwin2/stats.json b/datasets/robotwin2/stats.json
+old mode 100644
+new mode 100755
+diff --git a/datasets/robotwin2/task_instructions.csv b/datasets/robotwin2/task_instructions.csv
+old mode 100644
+new mode 100755
+diff --git a/finetune.sh b/finetune.sh
+old mode 100644
+new mode 100755
+index 922f367..4706caa
+--- a/finetune.sh
++++ b/finetune.sh
+@@ -3,14 +3,16 @@ export NCCL_IB_DISABLE=0
+ export NCCL_SOCKET_IFNAME=bond0
+ export NCCL_DEBUG=INFO
+ export NCCL_NVLS_ENABLE=0
+-export CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7
++export CUDA_VISIBLE_DEVICES=0
++###export CUDA_VISIBLE_DEVICES=0,1,2,3,4,5,6,7
++
+ 
+ export CFLAGS="-I/usr/include"
+ export LDFLAGS="-L/usr/lib/x86_64-linux-gnu"
+ export CUTLASS_PATH="/data/lingxuan/cutlass"
+ 
+-export WANDB_PROJECT="hrdt"
+-export OUTPUT_DIR="./checkpoints/robotwin2"
++export WANDB_PROJECT="HRDT_handover_block"
++export OUTPUT_DIR="./checkpoints/Handover_block"
+ 
+ export VISION_ENCODER_NAME="dino-siglip"
+ 
+@@ -31,9 +33,9 @@ accelerate launch --main_process_port 29500 main.py \
+     --deepspeed="./configs/zero1.json" \
+     --config_path="configs/hrdt_finetune.yaml" \
+     --output_dir=$OUTPUT_DIR \
+-    --train_batch_size=32 \
+-    --sample_batch_size=32 \
+-    --max_train_steps=1000000 \
++    --train_batch_size=1 \
++    --sample_batch_size=4 \
++    --max_train_steps=10000 \
+     --checkpointing_period=5000 \
+     --sample_period=500 \
+     --checkpoints_total_limit=40 \
+@@ -51,6 +53,12 @@ accelerate launch --main_process_port 29500 main.py \
+     --mode="finetune" \
+     --pretrained_backbone_path="./checkpoints/pretrain-0618/checkpoint-500000/pytorch_model.bin"
+ 
++
++  ##   --train_batch_size=32 \
++  ##   --sample_batch_size=32 \
++  ##   --max_train_steps=1000000 \
++
++
+     # For finetune mode with specific robot embodiment, use these parameters instead:
+     # --mode="finetune" \
+     # --pretrained_backbone_path="./checkpoints/pretrain-0618/pytorch_model.bin" \
+@@ -60,4 +68,4 @@ accelerate launch --main_process_port 29500 main.py \
+     # Use this to resume training from some previous checkpoint
+     # --resume_from_checkpoint="checkpoint-36000" \
+     # Use this to load from saved lanuage instruction embeddings,
+-    # instead of calculating it during training
+\ No newline at end of file
++    # instead of calculating it during training
+diff --git a/inference/real_example/inference_hrdt.py b/inference/real_example/inference_hrdt.py
+old mode 100644
+new mode 100755
+diff --git a/inference/real_example/model_inference.py b/inference/real_example/model_inference.py
+old mode 100644
+new mode 100755
+diff --git a/inference/real_example/ros_operator.py b/inference/real_example/ros_operator.py
+old mode 100644
+new mode 100755
+diff --git a/inference/real_example/run_inference.sh b/inference/real_example/run_inference.sh
+old mode 100644
+new mode 100755
+diff --git a/inference/real_example/video_recorder.py b/inference/real_example/video_recorder.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/__init__.py b/inference/robotwin2_example/H-RDT/__init__.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/deploy_policy.py b/inference/robotwin2_example/H-RDT/deploy_policy.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/deploy_policy.yml b/inference/robotwin2_example/H-RDT/deploy_policy.yml
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/eval.sh b/inference/robotwin2_example/H-RDT/eval.sh
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/encoder/base_vision.py b/inference/robotwin2_example/H-RDT/models/encoder/base_vision.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/encoder/dinosiglip_vit.py b/inference/robotwin2_example/H-RDT/models/encoder/dinosiglip_vit.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/encoder/t5_encoder.py b/inference/robotwin2_example/H-RDT/models/encoder/t5_encoder.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/attention.py b/inference/robotwin2_example/H-RDT/models/hrdt/attention.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/blocks.py b/inference/robotwin2_example/H-RDT/models/hrdt/blocks.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/model.py b/inference/robotwin2_example/H-RDT/models/hrdt/model.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/norm.py b/inference/robotwin2_example/H-RDT/models/hrdt/norm.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/pos_emb.py b/inference/robotwin2_example/H-RDT/models/hrdt/pos_emb.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt/time_noise.py b/inference/robotwin2_example/H-RDT/models/hrdt/time_noise.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/models/hrdt_runner.py b/inference/robotwin2_example/H-RDT/models/hrdt_runner.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/requirements.txt b/inference/robotwin2_example/H-RDT/requirements.txt
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/utils/hrdt.yaml b/inference/robotwin2_example/H-RDT/utils/hrdt.yaml
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/utils/hub_mixin.py b/inference/robotwin2_example/H-RDT/utils/hub_mixin.py
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/adjust_bottle.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/adjust_bottle.pt
+old mode 100644
+new mode 100755
+index 596cabd..c5d46fa
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/adjust_bottle.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/adjust_bottle.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/beat_block_hammer.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/beat_block_hammer.pt
+old mode 100644
+new mode 100755
+index ebe1334..c8f335b
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/beat_block_hammer.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/beat_block_hammer.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_rgb.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_rgb.pt
+old mode 100644
+new mode 100755
+index 12277aa..45942ed
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_rgb.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_rgb.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_size.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_size.pt
+old mode 100644
+new mode 100755
+index 77e793e..ea06bfe
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_size.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/blocks_ranking_size.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_alarmclock.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_alarmclock.pt
+old mode 100644
+new mode 100755
+index 03d78f0..ee6ac1f
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_alarmclock.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_alarmclock.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_bell.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_bell.pt
+old mode 100644
+new mode 100755
+index 84c2119..30bdef4
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_bell.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/click_bell.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/dump_bin_bigbin.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/dump_bin_bigbin.pt
+old mode 100644
+new mode 100755
+index 76b6fa1..6ec9a29
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/dump_bin_bigbin.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/dump_bin_bigbin.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/grab_roller.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/grab_roller.pt
+old mode 100644
+new mode 100755
+index 30621ce..b64991f
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/grab_roller.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/grab_roller.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_block.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_block.pt
+old mode 100644
+new mode 100755
+index ff3ffec..d7c6499
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_block.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_block.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_mic.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_mic.pt
+old mode 100644
+new mode 100755
+index 373add3..7d15e76
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_mic.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/handover_mic.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/hanging_mug.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/hanging_mug.pt
+old mode 100644
+new mode 100755
+index 17085bc..58585b1
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/hanging_mug.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/hanging_mug.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/lift_pot.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/lift_pot.pt
+old mode 100644
+new mode 100755
+index 0e3f8c7..319f6ee
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/lift_pot.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/lift_pot.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_can_pot.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_can_pot.pt
+old mode 100644
+new mode 100755
+index 617d034..08375ec
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_can_pot.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_can_pot.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_pillbottle_pad.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_pillbottle_pad.pt
+old mode 100644
+new mode 100755
+index 9c020f2..074ad17
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_pillbottle_pad.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_pillbottle_pad.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_playingcard_away.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_playingcard_away.pt
+old mode 100644
+new mode 100755
+index 14540f7..e6e90e5
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_playingcard_away.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_playingcard_away.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_stapler_pad.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_stapler_pad.pt
+old mode 100644
+new mode 100755
+index 07568c2..b7f69ae
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_stapler_pad.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/move_stapler_pad.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_laptop.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_laptop.pt
+old mode 100644
+new mode 100755
+index dc0e6e0..85931a8
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_laptop.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_laptop.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_microwave.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_microwave.pt
+old mode 100644
+new mode 100755
+index 1e086cb..d72e13c
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_microwave.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/open_microwave.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_diverse_bottles.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_diverse_bottles.pt
+old mode 100644
+new mode 100755
+index 11a6c1a..0b048cc
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_diverse_bottles.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_diverse_bottles.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_dual_bottles.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_dual_bottles.pt
+old mode 100644
+new mode 100755
+index 16d0b7f..fc54ca3
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_dual_bottles.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/pick_dual_bottles.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_left.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_left.pt
+old mode 100644
+new mode 100755
+index 171bea1..d7c4c60
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_left.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_left.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_right.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_right.pt
+old mode 100644
+new mode 100755
+index df4ecdf..c72b7f0
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_right.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_a2b_right.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_basket.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_basket.pt
+old mode 100644
+new mode 100755
+index c0458ee..0a798f5
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_basket.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_basket.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_skillet.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_skillet.pt
+old mode 100644
+new mode 100755
+index 4cca518..8a6bf25
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_skillet.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_bread_skillet.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_burger_fries.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_burger_fries.pt
+old mode 100644
+new mode 100755
+index fd8eb2f..e131cd0
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_burger_fries.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_burger_fries.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_can_basket.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_can_basket.pt
+old mode 100644
+new mode 100755
+index 082fcf2..400db13
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_can_basket.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_can_basket.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_cans_plasticbox.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_cans_plasticbox.pt
+old mode 100644
+new mode 100755
+index 29c8bc7..3756952
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_cans_plasticbox.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_cans_plasticbox.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_container_plate.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_container_plate.pt
+old mode 100644
+new mode 100755
+index 6a448eb..69db291
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_container_plate.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_container_plate.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_dual_shoes.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_dual_shoes.pt
+old mode 100644
+new mode 100755
+index 2bc97f9..8f7dc9a
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_dual_shoes.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_dual_shoes.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_empty_cup.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_empty_cup.pt
+old mode 100644
+new mode 100755
+index 9e5a2f4..5a57a9e
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_empty_cup.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_empty_cup.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_fan.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_fan.pt
+old mode 100644
+new mode 100755
+index 0dc6d6e..048cdca
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_fan.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_fan.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_mouse_pad.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_mouse_pad.pt
+old mode 100644
+new mode 100755
+index 292e47b..e932aeb
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_mouse_pad.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_mouse_pad.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_basket.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_basket.pt
+old mode 100644
+new mode 100755
+index 23b957a..9796242
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_basket.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_basket.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_scale.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_scale.pt
+old mode 100644
+new mode 100755
+index 158d469..0cb93c8
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_scale.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_scale.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_stand.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_stand.pt
+old mode 100644
+new mode 100755
+index 4707070..64f0137
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_stand.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_object_stand.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_phone_stand.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_phone_stand.pt
+old mode 100644
+new mode 100755
+index 76b1718..bec9f5d
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_phone_stand.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_phone_stand.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_shoe.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_shoe.pt
+old mode 100644
+new mode 100755
+index ca2ea80..a3a370a
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_shoe.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/place_shoe.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/press_stapler.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/press_stapler.pt
+old mode 100644
+new mode 100755
+index 9eba527..6c313ec
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/press_stapler.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/press_stapler.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_bottles_dustbin.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_bottles_dustbin.pt
+old mode 100644
+new mode 100755
+index 556dd45..a99b0e9
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_bottles_dustbin.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_bottles_dustbin.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_object_cabinet.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_object_cabinet.pt
+old mode 100644
+new mode 100755
+index 3889b56..fa5ef17
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_object_cabinet.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/put_object_cabinet.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/rotate_qrcode.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/rotate_qrcode.pt
+old mode 100644
+new mode 100755
+index 54bbf75..bbebd72
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/rotate_qrcode.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/rotate_qrcode.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle.pt
+old mode 100644
+new mode 100755
+index 4897d73..31ef086
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle_horizontally.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle_horizontally.pt
+old mode 100644
+new mode 100755
+index ac62995..03c517e
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle_horizontally.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/shake_bottle_horizontally.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_three.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_three.pt
+old mode 100644
+new mode 100755
+index 5b7bb86..5aacebd
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_three.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_three.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_two.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_two.pt
+old mode 100644
+new mode 100755
+index bf94c00..4505cd8
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_two.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_blocks_two.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_three.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_three.pt
+old mode 100644
+new mode 100755
+index 1ea356c..a0da965
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_three.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_three.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_two.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_two.pt
+old mode 100644
+new mode 100755
+index 8fd6c13..e75d14c
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_two.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stack_bowls_two.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stamp_seal.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stamp_seal.pt
+old mode 100644
+new mode 100755
+index dabfdcf..f05804e
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stamp_seal.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/stamp_seal.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/turn_switch.pt b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/turn_switch.pt
+old mode 100644
+new mode 100755
+index af438dd..bf8e130
+Binary files a/inference/robotwin2_example/H-RDT/utils/lang_embeddings/turn_switch.pt and b/inference/robotwin2_example/H-RDT/utils/lang_embeddings/turn_switch.pt differ
+diff --git a/inference/robotwin2_example/H-RDT/utils/stats.json b/inference/robotwin2_example/H-RDT/utils/stats.json
+old mode 100644
+new mode 100755
+diff --git a/inference/robotwin2_example/README.md b/inference/robotwin2_example/README.md
+old mode 100644
+new mode 100755
+diff --git a/main.py b/main.py
+old mode 100644
+new mode 100755
+diff --git a/models/encoder/base_vision.py b/models/encoder/base_vision.py
+old mode 100644
+new mode 100755
+diff --git a/models/encoder/dinosiglip_vit.py b/models/encoder/dinosiglip_vit.py
+old mode 100644
+new mode 100755
+diff --git a/models/encoder/t5_encoder.py b/models/encoder/t5_encoder.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/attention.py b/models/hrdt/attention.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/blocks.py b/models/hrdt/blocks.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/model.py b/models/hrdt/model.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/norm.py b/models/hrdt/norm.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/pos_emb.py b/models/hrdt/pos_emb.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt/time_noise.py b/models/hrdt/time_noise.py
+old mode 100644
+new mode 100755
+diff --git a/models/hrdt_runner.py b/models/hrdt_runner.py
+old mode 100644
+new mode 100755
+diff --git a/pretrain.sh b/pretrain.sh
+old mode 100644
+new mode 100755
+diff --git a/requirements.txt b/requirements.txt
+old mode 100644
+new mode 100755
+diff --git a/train/__init__.py b/train/__init__.py
+old mode 100644
+new mode 100755
+diff --git a/train/sample.py b/train/sample.py
+old mode 100644
+new mode 100755
+diff --git a/train/train.py b/train/train.py
+old mode 100644
+new mode 100755
+diff --git a/utils/ema_model.py b/utils/ema_model.py
+old mode 100644
+new mode 100755
+diff --git a/utils/hub_mixin.py b/utils/hub_mixin.py
+old mode 100644
+new mode 100755
+diff --git a/utils/image_corrupt.py b/utils/image_corrupt.py
+old mode 100644
+new mode 100755
+diff --git a/utils/pose_repr_utils.py b/utils/pose_repr_utils.py
+old mode 100644
+new mode 100755
+diff --git a/utils/pose_utils.py b/utils/pose_utils.py
+old mode 100644
+new mode 100755
