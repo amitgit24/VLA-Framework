@@ -2,7 +2,12 @@
 # Large assets — hosted on Hugging Face / transferred by SSD.
 # NOT stored in git. Restore into these exact folders separately.
 # ───────────────────────────────────────────────────────────────
-Dataset/
+# Dataset: ignore all actual data, but keep the folder skeleton
+# (placeholders + README) so the expected layout is visible in the repo.
+Dataset/**
+!Dataset/**/
+!Dataset/**/.gitkeep
+!Dataset/**/README.md
 **/checkpoints/
 **/checkpoint_robotwin/
 **/checkpoint-*/
