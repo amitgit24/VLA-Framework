@@ -1,22 +1,52 @@
 #!/bin/bash
+# ─────────────────────────────────────────────────────────────────────────────
+# RoboTwin evaluation for the in-repo π0.5 policy (Policy/Pi_05).
+#
+# Eval is driven by the lane (Pi_05/robotwin_lanes.py): the active lane decides
+# the state encoding + take_action control space, matching whatever the data was
+# converted/trained with. The policy is loaded directly from THIS repo via
+# Pi_05/inference/simualation_inference/deploy_policy.py (no external pi_model).
+#
+# RoboTwin imports the policy as `import Pi_05` (Policy/ is on its sys.path), so
+# Pi_05/__init__.py re-exports get_model/eval/reset_model.
+# ─────────────────────────────────────────────────────────────────────────────
+set -e
 
-export XLA_PYTHON_CLIENT_MEM_FRACTION=0.4 # ensure GPU < 24G
+export XLA_PYTHON_CLIENT_MEM_FRACTION=0.4   # keep JAX GPU mem < ~24G
 
-policy_name=pi05
+# ── EDIT THESE ───────────────────────────────────────────────────────────────
+ACCENTURE_ROOT=/mnt/3466ADC766AD8A66/Accenture_Project
+ROBOTWIN_ROOT=${ACCENTURE_ROOT}/RoboTwin_Evaluation     # RoboTwin harness (has script/eval_policy.py)
+PI05_DIR=${ACCENTURE_ROOT}/Policy/Pi_05                  # the policy used for eval
+
+# Python env MUST have BOTH the RoboTwin sim (sapien) AND openpi + pi05 deps.
+# NOTE: no existing env on this box has both yet (RoboTwin_pi has sapien but not
+# openpi; the conda 'openpi' env has openpi but not sapien; Policy/Pi_05/.venv is
+# broken). Point this at a combined env once available.
+PYTHON=${PI05_DIR}/.venv/bin/python
+
+# Checkpoint location — "up to the checkpoint": set the base, then pick model + step.
+CHECKPOINT_ROOT=${PI05_DIR}/checkpoints                  # base dir holding <config>/<model>/<step>
 train_config_name=pi05_multi_task_full
 model_name=full_training_10_task_50_episode_3
-checkpoint_id=18000
+checkpoint_id=18000                                      # ← choose the step to evaluate
+
+policy_name=Pi_05
+task_config=demo_randomized
+run_id="iteration_1"
 seed=0
 gpu_id=0
+# ─────────────────────────────────────────────────────────────────────────────
+
+checkpoint_dir="${CHECKPOINT_ROOT}/${train_config_name}/${model_name}/${checkpoint_id}"
+config_yml="${PI05_DIR}/inference/simualation_inference/deploy_policy.yml"
+results_base="${PI05_DIR}/eval_results"
 
 export CUDA_VISIBLE_DEVICES=${gpu_id}
-echo -e "\033[33mgpu id (to use): ${gpu_id}\033[0m"
+echo -e "\033[33mgpu: ${gpu_id}\033[0m"
+echo -e "\033[33mcheckpoint: ${checkpoint_dir}\033[0m"
 
-PYTHON=/home/user/RoboTwin/policy/pi05/.venv/bin/python
-export PYTHONPATH="/home/user/RoboTwin/envs/curobo/src:${PYTHONPATH}"
-
-SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-cd "${SCRIPT_DIR}/../.." # move to RoboTwin root
+cd "${ROBOTWIN_ROOT}"
 
 declare -A TASK_INSTRUCTIONS
 TASK_INSTRUCTIONS["handover_block"]="Grasp the block in your left arm, pass it into the right, and place it onto the blue pad."
@@ -43,23 +73,17 @@ TASKS=(
     place_shoe
 )
 
-task_config=demo_randomized
-run_id="iteration_2"
-results_base=/home/user/RoboTwin/policy/pi05/eval_results
-
 for task_name in "${TASKS[@]}"; do
     instruction="${TASK_INSTRUCTIONS[$task_name]}"
     eval_dir="${results_base}/${train_config_name}/${checkpoint_id}/${task_name}/${run_id}"
 
-    echo -e "\033[34m========================================\033[0m"
-    echo -e "\033[34mTask: ${task_name}\033[0m"
+    echo -e "\033[34m======================================== ${task_name}\033[0m"
     echo -e "\033[34mInstruction: ${instruction}\033[0m"
-    echo -e "\033[34mSaving to: ${eval_dir}\033[0m"
-    echo -e "\033[34m========================================\033[0m"
+    echo -e "\033[34mSaving to:   ${eval_dir}\033[0m"
 
     ROBOTWIN_RT_DENOISER=none \
     PYTHONWARNINGS=ignore::UserWarning \
-    "$PYTHON" script/eval_policy.py --config policy/$policy_name/deploy_policy.yml \
+    "$PYTHON" script/eval_policy.py --config "${config_yml}" \
         --overrides \
         --task_name ${task_name} \
         --task_config ${task_config} \
@@ -67,6 +91,7 @@ for task_name in "${TASKS[@]}"; do
         --model_name ${model_name} \
         --ckpt_setting ${model_name} \
         --checkpoint_id ${checkpoint_id} \
+        --checkpoint_dir "${checkpoint_dir}" \
         --seed ${seed} \
         --policy_name ${policy_name} \
         --custom_instruction "${instruction}" \
