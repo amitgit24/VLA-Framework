@@ -157,6 +157,27 @@ During training, **only action tokens in the assistant response are used for los
 
 ---
 
+## Environment Setup
+
+Create a dedicated conda environment (`qwen-action`, Python 3.11) and install the
+pinned dependencies. This environment is used for both **pre-training** and
+**post-training** of the Qwen-Action-Expert model.
+
+```bash
+conda create -n qwen-action python=3.11 -y
+conda activate qwen-action
+
+cd Policy/QWEN_Action_expert
+pip install -r requirements.txt
+```
+
+> `requirements.txt` is an exact `pip freeze` of the tested training env
+> (`qwen3vl`), pinned to versions validated on **Ubuntu 24.04.4 LTS, CUDA 12.8
+> (Blackwell)**. On a different CUDA/GPU setup you may need to adjust the
+> `torch` / `torchvision` pins to match your CUDA build before installing.
+
+---
+
 ## How to Run Training
 
 ### 1. Set up environment variables
