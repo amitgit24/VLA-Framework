@@ -1,0 +1,193 @@
+# Accenture VLA Framework
+
+A modular framework for training and evaluating **Vision-Language-Action (VLA)**
+models for robot manipulation. It is designed so that open-source policies can be
+plugged in and evaluated against a common dataset and simulation stack with
+minimal glue code.
+
+## Design
+
+The framework is organized into three independent segments:
+
+| Segment | Path | Purpose |
+|---|---|---|
+| **Dataset** | [`Dataset/`](Dataset/) | Data for pre-training and post-training the Qwen-Action-Expert model, plus **refined RoboTwin data** with team-authored **subtasks**. |
+| **Policy** | [`Policy/`](Policy/) | The VLA policies (each self-contained, with its own environment). |
+| **Simulation** | [`RoboTwin_Evaluation/`](RoboTwin_Evaluation/) | RoboTwin-based simulation to evaluate policies trained on the RoboTwin dataset. |
+
+Each segment is loosely coupled — you can convert/extend data, train a policy, and
+evaluate it in simulation without the segments needing to know each other's
+internals.
+
+### Dataset
+[`Dataset/`](Dataset/) contains the datasets used to **pre-train** and
+**post-train** the Qwen-Action-Expert model. It also ships the **RoboTwin data**
+used across the framework, which the team has **refined** and augmented with
+**subtask annotations**.
+
+```
+Dataset/
+├── raw_data/            # original sources (incl. RAW ROBOTWIN DATA)
+└── converted_data/      # LeRobot / training-ready datasets + intermediates
+```
+
+### Policy
+[`Policy/`](Policy/) holds the integrated policies. Each one lives in its own
+folder with its own environment and instructions:
+
+| Policy | Folder | Notes |
+|---|---|---|
+| **π0.5 (Pi_05)** | [`Policy/Pi_05/`](Policy/Pi_05/) | Fully wired RoboTwin data → train → eval pipeline. See [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md). |
+| **Qwen-Action-Expert** | [`Policy/QWEN_Action_expert/`](Policy/QWEN_Action_expert/) | The framework's primary action-expert model. |
+| **H-RDT** | [`Policy/HRDT/`](Policy/HRDT/) | Diffusion-transformer manipulation policy. |
+| **ABot-Manipulation** | [`Policy/ABot-Manipulation/`](Policy/ABot-Manipulation/) | ABot manipulation policy. |
+| **your_policy** | [`Policy/your_policy/`](Policy/your_policy/) | Template for integrating a new open-source policy. |
+
+> Each policy defines its **own** environment and dependencies. Set up the
+> simulation environment first (below), then add the policy-specific requirements
+> as described inside that policy's folder.
+
+### Simulation
+[`RoboTwin_Evaluation/`](RoboTwin_Evaluation/) is the RoboTwin-based simulator used
+to evaluate trained policies on RoboTwin tasks.
+
+---
+
+## System requirements
+
+The framework was **built and tested on**:
+
+- **OS:** Ubuntu 24.04.4 LTS
+- **CUDA:** 12.8
+- **GPU architecture:** NVIDIA Blackwell
+
+> ⚠️ **Other systems:** the stack is sensitive to driver/CUDA/library versions. If
+> you set it up on a different OS, CUDA version, or GPU architecture, expect
+> possible **version mismatches** (PyTorch, CuRobo, Vulkan, pytorch3d, mplib) that
+> need manual attention. Match versions to your hardware before filing issues.
+
+---
+
+## Clone the repository
+
+```bash
+git clone https://github.com/amitgit24/accenture_vla_framework.git
+cd accenture_vla_framework
+```
+
+---
+
+## Set up the simulation environment
+
+This sets up **one** environment (`framework_sim`) for RoboTwin simulation. Policy
+training/inference dependencies are added **per policy** afterwards.
+
+### Requirements
+
+- **Python:** 3.10
+- **CUDA:** 12.1 (recommended for the simulation env)
+- **Hardware**
+  - Rendering: NVIDIA or AMD GPU
+  - Ray tracing: NVIDIA RTX GPU (or AMD equivalent)
+  - Ray-tracing denoising: NVIDIA GPU
+  - GPU simulation: NVIDIA GPU
+- **Drivers**
+  - Ray tracing: NVIDIA Driver ≥ 470
+  - Denoising (OIDN): NVIDIA Driver ≥ 520
+
+### 1. Install Vulkan (if not already installed)
+
+```bash
+sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-tools
+vulkaninfo            # verify it works
+```
+
+### 2. Create the conda environment
+
+```bash
+conda create -n framework_sim python=3.10 -y
+conda activate framework_sim
+```
+
+### 3. Install simulation deps + CuRobo
+
+```bash
+cd RoboTwin_Evaluation
+bash script/_install.sh
+```
+
+- If you hit a **CuRobo config path** error, run:
+  ```bash
+  python script/update_embodiment_config_path.py
+  ```
+- If 3D features fail to install, a failed **pytorch3d** build will not affect core
+  functionality (only 3D data paths).
+- **ffmpeg** is required — install from https://ffmpeg.org/ and verify with
+  `ffmpeg -version`.
+
+> ⚠️ **CuRobo is the trickiest dependency.** Install it carefully — it is prone to
+> **version mismatches with your PyTorch/CUDA build**. If `_install.sh` fails on
+> CuRobo, use the manual installation below and pin versions to match your PyTorch.
+
+### 4. Download assets (RoboTwin-OD, texture library, embodiments)
+
+```bash
+bash script/_download_assets.sh
+```
+If you hit Hugging Face rate limits, log in first: `huggingface-cli login`.
+
+Expected layout:
+```
+assets
+├── background_texture
+├── embodiments
+│   ├── embodiment_1
+│   │   ├── config.yml
+│   │   └── ...
+│   └── ...
+├── objects
+└── ...
+```
+
+### 5. Manual installation (only if step 3 failed)
+
+```bash
+# requirements
+pip install -r requirements.txt
+
+# pytorch3d
+pip install "git+https://github.com/facebookresearch/pytorch3d.git@stable"
+
+# CuRobo (install carefully — watch PyTorch version compatibility)
+cd envs
+git clone https://github.com/NVlabs/curobo.git
+cd curobo
+pip install -e . --no-build-isolation
+cd ../..
+```
+
+**Patch mplib (important).** Find where mplib is installed with `pip show mplib`,
+then edit `mplib/planner.py` around line 807 to remove `or collide`:
+
+```python
+# before
+if np.linalg.norm(delta_twist) < 1e-4 or collide or not within_joint_limit:
+    return {"status": "screw plan failed"}
+
+# after
+if np.linalg.norm(delta_twist) < 1e-4 or not within_joint_limit:
+    return {"status": "screw plan failed"}
+```
+
+---
+
+## Next: add a policy
+
+Once `framework_sim` is built, it provides the **base** simulation environment.
+To run a specific policy you must add that **policy's own requirements** on top —
+each policy specifies them inside its folder.
+
+- **π0.5:** start with [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) — full
+  guide for environment setup, RoboTwin data conversion, training, wandb, and
+  evaluation in simulation.
+- Other policies: see the README inside each policy folder.
