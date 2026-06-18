@@ -1,6 +1,6 @@
 """Make `Pi_05` importable as a RoboTwin policy module.
 
-RoboTwin's script/eval_policy.py adds <Accenture_Project>/Policy to sys.path and
+RoboTwin's script/eval_policy.py adds <accenture_vla_framework>/Policy to sys.path and
 does `importlib.import_module(policy_name)` then reads `.get_model / .eval /
 .reset_model`. With policy_name="Pi_05", this package re-exports those from the
 lane-driven eval bridge so RoboTwin drives the in-repo π0.5 policy directly.

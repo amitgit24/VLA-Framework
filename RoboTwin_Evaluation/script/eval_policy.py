@@ -3,9 +3,9 @@ import os
 import subprocess
 
 sys.path.append("./")
-# Resolve Accenture_Project root relative to this file so the path stays valid
-# when the whole Accenture_Project folder is moved to a different disk/mount.
-# eval_policy.py lives at <Accenture_Project>/RoboTwin_Evaluation/script/
+# Resolve accenture_vla_framework root relative to this file so the path stays valid
+# when the whole accenture_vla_framework folder is moved to a different disk/mount.
+# eval_policy.py lives at <accenture_vla_framework>/RoboTwin_Evaluation/script/
 _ACCENTURE_PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.append(os.path.join(_ACCENTURE_PROJECT, "Policy"))
 sys.path.append("./description/utils")

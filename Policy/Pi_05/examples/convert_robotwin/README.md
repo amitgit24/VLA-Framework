@@ -5,7 +5,7 @@ Converts raw RoboTwin HDF5 episodes **directly** into a LeRobot v2.x dataset tha
 
 Raw data root (set in [config.py](config.py)):
 ```
-/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/raw_data/RAW ROBOTWIN DATA/
+/mnt/3466ADC766AD8A66/accenture_vla_framework/Dataset/raw_data/RAW ROBOTWIN DATA/
   <task>/
     data/episode{i}.hdf5
     instruction.json          {"task": ..., "instructions": {"episode_0": "...", ...}}

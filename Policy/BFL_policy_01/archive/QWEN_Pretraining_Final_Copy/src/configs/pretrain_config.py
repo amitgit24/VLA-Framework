@@ -29,12 +29,12 @@ from typing import Optional
 # ---------------------------------------------------------------------------
 
 # Mixed dataset root: contains Dataset_Subtask/, Dataset_Action/, Dataset_web/
-_DATASET_ROOT = "/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/Pre-Training_dataset"
+_DATASET_ROOT = "/mnt/3466ADC766AD8A66/accenture_vla_framework/Dataset/Pre-Training_dataset"
 
 # Base Qwen3-VL-2B-Instruct weights (NOT a fine-tuned checkpoint)
-_BASE_MODEL = "/mnt/3466ADC766AD8A66/Accenture_Project/Model/QWEN_Action_expert_model/QWEN_Pretraining_Final (Copy)/Qwen3-VL-2B-Instruct"
+_BASE_MODEL = "/mnt/3466ADC766AD8A66/accenture_vla_framework/Model/QWEN_Action_expert_model/QWEN_Pretraining_Final (Copy)/Qwen3-VL-2B-Instruct"
 
-_OUTPUT_BASE = "/mnt/3466ADC766AD8A66/Accenture_Project/Model/QWEN_Action_expert_model/checkpoints"
+_OUTPUT_BASE = "/mnt/3466ADC766AD8A66/accenture_vla_framework/Model/QWEN_Action_expert_model/checkpoints"
 
 
 # ---------------------------------------------------------------------------

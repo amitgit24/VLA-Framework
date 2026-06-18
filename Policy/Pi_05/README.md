@@ -1,10 +1,10 @@
 # π0.5 (Pi_05) on RoboTwin — Data → Training → Evaluation
 
-End-to-end guide for the π0.5 policy inside **Accenture_Project**: set up the
+End-to-end guide for the π0.5 policy inside **accenture_vla_framework**: set up the
 environment, convert RoboTwin data to the format π0.5 trains on, train, and
 evaluate in the RoboTwin simulator.
 
-> **Assumes** you have already cloned `Accenture_Project` and set up the
+> **Assumes** you have already cloned `accenture_vla_framework` and set up the
 > **RoboTwin conda env** as described in the repo's top-level README. This file
 > covers only the π0.5 policy (`Policy/Pi_05`) and its connected pipeline.
 

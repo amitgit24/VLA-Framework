@@ -14,8 +14,15 @@ set -e
 
 export XLA_PYTHON_CLIENT_MEM_FRACTION=0.4   # keep JAX GPU mem < ~24G
 
+# Repo root derived from this script's location — name-agnostic, works in any
+# clone (default clone folder: accenture_vla_framework). Walk up to the dir
+# containing Policy/ and RoboTwin_Evaluation/.
+ACCENTURE_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+while { [ ! -d "$ACCENTURE_ROOT/Policy" ] || [ ! -d "$ACCENTURE_ROOT/RoboTwin_Evaluation" ]; } && [ "$ACCENTURE_ROOT" != "/" ]; do
+    ACCENTURE_ROOT="$(dirname "$ACCENTURE_ROOT")"
+done
+
 # ── EDIT THESE ───────────────────────────────────────────────────────────────
-ACCENTURE_ROOT=/mnt/3466ADC766AD8A66/Accenture_Project
 ROBOTWIN_ROOT=${ACCENTURE_ROOT}/RoboTwin_Evaluation     # RoboTwin harness (has script/eval_policy.py)
 PI05_DIR=${ACCENTURE_ROOT}/Policy/Pi_05                  # the policy used for eval
 

@@ -25,9 +25,9 @@ if str(PI05_ROOT) not in sys.path:
 from robotwin_lanes import ACTIVE_LANE, lane  # noqa: E402
 
 # Raw RoboTwin data root (one sub-folder per task, each with data/episodeN.hdf5).
-RAW_DATA_ROOT = Path(
-    "/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/raw_data/RAW ROBOTWIN DATA"
-)
+# Derived from the repo root (two levels above Pi_05) so it works in any clone
+# without editing; the default clone folder is accenture_vla_framework.
+RAW_DATA_ROOT = PI05_ROOT.parents[1] / "Dataset/raw_data/RAW ROBOTWIN DATA"
 
 # LeRobot cache directory (LeRobot v2.x standard location — do not change).
 LEROBOT_HOME = Path.home() / ".cache/huggingface/lerobot"
