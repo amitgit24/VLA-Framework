@@ -38,8 +38,10 @@ if _PROJECT_DIR not in sys.path:
 
 import paths as _paths
 
-# Robotwin dataset directory (subdirectory of QWEN_ACTION_DATA)
-_DATASET_ROBOTWIN = os.path.join(_paths.ACTION_DATA, "Robotwin") if _paths.ACTION_DATA else ""
+# Robotwin dataset directory (subdirectory of QWEN_ACTION_DATA).
+# LeRobot-format dataset produced by data_conversion/robotwin_data_lerobot
+# (set QWEN_ACTION_DATA to .../Dataset/converted_data/Training_data).
+_DATASET_ROBOTWIN = os.path.join(_paths.ACTION_DATA, "Dataset_Robotwin_Subtask") if _paths.ACTION_DATA else ""
 
 # Starting checkpoint — output of QWEN pretraining (step 30000)
 _MODEL_CKPT = os.path.join(_paths.OUTPUT_BASE,

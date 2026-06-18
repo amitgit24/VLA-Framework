@@ -91,6 +91,11 @@ class RobotwinActionDataset(IterableDataset):
         self.data_dir = os.path.join(root_dir, "data")
         self.videos_dir = os.path.join(root_dir, "videos")
 
+        # 0. LeRobot task map: meta/tasks.jsonl gives {task_index: instruction}.
+        # In the LeRobot format the language instruction is stored here (not as a
+        # flat "instruction" parquet column), so we resolve it via task_index.
+        self.task_map = self._load_task_map()
+
         # 1. Load Normalization Stats for Proprioceptive State
         self.dataset_stats = {}
         stats_path = os.path.join(self.root_dir, "dataset_stats.json")
@@ -140,14 +145,52 @@ class RobotwinActionDataset(IterableDataset):
         if self.rank == 0:
             logger.info(f"Initialized Robotwin Action Dataset ({self.split}): {len(self.items)} files found.")
 
+    def _load_task_map(self):
+        """Read meta/tasks.jsonl → {task_index: instruction}. Empty if absent."""
+        task_map = {}
+        path = os.path.join(self.root_dir, "meta", "tasks.jsonl")
+        if os.path.exists(path):
+            with open(path, "r") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    rec = json.loads(line)
+                    task_map[int(rec["task_index"])] = rec["task"]
+        return task_map
+
+    def _resolve_instruction(self, frame_data):
+        """Instruction from the flat column if present, else via LeRobot task_index."""
+        instr = frame_data.get("instruction")
+        if isinstance(instr, (list, np.ndarray)):
+            instr = instr[0] if len(instr) > 0 else None
+        if instr is not None and str(instr).strip():
+            return str(instr)
+        ti = frame_data.get("task_index")
+        if ti is not None and self.task_map:
+            try:
+                return self.task_map.get(int(ti), "")
+            except (TypeError, ValueError):
+                pass
+        return ""
+
     def _discover_cameras(self):
+        """Camera keys (observation.images.*) — works for both the flat layout
+        (videos/<cam>/<chunk>/ep.mp4) and the LeRobot layout
+        (videos/<chunk>/<cam>/ep.mp4) by scanning every mp4 path component."""
         cameras = set()
         if not os.path.exists(self.videos_dir):
             return []
-        for item in os.listdir(self.videos_dir):
-            if "observation.images" in item:
-                cameras.add(item)
-        return sorted(list(cameras))
+        for mp4 in find_files_fast(self.videos_dir, (".mp4",)):
+            rel = os.path.relpath(mp4, self.videos_dir)
+            for part in rel.split(os.sep):
+                if "observation.images" in part:
+                    cameras.add(part)
+        if not cameras:  # fallback: legacy top-level cam dirs
+            for item in os.listdir(self.videos_dir):
+                if "observation.images" in item:
+                    cameras.add(item)
+        return sorted(cameras)
 
     def _normalize_state(self, data):
         if "state" not in self.dataset_stats:
@@ -181,9 +224,8 @@ class RobotwinActionDataset(IterableDataset):
         return None
 
     def _process_sample(self, frame_data, images, action_chunk=None, state_data=None, is_video=False):
-        # 1. Base Instruction
-        instruction = frame_data.get("instruction", "Do the task.")
-        if isinstance(instruction, list): instruction = instruction[0] if instruction else "Do the task."
+        # 1. Base Instruction (flat column, else LeRobot task_index → tasks.jsonl)
+        instruction = self._resolve_instruction(frame_data) or "Do the task."
 
         # [REVERTIBLE: A6 instruction-dropout — 2026-05-01]
         # Drop the natural-language instruction with probability
@@ -369,15 +411,20 @@ class RobotwinActionDataset(IterableDataset):
                     # Open VideoReaders once per episode (not per frame)
                     vrs = {}
                     for cam in self.available_cameras:
+                        # Try both layouts: LeRobot videos/<chunk>/<cam>/ep.mp4 and
+                        # legacy videos/<cam>/<chunk>/ep.mp4 (+ flat fallbacks).
+                        candidates = []
                         if chunk is not None:
-                            vp = os.path.join(self.videos_dir, cam, chunk, episode_filename)
-                        else:
-                            vp = os.path.join(self.videos_dir, cam, episode_filename)
-                        if os.path.exists(vp):
-                            try:
-                                vrs[cam] = VideoReader(vp)
-                            except Exception:
-                                pass
+                            candidates.append(os.path.join(self.videos_dir, chunk, cam, episode_filename))
+                            candidates.append(os.path.join(self.videos_dir, cam, chunk, episode_filename))
+                        candidates.append(os.path.join(self.videos_dir, cam, episode_filename))
+                        for vp in candidates:
+                            if os.path.exists(vp):
+                                try:
+                                    vrs[cam] = VideoReader(vp)
+                                except Exception:
+                                    pass
+                                break
 
                     # Random start_t: one sample per episode visit (mirrors dataset.py)
                     # Infinite loop revisits each episode with a new start_t

@@ -75,12 +75,12 @@ else
     stats_path="${STATS_BASE}/Robotwin_handover_block/norm_stats_delta"
 fi
 
-eval_result_dir="${SIMULATION_EVAL_DIR}/eval_results/${model_used}/${run_id}/${ckpt}/${task_name}/${run_i}"
+eval_result_dir="${SIMULATION_EVAL_DIR}/eval_result/${model_used}/${run_id}/${ckpt}/${task_name}/${run_i}"
 extra_eval_info="Qwen Action Expert — frozen VLM + FM action expert. ckpt=${ckpt}, task=${task_name}"
 
-use_soft_inpainting="True"
+use_soft_inpainting="False"
 use_cubic_spline="False"
-use_gripper_correction="True"
+use_gripper_correction="False"
 fixed_subtask=""
 test_num=20
 

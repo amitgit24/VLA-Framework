@@ -199,6 +199,10 @@ class _BaseKIDataset(IterableDataset):
         # the swap at line ~539, or every Robotwin frame will be double-swapped.
         self.videos_dir = os.path.join(root_dir, "videos")
 
+        # LeRobot task map: meta/tasks.jsonl → {task_index: instruction}. In the
+        # LeRobot format the instruction lives here, not as a flat parquet column.
+        self.task_map = self._load_task_map()
+
         self._df_cache: collections.OrderedDict = collections.OrderedDict()
         self._df_cache_maxsize = 50
 
@@ -300,19 +304,57 @@ class _BaseKIDataset(IterableDataset):
                 logger.warning(f"Could not load {path}: {e}")
         return {}
 
+    def _load_task_map(self) -> dict:
+        """Read meta/tasks.jsonl → {task_index: instruction}. Empty if absent."""
+        task_map: dict = {}
+        path = os.path.join(self.root_dir, "meta", "tasks.jsonl")
+        if os.path.exists(path):
+            with open(path, "r") as f:
+                for line in f:
+                    line = line.strip()
+                    if not line:
+                        continue
+                    rec = json.loads(line)
+                    task_map[int(rec["task_index"])] = rec["task"]
+        return task_map
+
+    def _resolve_instruction(self, frame_data: dict) -> str:
+        """Instruction from the flat column if present, else via LeRobot task_index."""
+        instr = frame_data.get("instruction")
+        if isinstance(instr, (list, np.ndarray)):
+            instr = instr[0] if len(instr) > 0 else None
+        if instr is not None and str(instr).strip():
+            return str(instr)
+        ti = frame_data.get("task_index")
+        if ti is not None and self.task_map:
+            try:
+                return self.task_map.get(int(ti), "")
+            except (TypeError, ValueError):
+                pass
+        return ""
+
     def _discover_cameras(self) -> List[str]:
         search_dir = self.images_dir if self.media_type == "image" else self.videos_dir
         valid_exts = (".jpg", ".png", ".jpeg") if self.media_type == "image" else (".mp4",)
         cameras = set()
         if not os.path.exists(search_dir):
             return []
-        for entry in os.listdir(search_dir):
-            ep = os.path.join(search_dir, entry)
-            if os.path.isdir(ep):
-                for root, _, files in os.walk(ep):
-                    if any(f.lower().endswith(valid_exts) for f in files):
-                        cameras.add(entry)
-                        break
+        # Identify cameras by the "observation.images.*" path component, so both the
+        # flat layout (<cam>/<chunk>/...) and the LeRobot layout (<chunk>/<cam>/...) work.
+        for root, _, files in os.walk(search_dir):
+            if any(f.lower().endswith(valid_exts) for f in files):
+                rel = os.path.relpath(root, search_dir)
+                for part in rel.split(os.sep):
+                    if "observation.images" in part:
+                        cameras.add(part)
+        if not cameras:  # fallback: legacy top-level entries that contain media
+            for entry in os.listdir(search_dir):
+                ep = os.path.join(search_dir, entry)
+                if os.path.isdir(ep):
+                    for _r, _d, fs in os.walk(ep):
+                        if any(f.lower().endswith(valid_exts) for f in fs):
+                            cameras.add(entry)
+                            break
         return sorted(cameras)
 
     def _discover_files(self) -> List[str]:
@@ -750,12 +792,9 @@ class KISubtaskDataset(_BaseKIDataset):
 
     def _process_sample(self, frame_data, images, metadata, action_chunk=None, state_data=None):
         try:
-            instruction = frame_data.get("instruction")
-            if isinstance(instruction, (list, np.ndarray)):
-                instruction = instruction[0] if len(instruction) > 0 else None
-            if instruction is None or (isinstance(instruction, str) and not instruction.strip()):
-                logger.warning(f"[{self.dataset_name}] no 'instruction' in frame_data — using empty string")
-                instruction = ""
+            instruction = self._resolve_instruction(frame_data)
+            if not instruction:
+                logger.warning(f"[{self.dataset_name}] no 'instruction' (flat column or tasks.jsonl) — using empty string")
             instruction = str(instruction)
 
             subtask = frame_data.get("subtask_annotation", "Execute the subtask.")
@@ -875,12 +914,9 @@ class KIActionDataset(_BaseKIDataset):
 
     def _process_sample(self, frame_data, images, metadata, action_chunk=None, state_data=None):
         try:
-            instruction = frame_data.get("instruction")
-            if isinstance(instruction, (list, np.ndarray)):
-                instruction = instruction[0] if len(instruction) > 0 else None
-            if instruction is None or (isinstance(instruction, str) and not instruction.strip()):
-                logger.warning(f"[{self.dataset_name}] no 'instruction' in frame_data — using empty string")
-                instruction = ""
+            instruction = self._resolve_instruction(frame_data)
+            if not instruction:
+                logger.warning(f"[{self.dataset_name}] no 'instruction' (flat column or tasks.jsonl) — using empty string")
             instruction = str(instruction)
 
             prompt_text = f"{instruction} [Robot_action]"
