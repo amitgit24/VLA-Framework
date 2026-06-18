@@ -38,7 +38,7 @@ folder with its own environment and instructions:
 | Policy | Folder | Notes |
 |---|---|---|
 | **π0.5 (Pi_05)** | [`Policy/Pi_05/`](Policy/Pi_05/) | Fully wired RoboTwin data → train → eval pipeline. See [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md). |
-| **Qwen-Action-Expert** | [`Policy/QWEN_Action_expert/`](Policy/QWEN_Action_expert/) | The framework's primary action-expert model. |
+| **BFL_policy_01** (Qwen-Action-Expert) | [`Policy/BFL_policy_01/`](Policy/BFL_policy_01/) | The framework's primary action-expert model. |
 | **H-RDT** | [`Policy/HRDT/`](Policy/HRDT/) | Diffusion-transformer manipulation policy. |
 | **ABot-Manipulation** | [`Policy/ABot-Manipulation/`](Policy/ABot-Manipulation/) | ABot manipulation policy. |
 | **your_policy** | [`Policy/your_policy/`](Policy/your_policy/) | Template for integrating a new open-source policy. |
