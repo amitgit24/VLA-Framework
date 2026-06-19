@@ -79,7 +79,7 @@ index 32342f7..39827bf
 +                val=False,
                  # Note: override default paths
 -                # single_task_root_dir="/path/to/your/robotwin2/single",
-+                single_task_root_dir="/mnt/3466ADC766AD8A66/Accenture_Project/h_rdt_model/H_RDT/datasets/handoverblock/",
++                single_task_root_dir="/mnt/3466ADC766AD8A66/accenture_vla_framework/h_rdt_model/H_RDT/datasets/handoverblock/",
              )
 -            '''
 +            
@@ -406,8 +406,8 @@ index 3901802..cd4a066 100755
  # Required paths - modify these according to your environment
 -export ROBOTWIN2_DATA_ROOT="/share/hongzhe/datasets/robotwin2/dataset/aloha-agilex"
 -export T5_MODEL_PATH="/data/lingxuan/weights/t5-v1_1-xxl"
-+export ROBOTWIN2_DATA_ROOT="/home/amit/Accenture_Project/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/"
-+export T5_MODEL_PATH="/home/amit/Accenture_Project/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/instructions/"
++export ROBOTWIN2_DATA_ROOT="/home/amit/accenture_vla_framework/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/"
++export T5_MODEL_PATH="/home/amit/accenture_vla_framework/h_rdt_model/robottwin2_dataset/downloaded_datasets/grab_roller/Aloha-AgileX/instructions/"
  
  # Project structure (auto-detected)
  export HRDT_PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
