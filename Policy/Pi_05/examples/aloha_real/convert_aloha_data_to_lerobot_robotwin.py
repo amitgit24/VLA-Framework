@@ -198,45 +198,6 @@ def load_raw_episode_data(
     return imgs_per_cam, state, action, velocity, effort
 
 
-import re
-
-
-def get_episode_instruction(ep_path: str) -> str:
-    """Resolve the instruction for a single episode from the canonical RoboTwin layout.
-
-    The canonical raw data stores one `instruction.json` (singular) at the task-folder
-    root (the parent of `data/`), keyed by episode:
-
-        {"task": "...", "instructions": {"episode_0": "...", ... "episode_499": "..."}}
-
-    `ep_path` looks like `.../<task>/data/episodeN.hdf5`, so the episode index N is parsed
-    from the filename (NOT the loop position — files are gathered unordered via os.walk).
-
-    Falls back to the legacy flat `instructions.json` pool (random choice) when the
-    canonical file is absent (e.g. place_battery_box).
-    """
-    data_dir = os.path.dirname(ep_path)            # .../<task>/data
-    task_dir = os.path.dirname(data_dir)           # .../<task>
-    canonical = os.path.join(task_dir, "instruction.json")
-
-    if os.path.exists(canonical):
-        m = re.search(r"episode(\d+)", os.path.basename(ep_path))
-        if m is None:
-            raise ValueError(f"Cannot parse episode index from filename: {ep_path}")
-        ep_num = int(m.group(1))
-        with open(canonical, "r") as f:
-            instr = json.load(f)["instructions"]
-        key = f"episode_{ep_num}"
-        if key not in instr:
-            raise KeyError(f"{key} not found in {canonical} (have {len(instr)} entries)")
-        return instr[key]
-
-    # Fallback: legacy flat pool in data/instructions.json
-    legacy = os.path.join(data_dir, "instructions.json")
-    with open(legacy, "r") as f:
-        return np.random.choice(json.load(f)["instructions"])
-
-
 def populate_dataset(
     dataset: LeRobotDataset,
     hdf5_files: list[Path],
@@ -251,8 +212,14 @@ def populate_dataset(
 
         imgs_per_cam, state, action, velocity, effort = load_raw_episode_data(ep_path)
         num_frames = state.shape[0]
-        # add prompt: per-episode instruction from canonical instruction.json (task root)
-        instruction = get_episode_instruction(ep_path)
+        # add prompt
+        dir_path = os.path.dirname(ep_path)
+        json_Path = f"{dir_path}/instructions.json"
+
+        with open(json_Path, 'r') as f_instr:
+            instruction_dict = json.load(f_instr)
+            instructions = instruction_dict['instructions']
+            instruction = np.random.choice(instructions)
         for i in range(num_frames):
             frame = {
                 "observation.state": state[i],

@@ -91,11 +91,32 @@ def encode_images(imgs: list[np.ndarray]) -> tuple[list[bytes], int]:
 
 
 def load_instructions(raw_task_dir: Path, episode_idx: int) -> list[str]:
-    """Load language instructions for one episode (falls back to task folder name)."""
-    instr_path = raw_task_dir / "instructions" / f"episode{episode_idx}.json"
-    if instr_path.exists():
-        data = json.loads(instr_path.read_text())
+    """Load the language instruction for one episode.
+
+    Primary source is the canonical per-episode `instruction.json` (singular) at the
+    task-folder root, keyed by episode:
+
+        {"task": "...", "instructions": {"episode_0": "...", ... "episode_499": "..."}}
+
+    A single-element list is returned so the EXACT per-episode instruction is preserved
+    end-to-end (step2 does random.choice, which is a no-op over one element). This keeps
+    deliberate per-episode splits intact instead of randomizing over a pool.
+
+    Falls back to the legacy `instructions/episode{i}.json` (`seen` list), then to the
+    task folder name (for any task that has no instruction.json).
+    """
+    canonical = raw_task_dir / "instruction.json"
+    if canonical.exists():
+        instr = json.loads(canonical.read_text()).get("instructions", {})
+        key = f"episode_{episode_idx}"
+        if key in instr:
+            return [instr[key]]
+
+    legacy = raw_task_dir / "instructions" / f"episode{episode_idx}.json"
+    if legacy.exists():
+        data = json.loads(legacy.read_text())
         return data.get("seen", data.get("instructions", [str(raw_task_dir.name)]))
+
     return [raw_task_dir.name.replace("_", " ")]
 
 
