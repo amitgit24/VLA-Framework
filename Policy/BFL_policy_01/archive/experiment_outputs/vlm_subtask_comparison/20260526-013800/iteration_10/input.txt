@@ -1,9 +1,0 @@
-Iteration:   10
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_01/episode_07623.parquet
-Episode:     episode_07623
-Frame index: 64
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Move the playing-cards box as seen on the table outward (out of sight) either left or right based on location.
-GT subtask:  Move the playing-cards box to the left
-State:       [-0.5445,  2.1691,  1.3723, -0.774 ,  0.0028, -0.5232,  0.0201,  0.    ,
-  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

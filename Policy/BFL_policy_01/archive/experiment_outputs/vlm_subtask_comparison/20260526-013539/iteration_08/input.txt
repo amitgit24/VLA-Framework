@@ -1,9 +1,0 @@
-Iteration:   8
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_00/episode_01041.parquet
-Episode:     episode_01041
-Frame index: 3
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Take the grippy handle of the hammer using the one of the arm, and hit the block.
-GT subtask:  Approach the hammer
-State:       [-0.0053,  0.0099,  0.01  , -0.0068, -0.0005, -0.0049,  1.    ,  0.    ,
-  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

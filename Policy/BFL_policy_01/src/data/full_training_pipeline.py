@@ -7,19 +7,14 @@ Dataset used:  MixedKIDataset built by build_full_training_datasets()  (src/data
 Training mode: src/train_full_training.py
 Config source: src/configs/full_training_config.py
 
-Three dataset streams are mixed per step
+Two dataset streams are mixed per step
 ------------------------------------------
   Stream A — KISubtaskDataset  (subtask_data_root / per-embodiment subdirs)
                Robot episodes with natural-language subtask text + action trajectories.
                CE loss on subtask tokens  +  FM loss on action trajectories.
                has_action = True
 
-  Stream B — KIActionDataset   (action_data_root / per-embodiment subdirs)
-               Robot episodes with action trajectories only, no text labels.
-               FM loss only.
-               has_action = True
-
-  Stream C — KIWebDataset      (web_data_root / per-dataset subdirs)
+  Stream B — KIWebDataset      (web_data_root / per-dataset subdirs)
                Image-text pairs (VQA, captions, etc.)  —  no robot actions.
                CE loss only.
                has_action = False
@@ -137,17 +132,15 @@ def build_ki_dataloaders(
 
     # Parse string config fields → Python dicts
     subtask_child_weights = _parse_child_weights(config.subtask_child_weights)
-    action_child_weights  = _parse_child_weights(config.action_child_weights)
     web_child_weights     = _parse_child_weights(config.web_child_weights)
     embodiment_id_map     = _parse_emb_id_map(config.embodiment_id_map)
 
     logger.info(
         "Building KI DataLoaders:\n"
         f"  subtask_root       : {config.subtask_data_root}\n"
-        f"  action_root        : {config.action_data_root or '(disabled)'}\n"
         f"  web_root           : {config.web_data_root or '(disabled)'}\n"
         f"  mix weights        : subtask={config.subtask_weight}  "
-        f"action={config.action_weight}  web={config.web_weight}\n"
+        f"web={config.web_weight}\n"
         f"  subtask_children   : {config.subtask_child_weights or '(auto)'}\n"
         f"  embodiment_id_map  : {config.embodiment_id_map or '(all→0)'}\n"
         f"  norm_stats_subdir  : {config.norm_stats_subdir}\n"
@@ -164,7 +157,6 @@ def build_ki_dataloaders(
         processor=processor,
         fast_tokenizer=None,
         subtask_weight=config.subtask_weight,
-        action_weight=config.action_weight,
         web_weight=config.web_weight,
         rank=rank,
         world_size=world_size,
@@ -175,7 +167,6 @@ def build_ki_dataloaders(
         media_type="video",
         norm_stats_subdir=config.norm_stats_subdir,
         subtask_child_weights=subtask_child_weights,
-        action_child_weights=action_child_weights,
         web_child_weights=web_child_weights,
         embodiment_id_map=embodiment_id_map,
         start_episode=config.start_episode,
@@ -185,7 +176,6 @@ def build_ki_dataloaders(
     # ── Train dataset ────────────────────────────────────────────────────────
     train_dataset = build_full_training_datasets(
         subtask_root=config.subtask_data_root,
-        action_root=config.action_data_root,
         web_root=config.web_data_root,
         split="train",
         use_image_augmentation=config.use_image_augmentation,
@@ -207,7 +197,6 @@ def build_ki_dataloaders(
     if config.val_split_ratio > 0:
         val_dataset = build_full_training_datasets(
             subtask_root=config.subtask_data_root,
-            action_root=config.action_data_root,
             web_root=config.web_data_root,
             split="val",
             use_image_augmentation=False,       # no augmentation at eval time

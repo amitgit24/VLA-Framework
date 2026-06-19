@@ -1,9 +1,0 @@
-Iteration:   13
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_04/episode_23462.parquet
-Episode:     episode_23462
-Frame index: 214
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Pick up the first near ceramic bowl, and position it at the center of the table, and then take the other remaining ceramic bowl and carefully stack it over the first one.
-GT subtask:  Pick up the top ceramic bowl with earthy brown trim
-State:       [ 0.1282,  2.2712,  1.6457, -0.9402,  0.0033,  0.1402,  0.    ,  0.    ,
-  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

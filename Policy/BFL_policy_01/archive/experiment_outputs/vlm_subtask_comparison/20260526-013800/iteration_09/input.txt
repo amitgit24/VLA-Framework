@@ -1,9 +1,0 @@
-Iteration:   9
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_00/episode_03070.parquet
-Episode:     episode_03070
-Frame index: 13
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Tap the top button on the bell with round base using one of the arm.
-GT subtask:  Approach the bell with round base
-State:       [ 0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ,  0.2682,
-  0.6443,  0.5161, -0.3995,  0.0003,  0.27  ,  1.    ]

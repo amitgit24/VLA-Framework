@@ -1,0 +1,23 @@
+# Config consumed by eval_policy.py (merged with --overrides from eval.sh).
+# Basic experiment configuration (keep these keys)
+policy_name: null          # set by eval.sh = your deploy module name (e.g. deploy_policy)
+task_name: null            # RoboTwin task, e.g. handover_block
+task_config: null          # e.g. demo_randomized (training distribution) or demo_clean
+ckpt_setting: null
+seed: null
+instruction_type: unseen
+
+# --- Model paths (point these at your trained checkpoint) ---
+model_path: ""             # checkpoint dir/file your get_model() loads
+stats_path: ""             # normalization stats from data_conversion (re-applied at inference)
+
+# --- Inference params your get_model()/model read ([TODO] adjust to your policy) ---
+action_type: "delta"       # must match how you converted/trained; eval must invert to absolute qpos
+action_horizon: 30         # actions predicted per inference
+custom_instruction: ""     # override the task instruction (empty = use TASK_ENV.get_instruction())
+
+# Images: set true if your training channel order differs from the sim's (see encode_obs).
+swap_rb_channels: false
+
+# --- Output (eval.sh sets eval_result_dir; results land under it) ---
+eval_result_dir: ""

@@ -8,14 +8,14 @@
 # To change a value: edit the corresponding Python config file.
 # To run training:   use the corresponding launch script.
 #
-# ┌─────────────────────┬────────────────────────────────────────────────┬──────────────────────────────┐
-# │ Training Mode       │ Python Config File                             │ Launch Script                │
-# ├─────────────────────┼────────────────────────────────────────────────┼──────────────────────────────┤
-# │ A: QWEN Pretrain    │ src/configs/pretrain_config.py                 │ scripts/launch_pretrain.sh   │
-# │                     │ (training code: src/train_pretrain.py)         │                              │
-# │ B: Joint / Frozen   │ src/configs/joint_config.py                    │ scripts/launch_joint.sh      │
-# │ C: KI Joint         │ src/configs/ki_config.py                       │ scripts/launch_ki.sh         │
-# └─────────────────────┴────────────────────────────────────────────────┴──────────────────────────────┘
+# ┌─────────────────────┬────────────────────────────────────────────────┬──────────────────────────────────────┐
+# │ Training Mode       │ Python Config File                             │ Launch Script                        │
+# ├─────────────────────┼────────────────────────────────────────────────┼──────────────────────────────────────┤
+# │ A: QWEN Pretrain    │ src/configs/qwen_pretraining_config.py         │ scripts/launch_qwen_pretraining.sh   │
+# │                     │ (training code: src/train_qwen_pretraining.py) │                                      │
+# │ B: Joint / Frozen   │ src/configs/action_training_config.py          │ scripts/launch_action_training.sh    │
+# │ C: KI Joint         │ src/configs/full_training_config.py            │ scripts/launch_full_training.sh      │
+# └─────────────────────┴────────────────────────────────────────────────┴──────────────────────────────────────┘
 #
 # Mode legend used in this file:
 #   [A]      = Pretrain only
@@ -48,9 +48,6 @@ paths:
 
   # [B C] Starting checkpoint — output of Mode A (step 30000); derived from QWEN_OUTPUT_DIR
   finetuning_model_path: "$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000"
-
-  # [C] Optional: cross-embodiment action-only dataset root (leave blank to disable)
-  ki_action_data_root: ""
 
   # [C] Web-data root — contains tar shards for VLM CE loss (leave blank for robot-only runs)
   ki_web_data_root: ""
@@ -140,10 +137,6 @@ ki_data_mix:
   # → contributes CE loss on subtask text + FM loss on actions
   subtask_weight: 1.0
 
-  # action stream: robot episodes with action trajectories but no text labels
-  # → contributes FM loss only  (set to 0.0 to disable)
-  action_weight: 0.0
-
   # web stream: image/text pairs (VQA, captions, etc.) — no robot actions
   # → contributes CE loss only  (set to 0.0 for robot-only runs)
   web_weight: 0.0
@@ -151,7 +144,7 @@ ki_data_mix:
   # Per-embodiment child weights within the subtask stream.
   # All on-disk subdirectories must be listed; set to 0 to exclude.
   # Format: "Name=weight,Name2=weight2"
-  subtask_child_weights: "Robotwin=1.0"
+  subtask_child_weights: "Dataset_Robotwin_Subtask=1.0"
   # Full multi-embodiment example (restore when using all three datasets):
   #   subtask_child_weights: "Robotwin=0.45,Cobot_magic_dataset=0.35,Split_aloha_dataset=0.2"
 
@@ -223,15 +216,15 @@ ki_cholesky:
 
   # Maps dataset folder name → integer embodiment id used at training time.
   # Order of ids must match order of keys in embodiment_cholesky_paths.
-  embodiment_id_map: "Robotwin=0"
+  embodiment_id_map: "Dataset_Robotwin_Subtask=0"
   # Full multi-embodiment example:
-  #   embodiment_id_map: "Robotwin=0,Cobot_magic_dataset=1,Split_aloha_dataset=2"
+  #   embodiment_id_map: "Dataset_Robotwin_Subtask=0,Cobot_magic_dataset=1,Split_aloha_dataset=2"
 
   # Maps embodiment name → path to .npy file containing the Cholesky factor L.
   # Paths are built automatically in full_training_config.py from QWEN_ACTION_DATA.
   # Leave empty to use a single (pooled) Cholesky for all embodiments.
   embodiment_cholesky_paths: >
-    Robotwin=$QWEN_ACTION_DATA/Robotwin/norm_stats_delta/action_correlation_cholesky.npy
+    Dataset_Robotwin_Subtask=$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask/norm_stats_delta/action_correlation_cholesky.npy
   # Full multi-embodiment example:
   #   embodiment_cholesky_paths: >
   #     Robotwin=$QWEN_ACTION_DATA/Robotwin/norm_stats_delta/action_correlation_cholesky.npy,

@@ -43,7 +43,7 @@ Loader/training validation uses the **`qwen3vl`** env.
 ## Quick start
 
 ```bash
-cd Policy/QWEN_Action_expert/data_conversion/robotwin_data_lerobot
+cd Policy/BFL_policy_01/data_conversion/robotwin_data_lerobot
 conda activate openpi
 
 # smoke-test on a few episodes of one task

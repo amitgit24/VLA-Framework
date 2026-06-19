@@ -11,11 +11,16 @@ A Vision-Language-Action stack built on **Qwen3-VL-2B-Instruct** plus a flow-mat
 
 | # | Training | What trains | Base weights | Purpose |
 |---|----------|-------------|--------------|---------|
-| 1 | **QWEN pretraining** | the full Qwen3-VL VLM (vision + language) | raw `Qwen3-VL-2B-Instruct` | Teach the VLM robot grounding + subtask language on a big mixed dataset. Produces the shared base checkpoint (**checkpoint-30000**). |
+| 1 | **QWEN pretraining** | the full Qwen3-VL VLM (vision + language) | raw `Qwen3-VL-2B-Instruct` | Teach the VLM robot grounding, subtask language, and **discretized actions as FAST tokens** (DCT→BPE, `<bin_*>`) on a big mixed dataset. Produces the shared base checkpoint (**checkpoint-30000**). |
 | 2 | **Action training** (frozen VLM) | only the **Action Expert** (VLM **frozen**) | checkpoint-30000 | Train the flow-matching action head on top of the frozen VLM. Fast, isolates action learning. |
 | 3 | **Full training** (Knowledge Insulation / KI) | **VLM + Action Expert jointly** | checkpoint-30000 | Joint fine-tune with KI: action gradients are insulated from the VLM backbone so language/vision aren't degraded while the expert learns. |
 
 All three read hyperparameters from a config in `src/configs/` and overrides from a file in `env/`.
+
+**Data each mode trains on:**
+- **Pretraining** — the `QWEN_PRETRAIN_DATA` mixture (`Dataset_Subtask/`, `Dataset_Action/`, `Dataset_web/`); see §1.
+- **Action training** — a **single** dataset type, the robot **subtask** data at `QWEN_ACTION_DATA/Dataset_Robotwin_Subtask` (CE on subtask text + flow-matching on actions). No streams / children / web.
+- **Full / KI training** — **two streams**: a **subtask** stream (robot subtask text + actions → CE + FM) and a **web** stream (image/text → CE only). See [KI dataset mix](#ki-dataset-mix--streams-children--weights) for layout and weights.
 
 ---
 
@@ -24,6 +29,10 @@ All three read hyperparameters from a config in `src/configs/` and overrides fro
 - **Launch:** `scripts/launch_qwen_pretraining.sh` → `scripts/run_qwen_pretraining.py`
 - **Config / overrides:** `src/configs/qwen_pretraining_config.py`, `env/qwen_pretrain.env`
 - **Base model:** `QWEN_BASE_MODEL` (raw `Qwen3-VL-2B-Instruct`)
+- **Objective:** supervised next-token prediction (CE) over the mixture — subtask text,
+  VQA answers, and **discretized robot actions encoded as FAST tokens** (`<bin_0..4095>`,
+  DCT→BPE via `src/tokenizer/` `UniversalActionProcessor`). No action expert / flow-matching
+  at this stage — that's modes 2–3.
 - **Dataset (weighted mixture):** root = `QWEN_PRETRAIN_DATA`, with three sub-roots
   stored under `Dataset/converted_data/Project_data/Pre-Training_dataset/`:
   - `Dataset_Subtask/` (robot episodes w/ subtask language; e.g. RoboTwin, Cobot, Split-Aloha)
@@ -34,7 +43,7 @@ All three read hyperparameters from a config in `src/configs/` and overrides fro
 
 ### Base checkpoint location (checkpoint-30000)
 ```
-Policy/QWEN_Action_expert/checkpoints/QWEN_pretraining_checkpoint/checkpoint-30000
+Policy/BFL_policy_01/checkpoints/QWEN_pretraining_checkpoint/checkpoint-30000
 ```
 This is the base for **both** action training and full training (`model_path` default in
 their configs points here).
@@ -78,15 +87,86 @@ data_conversion/
 
 ---
 
+## KI dataset mix — streams, children & weights
+
+KI / full training (`src/configs/full_training_config.py`) mixes **two streams** per step:
+
+| Stream | Root (config field) | Children = on-disk subdirs | Loss |
+|---|---|---|---|
+| **subtask** (robot subtask + actions) | `subtask_data_root` = `QWEN_ACTION_DATA` | per-embodiment **LeRobot** datasets | CE (subtask text) + FM (actions) |
+| **web** | `web_data_root` (set in config / `FT_web_data_root`) | web datasets of `*.tar` shards | CE (text) only |
+
+### Layout
+```
+$QWEN_ACTION_DATA/                       # subtask_data_root
+├── Dataset_Robotwin_Subtask/           # one embodiment = a LeRobot dataset
+│   ├── data/ videos/ meta/
+│   ├── dataset_stats.json
+│   └── norm_stats_delta/               # incl. action_correlation_cholesky.npy
+├── Cobot_magic_dataset/                # (optional) more embodiments …
+└── Split_aloha_dataset/
+
+$WEB_ROOT/                               # web_data_root
+├── Cambrian_Dataset/   *.tar           # WebDataset tar shards (image + JSON)
+├── Vqa_Dataset/        *.tar
+└── …
+```
+
+### Weights / percentages (two levels, both normalized internally)
+1. **Stream mix** — `subtask_weight` vs `web_weight`.
+2. **Per-child within a stream** — `subtask_child_weights` / `web_child_weights`, format `"Name=w,Name2=w2"`.
+
+Effective sampling probability of a child = `stream_weight × child_weight / Σ(child weights in that stream)`.
+
+Rules (from `_resolve_child_weights`): if a `*_child_weights` string is **set**, it is **strict** —
+every on-disk child must be listed (use `=0` to skip one) and listing a non-existent child errors.
+If left empty, the **web** stream falls back to built-in defaults (`WEB_CHILD_WEIGHTS`) and the
+**subtask** stream splits equally across its children.
+
+### Example A — current default (RoboTwin only, no web)
+```
+subtask_weight = 1.0
+web_weight     = 0.0
+subtask_child_weights     = "Dataset_Robotwin_Subtask=1.0"
+embodiment_id_map         = "Dataset_Robotwin_Subtask=0"
+embodiment_cholesky_paths = "Dataset_Robotwin_Subtask=$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask/norm_stats_delta/action_correlation_cholesky.npy"
+```
+
+### Example B — multi-embodiment subtask + web (70% subtask / 30% web)
+```
+subtask_weight = 0.7
+web_weight     = 0.3
+# subtask split 50/30/20 across embodiments:
+subtask_child_weights     = "Dataset_Robotwin_Subtask=0.5,Cobot_magic_dataset=0.3,Split_aloha_dataset=0.2"
+embodiment_id_map         = "Dataset_Robotwin_Subtask=0,Cobot_magic_dataset=1,Split_aloha_dataset=2"
+embodiment_cholesky_paths = "Dataset_Robotwin_Subtask=$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask/norm_stats_delta/action_correlation_cholesky.npy,Cobot_magic_dataset=$QWEN_ACTION_DATA/Cobot_magic_dataset/norm_stats_delta/action_correlation_cholesky.npy,Split_aloha_dataset=$QWEN_ACTION_DATA/Split_aloha_dataset/norm_stats_delta/action_correlation_cholesky.npy"
+# web split 60/40 across web children:
+web_data_root     = "/path/to/web_root"
+web_child_weights = "Cambrian_Dataset=0.6,Vqa_Dataset=0.4"
+```
+
+**Adding a new subtask embodiment** needs three things in sync: a `subtask_child_weights` entry,
+an `embodiment_id_map` id, and its own `action_correlation_cholesky.npy` — generate the latter with
+`tools/correlation_analysis/compute_per_embodiment_cholesky.py`.
+
+**Adding a web dataset**: drop a folder of `*.tar` shards under `web_data_root` and (optionally)
+give it a `web_child_weights` entry; otherwise it shares the default web weighting.
+
+These fields can be set in `src/configs/full_training_config.py` or overridden via `env/full_training.env`
+(`FT_subtask_weight`, `FT_web_weight`, `FT_subtask_child_weights`, `FT_web_child_weights`,
+`FT_web_data_root`, `FT_embodiment_id_map`, `FT_embodiment_cholesky_paths`).
+
+---
+
 ## 4. How to start training & what to edit
 
 ```bash
 conda activate qwen3vl
-cd Policy/QWEN_Action_expert
+cd Policy/BFL_policy_01
 
 # 1) point paths at your machine (one-time)
-cp paths.env.example paths.env && edit paths.env      # QWEN_BASE_MODEL, QWEN_PRETRAIN_DATA,
-                                                       # QWEN_ACTION_DATA, QWEN_OUTPUT_DIR
+cp paths.env.example paths.env        # then fill in: QWEN_BASE_MODEL, QWEN_PRETRAIN_DATA,
+                                      #               QWEN_ACTION_DATA, QWEN_OUTPUT_DIR
 source paths.env
 
 # 2) launch one of the three
@@ -156,7 +236,7 @@ bash "eval_behaviour_code.sh" <checkpoint_path> handover_block ckpt 0
 **Checkpoint path** (`<model_path>`, must contain `model.safetensors`,
 `action_expert.pth`, `mixed_transform.pth`):
 ```
-Policy/QWEN_Action_expert/checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX
+Policy/BFL_policy_01/checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX
 ```
 
 **Parameters to set in `eval_behaviour_code.sh`:**

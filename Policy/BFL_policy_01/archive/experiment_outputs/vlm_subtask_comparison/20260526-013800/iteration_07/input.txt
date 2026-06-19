@@ -1,9 +1,0 @@
-Iteration:   7
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_03/episode_19349.parquet
-Episode:     episode_19349
-Frame index: 108
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Pull the light wood cabinet's drawer open with one arm and transfer the object into it with the other arm.
-GT subtask:  change drawer position; the relative position of the drawer to the cabinet is changed from closed to open.
-State:       [-0.235 ,  1.7626,  0.8442, -0.6522,  0.    ,  0.5321,  0.    ,  0.9232,
-  2.3842,  1.1555,  1.2137,  0.9605, -1.5521,  1.    ]

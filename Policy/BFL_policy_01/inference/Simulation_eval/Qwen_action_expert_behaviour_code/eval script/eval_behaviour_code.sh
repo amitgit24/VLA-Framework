@@ -1,5 +1,5 @@
 #!/bin/bash
-### Single-task evaluation — Qwen Action Expert (Behaviour-Code)
+### Single-task evaluation — BFl_policy01
 ###
 ### Usage:
 ###   bash "eval_behaviour_code.sh" <model_path> [task_name] [ckpt_label] [gpu_id]
@@ -14,38 +14,37 @@
 ### Force fresh start: FRESH_START=1 bash eval_behaviour_code.sh ...
 
 # ---------------------------------------------------------------------------
-# Resolve Accenture_Project root from this script's location.
-# This script lives at: <Accenture_Project>/Policy/QWEN_Action_expert/inference/
-#                       Simulation_eval/Qwen_.../eval script/eval_behaviour_code.sh
-# Walk up from $0 until we find a directory named Accenture_Project.
+# Resolve the repo root from this script's location — name-agnostic, so it works
+# in any clone (default clone folder: accenture_vla_framework) or location.
+# Walk up until we find the dir containing Policy/ and RoboTwin_Evaluation/.
 # ---------------------------------------------------------------------------
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
 _d="$SCRIPT_DIR"
-while [ "$(basename "$_d")" != "Accenture_Project" ] && [ "$_d" != "/" ]; do
+while { [ ! -d "$_d/Policy" ] || [ ! -d "$_d/RoboTwin_Evaluation" ]; } && [ "$_d" != "/" ]; do
     _d="$(dirname "$_d")"
 done
 if [ "$_d" = "/" ]; then
-    echo "ERROR: Could not find Accenture_Project in parent directories of $SCRIPT_DIR" >&2
+    echo "ERROR: Could not find repo root (a dir with Policy/ and RoboTwin_Evaluation/) above $SCRIPT_DIR" >&2
     exit 1
 fi
-ACCENTURE_PROJECT="$_d"
+ACCENTURE_VLA_FRAMEWORK="$_d"
 
-SIMULATION_EVAL_DIR="${ACCENTURE_PROJECT}/Policy/QWEN_Action_expert/inference/Simulation_eval"
+SIMULATION_EVAL_DIR="${ACCENTURE_VLA_FRAMEWORK}/Policy/BFL_policy_01/inference/Simulation_eval"
 EVAL_CODE_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval code"
 EVAL_SCRIPT_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval script"
 STATS_BASE="${SIMULATION_EVAL_DIR}/data_stats"
-ROBOTWIN_ROOT="${ACCENTURE_PROJECT}/RoboTwin_Evaluation"
+ROBOTWIN_ROOT="${ACCENTURE_VLA_FRAMEWORK}/RoboTwin_Evaluation"
 
-export QWEN_PRETRAIN_ROOT="${ACCENTURE_PROJECT}/Policy/QWEN_Action_expert"
+export QWEN_PRETRAIN_ROOT="${ACCENTURE_VLA_FRAMEWORK}/Policy/BFL_policy_01"
 export XLA_PYTHON_CLIENT_MEM_FRACTION=0.4
 
 # ---------------------------------------------------------------------------
 # Arguments
 # ---------------------------------------------------------------------------
-model_path=${1:-""}
-task_name=${2:-"handover_block"}
-ckpt=${3:-"checkpoint"}
-gpu_id=${4:-0}
+model_path=${1:-""}                ## input the model path here
+task_name=${2:-"handover_block"}   ## input the task name here
+ckpt=${3:-"checkpoint"}          ## input the ckpt label here
+gpu_id=${4:-0}                   ## input the gpu id here
 
 if [ -z "$model_path" ]; then
     echo -e "\033[31mERROR: model_path is required as \$1.\033[0m"
@@ -56,33 +55,40 @@ fi
 # ---------------------------------------------------------------------------
 # Run configuration
 # ---------------------------------------------------------------------------
-policy_name="deploy_policy_behaviour_code"
-model_used="Qwen_action_expert_behaviour_code"
-run_id="run_layer28_action_expert"
-run_i="1_iteration"
-task_config="demo_randomized"
-seed=42
-gpu_id=${4:-0}
-attn_layer=28
+policy_name="deploy_policy_behaviour_code"               ## 
+model_used="BFL_policy_01"
+run_id="Experiment_01"                                   ## model id
+run_i="1_iteration"                                      ##  
+task_config="demo_randomized"                            ## task config ( two option :demo_randomized ( this data is provided for training) , demo_clean)
+test_num=20                                              ## number of episodes to evaluate your task.                  
+
+seed=42                                                  ## seed for reproducibility
+gpu_id=${4:-0}                                           ## gpu id
+attn_layer=28                                            ## not to change the attn layer
 
 action_expert_path="${model_path}/action_expert.pth"
-mixed_transform_path="${model_path}/mixed_transform.pth"
+mixed_transform_path="${model_path}/mixed_transform.pth" 
 
-# Use per-task stats if they exist, else fall back to handover_block stats.
+# Use per-task stats 
 if [ -d "${STATS_BASE}/Robotwin_${task_name}/norm_stats_delta" ]; then
     stats_path="${STATS_BASE}/Robotwin_${task_name}/norm_stats_delta"
 else
-    stats_path="${STATS_BASE}/Robotwin_handover_block/norm_stats_delta"
+    echo -e "\033[31mERROR: Task ${task_name} does not have per-task stats. Please run `generate_stats_per_task.py` first.\033[0m"
+    exit 1
 fi
 
+
+## task results save directory
 eval_result_dir="${SIMULATION_EVAL_DIR}/eval_result/${model_used}/${run_id}/${ckpt}/${task_name}/${run_i}"
 extra_eval_info="Qwen Action Expert — frozen VLM + FM action expert. ckpt=${ckpt}, task=${task_name}"
 
+
+
+## inference model configurations : they are for experimentation purpose, if you want to change them, you can change them in the config file
 use_soft_inpainting="False"
 use_cubic_spline="False"
 use_gripper_correction="False"
-fixed_subtask=""
-test_num=20
+
 
 # ---------------------------------------------------------------------------
 # Auto-resume: continue from the last completed seed if a table exists

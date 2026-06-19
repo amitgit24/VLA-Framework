@@ -5,7 +5,7 @@
 # Sets up the environment (conda, NCCL, PYTHONPATH) and launches
 # scripts/run_qwen_pretraining.py via accelerate.
 #
-# Project layout (all paths relative to QWEN_Action_expert/):
+# Project layout (all paths relative to BFL_policy_01/):
 #   HYPERPARAMETERS:   src/configs/qwen_pretraining_config.py   ← edit configs here
 #   ENTRY POINT:       scripts/run_qwen_pretraining.py           ← parses config name, calls train()
 #   TRAINING LOOP:     src/train_qwen_pretraining.py             ← model, optimizer, dataloader

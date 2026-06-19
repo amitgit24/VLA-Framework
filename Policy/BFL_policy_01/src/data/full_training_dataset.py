@@ -1,7 +1,7 @@
 """
 KI (Knowledge Insulation) Training Dataset
 ===========================================
-Provides three dataset types for KI training. The only difference at the
+Provides two dataset types for KI training. The only difference at the
 dataset level vs joint_dataset.py is naming (ki_collate_fn / build_full_training_datasets)
 so ki_trainer.py can import them independently.
 
@@ -11,12 +11,7 @@ so ki_trainer.py can import them independently.
           FM loss : delta+absolute trajectory (arm dims: action[t+1+i]-obs_state[t],
                     gripper dims: absolute action[t+1+i]), z-scored per (timestep, dim)
 
-  Type B  (KIActionDataset)   — Dataset_Action
-          Sequence: [PREFIX]<|im_end|>
-          CE loss : none (labels masked)
-          FM loss : delta+absolute trajectory (same convention as Type A)
-
-  Type C  (KIWebDataset)      — Dataset_Web
+  Type B  (KIWebDataset)      — Dataset_Web
           Sequence: [PREFIX][answer_tokens]
           CE loss : answer_tokens only
           FM loss : none (has_action=False)
@@ -178,25 +173,10 @@ class _BaseKIDataset(IterableDataset):
 
         self.dataset_name = os.path.basename(root_dir)
 
-        if self.media_type == "video" and self.dataset_name == "Robotwin":
-            logger.warning(
-                f"[{self.dataset_name}] R↔B channel correction ENABLED for video frames "
-                "(processed videos have swapped channels vs raw data)."
-            )
-        elif self.media_type == "video":
-            logger.warning(
-                f"[{self.dataset_name}] R↔B channel correction NOT applied "
-                "(only enabled for dataset_name='Robotwin'). "
-                "If this dataset has swapped channels, add it to the correction list."
-            )
-
         self.data_dir = os.path.join(root_dir, "data")
         self.images_dir = os.path.join(root_dir, "images")
-        # "videos/" holds the original BGR-swapped Robotwin frames. The in-code
-        # R↔B swap at _load_images() (arr[:, :, [2, 1, 0]]) corrects them at
-        # load time. "videos_2/" is a pre-corrected copy produced by
-        # convert_videos_rb_swap.sh — do NOT switch to it without also removing
-        # the swap at line ~539, or every Robotwin frame will be double-swapped.
+        # LeRobot format: videos/ holds true-RGB mp4s (videos/<chunk>/<cam>/episode_*.mp4),
+        # so NO R↔B channel correction is applied at load time.
         self.videos_dir = os.path.join(root_dir, "videos")
 
         # LeRobot task map: meta/tasks.jsonl → {task_index: instruction}. In the
@@ -305,33 +285,29 @@ class _BaseKIDataset(IterableDataset):
         return {}
 
     def _load_task_map(self) -> dict:
-        """Read meta/tasks.jsonl → {task_index: instruction}. Empty if absent."""
-        task_map: dict = {}
+        """Read meta/tasks.jsonl → {task_index: instruction} (LeRobot format, required)."""
         path = os.path.join(self.root_dir, "meta", "tasks.jsonl")
-        if os.path.exists(path):
-            with open(path, "r") as f:
-                for line in f:
-                    line = line.strip()
-                    if not line:
-                        continue
-                    rec = json.loads(line)
-                    task_map[int(rec["task_index"])] = rec["task"]
+        if not os.path.exists(path):
+            raise FileNotFoundError(
+                f"meta/tasks.jsonl not found under {self.root_dir}. This loader supports "
+                f"only the LeRobot dataset format (instruction stored via task_index)."
+            )
+        task_map: dict = {}
+        with open(path, "r") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                task_map[int(rec["task_index"])] = rec["task"]
         return task_map
 
     def _resolve_instruction(self, frame_data: dict) -> str:
-        """Instruction from the flat column if present, else via LeRobot task_index."""
-        instr = frame_data.get("instruction")
-        if isinstance(instr, (list, np.ndarray)):
-            instr = instr[0] if len(instr) > 0 else None
-        if instr is not None and str(instr).strip():
-            return str(instr)
+        """Instruction via the LeRobot task_index → meta/tasks.jsonl mapping."""
         ti = frame_data.get("task_index")
-        if ti is not None and self.task_map:
-            try:
-                return self.task_map.get(int(ti), "")
-            except (TypeError, ValueError):
-                pass
-        return ""
+        if ti is None:
+            raise KeyError("frame has no 'task_index' — LeRobot dataset format required.")
+        return self.task_map.get(int(ti), "")
 
     def _discover_cameras(self) -> List[str]:
         search_dir = self.images_dir if self.media_type == "image" else self.videos_dir
@@ -339,22 +315,14 @@ class _BaseKIDataset(IterableDataset):
         cameras = set()
         if not os.path.exists(search_dir):
             return []
-        # Identify cameras by the "observation.images.*" path component, so both the
-        # flat layout (<cam>/<chunk>/...) and the LeRobot layout (<chunk>/<cam>/...) work.
+        # Identify cameras by the "observation.images.*" path component (LeRobot layout
+        # videos/<chunk>/<cam>/...).
         for root, _, files in os.walk(search_dir):
             if any(f.lower().endswith(valid_exts) for f in files):
                 rel = os.path.relpath(root, search_dir)
                 for part in rel.split(os.sep):
                     if "observation.images" in part:
                         cameras.add(part)
-        if not cameras:  # fallback: legacy top-level entries that contain media
-            for entry in os.listdir(search_dir):
-                ep = os.path.join(search_dir, entry)
-                if os.path.isdir(ep):
-                    for _r, _d, fs in os.walk(ep):
-                        if any(f.lower().endswith(valid_exts) for f in fs):
-                            cameras.add(entry)
-                            break
         return sorted(cameras)
 
     def _discover_files(self) -> List[str]:
@@ -571,9 +539,8 @@ class _BaseKIDataset(IterableDataset):
                             )
             elif self.media_type == "video" and _DECORD_AVAILABLE:
                 mp4 = f"{episode_stem}.mp4"
+                # LeRobot layout only: videos/<chunk>/<cam>/episode_*.mp4 (frames are RGB).
                 candidates = [
-                    os.path.join(self.videos_dir, cam, chunk_name, mp4) if chunk_name else None,
-                    os.path.join(self.videos_dir, cam, mp4),
                     os.path.join(self.videos_dir, chunk_name, cam, mp4) if chunk_name else None,
                 ]
                 for p in candidates:
@@ -583,8 +550,6 @@ class _BaseKIDataset(IterableDataset):
                             f_idx = max(0, min(frame_idx, len(vr) - 1))
                             arr = vr[f_idx].asnumpy()
                             del vr
-                            if self.dataset_name == "Robotwin":
-                                arr = arr[:, :, [2, 1, 0]]
                             img = Image.fromarray(arr)
                             if max(img.size) > 336:
                                 img.thumbnail((336, 336), Image.Resampling.LANCZOS)
@@ -901,117 +866,12 @@ class KISubtaskDataset(_BaseKIDataset):
 
 
 # ---------------------------------------------------------------------------
-# Type B — Action Dataset
-# ---------------------------------------------------------------------------
-
-class KIActionDataset(_BaseKIDataset):
-    """
-    Type B: Dataset_Action
-    VLM sequence: [PREFIX: vision + instruction + state + [Robot_action]]
-    CE loss: trailing <|im_end|>
-    FM loss: absolute joint angle trajectory
-    """
-
-    def _process_sample(self, frame_data, images, metadata, action_chunk=None, state_data=None):
-        try:
-            instruction = self._resolve_instruction(frame_data)
-            if not instruction:
-                logger.warning(f"[{self.dataset_name}] no 'instruction' (flat column or tasks.jsonl) — using empty string")
-            instruction = str(instruction)
-
-            prompt_text = f"{instruction} [Robot_action]"
-
-            # --- Continuous action trajectory for FM loss (delta z-scored) ---
-            # Pass state_data (observation.state) so delta base and prompt state are consistent.
-            state_np = np.array(state_data, dtype=np.float32) if state_data is not None else None
-            traj_pair = self._compute_action_trajectory(action_chunk, state_ref=state_np) if action_chunk else None
-            if traj_pair is None:
-                return None
-            action_traj, current_state = traj_pair  # [C, 14] z-scored, [14] obs state(t)
-
-            # --- Build conversation (generation prompt) ---
-            user_content = [{"type": "image", "image": img} for img in images]
-            user_content.append({"type": "text", "text": prompt_text})
-            conversation = [{"role": "user", "content": user_content}]
-
-            text = self.processor.apply_chat_template(conversation, tokenize=False, add_generation_prompt=True)
-            text = self._patch_vision_text(text, len(images))
-
-            inputs = self._tokenize_prompt(text, images)
-            if inputs is None:
-                return None
-
-            prefix_ids = inputs["input_ids"][0]
-            prefix_mask = inputs["attention_mask"][0]
-            real_len = prefix_mask.sum().item()
-            prefix_trim = prefix_ids[:real_len]
-
-            tail = torch.tensor([self.im_end_id, self.newline_id], dtype=torch.long)
-            combined_ids = torch.cat([prefix_trim, tail])
-
-            mm_token_type_ids = None
-            if "mm_token_type_ids" in inputs:
-                mm_ids = inputs["mm_token_type_ids"][0][:real_len]
-                mm_tail = torch.zeros(tail.size(0), dtype=torch.long)
-                combined_mm = torch.cat([mm_ids, mm_tail])
-
-            total_len = len(combined_ids)
-            pad_len = self.max_seq_length - total_len
-            if pad_len > 0:
-                pad = torch.full((pad_len,), self.pad_token_id, dtype=torch.long)
-                combined_ids = torch.cat([combined_ids, pad])
-                if "mm_token_type_ids" in inputs:
-                    mm_pad = torch.zeros(pad_len, dtype=torch.long)
-                    combined_mm = torch.cat([combined_mm, mm_pad])
-            
-            if "mm_token_type_ids" in inputs:
-                mm_token_type_ids = combined_mm
-
-            att_mask = torch.cat([
-                torch.ones(total_len, dtype=torch.long),
-                torch.zeros(pad_len, dtype=torch.long),
-            ])
-
-            labels = combined_ids.clone()
-            ids_list = combined_ids.tolist()
-            asst_start = self._find_assistant_start(ids_list)
-            if asst_start > 0:
-                labels[:asst_start] = -100
-            else:
-                labels[:real_len] = -100
-            labels[total_len:] = -100
-
-            res = {
-                "input_ids": combined_ids,
-                "attention_mask": att_mask,
-                "labels": labels,
-                "action_trajectory": action_traj,
-                "has_action": True,
-                "embodiment_id": self.embodiment_id,
-                "current_state": current_state,
-            }
-
-            if "pixel_values" in inputs:
-                res["pixel_values"] = inputs["pixel_values"]
-            if "image_grid_thw" in inputs:
-                res["image_grid_thw"] = inputs["image_grid_thw"]
-            if mm_token_type_ids is not None:
-                res["mm_token_type_ids"] = mm_token_type_ids
-
-            return res
-
-        except Exception as e:
-            logger.error(f"KIActionDataset._process_sample error: {e}")
-            return None
-
-
-# ---------------------------------------------------------------------------
-# Type C — Web Dataset
+# Type B — Web Dataset
 # ---------------------------------------------------------------------------
 
 class KIWebDataset(_BaseKIDataset):
     """
-    Type C: Dataset_Web — WebDataset-format TAR shards (image + JSON pair per sample).
+    Type B: Dataset_Web — WebDataset-format TAR shards (image + JSON pair per sample).
 
     CE loss: answer_tokens only. FM loss: none (has_action=False).
     Ported from QWEN_Pretraining_Final/src/dataset.py::ProcessedWebDataset.
@@ -1294,12 +1154,10 @@ def _resolve_child_weights(
 
 def build_full_training_datasets(
     subtask_root: str,
-    action_root: str,
     web_root: str,
     processor,
     fast_tokenizer=None,
     subtask_weight: float = 0.45,
-    action_weight: float = 0.15,
     web_weight: float = 0.40,
     split: str = "train",
     rank: int = 0,
@@ -1313,7 +1171,6 @@ def build_full_training_datasets(
     # [SHORT-RUN] see _BaseKIDataset.__init__ for explanation. Full training: leave default.
     norm_stats_subdir: str = "norm_stats_delta",
     subtask_child_weights: Optional[dict] = None,
-    action_child_weights: Optional[dict] = None,
     web_child_weights: Optional[dict] = None,
     embodiment_id_map: Optional[dict] = None,
     start_episode: Optional[int] = None,
@@ -1430,8 +1287,6 @@ def build_full_training_datasets(
 
     _add_parquet_scope(subtask_root, subtask_weight, subtask_child_weights,
                        KISubtaskDataset, "subtask")
-    _add_parquet_scope(action_root, action_weight, action_child_weights,
-                       KIActionDataset, "action")
     _add_web_scope(web_root, web_weight, web_child_weights)
 
     if not datasets:

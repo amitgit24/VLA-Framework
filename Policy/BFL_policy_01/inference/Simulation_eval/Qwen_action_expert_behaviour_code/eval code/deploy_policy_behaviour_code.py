@@ -149,7 +149,6 @@ def get_model(usr_args):
         gripper_var_threshold=gripper_var_threshold,
     )
     model.custom_instruction = usr_args.get("custom_instruction")
-    model.fixed_subtask = usr_args.get("fixed_subtask") or None
     return model
 
 

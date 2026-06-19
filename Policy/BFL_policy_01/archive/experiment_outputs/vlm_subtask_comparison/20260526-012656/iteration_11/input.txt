@@ -1,9 +1,0 @@
-Iteration:   11
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_03/episode_19726.parquet
-Episode:     episode_19726
-Frame index: 3
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Take the rectangular plastic payment-sign, raise it, and make or rotate the qr-code face you.
-GT subtask:  Approach the rectangular plastic payment-sign
-State:       [ 0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ,  0.0035,
-  0.0101,  0.0098, -0.0063,  0.0007, -0.0063,  1.    ]

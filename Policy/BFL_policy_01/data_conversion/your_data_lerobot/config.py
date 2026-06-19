@@ -20,15 +20,15 @@ Pipeline (run in order):
 from pathlib import Path
 
 # ── Directory paths ──────────────────────────────────────────────────────────
-QWEN_ROOT = Path(__file__).resolve().parents[2]   # …/QWEN_Action_expert
+QWEN_ROOT = Path(__file__).resolve().parents[2]   # …/BFL_policy_01
 
 # EDIT: root of your raw dataset (whatever its layout — see step1 for how it's read).
 RAW_DATA_ROOT = Path("/path/to/your/raw_dataset")
 
 # Where converted LeRobot datasets are written (one sub-folder per repo_id).
-TRAINING_DATA_ROOT = Path(
-    "/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/converted_data/Training_data"
-)
+# Derived from the repo root (two levels above BFL_policy_01) so it works in any
+# clone without editing; the default clone folder is accenture_vla_framework.
+TRAINING_DATA_ROOT = QWEN_ROOT.parents[1] / "Dataset/converted_data/Training_data"
 
 ASSETS_DIR = QWEN_ROOT / "assets"
 

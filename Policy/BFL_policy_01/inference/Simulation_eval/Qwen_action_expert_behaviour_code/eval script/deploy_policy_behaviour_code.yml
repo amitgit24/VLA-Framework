@@ -1,4 +1,6 @@
-# Behavioral trick configuration for separate model architecture
+## here we set the parameters for the inference and evaluation of the policy in the simulation environment.
+##
+
 policy_name: ""
 task_name: null
 task_config: ""
@@ -13,12 +15,10 @@ action_expert_path: ""
 mixed_transform_path: ""
 
 # Stats path must contain dataset_stats.json, action_correlation_cholesky.npy, action_mu.npy, action_sigma.npy
-stats_path: "/mnt/3466ADC766AD8A66/Accenture_Project/Policy/QWEN_Action_expert/inference/Simulation_eval/data_stats/Robotwin_handover_block/norm_stats_delta"
-### shortrun variant:
-### stats_path: "/mnt/3466ADC766AD8A66/Accenture_Project/Policy/QWEN_Action_expert/inference/Simulation_eval/data_stats/Robotwin_handover_block/norm_stats_delta_shortrun"
+stats_path: ""
 
 # Inference parameters
-num_denoise_steps: 20
+num_denoise_steps: 20 ## denoising steps used by the model in inference
 action_horizon: 30
 action_step: 20  # Base action step (ignored if using behavioral tricks)
 action_type: "delta"
@@ -26,7 +26,7 @@ use_ema: false
 custom_instruction: ""
 
 
-# Behavioral Evaluation Tricks
+# inference Evaluation Tricks
 actions_to_execute: 26    # Number of raw actions to chunk (H_e)
 execute_in_n_steps: 10    # Number of real-world steps to compress H_e into
 actions_to_keep: 4       # Number of future actions to keep for soft-inpainting (n_fixed)
@@ -44,16 +44,3 @@ debug_video_path: ""
 
 
 
-
-
-
-## open laptop
-##custom_instruction: "use one of the arm to open the laptop lid"
-
-## lift pot
-##custom_instruction: "Lift the round kitchen-pot with handles carefully using both the arms"
-## grab roller
-##custom_instruction: "Grasp the roller with smooth and shiny texture with both hand is kept on the table."
-
-## handover_block
-## Grasp the block in your left arm, pass it into the right, and place it onto the blue pad.

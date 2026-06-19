@@ -146,38 +146,33 @@ class RobotwinActionDataset(IterableDataset):
             logger.info(f"Initialized Robotwin Action Dataset ({self.split}): {len(self.items)} files found.")
 
     def _load_task_map(self):
-        """Read meta/tasks.jsonl → {task_index: instruction}. Empty if absent."""
-        task_map = {}
+        """Read meta/tasks.jsonl → {task_index: instruction} (LeRobot format, required)."""
         path = os.path.join(self.root_dir, "meta", "tasks.jsonl")
-        if os.path.exists(path):
-            with open(path, "r") as f:
-                for line in f:
-                    line = line.strip()
-                    if not line:
-                        continue
-                    rec = json.loads(line)
-                    task_map[int(rec["task_index"])] = rec["task"]
+        if not os.path.exists(path):
+            raise FileNotFoundError(
+                f"meta/tasks.jsonl not found under {self.root_dir}. This loader supports "
+                f"only the LeRobot dataset format (instruction stored via task_index)."
+            )
+        task_map = {}
+        with open(path, "r") as f:
+            for line in f:
+                line = line.strip()
+                if not line:
+                    continue
+                rec = json.loads(line)
+                task_map[int(rec["task_index"])] = rec["task"]
         return task_map
 
     def _resolve_instruction(self, frame_data):
-        """Instruction from the flat column if present, else via LeRobot task_index."""
-        instr = frame_data.get("instruction")
-        if isinstance(instr, (list, np.ndarray)):
-            instr = instr[0] if len(instr) > 0 else None
-        if instr is not None and str(instr).strip():
-            return str(instr)
+        """Instruction via the LeRobot task_index → meta/tasks.jsonl mapping."""
         ti = frame_data.get("task_index")
-        if ti is not None and self.task_map:
-            try:
-                return self.task_map.get(int(ti), "")
-            except (TypeError, ValueError):
-                pass
-        return ""
+        if ti is None:
+            raise KeyError("frame has no 'task_index' — LeRobot dataset format required.")
+        return self.task_map.get(int(ti), "")
 
     def _discover_cameras(self):
-        """Camera keys (observation.images.*) — works for both the flat layout
-        (videos/<cam>/<chunk>/ep.mp4) and the LeRobot layout
-        (videos/<chunk>/<cam>/ep.mp4) by scanning every mp4 path component."""
+        """Camera keys (observation.images.*) from the LeRobot video layout
+        videos/<chunk>/<cam>/episode_*.mp4."""
         cameras = set()
         if not os.path.exists(self.videos_dir):
             return []
@@ -186,10 +181,6 @@ class RobotwinActionDataset(IterableDataset):
             for part in rel.split(os.sep):
                 if "observation.images" in part:
                     cameras.add(part)
-        if not cameras:  # fallback: legacy top-level cam dirs
-            for item in os.listdir(self.videos_dir):
-                if "observation.images" in item:
-                    cameras.add(item)
         return sorted(cameras)
 
     def _normalize_state(self, data):
@@ -401,30 +392,24 @@ class RobotwinActionDataset(IterableDataset):
                     if T < self.chunk_size + 1:
                         continue
 
-                    # BUG 4b FIX: derive chunk subdir and episode filename from parquet path
-                    # Parquet: data/chunk_00/episode_04244.parquet
-                    # Video:   videos/cam/chunk_00/episode_04244.mp4
+                    # Derive chunk subdir + episode filename from the parquet path.
+                    # LeRobot layout — Parquet: data/chunk-000/episode_000000.parquet
+                    #                  Video:   videos/chunk-000/observation.images.<cam>/episode_000000.mp4
                     rel_path = os.path.relpath(file_path, self.data_dir)
                     chunk = rel_path.split(os.sep)[0] if os.sep in rel_path else None
                     episode_filename = os.path.basename(file_path).replace(".parquet", ".mp4")
 
-                    # Open VideoReaders once per episode (not per frame)
+                    # Open VideoReaders once per episode (not per frame) — LeRobot layout only.
                     vrs = {}
                     for cam in self.available_cameras:
-                        # Try both layouts: LeRobot videos/<chunk>/<cam>/ep.mp4 and
-                        # legacy videos/<cam>/<chunk>/ep.mp4 (+ flat fallbacks).
-                        candidates = []
-                        if chunk is not None:
-                            candidates.append(os.path.join(self.videos_dir, chunk, cam, episode_filename))
-                            candidates.append(os.path.join(self.videos_dir, cam, chunk, episode_filename))
-                        candidates.append(os.path.join(self.videos_dir, cam, episode_filename))
-                        for vp in candidates:
-                            if os.path.exists(vp):
-                                try:
-                                    vrs[cam] = VideoReader(vp)
-                                except Exception:
-                                    pass
-                                break
+                        if chunk is None:
+                            continue
+                        vp = os.path.join(self.videos_dir, chunk, cam, episode_filename)
+                        if os.path.exists(vp):
+                            try:
+                                vrs[cam] = VideoReader(vp)
+                            except Exception:
+                                pass
 
                     # Random start_t: one sample per episode visit (mirrors dataset.py)
                     # Infinite loop revisits each episode with a new start_t

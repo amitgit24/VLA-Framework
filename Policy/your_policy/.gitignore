@@ -1,0 +1,17 @@
+# Trained weights — keep out of git
+checkpoints/
+*.safetensors
+*.pth
+*.ckpt
+
+# Converted datasets (large)
+Dataset/
+*.parquet
+*.hdf5
+
+# Eval rollout videos (keep the small text summaries)
+Simulation eval/eval_results/**/*.mp4
+
+# Python
+__pycache__/
+*.pyc

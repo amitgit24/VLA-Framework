@@ -1,9 +1,0 @@
-Iteration:   20
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_01/episode_07055.parquet
-Episode:     episode_07055
-Frame index: 97
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Use ine of the hand to pick and place the cylindrical bottle onto the blue pad.
-GT subtask:  Move/Position the cylindrical bottle to the blue pad
-State:       [ 0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ,  0.4917,
-  1.9169,  1.5864, -1.2836, -0.0033,  0.3181,  0.    ]

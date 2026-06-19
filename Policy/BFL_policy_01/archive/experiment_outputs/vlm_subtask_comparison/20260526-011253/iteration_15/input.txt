@@ -1,9 +1,0 @@
-Iteration:   15
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_03/episode_19309.parquet
-Episode:     episode_19309
-Frame index: 71
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Pull the light wood cabinet's drawer open with one arm and transfer the object into it with the other arm.
-GT subtask:  Approach the bottom drawer handle of the light wood cabinet
-State:       [-0.2186,  1.7606,  0.8017, -0.6117,  0.0001, -0.3102,  0.    ,  0.    ,
-  0.    ,  0.    ,  0.    ,  0.    ,  0.    ,  1.    ]

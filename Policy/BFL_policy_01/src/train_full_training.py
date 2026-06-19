@@ -317,7 +317,7 @@ def train(args):
         logger.info(f"  Web Data             : {args.web_data_root}")
         logger.info(
             f"  Mix weights          : subtask={args.subtask_weight} "
-            f"action={args.action_weight} web={args.web_weight}"
+            f"web={args.web_weight}"
         )
         logger.info(
             f"  Loss weights         : text={args.text_loss_weight} "
@@ -346,12 +346,10 @@ def train(args):
     # 2. Datasets
     mixed_train = build_full_training_datasets(
         subtask_root=args.subtask_data_root,
-        action_root=args.action_data_root,  # may be None / unused; weight 0 ok
         web_root=args.web_data_root,
         processor=processor,
         fast_tokenizer=None,
         subtask_weight=args.subtask_weight,
-        action_weight=args.action_weight,
         web_weight=args.web_weight,
         split="train",
         rank=accelerator.process_index,
@@ -364,7 +362,6 @@ def train(args):
         use_image_augmentation=args.use_image_augmentation,
         norm_stats_subdir=args.norm_stats_subdir,
         subtask_child_weights=_parse_child_weights(args.subtask_child_weights),
-        action_child_weights=_parse_child_weights(args.action_child_weights),
         web_child_weights=_parse_child_weights(args.web_child_weights),
         embodiment_id_map=_parse_emb_id_map(args.embodiment_id_map),
         start_episode=args.start_episode,
@@ -384,12 +381,10 @@ def train(args):
     if args.val_split_ratio > 0:
         mixed_val = build_full_training_datasets(
             subtask_root=args.subtask_data_root,
-            action_root=args.action_data_root,
             web_root=args.web_data_root,
             processor=processor,
             fast_tokenizer=None,
             subtask_weight=args.subtask_weight,
-            action_weight=args.action_weight,
             web_weight=args.web_weight,
             split="val",
             rank=accelerator.process_index,
@@ -402,7 +397,6 @@ def train(args):
             use_image_augmentation=False,
             norm_stats_subdir=args.norm_stats_subdir,
             subtask_child_weights=_parse_child_weights(args.subtask_child_weights),
-            action_child_weights=_parse_child_weights(args.action_child_weights),
             web_child_weights=_parse_child_weights(args.web_child_weights),
             embodiment_id_map=_parse_emb_id_map(args.embodiment_id_map),
             start_episode=args.start_episode,
@@ -1105,18 +1099,11 @@ if __name__ == "__main__":
     p.add_argument("--model_path", type=str, required=True)
     p.add_argument("--subtask_data_root", type=str, required=True)
     p.add_argument("--web_data_root", type=str, required=True)
-    p.add_argument(
-        "--action_data_root",
-        type=str,
-        default=None,
-        help="Optional action-only stream; pass --action_weight 0 to disable.",
-    )
     p.add_argument("--output_dir", type=str, default="./checkpoints_ki")
     p.add_argument("--resume_from_checkpoint", type=str, default=None)
 
     # Mix weights
     p.add_argument("--subtask_weight", type=float, default=0.45)
-    p.add_argument("--action_weight", type=float, default=0.0)
     p.add_argument("--web_weight", type=float, default=0.40)
     p.add_argument(
         "--subtask_child_weights",
@@ -1124,7 +1111,6 @@ if __name__ == "__main__":
         default="",
         help='Comma list "name=weight,..." overriding default split.',
     )
-    p.add_argument("--action_child_weights", type=str, default="")
     p.add_argument("--web_child_weights", type=str, default="")
 
     # Loss weights

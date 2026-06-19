@@ -19,21 +19,19 @@ Pipeline (run in order):
 from pathlib import Path
 
 # ── Directory paths ──────────────────────────────────────────────────────────
-# QWEN_Action_expert root, derived from this file's location:
-#   data_conversion/robotwin_data_lerobot/config.py → parents[2] == QWEN_Action_expert/
+# BFL_policy_01 root, derived from this file's location:
+#   data_conversion/robotwin_data_lerobot/config.py → parents[2] == BFL_policy_01/
 QWEN_ROOT = Path(__file__).resolve().parents[2]
 
 # Raw RoboTwin data root (one sub-folder per task; each has data/episodeN.hdf5,
 # instruction.json and subtask/episodeN_subtasks.json).
-RAW_DATA_ROOT = Path(
-    "/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/raw_data/RAW ROBOTWIN DATA"
-)
+# Derived from the repo root (two levels above BFL_policy_01) so it works in any
+# clone without editing; the default clone folder is accenture_vla_framework.
+RAW_DATA_ROOT = QWEN_ROOT.parents[1] / "Dataset/raw_data/RAW ROBOTWIN DATA"
 
 # Where converted LeRobot datasets are written. UNLIKE the Pi_05 pipeline, we do
 # NOT use the HuggingFace cache — datasets live here, one sub-folder per repo_id.
-TRAINING_DATA_ROOT = Path(
-    "/mnt/3466ADC766AD8A66/Accenture_Project/Dataset/converted_data/Training_data"
-)
+TRAINING_DATA_ROOT = QWEN_ROOT.parents[1] / "Dataset/converted_data/Training_data"
 
 # Where norm_stats.json is written.  The trainer looks for it under
 #   <QWEN_ROOT>/assets/<config_name>/<repo_id>/norm_stats.json
@@ -166,11 +164,13 @@ IMAGE_WRITER_PROCESSES = 10
 IMAGE_WRITER_THREADS = 5
 TOLERANCE_S = 1.0   # loose: RoboTwin timestamps are synthesized from frame index
 
-# Video colour convention.  Raw RoboTwin JPEGs decode to BGR (OpenCV); we convert
-# to true RGB before encoding so the mp4s are correctly coloured.  This means the
-# QWEN loaders must NOT apply the legacy R↔B swap to this dataset (the swap exists
-# only to correct the older Post-Training videos, which were stored BGR-swapped).
-WRITE_RGB = True
+# Video colour convention.
+# RoboTwin's HDF5 frames were saved with cv2.imencode (which expects BGR), so a
+# normal cv2.imdecode ROUND-TRIPS them back to correct RGB already. Applying an extra
+# BGR→RGB swap here double-swaps and produces wrong colours (red↔blue). Therefore do
+# NOT swap — store cv2.imdecode output directly (it is already RGB). Verified against
+# RoboTwin's own video/ render (matches direct, not swapped).
+WRITE_RGB = False
 
 # Video codec.  LeRobot defaults to "libsvtav1" (AV1), which decord/OpenCV on this
 # machine cannot decode.  Use "h264" — broadly decodable and matches the existing

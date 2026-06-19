@@ -7,10 +7,10 @@ from PIL import Image
 from scipy.interpolate import interp1d
 
 # Default PRETRAINING_ROOT resolves relative to this file so the path stays
-# valid when Accenture_Project is moved to a different disk/mount.
-# This file lives at: <Accenture_Project>/Policy/QWEN_Action_expert/inference/
+# valid when accenture_vla_framework is moved to a different disk/mount.
+# This file lives at: <accenture_vla_framework>/Policy/BFL_policy_01/inference/
 #                     Simulation_eval/Qwen_.../eval code/qwen_model_behaviour_code.py
-# Four dirname calls up from this file's directory → QWEN_Action_expert/
+# Four dirname calls up from this file's directory → BFL_policy_01/
 _this_dir = os.path.dirname(os.path.abspath(__file__))
 _DEFAULT_PRETRAIN_ROOT = os.path.normpath(os.path.join(_this_dir, "../../../.."))
 PRETRAINING_ROOT = os.environ.get("QWEN_PRETRAIN_ROOT", _DEFAULT_PRETRAIN_ROOT)
@@ -94,14 +94,6 @@ class QwenActionExpertBehaviourCode:
         self.frame_idx = 0
         self.last_action_chunk = None
         self.subtask_log = []
-        # ── FIXED SUBTASK ──────────────────────────────────────────────────────
-        # Set to a non-None string to bypass model.generate() and use this text
-        # directly as the subtask.  The VLM forward pass (KV capture) still runs
-        # normally — only the generate() call is skipped.
-        # Example: model.fixed_subtask = "pick up the red block with right hand"
-        # Set back to None to restore the auto-generated subtask behaviour.
-        self.fixed_subtask = None
-        # ── END FIXED SUBTASK ──────────────────────────────────────────────────
         # =========================================================
         # DEBUG BLOCK 1/3 — Action chunk file logger (removable)
         # Purpose : Holds the path to _action_chunk_debug.txt so
@@ -523,20 +515,17 @@ class QwenActionExpertBehaviourCode:
             text=[text], images=resized_images, return_tensors="pt"
         ).to(self.device)
 
-        # Step 1: Obtain subtask text — either fixed (no generate call) or VLM-generated.
-        if self.fixed_subtask is not None:
-            subtask_text = self.fixed_subtask
-        else:
-            with torch.no_grad(), torch.amp.autocast("cuda", dtype=self.dtype):
-                gen_output = self.model.generate(
-                    **inputs,
-                    max_new_tokens=100,
-                    do_sample=False,
-                    use_cache=True,
-                    return_dict_in_generate=True,
-                )
-            new_ids = gen_output.sequences[0, inputs.input_ids.shape[1] :]
-            subtask_text = self.processor.decode(new_ids, skip_special_tokens=True).strip()
+        # Step 1: Obtain subtask text via VLM generation.
+        with torch.no_grad(), torch.amp.autocast("cuda", dtype=self.dtype):
+            gen_output = self.model.generate(
+                **inputs,
+                max_new_tokens=100,
+                do_sample=False,
+                use_cache=True,
+                return_dict_in_generate=True,
+            )
+        new_ids = gen_output.sequences[0, inputs.input_ids.shape[1] :]
+        subtask_text = self.processor.decode(new_ids, skip_special_tokens=True).strip()
 
         self.subtask_log.append(
             {

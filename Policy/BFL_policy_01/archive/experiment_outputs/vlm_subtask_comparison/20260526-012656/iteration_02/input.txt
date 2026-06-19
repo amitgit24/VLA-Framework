@@ -1,9 +1,0 @@
-Iteration:   2
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_00/episode_00819.parquet
-Episode:     episode_00819
-Frame index: 759
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Use both arm to sequentially pick up the six yellow cylindrical cell and place them into the slots of the black case, then use the left arm to secure the assembly by placing the black case-top on the container.
-GT subtask:  Left arm places the black case-top onto the black case, securing the assembly
-State:       [-0.5662,  1.8244,  1.6536, -1.1007, -0.014 , -0.6784,  1.    ,  0.4819,
-  1.9541,  1.905 , -1.5169,  0.0027,  0.4975,  0.    ]

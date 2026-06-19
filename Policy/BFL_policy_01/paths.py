@@ -1,5 +1,5 @@
 """
-Central path resolver for the QWEN Action Expert project.
+Central path resolver for the BFL policy (Qwen Action Expert) project.
 
 Set these environment variables once per machine (e.g. in paths.env or ~/.bashrc).
 No source file needs editing when the codebase is moved to a new system.
@@ -8,8 +8,9 @@ Required (no built-in fallback — training will fail if these are empty):
   QWEN_BASE_MODEL      Directory containing Qwen3-VL-2B-Instruct base weights
   QWEN_PRETRAIN_DATA   Pre-training dataset root
                          (expected subdirs: Dataset_Subtask/, Dataset_Action/, Dataset_web/)
-  QWEN_ACTION_DATA     Action-expert dataset root
-                         (expected subdirs: Robotwin/, Cobot_magic_dataset/, ...)
+  QWEN_ACTION_DATA     Action-expert dataset root — one sub-folder per embodiment
+                         (e.g. Dataset_Robotwin_Subtask/). Used by action training and
+                         the KI subtask/action streams.
 
 Optional:
   QWEN_OUTPUT_DIR      Checkpoint output base  (default: <project_root>/checkpoints)

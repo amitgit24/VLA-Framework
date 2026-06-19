@@ -50,9 +50,9 @@ _MODEL_CKPT = os.path.join(_paths.OUTPUT_BASE,
 _OUTPUT_BASE = _paths.OUTPUT_BASE
 
 # Norm-stats paths (inside dataset root)
-_ROBOTWIN_CHOL       = os.path.join(_DATASET_ROOT, "Robotwin", "norm_stats_delta",
+_ROBOTWIN_CHOL       = os.path.join(_DATASET_ROOT, "Dataset_Robotwin_Subtask", "norm_stats_delta",
                                     "action_correlation_cholesky.npy") if _DATASET_ROOT else ""
-_ROBOTWIN_CHOL_SHORT = os.path.join(_DATASET_ROOT, "Robotwin", "norm_stats_delta_shortrun",
+_ROBOTWIN_CHOL_SHORT = os.path.join(_DATASET_ROOT, "Dataset_Robotwin_Subtask", "norm_stats_delta_shortrun",
                                     "action_correlation_cholesky.npy") if _DATASET_ROOT else ""
 
 
@@ -68,18 +68,15 @@ class KITrainConfig:
     model_path: str = _MODEL_CKPT
     subtask_data_root: str = _DATASET_ROOT
     web_data_root: str = ""
-    action_data_root: Optional[str] = None
     output_dir: str = f"{_OUTPUT_BASE}/qwen_ki_joint"
     resume_from_checkpoint: Optional[str] = None
 
     # Dataset mix weights (sum normalised internally by full_training_dataset.py)
     subtask_weight: float = 1.0
-    action_weight: float = 0.0
     web_weight: float = 0.0
 
     # Optional per-folder weight overrides  "Name=w,Name2=w2"
-    subtask_child_weights: str = "Robotwin=1.0"
-    action_child_weights: str = ""
+    subtask_child_weights: str = "Dataset_Robotwin_Subtask=1.0"
     web_child_weights: str = ""
 
     # Episode range filter (None = all episodes)
@@ -118,8 +115,8 @@ class KITrainConfig:
     # Per-embodiment Cholesky correlated noise
     # Order in CHOLESKY_PATHS defines embodiment id (first key = id 0).
     # EMBODIMENT_ID_MAP must assign the same ids.
-    embodiment_id_map: str = "Robotwin=0"
-    embodiment_cholesky_paths: str = f"Robotwin={_ROBOTWIN_CHOL}"
+    embodiment_id_map: str = "Dataset_Robotwin_Subtask=0"
+    embodiment_cholesky_paths: str = f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL}"
     cholesky_shrink_beta: float = 0.5
 
     # Norm-stats subdirectory inside each dataset root
@@ -153,9 +150,9 @@ CONFIGS: dict[str, KITrainConfig] = {
     "ki_robotwin_full": KITrainConfig(
         name="ki_robotwin_full",
         output_dir=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_full",
-        subtask_child_weights="Robotwin=1.0",
-        embodiment_id_map="Robotwin=0",
-        embodiment_cholesky_paths=f"Robotwin={_ROBOTWIN_CHOL}",
+        subtask_child_weights="Dataset_Robotwin_Subtask=1.0",
+        embodiment_id_map="Dataset_Robotwin_Subtask=0",
+        embodiment_cholesky_paths=f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL}",
         use_wandb=True,
         wandb_name="ki_robotwin_full",
     ),
@@ -164,9 +161,9 @@ CONFIGS: dict[str, KITrainConfig] = {
     "ki_robotwin_full_resume": KITrainConfig(
         name="ki_robotwin_full_resume",
         output_dir=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_full",
-        subtask_child_weights="Robotwin=1.0",
-        embodiment_id_map="Robotwin=0",
-        embodiment_cholesky_paths=f"Robotwin={_ROBOTWIN_CHOL}",
+        subtask_child_weights="Dataset_Robotwin_Subtask=1.0",
+        embodiment_id_map="Dataset_Robotwin_Subtask=0",
+        embodiment_cholesky_paths=f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL}",
         resume_from_checkpoint=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_full/checkpoint-REPLACE_WITH_STEP",
         use_wandb=True,
         wandb_name="ki_robotwin_full",
@@ -176,7 +173,7 @@ CONFIGS: dict[str, KITrainConfig] = {
     "ki_robotwin_shortrun": KITrainConfig(
         name="ki_robotwin_shortrun",
         output_dir=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_shortrun",
-        subtask_child_weights="Robotwin=1.0",
+        subtask_child_weights="Dataset_Robotwin_Subtask=1.0",
         start_episode=4500,
         end_episode=4999,
         max_steps=20_000,
@@ -184,8 +181,8 @@ CONFIGS: dict[str, KITrainConfig] = {
         batch_size=4,
         gradient_accumulation_steps=16,
         norm_stats_subdir="norm_stats_delta_shortrun",
-        embodiment_id_map="Robotwin=0",
-        embodiment_cholesky_paths=f"Robotwin={_ROBOTWIN_CHOL_SHORT}",
+        embodiment_id_map="Dataset_Robotwin_Subtask=0",
+        embodiment_cholesky_paths=f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL_SHORT}",
         cholesky_shrink_beta=0.3,
         use_wandb=True,
         wandb_name="ki_robotwin_shortrun",
@@ -195,9 +192,9 @@ CONFIGS: dict[str, KITrainConfig] = {
     "ki_debug": KITrainConfig(
         name="ki_debug",
         output_dir=f"{_OUTPUT_BASE}/qwen_ki_debug",
-        subtask_child_weights="Robotwin=1.0",
-        embodiment_id_map="Robotwin=0",
-        embodiment_cholesky_paths=f"Robotwin={_ROBOTWIN_CHOL}",
+        subtask_child_weights="Dataset_Robotwin_Subtask=1.0",
+        embodiment_id_map="Dataset_Robotwin_Subtask=0",
+        embodiment_cholesky_paths=f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL}",
         max_steps=10,
         batch_size=1,
         gradient_accumulation_steps=1,

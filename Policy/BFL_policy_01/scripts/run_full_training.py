@@ -161,7 +161,7 @@ def main():
     print(f"  subtask    : {config.subtask_data_root}")
     print(f"  output     : {config.output_dir}")
     print(f"  steps      : {config.max_steps}  |  batch: {config.batch_size} x {config.gradient_accumulation_steps}")
-    print(f"  mix        : subtask={config.subtask_weight}  action={config.action_weight}  web={config.web_weight}")
+    print(f"  mix        : subtask={config.subtask_weight}  web={config.web_weight}")
     print(f"  lr(a/v/vlm): {config.lr_action}/{config.lr_vision}/{config.lr_vlm}")
     if env_ov:
         print(f"  env overrides: {env_ov}")

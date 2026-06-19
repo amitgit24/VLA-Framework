@@ -1,9 +1,0 @@
-Iteration:   5
-Parquet:     /mnt/3466ADC766AD8A66/Accenture QWEN action expert KI training/QWEN_Pretraining_Final_behaviour_action_expert_v3_v4/Dataset/Robotwin/data/chunk_04/episode_24132.parquet
-Episode:     episode_24132
-Frame index: 13
-Cameras:     observation.images.cam_high, observation.images.wrist_left, observation.images.wrist_right
-Instruction: Use one of the hand to turn on the switch carefully
-GT subtask:  Approach the switch
-State:       [0.    , 0.    , 0.    , 0.    , 0.    , 0.    , 1.    , 0.    , 0.    ,
- 0.    , 0.    , 0.    , 0.    , 0.0955]
