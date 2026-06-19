@@ -15,8 +15,8 @@ from pathlib import Path
 from collections import deque
 
 sys.path.append("./")
-_ACCENTURE_PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(_ACCENTURE_PROJECT, "Policy"))
+_ACCENTURE_VLA_FRAMEWORK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.append(os.path.join(_ACCENTURE_VLA_FRAMEWORK, "Policy"))
 sys.path.append("./description/utils")
 from envs._GLOBAL_CONFIGS import CONFIGS_PATH
 

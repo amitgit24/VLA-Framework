@@ -6,8 +6,8 @@ sys.path.append("./")
 # Resolve accenture_vla_framework root relative to this file so the path stays valid
 # when the whole accenture_vla_framework folder is moved to a different disk/mount.
 # eval_policy.py lives at <accenture_vla_framework>/RoboTwin_Evaluation/script/
-_ACCENTURE_PROJECT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-sys.path.append(os.path.join(_ACCENTURE_PROJECT, "Policy"))
+_ACCENTURE_VLA_FRAMEWORK = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+sys.path.append(os.path.join(_ACCENTURE_VLA_FRAMEWORK, "Policy"))
 sys.path.append("./description/utils")
 from envs import CONFIGS_PATH
 from envs.utils.create_actor import UnStableError
