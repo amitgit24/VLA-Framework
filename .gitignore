@@ -59,3 +59,7 @@ Policy/HRDT/datasets/
 .DS_Store
 *.swp
 .vscode/
+
+# Training / smoke-test runtime logs
+*.log
+heartbeat.txt
