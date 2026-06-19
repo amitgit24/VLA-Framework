@@ -526,12 +526,12 @@ def train(args):
 
         with accelerator.accumulate(model):
             # Forward pass
+            grad_norm = 0.0   # ensure defined even if the forward/backward raises below
             try:
                 outputs = model(**batch)
                 loss = outputs.loss
                 accelerator.backward(loss)
 
-                grad_norm = 0.0
                 if accelerator.sync_gradients:
                     grad_norm = accelerator.clip_grad_norm_(
                         model.parameters(), args.max_grad_norm

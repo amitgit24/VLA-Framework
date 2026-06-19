@@ -856,6 +856,20 @@ class ProcessedIterableDataset(IterableDataset):
             if "video_grid_thw" in inputs:
                 res["video_grid_thw"] = inputs["video_grid_thw"]
 
+            # mm_token_type_ids — required by Qwen3-VL for multimodal RoPE; must align to `ids`.
+            if "mm_token_type_ids" in inputs:
+                if mapped_action_ids:
+                    # Case A: keep the prompt's mm (incl. vision tokens) at the front;
+                    # appended action ids / eos / pad are text → type 0.
+                    mm_full = torch.zeros(self.max_seq_length, dtype=torch.long)
+                    mm_prompt = inputs["mm_token_type_ids"][0][:real_len]
+                    n = min(len(mm_prompt), self.max_seq_length)
+                    mm_full[:n] = mm_prompt[:n]
+                else:
+                    # Case B: processor output already aligns with `ids` (both padded to max_length).
+                    mm_full = inputs["mm_token_type_ids"][0][: self.max_seq_length]
+                res["mm_token_type_ids"] = mm_full
+
             return res
 
         except Exception as e:
@@ -1353,6 +1367,10 @@ class ProcessedWebDataset(IterableDataset):
             if "video_grid_thw" in inputs:
                 res["video_grid_thw"] = inputs["video_grid_thw"]
 
+            # mm_token_type_ids — required by Qwen3-VL for multimodal RoPE (web path).
+            if "mm_token_type_ids" in inputs:
+                res["mm_token_type_ids"] = inputs["mm_token_type_ids"][0][: self.max_seq_length]
+
             return res
 
         except Exception as e:
@@ -1486,6 +1504,10 @@ def collate_processed_batch(batch):
     # Fixed-size tensors use stack
     for k in ["input_ids", "attention_mask", "labels"]:
         res[k] = torch.stack([b[k] for b in batch])
+
+    # mm_token_type_ids (Qwen3-VL M-RoPE): fixed-size; stack only if every sample has it.
+    if all("mm_token_type_ids" in b for b in batch):
+        res["mm_token_type_ids"] = torch.stack([b["mm_token_type_ids"] for b in batch])
 
     # Variable-resolution tensors MUST use cat for Qwen2-VL/Qwen3-VL
     # We must handle both image and video keys separately
