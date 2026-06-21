@@ -115,6 +115,73 @@ bash run_pipeline.sh        # convert all tasks → merge → norm stats → val
 
 ---
 
+## 2.5 What the converted LeRobot data looks like
+
+The converter writes a **LeRobot v2.x** dataset. You never hand-build this — the
+pipeline produces it — but it helps to know the layout, how `repo_id` is chosen,
+and what the stats file holds.
+
+### Dataset layout (per `repo_id`)
+```
+~/.cache/huggingface/lerobot/<repo_id>/
+├── data/
+│   └── chunk-000/
+│       ├── episode_000000.parquet      # one row per timestep
+│       ├── episode_000001.parquet
+│       └── ...
+└── meta/
+    ├── info.json            # schema, fps, robot_type, totals, splits, feature shapes
+    ├── tasks.jsonl          # task_index → language instruction
+    ├── episodes.jsonl       # per-episode: index, length, tasks
+    └── episodes_stats.jsonl # per-episode min/max/mean/std
+```
+(`videos/` also appears if a dataset is built in video mode; this pipeline uses
+**image mode**, so frames are stored inline in the parquet.)
+
+### What's in each parquet row (one timestep)
+| Column | Type | Meaning |
+|---|---|---|
+| `observation.state` | float32 `[D]` | proprioceptive state (D = 14 joint / 16 endpose, per the active lane) |
+| `action` | float32 `[D]` | action target (same width as state) |
+| `observation.images.cam_high` | image | head camera frame `(3,H,W)` |
+| `observation.images.cam_left_wrist` | image | left camera frame |
+| `observation.images.cam_right_wrist` | image | right camera frame |
+| `task` (→ `task_index`) | int/str | language instruction (looked up in `tasks.jsonl`) |
+| `timestamp`, `frame_index`, `episode_index`, `index` | — | bookkeeping added by LeRobot |
+
+`meta/info.json` records `fps`, `robot_type`, `total_episodes/frames/tasks`, the
+`features` shapes, and the **train/val `splits`** (e.g. `"train": "0:450"`).
+
+### How `repo_id` is named
+Set in [`examples/convert_robotwin/config.py`](examples/convert_robotwin/config.py):
+- **Per-task** datasets: the second element of each `TASKS` entry — convention
+  `"<task>_robotwin"` (e.g. `handover_block_robotwin`).
+- **Merged** multi-task dataset: `MERGED_REPO_ID` (default `all_tasks_robotwin`) —
+  this is the one you train on.
+- The `repo_id` you train on **must match** `repo_id` in the training config (§3.1),
+  and the norm-stats folder name (so stats are found).
+
+### What the stats file contains
+`assets/<train_config_name>/<repo_id>/norm_stats.json` holds per-dimension
+normalization statistics for **state** and **action** (images are not normalized
+this way):
+```json
+{
+  "norm_stats": {
+    "state":   { "mean": [...D], "std": [...D], "q01": [...D], "q99": [...D] },
+    "actions": { "mean": [...D], "std": [...D], "q01": [...D], "q99": [...D] }
+  }
+}
+```
+- `mean`/`std` → standard normalization; `q01`/`q99` → 1st/99th percentiles for
+  quantile normalization (π0.5 uses quantile norm). The model normalizes inputs
+  with these and un-normalizes its outputs back to the real action space.
+- Length of each array = the state/action dim `D`. **It must match the dataset's
+  `D`** — recompute (step2/step3) whenever you change the lane or dataset; stale
+  or wrong-dim stats produce silently wrong actions.
+
+---
+
 ## 3. Training
 
 ### 3.1 Choose / edit a training config
