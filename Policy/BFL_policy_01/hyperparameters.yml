@@ -233,12 +233,11 @@ ki_cholesky:
 
   # Shrinkage coefficient β applied when loading: Σ_reg = β·Σ + (1-β)·I
   # 0.5 = strong regularisation; 1.0 = use raw Cholesky as-is.
-  # Use a lower value (0.3) for short-run / small-episode-count Cholesky.
+  # Use a lower value (0.3) for a Cholesky estimated from few episodes.
   cholesky_shrink_beta: 0.5
 
   # Subdirectory inside each dataset root containing delta_mu/sigma stats.
-  # "norm_stats_delta"         → full-training stats (all episodes)
-  # "norm_stats_delta_shortrun" → subset stats (e.g. episodes 4500–4999)
+  # "norm_stats_delta" → full-training stats (all episodes)
   norm_stats_subdir: "norm_stats_delta"
 
 
@@ -278,7 +277,7 @@ data_loading:
   max_seq_length: 2048
 
   # [C] Episode range filter — limits dataset to [start, end] indices
-  # None = use all episodes; set both to restrict to a subset for short-run experiments
+  # None = use all episodes; set both to restrict to a subset (e.g. a quick experiment)
   start_episode: null   # e.g. 4500
   end_episode:   null   # e.g. 4999
 

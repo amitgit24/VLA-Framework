@@ -142,10 +142,7 @@ class _BaseKIDataset(IterableDataset):
         val_ratio: float = 0.05,
         media_type: str = "image",
         use_image_augmentation: bool = False,
-        # [SHORT-RUN] Configurable stats subdir so a subset-specific Cholesky can
-        # be used without overwriting the full-training norm_stats_delta/ files.
-        # Full training: leave as default "norm_stats_delta".
-        # Short run: set to "norm_stats_delta_shortrun" via NORM_STATS_SUBDIR env.
+        # Stats subdir under each dataset root (default norm_stats_delta).
         norm_stats_subdir: str = "norm_stats_delta",
         qwen_vocab_size: int = 151936,
         embodiment_id: int = 0,
@@ -219,7 +216,7 @@ class _BaseKIDataset(IterableDataset):
         self.delta_sigma = None  # [chunk_size, 14] float32
 
         if not isinstance(self, KIWebDataset):
-            delta_dir = os.path.join(root_dir, self.norm_stats_subdir)  # [SHORT-RUN] subdir override
+            delta_dir = os.path.join(root_dir, self.norm_stats_subdir)
             mu_path = os.path.join(delta_dir, "delta_mu.npy")
             sigma_path = os.path.join(delta_dir, "delta_sigma.npy")
             if os.path.exists(mu_path) and os.path.exists(sigma_path):
@@ -1168,7 +1165,6 @@ def build_full_training_datasets(
     val_ratio: float = 0.05,
     media_type: str = "image",
     use_image_augmentation: bool = False,
-    # [SHORT-RUN] see _BaseKIDataset.__init__ for explanation. Full training: leave default.
     norm_stats_subdir: str = "norm_stats_delta",
     subtask_child_weights: Optional[dict] = None,
     web_child_weights: Optional[dict] = None,

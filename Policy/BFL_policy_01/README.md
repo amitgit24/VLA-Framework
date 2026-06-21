@@ -160,36 +160,48 @@ These fields can be set in `src/configs/full_training_config.py` or overridden v
 
 ## 4. How to start training & what to edit
 
+### Common setup (one-time)
 ```bash
 conda activate qwen3vl
 cd Policy/BFL_policy_01
-
-# 1) point paths at your machine (one-time)
-cp paths.env.example paths.env        # then fill in: QWEN_BASE_MODEL, QWEN_PRETRAIN_DATA,
-                                      #               QWEN_ACTION_DATA, QWEN_OUTPUT_DIR
+cp paths.env.example paths.env     # fill in QWEN_BASE_MODEL, QWEN_PRETRAIN_DATA, QWEN_ACTION_DATA, QWEN_OUTPUT_DIR
 source paths.env
-
-# 2) launch one of the three
-bash scripts/launch_qwen_pretraining.sh      # pretraining
-bash scripts/launch_action_training.sh       # action training (frozen VLM)
-bash scripts/launch_full_training.sh         # full training (KI)
-
-# override a single hyperparameter without editing files:
-bash scripts/launch_action_training.sh --override max_steps=5000 batch_size=4
-# pick a non-default config:
-CONFIG_NAME=joint_full_robotwin bash scripts/launch_action_training.sh
 ```
 
-**Files you edit per run:**
+### Example: action training (frozen VLM), step by step
 
-| To change | Edit |
-|---|---|
-| machine paths (data, base model, output) | `paths.env` |
-| pretraining hyperparams | `env/qwen_pretrain.env` / `src/configs/qwen_pretraining_config.py` |
-| action-training hyperparams | `env/action_training.env` / `src/configs/action_training_config.py` |
-| full/KI-training hyperparams | `env/full_training.env` / `src/configs/full_training_config.py` |
-| which RoboTwin dataset to train on | `data_path` (action) / data roots (full) — resolved from `QWEN_ACTION_DATA` and the config; e.g. set to `Training_data/Dataset_Robotwin_Subtask` |
-| GPU count | `NUM_GPUS=N bash scripts/launch_*.sh` |
+1. **Point at your data** — set `QWEN_ACTION_DATA` (in `paths.env`) to the folder containing
+   your dataset; the loader reads `$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask`. Base model
+   defaults to `checkpoint-30000`.
+2. **(Optional) tweak hyperparameters** in `env/action_training.env` (e.g. `AT_max_steps`,
+   `AT_batch_size`, `AT_learning_rate`).
+3. **Launch:**
+   ```bash
+   bash scripts/launch_action_training.sh
+   ```
+   Common options:
+   ```bash
+   NUM_GPUS=1 bash scripts/launch_action_training.sh                              # use 1 GPU
+   bash scripts/launch_action_training.sh --override max_steps=5000 batch_size=4  # quick override
+   CONFIG_NAME=joint_full_robotwin bash scripts/launch_action_training.sh         # train VLM+expert jointly
+   ```
+4. **Checkpoints** land in `checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX`
+   (each has `model.safetensors` + `action_expert.pth` + `mixed_transform.pth`).
+
+### The other modes work the same way — just a different script / config / env
+
+| Mode | Launch | Default config | Edit hyperparams in | Output |
+|---|---|---|---|---|
+| Pretraining | `scripts/launch_qwen_pretraining.sh` | `qwen_pretrain` | `env/qwen_pretrain.env` · `qwen_pretraining_config.py` | `checkpoints/QWEN_pretraining_checkpoint/` |
+| Action (frozen) | `scripts/launch_action_training.sh` | `joint_frozen_robotwin` | `env/action_training.env` · `action_training_config.py` | `checkpoints/qwen_action_expert_frozen_vlm/` |
+| Full / KI | `scripts/launch_full_training.sh` | `ki_robotwin_full` | `env/full_training.env` · `full_training_config.py` | `checkpoints/qwen_ki_joint__robotwin_full/` |
+
+All launchers accept `NUM_GPUS=N`, `CONFIG_NAME=<name>`, and `--override key=value …`
+(precedence: `--override` > `env/*.env` > config default). Machine paths live in `paths.env`.
+
+> **KI note:** for full/KI training, `QWEN_ACTION_DATA` must contain **only** embodiment folders
+> (strict child-weights) and each needs `norm_stats_delta/action_correlation_cholesky.npy` — see
+> [KI dataset mix](#ki-dataset-mix--streams-children--weights).
 
 ---
 

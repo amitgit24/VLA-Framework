@@ -14,7 +14,7 @@
 #   bash scripts/launch_full_training.sh
 #
 # Choose a different config (see: python scripts/run_full_training.py --list):
-#   CONFIG_NAME=ki_robotwin_shortrun bash scripts/launch_full_training.sh
+#   CONFIG_NAME=ki_debug bash scripts/launch_full_training.sh
 #
 # Override a single hyperparameter without editing the config:
 #   bash scripts/launch_full_training.sh --override max_steps=5000

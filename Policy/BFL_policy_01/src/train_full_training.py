@@ -225,8 +225,6 @@ def _check_training_metadata(ckpt_path, args, expert_layers, logger):
 
     Resume scenarios this catches:
       - resuming a 28-layer checkpoint with `--num_expert_layers 24`
-      - resuming a `norm_stats_delta/` run with `train_full_training_short_run.sh`
-        (which points at `norm_stats_delta_shortrun/`) — silently wrong today
       - swapping the embodiment id-map order
     """
     import json
@@ -1177,9 +1175,7 @@ if __name__ == "__main__":
     p.add_argument("--use_linear_patch", action="store_true")
     p.add_argument("--use_wandb", action="store_true")
     p.add_argument("--use_image_augmentation", action="store_true")
-    # [SHORT-RUN] Subdir under each dataset root where delta_mu/sigma stats live.
-    # Full training: leave as default "norm_stats_delta".
-    # Short run: set to "norm_stats_delta_shortrun" via train_full_training_short_run.sh.
+    # Subdir under each dataset root where delta_mu/sigma stats live (default norm_stats_delta).
     p.add_argument("--norm_stats_subdir", type=str, default="norm_stats_delta",
                    help="Subdirectory under each dataset root for delta_mu/sigma stats.")
     p.add_argument("--wandb_name", type=str, default=None)

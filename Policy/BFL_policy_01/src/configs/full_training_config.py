@@ -50,10 +50,8 @@ _MODEL_CKPT = os.path.join(_paths.OUTPUT_BASE,
 _OUTPUT_BASE = _paths.OUTPUT_BASE
 
 # Norm-stats paths (inside dataset root)
-_ROBOTWIN_CHOL       = os.path.join(_DATASET_ROOT, "Dataset_Robotwin_Subtask", "norm_stats_delta",
-                                    "action_correlation_cholesky.npy") if _DATASET_ROOT else ""
-_ROBOTWIN_CHOL_SHORT = os.path.join(_DATASET_ROOT, "Dataset_Robotwin_Subtask", "norm_stats_delta_shortrun",
-                                    "action_correlation_cholesky.npy") if _DATASET_ROOT else ""
+_ROBOTWIN_CHOL = os.path.join(_DATASET_ROOT, "Dataset_Robotwin_Subtask", "norm_stats_delta",
+                              "action_correlation_cholesky.npy") if _DATASET_ROOT else ""
 
 
 # ---------------------------------------------------------------------------
@@ -119,9 +117,7 @@ class KITrainConfig:
     embodiment_cholesky_paths: str = f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL}"
     cholesky_shrink_beta: float = 0.5
 
-    # Norm-stats subdirectory inside each dataset root
-    # "norm_stats_delta" = full training stats
-    # "norm_stats_delta_shortrun" = subset-episode stats (short-run experiments)
+    # Norm-stats subdirectory inside each dataset root (default: full-training stats)
     norm_stats_subdir: str = "norm_stats_delta"
 
     # Boolean flags (False = flag absent, True = flag present)
@@ -167,25 +163,6 @@ CONFIGS: dict[str, KITrainConfig] = {
         resume_from_checkpoint=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_full/checkpoint-REPLACE_WITH_STEP",
         use_wandb=True,
         wandb_name="ki_robotwin_full",
-    ),
-
-    # ── Short-run experiment (episodes 4500–4999, subset stats) ─────────
-    "ki_robotwin_shortrun": KITrainConfig(
-        name="ki_robotwin_shortrun",
-        output_dir=f"{_OUTPUT_BASE}/qwen_ki_joint__robotwin_shortrun",
-        subtask_child_weights="Dataset_Robotwin_Subtask=1.0",
-        start_episode=4500,
-        end_episode=4999,
-        max_steps=20_000,
-        warmup_steps=600,
-        batch_size=4,
-        gradient_accumulation_steps=16,
-        norm_stats_subdir="norm_stats_delta_shortrun",
-        embodiment_id_map="Dataset_Robotwin_Subtask=0",
-        embodiment_cholesky_paths=f"Dataset_Robotwin_Subtask={_ROBOTWIN_CHOL_SHORT}",
-        cholesky_shrink_beta=0.3,
-        use_wandb=True,
-        wandb_name="ki_robotwin_shortrun",
     ),
 
     # ── Debug run — 10 steps, no wandb, tiny batch ───────────────────────
