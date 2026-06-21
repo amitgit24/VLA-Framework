@@ -46,7 +46,7 @@ converting data and keep it fixed through training and eval.
 We use `uv` for Python deps (inside the RoboTwin conda env).
 
 ```bash
-conda activate RoboTwin
+conda activate framework_sim
 pip install uv
 
 cd Policy/Pi_05
