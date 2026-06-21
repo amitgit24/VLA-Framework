@@ -190,4 +190,38 @@ each policy specifies them inside its folder.
 - **π0.5:** start with [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) — full
   guide for environment setup, RoboTwin data conversion, training, wandb, and
   evaluation in simulation.
+- **BFL_policy_01 (Qwen-Action-Expert):** start with
+  [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md) — Qwen3-VL
+  action-expert: `qwen-action` env setup, dataset conversion
+  ([`data_conversion/`](Policy/BFL_policy_01/data_conversion/)), pre-/post-training,
+  and behaviour-code evaluation in simulation
+  ([`inference/Simulation_eval/`](Policy/BFL_policy_01/inference/Simulation_eval/)).
 - Other policies: see the README inside each policy folder.
+
+---
+
+## Testing a policy (train on provided data → evaluate in sim)
+
+The same end-to-end flow applies to every policy — only the per-policy commands
+differ (each policy's README has the exact steps):
+
+1. **Set up environments.** Build `framework_sim` (above), then add the policy's
+   own requirements (its folder's README).
+2. **Get the data.** Restore the provided **RoboTwin dataset** into `Dataset/`
+   (datasets/checkpoints live outside git — see each policy's README), then run
+   that policy's **data conversion** to turn it into the format the trainer needs.
+3. **Train on the provided data.** Launch the policy's training script/config and
+   let it checkpoint.
+4. **Evaluate in simulation.** Point the policy's eval script at a trained
+   checkpoint; it runs the RoboTwin tasks via `RoboTwin_Evaluation/` and writes
+   results under the policy's `eval_results/` (`eval_result/`).
+
+Per-policy entry points:
+
+| Policy | Convert | Train | Evaluate |
+|---|---|---|---|
+| **π0.5** | [`Policy/Pi_05/examples/convert_robotwin/`](Policy/Pi_05/examples/convert_robotwin/) | `Policy/Pi_05/finetune.sh` | [`Policy/Pi_05/inference/simualation_inference/eval.sh`](Policy/Pi_05/inference/simualation_inference/eval.sh) |
+| **BFL_policy_01** | [`Policy/BFL_policy_01/data_conversion/`](Policy/BFL_policy_01/data_conversion/) | `Policy/BFL_policy_01/scripts/` (`launch_*_training.sh`) | `Policy/BFL_policy_01/inference/Simulation_eval/` (`eval_behaviour_code.sh`) |
+
+> Tip: start with a single task and a small number of episodes to confirm the full
+> convert → train → eval loop works before scaling to all tasks.
