@@ -87,6 +87,54 @@ data_conversion/
 
 ---
 
+## Dataset format (LeRobot v2.x) — used by both action & full/KI training
+
+Both action training and KI training read this **same** per-embodiment LeRobot dataset
+(produced by `data_conversion/`). One embodiment = one folder (e.g. `Dataset_Robotwin_Subtask/`):
+
+```
+<embodiment>/
+├── data/chunk-000/episode_XXXXXX.parquet        # one parquet per episode
+├── videos/chunk-000/observation.images.<cam>/episode_XXXXXX.mp4   # one mp4 per (cam, episode)
+├── meta/
+│   ├── info.json            # schema / fps / video_path template / splits
+│   ├── tasks.jsonl          # {"task_index": i, "task": "<instruction>"}  (unique instructions)
+│   ├── episodes.jsonl       # {"episode_index": e, "tasks": [...], "length": T}
+│   └── episodes_stats.jsonl # per-episode min/max/mean/std
+├── dataset_stats.json       # { "<embodiment>": { "state": {p01,p99,min,max,mean,std}, "action": {…} } }
+└── norm_stats_delta/
+    ├── delta_mu.npy / delta_sigma.npy            # (chunk_size, D) = (30, 14)
+    ├── action_mu.npy / action_sigma.npy          # == delta_* (inference denorm)
+    └── action_correlation_cholesky.npy           # (chunk_size·D, chunk_size·D) = (420, 420)
+```
+
+**Per-frame parquet columns** (one row per timestep):
+
+| Column | Type | Meaning |
+|---|---|---|
+| `observation.state` | `list<float32>` (D=14) | proprioceptive state `q_t` |
+| `action` | `list<float32>` (D=14) | action — **same value as `observation.state`** per frame (`same_frame`) |
+| `task_index` | `int64` | → instruction text via `meta/tasks.jsonl` (no flat instruction column) |
+| `subtask_annotation` | `string` | per-timestep subtask text (the assistant target) |
+| `episode_index`, `frame_index`, `index`, `timestamp` | `int64`/`float32` | indexing |
+
+**Conventions**
+- **14-dim dual-arm**: 6 left-arm joints + 1 left gripper + 6 right-arm joints + 1 right gripper.
+- **`action == observation.state`** each frame (both hold absolute `q_t`); the loader builds the
+  flow-matching target itself: arm dims `action[t+1+i] − state[t]` (delta), gripper dims absolute,
+  then z-scored by `norm_stats_delta/{delta_mu,delta_sigma}`.
+- **Videos**: h264, **true RGB** (no R↔B swap needed), 3 cameras → `cam_high`, `cam_left_wrist`,
+  `cam_right_wrist`.
+- **chunk_size = 30** (action horizon); must match `action_horizon` at eval and the stats shapes.
+
+**How each trainer points at it**
+- **Action training**: `data_path = $QWEN_ACTION_DATA/Dataset_Robotwin_Subtask` (a single dataset).
+- **Full / KI training**: `subtask_data_root = $QWEN_ACTION_DATA` and the embodiment folder is a
+  *child* (see [KI dataset mix](#ki-dataset-mix--streams-children--weights)); the per-embodiment
+  `action_correlation_cholesky.npy` drives the correlated-noise sampler.
+
+---
+
 ## KI dataset mix — streams, children & weights
 
 KI / full training (`src/configs/full_training_config.py`) mixes **two streams** per step:
