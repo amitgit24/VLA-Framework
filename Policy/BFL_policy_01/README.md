@@ -239,22 +239,64 @@ bash "eval_behaviour_code.sh" <checkpoint_path> handover_block ckpt 0
 Policy/BFL_policy_01/checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX
 ```
 
-**Parameters to set in `eval_behaviour_code.sh`:**
-```bash
-task_name=${2:-"handover_block"}        # RoboTwin task to evaluate
-policy_name="deploy_policy_behaviour_code"
-model_used="Qwen_action_expert_behaviour_code"
-run_id="run_layer28_action_expert"      # label for the run (groups results)
-run_i="1_iteration"                     # iteration label
-task_config="demo_randomized"           # RoboTwin task config
-```
+### Parameters you can change
 
-### Stats
-Place the stats of **whichever dataset you trained/are evaluating on** under
-`inference/Simulation_eval/data_stats/<your_dataset>/`, including whichever files the
-policy requires (`dataset_stats.json` and the `norm_stats_delta/` files such as
-`action_correlation_cholesky.npy`, `action_mu.npy`, `action_sigma.npy`). The script's
-`stats_path` (in `deploy_policy_behaviour_code.yml` / resolved per task) must point here.
+Eval is driven by two files in `eval script/`. **(A)** `eval_behaviour_code.sh` controls the
+run setup; **(B)** `deploy_policy_behaviour_code.yml` controls the inference / behavioral knobs.
+
+**A. `eval_behaviour_code.sh`**
+
+CLI args — `bash eval_behaviour_code.sh <model_path> [task_name] [ckpt_label] [gpu_id]`:
+
+| Arg | Meaning | Default |
+|---|---|---|
+| `$1 model_path` | checkpoint dir (`model.safetensors` + `action_expert.pth` + `mixed_transform.pth`) | required |
+| `$2 task_name` | RoboTwin task to evaluate | `handover_block` |
+| `$3 ckpt_label` | checkpoint label (groups results) | `checkpoint` |
+| `$4 gpu_id` | GPU index | `0` |
+
+Run-config vars (top of the script):
+
+| Var | Meaning | Default |
+|---|---|---|
+| `model_used` | policy/run group folder under `eval_result/` | `BFL_policy_01` |
+| `run_id` | experiment id (results subfolder) | `Experiment_01` |
+| `run_i` | iteration label | `1_iteration` |
+| `task_config` | task distribution: `demo_randomized` (training data) or `demo_clean` | `demo_randomized` |
+| `test_num` | number of episodes evaluated for the task | `20` |
+| `seed` | RNG seed (reproducibility) | `42` |
+| `attn_layer` | action-expert attention layers — **keep `28`** (must match training) | `28` |
+| `use_soft_inpainting` / `use_cubic_spline` / `use_gripper_correction` | behavioral-trick toggles (experimentation) | `False` |
+
+> Stats are loaded **per task** from `data_stats/Robotwin_<task_name>/norm_stats_delta` — the
+> script errors if absent (generate them first). `FRESH_START=1 bash eval_behaviour_code.sh …`
+> ignores the auto-resume and restarts from the first seed.
+
+**B. `deploy_policy_behaviour_code.yml`** (inference + behavioral tricks)
+
+| Param | Meaning | Default |
+|---|---|---|
+| `num_denoise_steps` | flow-matching denoising steps at inference | `20` |
+| `action_horizon` | predicted action-chunk length — **must match training `chunk_size`** | `30` |
+| `action_step` | base actions executed per inference (ignored when behavioral tricks are on) | `20` |
+| `action_type` | `"delta"` (matches the training delta convention) | `delta` |
+| `use_ema` | use EMA weights | `false` |
+| `custom_instruction` | override the task instruction text (`""` = use the task's) | `""` |
+| `actions_to_execute` (H_e) | number of raw actions chunked | `26` |
+| `execute_in_n_steps` | real-world steps to compress H_e into | `10` |
+| `actions_to_keep` (n_fixed) | future actions kept for soft-inpainting | `4` |
+| `time_threshold_inpaint` | inpainting time threshold | `0.3` |
+| `gripper_var_threshold` | skip spline compression above this single-step gripper change | `0.3` |
+| `swap_rb_channels` | swap R↔B before feeding images — **keep `false`** (our videos are already RGB) | `false` |
+| `debug_video_path` | save an mp4 of the frames fed to the model (debug); `""` = skip | `""` |
+
+### Stats (per task — required)
+The script loads stats **per task** from
+`inference/Simulation_eval/data_stats/Robotwin_<task_name>/norm_stats_delta/` and **errors if
+they are missing**. For each task you evaluate, place the dataset's stats there:
+`norm_stats_delta/` (`action_correlation_cholesky.npy`, `action_mu.npy`, `action_sigma.npy`,
+`delta_mu.npy`, `delta_sigma.npy`) plus `dataset_stats.json` in the task folder. These come from
+the converted dataset (`step2a`/`step2b`); copy/rename them per task as needed.
 
 ### Results
 Written to `inference/Simulation_eval/eval_result/<model_used>/<run_id>/<ckpt>/<task>/`.
