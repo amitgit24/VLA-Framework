@@ -24,6 +24,35 @@ All three read hyperparameters from a config in `src/configs/` and overrides fro
 
 ---
 
+## Machine setup — `paths.env` (do this first, every fresh clone)
+
+All scripts read machine-specific paths from environment variables (resolved in `paths.py`).
+They are **not** committed (only `paths.env.example` is), so on a new clone you **must create and
+source `paths.env` before launching anything**:
+
+```bash
+cd Policy/BFL_policy_01
+cp paths.env.example paths.env     # 1) create your machine's path file
+nano paths.env                     # 2) fill in the values below
+source paths.env                   # 3) load them (re-run in every new shell)
+```
+
+What to put in `paths.env` and why:
+
+| Variable | What to set it to | Purpose / used by |
+|---|---|---|
+| `QWEN_BASE_MODEL` | dir of raw **Qwen3-VL-2B-Instruct** weights (real `model.safetensors` ≈4.25 GB, **not** a git-LFS pointer) | base model for **pretraining** (mode 1) |
+| `QWEN_PRETRAIN_DATA` | pretraining dataset root (contains `Dataset_Subtask/`, `Dataset_Action/`, `Dataset_web/`) | data for **pretraining** (mode 1) |
+| `QWEN_ACTION_DATA` | folder containing the embodiment dataset(s), e.g. holds `Dataset_Robotwin_Subtask/` | data for **action** + **full/KI** training (modes 2–3) |
+| `QWEN_OUTPUT_DIR` | where checkpoints are written (optional — defaults to `<repo>/checkpoints`) | all modes |
+
+> **If you skip this**, `model_path`/`data_path` resolve to empty strings and training crashes
+> with `Unrecognized processing class … Can't instantiate a processor`. After `source paths.env`,
+> the launcher banner should show **non-empty** `model :` and `data :` lines — if they're blank,
+> `paths.env` wasn't created/sourced (or a variable is empty).
+
+---
+
 ## 1. QWEN pretraining (the base model)
 
 - **Launch:** `scripts/launch_qwen_pretraining.sh` → `scripts/run_qwen_pretraining.py`
