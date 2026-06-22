@@ -34,7 +34,7 @@ Usage
     from data.action_training_pipeline import build_joint_dataloaders
     from transformers import AutoProcessor
 
-    config = get_config("joint_frozen_robotwin")
+    config = get_config("qwen_frozen_action_training")
     processor = AutoProcessor.from_pretrained(config.model_path, trust_remote_code=True)
     train_loader, val_loader = build_joint_dataloaders(config, processor, rank=0, world_size=1)
 """

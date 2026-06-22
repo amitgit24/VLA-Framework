@@ -231,7 +231,6 @@ source paths.env
    ```bash
    NUM_GPUS=1 bash scripts/launch_action_training.sh                              # use 1 GPU
    bash scripts/launch_action_training.sh --override max_steps=5000 batch_size=4  # quick override
-   CONFIG_NAME=joint_full_robotwin bash scripts/launch_action_training.sh         # train VLM+expert jointly
    ```
 4. **Checkpoints** land in `checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX`
    (each has `model.safetensors` + `action_expert.pth` + `mixed_transform.pth`).
@@ -241,7 +240,7 @@ source paths.env
 | Mode | Launch | Default config | Edit hyperparams in | Output |
 |---|---|---|---|---|
 | Pretraining | `scripts/launch_qwen_pretraining.sh` | `qwen_pretrain` | `env/qwen_pretrain.env` · `qwen_pretraining_config.py` | `checkpoints/QWEN_pretraining_checkpoint/` |
-| Action (frozen) | `scripts/launch_action_training.sh` | `joint_frozen_robotwin` | `env/action_training.env` · `action_training_config.py` | `checkpoints/qwen_action_expert_frozen_vlm/` |
+| Action (frozen) | `scripts/launch_action_training.sh` | `qwen_frozen_action_training` | `env/action_training.env` · `action_training_config.py` | `checkpoints/qwen_action_expert_frozen_vlm/` |
 | Full / KI | `scripts/launch_full_training.sh` | `ki_robotwin_full` | `env/full_training.env` · `full_training_config.py` | `checkpoints/qwen_ki_joint__robotwin_full/` |
 
 All launchers accept `NUM_GPUS=N`, `CONFIG_NAME=<name>`, and `--override key=value …`

@@ -18,7 +18,7 @@
 #   bash scripts/launch_action_training.sh
 #
 # Choose a different config (see: python scripts/run_action_training.py --list):
-#   CONFIG_NAME=joint_full_robotwin bash scripts/launch_action_training.sh
+#   CONFIG_NAME=qwen_frozen_action_training_subset bash scripts/launch_action_training.sh
 #
 # Override a single hyperparameter without editing the config:
 #   bash scripts/launch_action_training.sh --override max_steps=5000
@@ -36,7 +36,7 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
 PROJECT_DIR="$( cd "$SCRIPT_DIR/.." && pwd )"
 
 # --- Config name (edit here or override via env var) ---
-CONFIG_NAME=${CONFIG_NAME:-joint_frozen_robotwin}
+CONFIG_NAME=${CONFIG_NAME:-qwen_frozen_action_training}
 NUM_GPUS=${NUM_GPUS:-2}
 
 # --- Activate conda env ----------------------------------------------------

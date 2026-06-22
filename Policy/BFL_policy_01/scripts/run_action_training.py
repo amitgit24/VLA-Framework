@@ -12,11 +12,11 @@ Launch (single GPU):
 
 Launch (multi-GPU via accelerate):
     accelerate launch --config_file configs/accelerate_config.yaml \
-        --num_processes 2 scripts/run_action_training.py --config-name joint_frozen_robotwin
+        --num_processes 2 scripts/run_action_training.py --config-name qwen_frozen_action_training
 
 Override any config field at the command line:
     accelerate launch ... scripts/run_action_training.py \
-        --config-name joint_frozen_robotwin \
+        --config-name qwen_frozen_action_training \
         --override max_steps=5000 use_wandb=False
 
 List all available configs:

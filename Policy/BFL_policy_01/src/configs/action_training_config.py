@@ -1,16 +1,17 @@
 """
-Joint / Frozen-VLM Training — Named Config Registry
-====================================================
-Owns all configuration for src/train.py.
+Action Training — Named Config Registry
+=======================================
+Owns all configuration for action training (src/train_action_training.py):
+**freeze the Qwen VLM backbone and train only the Action Expert** (flow-matching head).
 
-Two sub-modes exist inside train.py — both use this config file:
-  --freeze_vlm = True   Action Expert trained alone, VLM backbone frozen.
-  --freeze_vlm = False  VLM and Action Expert trained jointly.
+Joint VLM + Expert training (Qwen on CE loss + Action Expert on flow matching, with
+Knowledge Insulation) is a separate mode — see src/configs/full_training_config.py /
+scripts/launch_full_training.sh.
 
 Usage
 -----
-    accelerate launch --num_processes=2 scripts/run_action_training.py --config-name joint_frozen_robotwin
-    accelerate launch --num_processes=2 scripts/run_action_training.py --config-name joint_frozen_robotwin \
+    accelerate launch --num_processes=2 scripts/run_action_training.py --config-name qwen_frozen_action_training
+    accelerate launch --num_processes=2 scripts/run_action_training.py --config-name qwen_frozen_action_training \
         --override max_steps=1000 use_wandb=False
 
 Adding a new experiment
@@ -132,48 +133,35 @@ class JointTrainConfig:
 CONFIGS: dict[str, JointTrainConfig] = {
 
     # ── Frozen VLM — only train Action Expert (recommended starting point) ─
-    "joint_frozen_robotwin": JointTrainConfig(
-        name="joint_frozen_robotwin",
+    "qwen_frozen_action_training": JointTrainConfig(
+        name="qwen_frozen_action_training",
         output_dir=f"{_OUTPUT_BASE}/qwen_action_expert_frozen_vlm",
         freeze_vlm=True,
         use_wandb=True,
-        wandb_name="joint_frozen_robotwin",
+        wandb_name="qwen_frozen_action_training",
         description="Action Expert only, frozen VLM backbone",
     ),
 
     # ── Frozen VLM on episode subset (4500–4999) ─────────────────────────
-    "joint_frozen_robotwin_subset": JointTrainConfig(
-        name="joint_frozen_robotwin_subset",
+    "qwen_frozen_action_training_subset": JointTrainConfig(
+        name="qwen_frozen_action_training_subset",
         output_dir=f"{_OUTPUT_BASE}/qwen_action_expert_frozen_vlm_subset",
         freeze_vlm=True,
         start_episode=4500,
         end_episode=4999,
         max_steps=10_000,
         use_wandb=True,
-        wandb_name="joint_frozen_subset",
+        wandb_name="qwen_frozen_action_training_subset",
     ),
 
     # ── Resume from an existing checkpoint ───────────────────────────────
-    "joint_frozen_robotwin_resume": JointTrainConfig(
-        name="joint_frozen_robotwin_resume",
+    "qwen_frozen_action_training_resume": JointTrainConfig(
+        name="qwen_frozen_action_training_resume",
         output_dir=f"{_OUTPUT_BASE}/qwen_action_expert_frozen_vlm",
         freeze_vlm=True,
         resume_from_checkpoint=f"{_OUTPUT_BASE}/qwen_action_expert_frozen_vlm/checkpoint-REPLACE_WITH_STEP",
         use_wandb=True,
-        wandb_name="joint_frozen_robotwin",
-    ),
-
-    # ── Full joint training — VLM + Expert trained together ──────────────
-    "joint_full_robotwin": JointTrainConfig(
-        name="joint_full_robotwin",
-        output_dir=f"{_OUTPUT_BASE}/qwen_action_expert_joint",
-        freeze_vlm=False,
-        gradient_checkpointing=True,   # needed when VLM is trainable
-        batch_size=4,
-        gradient_accumulation_steps=16,
-        learning_rate=1e-4,
-        use_wandb=True,
-        wandb_name="joint_full_robotwin",
+        wandb_name="qwen_frozen_action_training",
     ),
 
     # ── Debug run ─────────────────────────────────────────────────────────
