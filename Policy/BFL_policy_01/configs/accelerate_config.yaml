@@ -1,17 +1,35 @@
-compute_environment: LOCAL_MACHINE
-debug: false
-distributed_type: MULTI_GPU
-downcast_bf16: 'no'
-enable_cpu_affinity: false
-gpu_ids: all
-machine_rank: 0
-main_training_function: main
-mixed_precision: bf16
-num_machines: 1
+# =============================================================================
+# HuggingFace Accelerate launch config — HOW training is run (not hyperparameters).
+# Used by `accelerate launch --config_file configs/accelerate_config.yaml ...`.
+#
+# Accelerate is a general launcher supporting many setups (single/multi-GPU,
+# multi-node, TPU, CPU, DeepSpeed, FSDP), so this file lists the FULL schema even
+# though most fields are just defaults for our plain multi-GPU setup. Day-to-day,
+# only `num_processes`, `distributed_type`, and `mixed_precision` matter.
+#
+# NOTE: the launch scripts pass `--num_processes $NUM_GPUS`, which OVERRIDES the
+# value below — e.g. `NUM_GPUS=1 bash scripts/launch_*.sh`.
+# =============================================================================
+
+compute_environment: LOCAL_MACHINE   # running locally (not SageMaker/cloud)
+debug: false                         # extra debug logging off
+distributed_type: MULTI_GPU          # plain multi-GPU DDP (not DeepSpeed/FSDP/TPU)
+downcast_bf16: 'no'                  # don't force-downcast certain ops to bf16
+enable_cpu_affinity: false           # don't pin processes to specific CPU cores
+gpu_ids: all                         # use all visible GPUs
+machine_rank: 0                      # this node's index (only matters for multi-node)
+main_training_function: main         # entry function name (for notebook launches)
+mixed_precision: bf16                # compute in bfloat16
+num_machines: 1                      # single node (one computer)
+# num_processes = number of parallel worker processes = number of GPUs used.
+# Data-parallel DDP: each process holds a FULL model copy on its own GPU, trains on
+# a shard of the batch, and gradients are all-reduced (averaged) across processes.
+# Effective batch = batch_size x num_processes x gradient_accumulation_steps.
+# Set to your GPU count: 1 for single-GPU, 2 for two, 4 for four, ...
 num_processes: 2
-rdzv_backend: static
-same_network: true
-tpu_env: []
-tpu_use_cluster: false
-tpu_use_sudo: false
-use_cpu: false
+rdzv_backend: static                 # multi-node rendezvous backend (unused on 1 node)
+same_network: true                   # nodes share a network (unused on 1 node)
+tpu_env: []                          # TPU-only (unused — we run on GPU)
+tpu_use_cluster: false               # TPU-only (unused)
+tpu_use_sudo: false                  # TPU-only (unused)
+use_cpu: false                       # use GPU, not CPU
