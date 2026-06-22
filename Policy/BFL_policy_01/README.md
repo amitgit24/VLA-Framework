@@ -48,6 +48,46 @@ Policy/BFL_policy_01/checkpoints/QWEN_pretraining_checkpoint/checkpoint-30000
 This is the base for **both** action training and full training (`model_path` default in
 their configs points here).
 
+### Run pretraining — step by step
+
+**A) From scratch (from the base model)**
+```bash
+conda activate qwen3vl
+cd Policy/BFL_policy_01
+
+# 1) machine paths (one-time). QWEN_BASE_MODEL = raw Qwen3-VL-2B-Instruct weights dir;
+#    QWEN_PRETRAIN_DATA = Pre-Training_dataset (Dataset_Subtask/ Dataset_Action/ Dataset_web/).
+cp paths.env.example paths.env        # then fill in the values
+source paths.env
+
+# 2) (optional) tweak env/qwen_pretrain.env  (QP_max_steps, QP_batch_size, QP_learning_rate, …)
+
+# 3) launch (config: qwen_pretrain — model_path defaults to QWEN_BASE_MODEL)
+bash scripts/launch_qwen_pretraining.sh
+#    options:
+NUM_GPUS=1 bash scripts/launch_qwen_pretraining.sh
+bash scripts/launch_qwen_pretraining.sh --override max_steps=30000 batch_size=8
+```
+Checkpoints are written every `QP_save_steps` (default 1000) to
+`checkpoints/QWEN_pretraining_checkpoint/checkpoint-XXXXX`. Training the default
+`max_steps=30000` produces **checkpoint-30000**.
+
+> The base weights must be a real `model.safetensors` (≈4.25 GB) — not a git-LFS pointer.
+
+**B) Resume from checkpoint-30000**
+
+Use the `qwen_pretrain_resume` config and point `resume_from_checkpoint` at the step.
+To actually keep training you must also raise `max_steps` above 30000 (otherwise it's
+already complete):
+```bash
+CONFIG_NAME=qwen_pretrain_resume bash scripts/launch_qwen_pretraining.sh \
+  --override resume_from_checkpoint=$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000 \
+            max_steps=60000
+```
+(or edit `resume_from_checkpoint` in `src/configs/qwen_pretraining_config.py` —
+replace `checkpoint-REPLACE_WITH_STEP` with `checkpoint-30000`). Training continues from
+step 30000 and keeps saving into the same `QWEN_pretraining_checkpoint/` dir.
+
 ---
 
 ## 2. The Action Expert
