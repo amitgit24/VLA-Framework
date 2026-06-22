@@ -359,16 +359,15 @@ def train(args):
 
     from accelerate import DistributedDataParallelKwargs
 
-    # If VLM is frozen, we know exactly which parameters are being trained (Expert + Transform).
-    # Disabling find_unused_parameters saves time and enables static_graph for extra speed.
-    if args.freeze_vlm:
-        ddp_kwargs = DistributedDataParallelKwargs(
-            find_unused_parameters=False, static_graph=True
-        )
-    else:
-        ddp_kwargs = DistributedDataParallelKwargs(
-            find_unused_parameters=True, static_graph=False
-        )
+    # static_graph=True is INCOMPATIBLE with gradient accumulation: accelerator.accumulate()
+    # puts the DDP modules in no_sync() for the non-boundary micro-steps, which violates
+    # static_graph's "identical graph every backward" contract and triggers
+    # `expect_autograd_hooks_ INTERNAL ASSERT FAILED` (reducer.cpp). The dummy-batch fallback
+    # also runs a different (VLM-only) graph than a real step. So we use
+    # find_unused_parameters=True / static_graph=False in BOTH modes.
+    ddp_kwargs = DistributedDataParallelKwargs(
+        find_unused_parameters=True, static_graph=False
+    )
     init_kwargs = InitProcessGroupKwargs(timeout=timedelta(minutes=60))
     dataloader_config = DataLoaderConfiguration(
         dispatch_batches=False, split_batches=False
