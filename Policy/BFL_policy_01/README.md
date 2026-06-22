@@ -304,6 +304,44 @@ source paths.env
 4. **Checkpoints** land in `checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX`
    (each has `model.safetensors` + `action_expert.pth` + `mixed_transform.pth`).
 
+### Example: full / KI training (VLM + Expert jointly), step by step
+
+KI = full joint training: the Qwen backbone is trained on CE (subtask + web text) while the
+Action Expert is trained on flow matching, with Knowledge Insulation (stop-grad) between them.
+
+1. **Point at your data** — set `QWEN_ACTION_DATA` (in `paths.env`) to the folder that holds the
+   embodiment dataset(s); the subtask stream reads `$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask`.
+   For full/KI training this folder must contain **only** embodiment folders (strict
+   child-weights), each with `norm_stats_delta/action_correlation_cholesky.npy` — see
+   [KI dataset mix](#ki-dataset-mix--streams-children--weights).
+2. **Set the starting checkpoint** — KI starts from the pretraining output (`checkpoint-30000`).
+   The config default is `$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000`. If your
+   checkpoint lives elsewhere, set `FT_model_path` in `env/full_training.env` to the exact folder:
+   ```bash
+   # env/full_training.env
+   export FT_model_path="/abs/path/to/checkpoints/checkpoint-30000"
+   ```
+   > The folder must contain `config.json` + `preprocessor_config.json` + `model.safetensors`.
+   > If the path doesn't exist, `transformers` treats it as a Hugging Face repo id and fails with
+   > `HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name'` — that
+   > error means the checkpoint path is wrong, not that it's trying to download anything.
+3. **(Optional) tweak hyperparameters** in `env/full_training.env` (e.g. `FT_max_steps`,
+   `FT_batch_size`, `FT_gradient_accumulation_steps`, `FT_action_loss_weight`, the mix weights
+   `FT_subtask_weight`/`FT_web_weight`).
+4. **Launch:**
+   ```bash
+   bash scripts/launch_full_training.sh
+   ```
+   Common options:
+   ```bash
+   NUM_GPUS=1 bash scripts/launch_full_training.sh                                   # use 1 GPU
+   bash scripts/launch_full_training.sh --override max_steps=5000 batch_size=2       # quick override
+   CONFIG_NAME=ki_debug bash scripts/launch_full_training.sh                         # tiny smoke run
+   ```
+   > KI is heavier than action training (VLM unfrozen, `batch 4 × GA 16` by default). If you OOM,
+   > lower `FT_batch_size` / raise `FT_gradient_accumulation_steps`, or enable gradient checkpointing.
+5. **Checkpoints** land in `checkpoints/qwen_ki_joint__robotwin_full/checkpoint-XXXXX`.
+
 ### The other modes work the same way — just a different script / config / env
 
 | Mode | Launch | Default config | Edit hyperparams in | Output |
