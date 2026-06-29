@@ -11,7 +11,7 @@ The framework is organized into three independent segments:
 
 | Segment | Path | Purpose |
 |---|---|---|
-| **Dataset** | [`Dataset/`](Dataset/) | Data for pre-training and post-training the Qwen-Action-Expert model, plus **refined RoboTwin data** with team-authored **subtasks**. |
+| **Dataset** | [`Dataset/`](Dataset/) | Data for pre-training and post-training the BFL_policy_01 model, plus **refined RoboTwin data** with team-authored **subtasks**. |
 | **Policy** | [`Policy/`](Policy/) | The VLA policies (each self-contained, with its own environment). |
 | **Simulation** | [`RoboTwin_Evaluation/`](RoboTwin_Evaluation/) | RoboTwin-based simulation to evaluate policies trained on the RoboTwin dataset. |
 
@@ -21,7 +21,7 @@ internals.
 
 ### Dataset
 [`Dataset/`](Dataset/) contains the datasets used to **pre-train** and
-**post-train** the Qwen-Action-Expert model. It also ships the **RoboTwin data**
+**post-train** the BFL_policy_01 model. It also ships the **RoboTwin data**
 used across the framework, which the team has **refined** and augmented with
 **subtask annotations**.
 
@@ -38,7 +38,7 @@ folder with its own environment and instructions:
 | Policy | Folder | Notes |
 |---|---|---|
 | **π0.5 (Pi_05)** | [`Policy/Pi_05/`](Policy/Pi_05/) | Fully wired RoboTwin data → train → eval pipeline. See [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md). |
-| **BFL_policy_01** (Qwen-Action-Expert) | [`Policy/BFL_policy_01/`](Policy/BFL_policy_01/) | The framework's primary action-expert model. |
+| **BFL_policy_01** (BFL_policy_01) | [`Policy/BFL_policy_01/`](Policy/BFL_policy_01/) | The framework's primary action-expert model. |
 | **H-RDT** | [`Policy/HRDT/`](Policy/HRDT/) | Diffusion-transformer manipulation policy. |
 | **ABot-Manipulation** | [`Policy/ABot-Manipulation/`](Policy/ABot-Manipulation/) | ABot manipulation policy. |
 | **your_policy** | [`Policy/your_policy/`](Policy/your_policy/) | Template for integrating a new open-source policy. |
@@ -65,6 +65,53 @@ The framework was **built and tested on**:
 > you set it up on a different OS, CUDA version, or GPU architecture, expect
 > possible **version mismatches** (PyTorch, CuRobo, Vulkan, pytorch3d, mplib) that
 > need manual attention. Match versions to your hardware before filing issues.
+
+### Estimating VRAM & RAM for training
+
+Two separate budgets: **VRAM** (GPU) is set by the *model + optimizer + activations*;
+**system RAM** (CPU) is set by the *data loader*, not by the total dataset size.
+
+**Worked example** — a π0.5-style model: **Qwen ~2B backbone + ~300M action expert ≈ 2.3B params**.
+
+**VRAM (GPU memory).** For full fine-tuning with AdamW in bf16 mixed precision, the
+per-parameter cost is roughly:
+
+| Item | Bytes / param |
+|---|---|
+| weights (bf16) | 2 |
+| gradients (bf16) | 2 |
+| Adam states `m`,`v` (fp32) | 8 |
+| fp32 master weights | 4 |
+| **total** | **≈ 16** |
+
+- **Full fine-tune:** `2.3e9 × 16 B ≈ 37 GB` for model+optimizer **+ activations**
+  (batch × image/sequence tokens) → **≈ 70 GB total → A100 80GB / H100**.
+- **LoRA:** the 2.3B base is **frozen** (only 2 B/param ≈ ~5 GB; no grads/optimizer
+  for it); adapters are tiny. But **activations still flow through the full model**,
+  which dominates → **≈ 22 GB → RTX 4090**.
+- **Inference:** weights (bf16) + KV/activations → **≈ 8 GB**.
+
+Levers to fit a smaller GPU: lower `batch_size`, shard with `fsdp_devices > 1`
+(model parallel, ~VRAM ÷ N), use **LoRA**, enable gradient checkpointing, or use
+fewer/smaller camera images.
+
+**System RAM (for loading data).** LeRobot **memory-maps** the parquet files, so you
+do **not** need RAM equal to the dataset size (your data can be TBs on disk). RAM
+scales with how many samples are *in flight* in the data loader:
+
+```
+RAM ≈ baseline (a few GB) + num_workers × prefetch × batch_size × per_sample_bytes
+per_sample_bytes ≈ Σ_cameras (3 × H × W) decoded uint8  +  state/action floats
+```
+
+Example: 3 cameras × `3×480×640` ≈ **~8 MB per decoded sample**; with `batch_size=32`,
+~10 workers and a small prefetch/shuffle buffer that's a few GB in flight, so
+**~32–64 GB system RAM is comfortable**. Raise it if you increase workers, the
+shuffle buffer, image resolution, or camera count.
+
+> Rule of thumb: **VRAM** follows the *model size* (params × 16 B for full FT, plus
+> activations); **system RAM** follows the *batch in flight* (workers × batch ×
+> image size), **not** the dataset size on disk.
 
 ---
 
@@ -190,7 +237,7 @@ each policy specifies them inside its folder.
 - **π0.5:** start with [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) — full
   guide for environment setup, RoboTwin data conversion, training, wandb, and
   evaluation in simulation.
-- **BFL_policy_01 (Qwen-Action-Expert):** start with
+- **BFL_policy_01 :** start with
   [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md) — Qwen3-VL
   action-expert: `qwen-action` env setup, dataset conversion
   ([`data_conversion/`](Policy/BFL_policy_01/data_conversion/)), pre-/post-training,
