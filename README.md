@@ -71,33 +71,62 @@ The framework was **built and tested on**:
 Two separate budgets: **VRAM** (GPU) is set by the *model + optimizer + activations*;
 **system RAM** (CPU) is set by the *data loader*, not by the total dataset size.
 
-**Worked example** — a π0.5-style model: **Qwen ~2B backbone + ~300M action expert ≈ 2.3B params**.
+#### π0.5's published requirements (reference)
 
-**VRAM (GPU memory).** For full fine-tuning with AdamW in bf16 mixed precision, the
-per-parameter cost is roughly:
+From the [`Policy/Pi_05`](Policy/Pi_05/) README — single GPU (multi-GPU model
+parallelism via `fsdp_devices` lowers per-GPU memory; multi-node not yet supported):
 
-| Item | Bytes / param |
+| Mode | Memory required | Example GPU |
+|---|---|---|
+| Inference | > 8 GB | RTX 4090 |
+| Fine-Tuning (LoRA) | > 22.5 GB | RTX 4090 |
+| Fine-Tuning (Full) | > 70 GB | A100 (80GB) / H100 |
+
+#### How those numbers are calculated (worked example)
+
+VRAM = **model states** (exact, from parameter count) **+ activations** (variable).
+Take a π0.5-style model: **Qwen ~2B + ~300M action expert → N ≈ 2.3 billion params**.
+
+**1) Model states — `params × bytes/param` (deterministic arithmetic):**
+
+For full fine-tuning with AdamW in bf16 mixed precision, each trained parameter costs:
+
+| Item | Bytes/param |
 |---|---|
 | weights (bf16) | 2 |
 | gradients (bf16) | 2 |
-| Adam states `m`,`v` (fp32) | 8 |
+| Adam `m`,`v` (fp32) | 4 + 4 |
 | fp32 master weights | 4 |
-| **total** | **≈ 16** |
+| **total** | **16** |
 
-- **Full fine-tune:** `2.3e9 × 16 B ≈ 37 GB` for model+optimizer **+ activations**
-  (batch × image/sequence tokens) → **≈ 70 GB total → A100 80GB / H100**.
-- **LoRA:** the 2.3B base is **frozen** (only 2 B/param ≈ ~5 GB; no grads/optimizer
-  for it); adapters are tiny. But **activations still flow through the full model**,
-  which dominates → **≈ 22 GB → RTX 4090**.
-- **Inference:** weights (bf16) + KV/activations → **≈ 8 GB**.
+- **Full FT:** `2.3e9 × 16 B = 36.8 GB`
+- **LoRA:** base is **frozen** → only bf16 weights `2.3e9 × 2 B = 4.6 GB` (adapters add <1 GB)
+- **Inference:** bf16 weights only → `2.3e9 × 2 B = 4.6 GB`
 
-Levers to fit a smaller GPU: lower `batch_size`, shard with `fsdp_devices > 1`
-(model parallel, ~VRAM ÷ N), use **LoRA**, enable gradient checkpointing, or use
+**2) Activations — the variable part (can't come from param count):**
+
+Activations scale with **batch size × token count** (image patches + text + action
+horizon) and are reduced by gradient checkpointing. This is the term you add on top
+of model states, and it's what makes the published numbers larger than step 1:
+
+| Mode | Model states (computed) | + Activations / overhead | ≈ Total (π0.5 table) |
+|---|---|---|---|
+| Full FT | 36.8 GB | ~30 GB at their batch | **> 70 GB** |
+| LoRA | 4.6 GB (frozen base) | ~18 GB (full fwd/bwd still runs) | **> 22.5 GB** |
+| Inference | 4.6 GB | KV-cache + activations | **> 8 GB** |
+
+So the `params × bytes` part is exact; the gap to π0.5's figures **is** the activation
+memory at their chosen batch/image settings — not a fudge factor.
+
+**Levers to shrink VRAM:** lower `batch_size`, shard with `fsdp_devices > 1`
+(≈ model-states ÷ N), use **LoRA**, enable gradient checkpointing, or use
 fewer/smaller camera images.
 
-**System RAM (for loading data).** LeRobot **memory-maps** the parquet files, so you
-do **not** need RAM equal to the dataset size (your data can be TBs on disk). RAM
-scales with how many samples are *in flight* in the data loader:
+#### System RAM (for loading data)
+
+LeRobot **memory-maps** the parquet files, so you do **not** need RAM equal to the
+dataset size (your data can be TBs on disk). RAM scales with how many samples are
+*in flight* in the data loader:
 
 ```
 RAM ≈ baseline (a few GB) + num_workers × prefetch × batch_size × per_sample_bytes
