@@ -82,45 +82,24 @@ parallelism via `fsdp_devices` lowers per-GPU memory; multi-node not yet support
 | Fine-Tuning (LoRA) | > 22.5 GB | RTX 4090 |
 | Fine-Tuning (Full) | > 70 GB | A100 (80GB) / H100 |
 
-#### How those numbers are calculated (worked example)
+#### What determines the VRAM you need
 
-VRAM = **model states** (exact, from parameter count) **+ activations** (variable).
-Take a π0.5-style model: **Qwen ~2B + ~300M action expert → N ≈ 2.3 billion params**.
+VRAM for a given model is driven by these factors (not a single formula — they vary
+per model and config):
 
-**1) Model states — `params × bytes/param` (deterministic arithmetic):**
+- **Trainable parameter count** — full fine-tuning updates all weights (most memory);
+  **LoRA** trains a small adapter on a frozen backbone (much less); **inference** stores
+  weights only (least).
+- **What's kept per parameter during training** — beyond the weights, the optimizer
+  (AdamW) also stores **gradients + momentum/variance states**, which multiply the
+  per-parameter memory versus inference.
+- **Numerical precision** — bf16/fp16 vs fp32 changes how many bytes each value takes.
+- **Activation memory** — grows with **batch size, image resolution, number of cameras,
+  sequence/token length, and action horizon**; lowered by **gradient checkpointing**.
+- **Parallelism** — sharding across GPUs via **`fsdp_devices`** reduces per-GPU memory.
 
-For full fine-tuning with AdamW in bf16 mixed precision, each trained parameter costs:
-
-| Item | Bytes/param |
-|---|---|
-| weights (bf16) | 2 |
-| gradients (bf16) | 2 |
-| Adam `m`,`v` (fp32) | 4 + 4 |
-| fp32 master weights | 4 |
-| **total** | **16** |
-
-- **Full FT:** `2.3e9 × 16 B = 36.8 GB`
-- **LoRA:** base is **frozen** → only bf16 weights `2.3e9 × 2 B = 4.6 GB` (adapters add <1 GB)
-- **Inference:** bf16 weights only → `2.3e9 × 2 B = 4.6 GB`
-
-**2) Activations — the variable part (can't come from param count):**
-
-Activations scale with **batch size × token count** (image patches + text + action
-horizon) and are reduced by gradient checkpointing. This is the term you add on top
-of model states, and it's what makes the published numbers larger than step 1:
-
-| Mode | Model states (computed) | + Activations / overhead | ≈ Total (π0.5 table) |
-|---|---|---|---|
-| Full FT | 36.8 GB | ~30 GB at their batch | **> 70 GB** |
-| LoRA | 4.6 GB (frozen base) | ~18 GB (full fwd/bwd still runs) | **> 22.5 GB** |
-| Inference | 4.6 GB | KV-cache + activations | **> 8 GB** |
-
-So the `params × bytes` part is exact; the gap to π0.5's figures **is** the activation
-memory at their chosen batch/image settings — not a fudge factor.
-
-**Levers to shrink VRAM:** lower `batch_size`, shard with `fsdp_devices > 1`
-(≈ model-states ÷ N), use **LoRA**, enable gradient checkpointing, or use
-fewer/smaller camera images.
+**Levers to shrink VRAM:** lower `batch_size`, raise `fsdp_devices`, use **LoRA**,
+enable gradient checkpointing, or use fewer/smaller camera images.
 
 #### System RAM (for loading data)
 
