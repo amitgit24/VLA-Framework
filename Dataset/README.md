@@ -171,147 +171,195 @@ pip install -r requirements-data-collection.txt
 > unpin it. Hardware-specific extras (ALOHA / Dynamixel / Feetech / RealSense) are listed,
 > commented, inside the requirements file — uncomment the ones matching your rig.
 
-Once the env exists, there are two ways to record:
+You record by writing a **small Python script** that drives your own teleop loop and hands
+each frame to LeRobot's `LeRobotDataset` API. This is the only method used here — it works
+for **any** robot (there is no dependency on a built-in robot config), which is why we use it
+for our single-arm rig.
 
-### Option A — the built-in `control_robot.py` record script (recommended)
+The API has exactly three calls:
 
-#### What it is (plain language)
-`control_robot.py` is a **ready-made program that ships with LeRobot**. You run one command
-and it does the whole data-collection session for you: it teleoperates the robot (you move
-the leader arm by hand, the follower copies it), reads the cameras and both arms in sync,
-and writes a complete, training-ready LeRobot v2 dataset (Parquet + MP4 + `meta/`). You do
-not write any code. This is the recommended path **if your robot is one LeRobot already
-knows about** (see the table below).
+| Call | When | What it does |
+|---|---|---|
+| `LeRobotDataset.create(...)` | once, at start | makes the empty dataset + declares the schema (dims, cameras) |
+| `ds.add_frame(frame)` | every timestep | buffers one synchronized frame (state, action, images, task) |
+| `ds.save_episode()` | once per episode | writes that episode's Parquet + MP4 and updates `meta/` |
 
-#### Which robots can it be used for?
-The `--robot.type=<name>` you pass must be a robot LeRobot 0.1.0 has a built-in config for.
-The pinned version supports exactly these (verified in the installed package):
+### B.0 — Understand what each field is (read this first)
 
-| `--robot.type` | Arms | Motors → **state/action dim** | Hardware family | Extras to install |
-|---|---|---|---|---|
-| `so100` | single | 5 arm joints + gripper → **6-dim** | Feetech (low-cost SO-100) | `lerobot[feetech]==0.1.0` |
-| `so101` | single | 5 arm joints + gripper → **6-dim** | Feetech (SO-101) | `lerobot[feetech]==0.1.0` |
-| `koch` | single | 5 arm joints + gripper → **6-dim** | Dynamixel (Koch v1.1) | `lerobot[dynamixel]==0.1.0` |
-| `moss` | single | 5 arm joints + gripper → **6-dim** | Feetech (Moss v1) | `lerobot[feetech]==0.1.0` |
-| `koch_bimanual` | dual | 2×(5+gripper) → **12-dim** | Dynamixel | `lerobot[dynamixel]==0.1.0` |
-| `aloha` | dual | **14-dim** (6 joints + gripper per arm) | Dynamixel (ALOHA/Trossen) | `lerobot[aloha]==0.1.0` |
-| `stretch` | mobile + arm | robot-specific | Hello-Robot Stretch | `lerobot[stretch]==0.1.0` |
-| `lekiwi` | mobile base + arm | robot-specific | Feetech LeKiwi | `lerobot[feetech]==0.1.0` |
+At every timestep you record four things (all captured at the **same instant**):
 
-> ⚠️ **Important for "6-DoF arm + 1 gripper = 7-dim" robots.** The built-in **single-arm**
-> robots (`so100`/`so101`/`koch`/`moss`) are **6-dim** (5 arm joints + gripper), **not**
-> 7-dim. So:
-> - If you own one of those, Option A works out of the box — but your data is **6-dim**, so
->   set the pi05 config's `state_dim`/`action_dim` to **6** and delta mask
->   `make_bool_mask(5, -1)` (see Step 5 / Pi_05 README §2.6).
-> - If you have a **true 6-DoF industrial-style arm + gripper (7-dim)** (UR, xArm, Franka,
->   Piper, etc.), LeRobot 0.1.0 has **no built-in config** for it → Option A cannot drive it.
->   Use **Option B** (write the loop with the `LeRobotDataset` API), or add a custom robot
->   config. The 7-dim pi05 defaults in this repo are aimed at that case.
+| Field in the frame | Where it comes from | Format you must pass |
+|---|---|---|
+| `observation.state` | **follower** arm joint readings (proprioception) | `np.float32` array, shape `(D,)` |
+| `action` | **leader** arm joint readings (the command to learn) | `np.float32` array, shape `(D,)` |
+| `observation.images.<cam>` | each camera frame | `np.uint8` image, `(H,W,3)` (or `(3,H,W)`) |
+| `task` | your language instruction (a plain sentence) | `str`, e.g. `"pick up the bottle"` |
 
-#### How to use it — step by step (no prior experience assumed)
-1. **Install the hardware extras** for your robot (the plain `lerobot==0.1.0` has no motor/
-   camera drivers). In the `lerobot_collect` env, uncomment the matching line in
-   [`requirements-data-collection.txt`](requirements-data-collection.txt) (see the table's
-   "Extras" column) and re-run `pip install -r requirements-data-collection.txt`.
-2. **Plug in** the leader arm, the follower arm, and your USB cameras. Find the serial ports
-   LeRobot should use (it has a helper: `python -m lerobot.scripts.find_motors_bus_port`),
-   then set them in the robot config if they differ from the defaults.
-3. **Calibrate** each arm once (aligns the leader and follower zero positions):
-   ```bash
-   conda activate lerobot_collect
-   python -m lerobot.scripts.control_robot --robot.type=so100 --control.type=calibrate
-   ```
-4. **(Optional) Test teleoperation** before recording — move the leader, watch the follower
-   copy it, and check the camera windows:
-   ```bash
-   python -m lerobot.scripts.control_robot --robot.type=so100 --control.type=teleoperate
-   ```
-5. **Record your dataset.** Note the mode is `--control.type=record` (a config field), and
-   set `--control.repo_id` to the name you will train on (see Step 5.1 about the cache):
-   ```bash
-   python -m lerobot.scripts.control_robot \
-     --robot.type=so100 \                  # ← your robot from the table above
-     --control.type=record \
-     --control.fps=30 \                    # 30 fps for this project
-     --control.repo_id=my_single_arm \     # this becomes the pi05 repo_id (Step 5)
-     --control.single_task="Pick up the bottle and keep it upright." \
-     --control.num_episodes=50 \
-     --control.warmup_time_s=5 \
-     --control.episode_time_s=20 \
-     --control.reset_time_s=10 \
-     --control.push_to_hub=false
-   ```
-   Leaving out `--control.root` writes to LeRobot's cache
-   (`~/.cache/huggingface/lerobot/my_single_arm/`), which is exactly where pi05 looks — see
-   Step 5.1. Add `--control.resume=true` to append more episodes to an existing dataset.
+- **`D` is your robot's dimension:** a true 6-DoF arm + gripper → **`D = 7`** (this repo's
+  single-arm default). A low-cost 5-joint arm + gripper (SO-100/Koch/…) → **`D = 6`**. Keep
+  `state` and `action` the **same** length and order (`[joint1..jointN, gripper]`).
+- **Camera keys:** single-arm uses `cam_high` (3rd-person) and `cam_wrist`. Use exactly these
+  names — pi05's single-arm config expects them (Step 5.2). If you have no wrist camera,
+  record only `cam_high` and drop the `wrist` line in the pi05 config later.
+- **Leader vs follower:** you (human) move the **leader**; the **follower** mirrors it and
+  does the task; the cameras watch the follower. *state = follower, action = leader* (Step 1).
+- **The instruction is the same sentence on every frame** of an episode; keep it identical
+  across all episodes of the same task so the model learns one consistent phrasing.
 
-**During recording, you control it from the keyboard:**
-- **right arrow** — end the current episode early and move to the reset,
-- **left arrow** — discard and re-record the current episode,
-- **Esc** — stop the whole session.
+### B.1 — What you must provide (three hardware functions)
 
-What it produces automatically: synchronized 30 fps frames (cameras + follower→state +
-leader→action), one MP4 per camera, per-episode Parquet, and a maintained `meta/`
-(`info.json`, `tasks.jsonl`, `episodes.jsonl`, stats).
+The script below is complete **except** for three small functions only you can write, because
+they depend on your specific hardware SDK. You fill in how to read your devices:
 
-> **Camera & robot keys must match the format in Step 2.** Configure your cameras so they map
-> to `cam_high` / `cam_left_wrist` / `cam_right_wrist` (dual-arm) or `cam_high` / `cam_wrist`
-> (single-arm). The `--robot.type` sets the state/action dimensions.
+1. `read_follower()` → returns the follower joint vector as `np.float32` shape `(D,)`.
+2. `read_leader()` → returns the leader joint vector as `np.float32` shape `(D,)`.
+3. `read_cameras()` → returns `{"cam_high": rgb, "cam_wrist": rgb}` as `np.uint8` `(H,W,3)`.
 
-> **Codec note:** LeRobot defaults to AV1 (`libsvtav1`), which the decoders used in the
-> `BFL_policy_01` conversion scripts (decord / OpenCV) **cannot read** (those scripts
-> monkeypatch `encode_video_frames` to h264 for this reason). pi05 reads MP4 directly and is
-> more tolerant, but H.264 is the safe choice — verify the produced MP4s are H.264 and
-> re-encode if they are AV1.
+For USB cameras, OpenCV (`cv2.VideoCapture`) covers `read_cameras()`. For the arms, use your
+motor SDK (Dynamixel/Feetech/RealSense/your vendor API) to read joint positions.
 
-### Option B — the `LeRobotDataset` Python API (custom rig)
-
-If your teleop loop is custom, use the dataset API directly. The v2 `LeRobotDataset`
-exposes `create()`, `add_frame()` and `save_episode()`:
+### B.2 — The collection script (copy, then fill the three functions)
 
 ```python
+# collect_single_arm.py  —  run in the `lerobot_collect` env
+import time
+import numpy as np
+import cv2  # for USB cameras; swap for your camera SDK if different
 from lerobot.common.datasets.lerobot_dataset import LeRobotDataset
 
+# ── EDIT THESE ───────────────────────────────────────────────────────────────
+REPO_ID   = "my_single_arm"     # becomes the pi05 repo_id (Step 5). No spaces.
+FPS       = 30                   # sampling rate (this project uses 30)
+D         = 7                    # 7 = 6-DoF arm + gripper; use 6 for a 5-joint arm
+H, W      = 480, 640            # camera resolution you will capture
+NUM_EPISODES    = 50
+EPISODE_SECONDS = 20            # length of each demonstration
+INSTRUCTION     = "pick up the bottle and keep it upright"
+MOTORS = ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6", "gripper"]  # len == D
+CAMERAS = ["cam_high", "cam_wrist"]   # drop "cam_wrist" if you have no wrist cam
+# ─────────────────────────────────────────────────────────────────────────────
+
+# ---- 1) create the dataset (writes to ~/.cache/huggingface/lerobot/<REPO_ID>) ----
+# NOTE: shapes MUST be tuples, not lists — LeRobot 0.1.0 validates the frame with a strict
+# tuple comparison, so "shape": [7] fails but "shape": (7,) passes.
+features = {
+    "observation.state": {"dtype": "float32", "shape": (D,), "names": MOTORS},
+    "action":            {"dtype": "float32", "shape": (D,), "names": MOTORS},
+}
+for cam in CAMERAS:
+    features[f"observation.images.{cam}"] = {
+        "dtype": "video", "shape": (3, H, W), "names": ["channels", "height", "width"],
+    }
+
 ds = LeRobotDataset.create(
-    repo_id="local/<task_name>",
-    fps=30,
-    root="Dataset/converted_data/Training_data/<dataset_name>",
-    robot_type="aloha",
-    features={
-        "observation.state": {"dtype": "float32", "shape": [14], "names": [[...]]},
-        "action":            {"dtype": "float32", "shape": [14], "names": [[...]]},
-        "observation.images.cam_high":       {"dtype": "video", "shape": [3, 240, 320], ...},
-        "observation.images.cam_left_wrist": {"dtype": "video", "shape": [3, 240, 320], ...},
-        "observation.images.cam_right_wrist":{"dtype": "video", "shape": [3, 240, 320], ...},
-    },
+    repo_id=REPO_ID,
+    fps=FPS,
+    robot_type="single_arm_6dof_gripper",
+    features=features,
+    use_videos=True,          # store cameras as MP4 (pi05 reads this directly)
+    # root=... omitted on purpose → uses the LeRobot cache, where pi05 looks (Step 5.1)
 )
 
-# --- your 30 fps teleop loop, one episode ---
-for frame in teleop_episode():            # you provide this at a fixed 30 Hz
-    ds.add_frame({
-        "observation.state":  follower_joints,    # read follower
-        "action":             leader_joints,      # read leader
-        "observation.images.cam_high":        high_rgb,
-        "observation.images.cam_left_wrist":  left_rgb,
-        "observation.images.cam_right_wrist": right_rgb,
-    }, task="Pick up the bottle and keep it upright.")
+# ---- 2) YOUR hardware functions — fill these in ----
+def read_follower() -> np.ndarray:
+    # return the follower joint positions, e.g. from your motor SDK
+    raise NotImplementedError
+    # return np.asarray(my_follower.read_positions(), dtype=np.float32)  # shape (D,)
 
-ds.save_episode()                         # call once per finished episode
+def read_leader() -> np.ndarray:
+    # return the leader joint positions (what the human is commanding)
+    raise NotImplementedError
+    # return np.asarray(my_leader.read_positions(), dtype=np.float32)    # shape (D,)
+
+caps = {cam: cv2.VideoCapture(i) for i, cam in enumerate(CAMERAS)}  # i = camera index
+def read_cameras() -> dict:
+    out = {}
+    for cam, cap in caps.items():
+        ok, bgr = cap.read()
+        if not ok:
+            raise RuntimeError(f"camera {cam} read failed")
+        rgb = cv2.cvtColor(bgr, cv2.COLOR_BGR2RGB)     # OpenCV is BGR → convert to RGB
+        out[cam] = cv2.resize(rgb, (W, H)).astype(np.uint8)   # (H, W, 3) uint8
+    return out
+
+# ---- 3) record episodes at a fixed rate ----
+dt = 1.0 / FPS
+for ep in range(NUM_EPISODES):
+    input(f"\nEpisode {ep}: set up the scene, then press Enter to start...")
+    t_end = time.time() + EPISODE_SECONDS
+    while time.time() < t_end:
+        t0 = time.time()
+        frame = {
+            "observation.state": read_follower().astype(np.float32),   # (D,)
+            "action":            read_leader().astype(np.float32),      # (D,)
+            "task":              INSTRUCTION,                           # the instruction
+        }
+        frame.update({f"observation.images.{c}": img for c, img in read_cameras().items()})
+        ds.add_frame(frame)
+        time.sleep(max(0.0, dt - (time.time() - t0)))   # hold ~FPS Hz
+    ds.save_episode()          # writes this episode to disk
+    print(f"saved episode {ep}")
+
+print("Done →", ds.root)
 ```
 
-Repeat the loop for each episode; `save_episode()` writes the Parquet + MP4 and updates
-`meta/`.
+**Key rules the script obeys (so validation passes):**
+- Feature `shape` values are **tuples** (`(D,)`, `(3, H, W)`) — lists like `[D]` fail
+  LeRobot 0.1.0's strict shape check.
+- `observation.state` and `action` are `float32` with shape exactly `(D,)`.
+- Each camera value is `uint8` `(H,W,3)` and its feature shape is declared `(3, H, W)`.
+- `task` is a **key inside the frame** (a string) — LeRobot converts it to `task_index` and
+  writes the sentence into `meta/tasks.jsonl` for you.
+- Do **not** add `timestamp`/`frame_index`/`episode_index`/`index`/`task_index` — LeRobot
+  fills those automatically.
+
+### B.3 — Run it, and where the data lands
+
+```bash
+conda activate lerobot_collect
+python collect_single_arm.py
+```
+
+Because `root=` is omitted, the dataset is written to the LeRobot cache:
+```
+~/.cache/huggingface/lerobot/my_single_arm/
+├── data/chunk-000/episode_000000.parquet ...
+├── videos/chunk-000/observation.images.cam_high/episode_000000.mp4 ...
+└── meta/{info.json, tasks.jsonl, episodes.jsonl, episodes_stats.jsonl}
+```
+This is exactly where pi05 looks (Step 5.1), so no copying is needed. Record **many episodes
+per task** and vary object positions / lighting between them — more, more-varied demos = a
+better policy.
+
+> **Collect more later:** to add episodes to an existing dataset, load it instead of
+> creating it (`ds = LeRobotDataset("my_single_arm")`) and continue calling
+> `add_frame` / `save_episode`.
+
+> **Codec (important — LeRobot 0.1.0 writes AV1 by default):** `use_videos=True` encodes the
+> cameras to MP4, but the default codec is **SVT-AV1**, which several decoders here cannot
+> read (the `BFL_policy_01` scripts use decord/OpenCV, which fail on AV1). The safe, universal
+> choice is **H.264**. Check what you produced and re-encode if needed:
+> ```bash
+> # check one file's codec (expect: h264; if it says av1, re-encode)
+> ffprobe -v error -select_streams v:0 -show_entries stream=codec_name -of csv=p=0 \
+>   ~/.cache/huggingface/lerobot/my_single_arm/videos/chunk-000/observation.images.cam_high/episode_000000.mp4
+>
+> # re-encode every MP4 in the dataset to H.264 in place
+> cd ~/.cache/huggingface/lerobot/my_single_arm
+> find videos -name '*.mp4' | while read f; do
+>   ffmpeg -y -i "$f" -c:v libx264 -pix_fmt yuv420p "$f.h264.mp4" && mv "$f.h264.mp4" "$f"
+> done
+> ```
 
 ### Adding subtask labels — optional, BFL_policy_01 only
 
 > **pi05 does not use subtasks — skip this whole section if you are collecting for pi05.**
 
-`control_robot.py` and the base `LeRobotDataset` do **not** capture the
-`subtask_annotation` column. Only if you are collecting for `BFL_policy_01`, add it as a
-per-frame string — either pass it through `add_frame` if your API build supports extra
-columns, or add it in a small post-processing pass that writes `subtask_annotation` into
-each episode's Parquet. The conversion scripts in
+The base `LeRobotDataset` schema above does **not** include a `subtask_annotation`
+column. Only if you are collecting for `BFL_policy_01`, add it as a per-frame string —
+declare it in `features` as `{"dtype": "string", "shape": [1], "names": None}` and pass a
+`"subtask_annotation"` key in each `add_frame` call, or add it in a small post-processing
+pass that writes the column into each episode's Parquet. The conversion scripts in
 `Policy/BFL_policy_01/data_conversion/your_data_lerobot/` show how the subtask column is
 written.
 
@@ -374,19 +422,17 @@ A dataset sitting only in `Dataset/converted_data/Training_data/<name>/` will **
 be found (pi05 would try to download `<repo_id>` from the Hub and fail). Two ways to
 fix this — pick one:
 
-- **Record/convert straight into the cache** — set the collection `--control.repo_id`
-  to the id you will train on and let LeRobot write to its default home, e.g.
-  `--control.repo_id=my_single_arm` (omit `--control.root`, or set it to
-  `~/.cache/huggingface/lerobot/my_single_arm`).
-- **Or symlink an existing collected folder into the cache:**
+- **Record straight into the cache (default in the Step 3 script)** — the collection
+  script sets `REPO_ID="my_single_arm"` and omits `root=` in `LeRobotDataset.create(...)`,
+  so LeRobot writes to `~/.cache/huggingface/lerobot/my_single_arm/` automatically. Nothing
+  else to do — use the **same** string as the pi05 `repo_id` (Step 5.2).
+- **Or symlink an existing collected folder into the cache** (if you recorded elsewhere):
   ```bash
   mkdir -p ~/.cache/huggingface/lerobot
   ln -s "$PWD/Dataset/converted_data/Training_data/Dataset_MyArm" \
         ~/.cache/huggingface/lerobot/my_single_arm
   ```
-  Here `my_single_arm` is the **`repo_id`** pi05 will use. If you collected with
-  `repo_id=local/<task>`, the cache path is `~/.cache/huggingface/lerobot/local/<task>/`
-  and the pi05 `repo_id` must be the exact string `local/<task>`.
+  Here `my_single_arm` is the **`repo_id`** pi05 will use — it must match exactly.
 
 > pi05 reads MP4 (video-mode) LeRobot datasets directly — no need to convert video
 > → image mode. Just confirm the MP4s are **H.264** (see the codec note in Step 3);
