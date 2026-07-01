@@ -6,7 +6,9 @@ requires-python = ">=3.11"
 license = { file = "LICENSE" }
 dependencies = [
     "pip==24.2",
+    "setuptools>=70.0.0,<81",   # provides pkg_resources (removed in setuptools 81+), needed by sapien at import
     "augmax>=0.3.4",
+    "chex>=0.1.89",
     "dm-tree>=0.1.8",
     "einops>=0.8.0",
     "equinox>=0.11.8",
@@ -27,9 +29,9 @@ dependencies = [
     "pillow>=11.0.0",
     "s3fs>=2024.9.0",
     "sentencepiece>=0.2.0",
-    "torch==2.9.1+cu130",
-    "torchvision==0.24.1+cu130",
-    "torchaudio==2.9.1+cu130",
+    "torch==2.7.1",
+    "torchvision==0.22.1",
+    "torchaudio==2.7.1",
     "numpy-quaternion>=2024.0.0",
     "warp-lang==1.12.0",
     "tqdm-loggable>=0.2",
@@ -76,15 +78,7 @@ dev = [
 
 [tool.uv.sources]
 openpi-client = { workspace = true }
-lerobot = { git = "https://github.com/huggingface/lerobot", rev = "a445d9c9da6bea99a8972daa4fe1fdd053d711d2" }
-torch = [{ index = "pytorch-cu130" }]
-torchvision = [{ index = "pytorch-cu130" }]
-torchaudio = [{ index = "pytorch-cu130" }]
-
-[[tool.uv.index]]
-name = "pytorch-cu130"
-url = "https://download.pytorch.org/whl/cu130"
-explicit = true
+lerobot = { git = "https://github.com/huggingface/lerobot", rev = "0cf864870cf29f4738d3ade893e6fd13fbd7cdb5" }
 
 [tool.uv.workspace]
 members = ["packages/*"]

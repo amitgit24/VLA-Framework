@@ -19,6 +19,18 @@ set -euo pipefail
 CONFIG="${1:-my_dataset_config.json}"
 DRY_RUN=${DRY_RUN:-0}
 
+# Run every step inside the Pi_05 uv-managed .venv (same env as training/eval),
+# so a fresh `clone → uv sync` gives one consistent pipeline. Override by
+# exporting PY (e.g. PY=python to use the currently-active env instead).
+PI05_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+PY="${PY:-$PI05_ROOT/.venv/bin/python}"
+if [ ! -x "$PY" ]; then
+    echo "Python not found at: $PY"
+    echo "Build the env first:  cd $PI05_ROOT && GIT_LFS_SKIP_SMUDGE=1 uv sync"
+    echo "(or use an existing env:  PY=python bash run_pipeline.sh $CONFIG)"
+    exit 1
+fi
+
 run() {
     echo ""
     echo ">>> $*"
@@ -30,20 +42,20 @@ if [ ! -f "$CONFIG" ]; then
     exit 1
 fi
 
-OUTPUT_MODE=$(python -c "from config_schema import DatasetConfig; print(DatasetConfig.load('$CONFIG').output_mode)")
+OUTPUT_MODE=$("$PY" -c "from config_schema import DatasetConfig; print(DatasetConfig.load('$CONFIG').output_mode)")
 
 echo "=================================================="
 echo " convert_your_data  |  config=$CONFIG  mode=$OUTPUT_MODE"
 echo "=================================================="
 
-run python step1_convert_to_lerobot.py --config "$CONFIG"
+run "$PY" step1_convert_to_lerobot.py --config "$CONFIG"
 
 if [ "$OUTPUT_MODE" = "combined" ]; then
-    run python step3_merge_datasets.py --config "$CONFIG"
+    run "$PY" step3_merge_datasets.py --config "$CONFIG"
 fi
 
-run python step2_compute_norm_stats.py --config "$CONFIG"
-run python step4_validate_dataset.py   --config "$CONFIG" --fast
+run "$PY" step2_compute_norm_stats.py --config "$CONFIG"
+run "$PY" step4_validate_dataset.py   --config "$CONFIG" --fast
 
 echo ""
 echo "=================================================="

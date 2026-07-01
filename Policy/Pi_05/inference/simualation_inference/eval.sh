@@ -27,9 +27,9 @@ ROBOTWIN_ROOT=${ACCENTURE_VLA_FRAMEWORK}/RoboTwin_Evaluation     # RoboTwin harn
 PI05_DIR=${ACCENTURE_VLA_FRAMEWORK}/Policy/Pi_05                  # the policy used for eval
 
 # Python env MUST have BOTH the RoboTwin sim (sapien) AND openpi + pi05 deps.
-# NOTE: no existing env on this box has both yet (RoboTwin_pi has sapien but not
-# openpi; the conda 'openpi' env has openpi but not sapien; Policy/Pi_05/.venv is
-# broken). Point this at a combined env once available.
+# `uv sync` (see Pi_05/README §1) builds Policy/Pi_05/.venv with both openpi and
+# sapien. It does NOT include curobo — clone + `pip install -e` it into this same
+# .venv per README §1.2 before running eval.
 PYTHON=${PI05_DIR}/.venv/bin/python
 
 # Checkpoint location — "up to the checkpoint": set the base, then pick model + step.

@@ -1,57 +1,47 @@
 # π0.5 (Pi_05) on RoboTwin — Data → Training → Evaluation
 
-End-to-end guide for the π0.5 policy inside **accenture_vla_framework**: set up the
-environment, convert RoboTwin data to the format π0.5 trains on, train, and
-evaluate in the RoboTwin simulator.
+End-to-end guide for the π0.5 policy inside **accenture_vla_framework**: 
+ - set up the environment for pi_05 (env name: "openpi")
+ - Follow the guideline to collect the data and train the model 
+
+- For testinig the model on Robotwin benchmark , first convert RoboTwin dataset (HDF5 format) to the lerobot data format used by the π0.5, then train it on RoboTwin data and finally evaluate it in the RoboTwin simulator.
 
 > **Assumes** you have already cloned `accenture_vla_framework` and set up the
 > **RoboTwin conda env** as described in the repo's top-level README. This file
 > covers only the π0.5 policy (`Policy/Pi_05`) and its connected pipeline.
 
----
+# 1. Set up the Pi_05 environment
 
-## 0. The pipeline at a glance
-
-```
- raw RoboTwin HDF5
-        │   examples/convert_robotwin/   (or examples/convert_your_data/)
-        ▼
- LeRobot dataset                         ~/.cache/huggingface/lerobot/<repo_id>/
-        │   step2/step3  (norm stats + merge)
-        ▼
- norm_stats.json                         Policy/Pi_05/assets/<train_config>/<repo_id>/
-        │   scripts/train.py  (finetune.sh)
-        ▼
- checkpoint                              Policy/Pi_05/checkpoints/<train_config>/<exp_name>/<step>/
-        │   inference/simualation_inference/  (deploy_policy.py + eval.sh)
-        ▼
- RoboTwin evaluation                     Policy/Pi_05/eval_results/...
-```
-
-**One switch governs the whole loop** — the *lane* (state/action representation),
-defined once in [`robotwin_lanes.py`](robotwin_lanes.py):
-
-```python
-ACTIVE_LANE = "endpose"   # "joint" (14-dim) | "endpose" (16-dim)
-```
-
-Conversion **and** evaluation both read this, so they can never drift apart.
-`endpose` matches the existing trained checkpoints; pick the lane *before*
-converting data and keep it fixed through training and eval.
-
----
-
-## 1. Set up the Pi_05 environment
-
-We use `uv` for Python deps (inside the RoboTwin conda env).
+We use `uv` for Python deps. `uv` builds its own virtualenv at `Policy/Pi_05/.venv`
+using the interpreter pinned in [`.python-version`](.python-version) (3.11) and the
+exact locked versions in [`uv.lock`](uv.lock) — so a fresh **clone → `uv sync`**
+reproduces the same environment on any machine. This `.venv` is the single env that
+runs data conversion, training, and evaluation.
 
 ```bash
-conda activate framework_sim
-pip install uv
+# one-time: install uv (https://docs.astral.sh/uv/). Any of:
+pip install uv            # or: curl -LsSf https://astral.sh/uv/install.sh | sh
 
 cd Policy/Pi_05
-GIT_LFS_SKIP_SMUDGE=1 uv sync          # creates Policy/Pi_05/.venv
+GIT_LFS_SKIP_SMUDGE=1 uv sync          # creates Policy/Pi_05/.venv from uv.lock
+
+# sanity check the env
+.venv/bin/python -c "import openpi, jax; print('ok', jax.__version__, jax.devices())"
 ```
+
+- **NOTE: `GIT_LFS_SKIP_SMUDGE=1` is needed to pull LeRobot as a dependency.**
+- You do **not** need a separate conda env for data conversion or training — `.venv`
+  has everything (including `sapien` for RoboTwin sim). The only extra step for
+  **RoboTwin evaluation** is building `curobo` into this same `.venv` (see §1.2).
+- Run pipeline scripts with `.venv/bin/python` (the `run_pipeline.sh` / `finetune.sh`
+  / `eval.sh` wrappers already do this for you). To use a different env instead,
+  export `PY=python` before the conversion scripts.
+
+> **RoboTwin evaluation note:** the same `.venv` from `uv sync` already includes
+> `sapien` and the openpi deps, so you do **not** need a separate `framework_sim`
+> conda env for eval. You only need to (a) build `curobo` into `.venv` (§1.2) and
+> (b) have the `RoboTwin_Evaluation` harness available. If you hit a system-level
+> simulator dependency, see `RoboTwin_Evaluation/README.md`.
 
 ### 1.1 If `av`/ffmpeg build fails
 Check `ffmpeg -version` (n7.1 is tested). If it's older, build n7.1:
@@ -68,19 +58,20 @@ echo 'export PATH="$HOME/ffmpeg-7.1-build/bin:$PATH"' >> ~/.bashrc && source ~/.
 ffmpeg -version                         # should show n7.1
 ```
 
-### 1.2 curobo — required to EVALUATE in RoboTwin
+### 1.2 curobo — required only to EVALUATE in RoboTwin
+`curobo` is a git package (not on PyPI), so it is not in `uv.lock`. Install it into
+the `.venv` created by `uv sync`:
 ```bash
 cd Policy/Pi_05
-conda deactivate
-source .venv/bin/activate               # now in the (openpi) uv env
+source .venv/bin/activate               # activate the uv env
 cd ../../envs
 git clone https://github.com/NVlabs/curobo.git
 cd curobo && pip install -e . --no-build-isolation
 cd ../../Policy/Pi_05
 ```
 
-> The `.venv` created by `uv sync` is the env that runs both training (`uv run`)
-> and evaluation. All commands below assume it exists.
+> The `.venv` created by `uv sync` is the single env that runs data conversion,
+> training (`uv run`), and evaluation. All commands below assume it exists.
 
 ---
 
@@ -104,7 +95,7 @@ cd Policy/Pi_05/examples/convert_robotwin
 bash run_pipeline.sh        # convert all tasks → merge → norm stats → validate
 ```
 
-### Where converted data lands
+## Where converted data lands
 - **Per-task + merged datasets:** `~/.cache/huggingface/lerobot/<repo_id>/`
   - per task: `<task>_robotwin/`
   - merged (the one you train on): `all_tasks_robotwin/`
@@ -322,3 +313,13 @@ Results: `Policy/Pi_05/eval_results/<train_config>/<checkpoint_id>/<task>/<run_i
   run training from `Policy/Pi_05`.
 - **GPU OOM** → lower `batch_size`, raise `fsdp_devices`, or
   `XLA_PYTHON_CLIENT_MEM_FRACTION` (finetune.sh sets 0.9; eval.sh sets 0.4).
+
+
+
+
+
+
+
+
+
+
