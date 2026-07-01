@@ -1,113 +1,126 @@
-"""Step 2 — Compute normalization statistics from LeRobot parquet files.
+"""Step 2 — Compute normalization statistics that MATCH the training pipeline.
 
-Reads observation.state and action columns directly from each dataset's parquet
-files (no image loading), computes mean / std / q01 / q99, and writes:
+Norm stats must be computed on the SAME representation the model trains on. pi05 uses
+two action spaces (see robotwin_lanes.py):
 
-    <PI05_ROOT>/assets/<NORM_STATS_CONFIG_NAME>/<repo_id>/norm_stats.json
+    endpose lane → actions are converted to **delta-endpose** before normalizing
+    joint lane   → actions stay **absolute joint angles** (no delta)
 
-The trainer loads norm stats from <assets_base_dir>/<TrainConfig.name>/<asset_id>/
-so NORM_STATS_CONFIG_NAME (config.py) MUST equal the TrainConfig name you launch
-training with, and the JSON keys MUST be "state" and "actions".
+So the stats for ``actions`` must be computed AFTER the config's DeltaActions transform
+for the endpose lane — NOT on the raw absolute ``action`` column in the parquet (the old
+behavior, which mismatched the delta the endpose model actually sees).
+
+Rather than re-implement the delta here, this step runs the chosen ``TrainConfig``'s own
+data transforms (``repack`` + ``AlohaInputs`` + ``DeltaActions`` …) — exactly the pipeline
+training and inference use — and accumulates stats over the result. Endpose therefore gets
+delta stats and the joint lane gets absolute stats, automatically and consistently.
+
+Writes:
+    <PI05_ROOT>/assets/<config-name>/<repo_id>/norm_stats.json
+
+which is exactly where the trainer reads them (``assets/<TrainConfig.name>/<asset_id>/``).
+``--config-name`` MUST equal the TrainConfig you launch training with, and its ``repo_id``
+(e.g. ``all_tasks_robotwin``) is the dataset the stats are computed over.
 
 Usage:
-  python step2_compute_norm_stats.py                          # multi-task stats over all TASKS → MERGED_REPO_ID
-  python step2_compute_norm_stats.py --repo-id handover_block_robotwin   # single dataset
+  python step2_compute_norm_stats.py                              # uses NORM_STATS_CONFIG_NAME
+  python step2_compute_norm_stats.py --config-name pi05_multi_task_full
+  python step2_compute_norm_stats.py --max-frames 200000         # subsample large datasets
 """
 
 import argparse
-import json
-from pathlib import Path
+import sys
 
+from config import ASSETS_DIR
+from config import NORM_STATS_CONFIG_NAME
+from config import PI05_ROOT
 import numpy as np
-import pandas as pd
+import tqdm
 
-from config import (
-    ASSETS_DIR,
-    LEROBOT_HOME,
-    MERGED_REPO_ID,
-    NORM_STATS_CONFIG_NAME,
-    TASKS,
-)
+# Make the in-repo openpi importable (same interpreter as training: Pi_05/.venv).
+if str(PI05_ROOT / "src") not in sys.path:
+    sys.path.insert(0, str(PI05_ROOT / "src"))
 
-PARQUET_COLUMNS = ["observation.state", "action"]
-
-
-def load_arrays_from_dataset(repo_id: str) -> dict[str, np.ndarray]:
-    chunk_dir = LEROBOT_HOME / repo_id / "data" / "chunk-000"
-    parquet_files = sorted(chunk_dir.glob("*.parquet"))
-    if not parquet_files:
-        raise FileNotFoundError(f"No parquet files found in {chunk_dir}")
-
-    cols: dict[str, list[np.ndarray]] = {k: [] for k in PARQUET_COLUMNS}
-    for pf in parquet_files:
-        df = pd.read_parquet(pf, columns=PARQUET_COLUMNS)
-        for col in PARQUET_COLUMNS:
-            cols[col].append(np.vstack(df[col].values).astype(np.float32))
-    return {col: np.vstack(arrs) for col, arrs in cols.items()}
+import openpi.shared.normalize as _normalize
+import openpi.training.config as _config
+import openpi.training.data_loader as _data_loader
+import openpi.transforms as _transforms
 
 
-def compute_stats(arr: np.ndarray) -> dict:
-    return {
-        "mean": arr.mean(axis=0).tolist(),
-        "std":  arr.std(axis=0).tolist(),
-        "q01":  np.percentile(arr, 1,  axis=0).tolist(),
-        "q99":  np.percentile(arr, 99, axis=0).tolist(),
-    }
+class _RemoveStrings(_transforms.DataTransformFn):
+    """Drop string fields (e.g. prompt) — not needed for stats and not JAX-friendly."""
 
-
-def compute_for_datasets(repo_ids: list[str]) -> dict:
-    all_states, all_actions = [], []
-    for repo_id in repo_ids:
-        print(f"  Loading {repo_id} …")
-        arrays = load_arrays_from_dataset(repo_id)
-        all_states.append(arrays["observation.state"])
-        all_actions.append(arrays["action"])
-
-    states = np.vstack(all_states)
-    actions = np.vstack(all_actions)
-    print(f"\nTotal frames : {len(states)}")
-    print(f"State dim    : {states.shape[1]}")
-    print(f"Action dim   : {actions.shape[1]}")
-
-    # Keys MUST be "state" and "actions" — this is what the pi05 normalize transform reads.
-    return {"norm_stats": {"state": compute_stats(states), "actions": compute_stats(actions)}}
-
-
-def save_norm_stats(norm_stats: dict, config_name: str, repo_id: str) -> Path:
-    out_dir = ASSETS_DIR / config_name / repo_id
-    out_dir.mkdir(parents=True, exist_ok=True)
-    out_path = out_dir / "norm_stats.json"
-    out_path.write_text(json.dumps(norm_stats, indent=2))
-    return out_path
-
-
-def print_summary(norm_stats: dict) -> None:
-    for key in ("state", "actions"):
-        m = np.array(norm_stats["norm_stats"][key]["mean"])
-        s = np.array(norm_stats["norm_stats"][key]["std"])
-        print(f"  {key:8s}  mean [{m.min():.4f}, {m.max():.4f}]  std [{s.min():.4f}, {s.max():.4f}]")
+    def __call__(self, x: dict) -> dict:
+        return {k: v for k, v in x.items() if not np.issubdtype(np.asarray(v).dtype, np.str_)}
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Step 2: Compute normalization statistics")
-    parser.add_argument("--repo-id", default=None,
-                        help="Single repo_id. Omit for multi-task stats over all TASKS → MERGED_REPO_ID.")
-    parser.add_argument("--config-name", default=NORM_STATS_CONFIG_NAME,
-                        help=f"assets/ sub-folder = TrainConfig name (default: {NORM_STATS_CONFIG_NAME})")
+    parser = argparse.ArgumentParser(
+        description="Step 2: compute delta-aware norm stats via the TrainConfig transforms."
+    )
+    parser.add_argument(
+        "--config-name",
+        default=NORM_STATS_CONFIG_NAME,
+        help="TrainConfig name whose transforms define the state/action representation "
+        "and whose repo_id the stats are computed over (default from config.py).",
+    )
+    parser.add_argument("--batch-size", type=int, default=256)
+    parser.add_argument("--num-workers", type=int, default=8)
+    parser.add_argument(
+        "--max-frames", type=int, default=None, help="Optional cap on frames sampled (speeds up large datasets)."
+    )
     args = parser.parse_args()
 
-    if args.repo_id:
-        repo_ids = [args.repo_id]
-        output_repo_id = args.repo_id
-    else:
-        repo_ids = [repo_id for _, repo_id in TASKS]
-        output_repo_id = MERGED_REPO_ID
+    config = _config.get_config(args.config_name)
+    data_config = config.data.create(config.assets_dirs, config.model)
+    repo_id = data_config.repo_id
+    if repo_id is None:
+        raise SystemExit(f"TrainConfig '{args.config_name}' has no repo_id.")
 
-    print(f"Computing norm stats over {len(repo_ids)} dataset(s)…")
-    norm_stats = compute_for_datasets(repo_ids)
-    out_path = save_norm_stats(norm_stats, args.config_name, output_repo_id)
-    print(f"\nSaved → {out_path}")
-    print_summary(norm_stats)
+    print(
+        f"Computing norm stats via TrainConfig '{args.config_name}' on repo '{repo_id}'.\n"
+        "Actions use the config's representation (endpose -> delta, joint -> absolute), "
+        "matching training/inference."
+    )
+
+    # Build the dataset with the SAME transforms training uses (repack + data transforms,
+    # which include DeltaActions for the endpose lane). Stats are accumulated on the result.
+    dataset = _data_loader.create_torch_dataset(data_config, config.model.action_horizon, config.model)
+    dataset = _data_loader.TransformedDataset(
+        dataset,
+        [
+            *data_config.repack_transforms.inputs,
+            *data_config.data_transforms.inputs,
+            _RemoveStrings(),
+        ],
+    )
+
+    if args.max_frames is not None and args.max_frames < len(dataset):
+        num_batches = max(1, args.max_frames // args.batch_size)
+        shuffle = True
+    else:
+        num_batches = max(1, len(dataset) // args.batch_size)
+        shuffle = False
+
+    data_loader = _data_loader.TorchDataLoader(
+        dataset,
+        local_batch_size=args.batch_size,
+        num_workers=args.num_workers,
+        shuffle=shuffle,
+        num_batches=num_batches,
+    )
+
+    keys = ["state", "actions"]
+    stats = {key: _normalize.RunningStats() for key in keys}
+    for batch in tqdm.tqdm(data_loader, total=num_batches, desc="Computing stats"):
+        for key in keys:
+            stats[key].update(np.asarray(batch[key]))
+
+    norm_stats = {key: s.get_statistics() for key, s in stats.items()}
+
+    out_dir = ASSETS_DIR / args.config_name / repo_id
+    _normalize.save(out_dir, norm_stats)
+    print(f"\nSaved -> {out_dir / 'norm_stats.json'}")
 
 
 if __name__ == "__main__":

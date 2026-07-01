@@ -16,7 +16,7 @@ Raw data root (set in [config.py](config.py)):
 | Script | Does |
 |---|---|
 | `step1_convert_to_lerobot.py` | One task: raw `episode{i}.hdf5` → `~/.cache/huggingface/lerobot/<repo_id>/` |
-| `step2_compute_norm_stats.py` | parquet → `assets/<TrainConfig>/<repo_id>/norm_stats.json` |
+| `step2_compute_norm_stats.py` | runs the `--config-name` TrainConfig's transforms (endpose→delta, joint→absolute) → `assets/<config>/<repo_id>/norm_stats.json` — stats match what the model trains on |
 | `step3_merge_datasets.py` | per-task datasets → one merged `all_tasks_robotwin` with train/val splits |
 | `step4_validate_dataset.py` | check images & schema (corrupt / black / missing / shape) |
 | `run_pipeline.sh` | runs step1 (all tasks) → step3 → step2 → step4 |
