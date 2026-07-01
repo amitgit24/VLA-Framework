@@ -1,4 +1,4 @@
-# QWEN Action Expert — Qwen3-VL-2B for Robotic Manipulation
+# BFL_policy_01 — Qwen3-VL-2B for Robotic Manipulation
 
 A Vision-Language-Action stack built on **Qwen3-VL-2B-Instruct** plus a flow-matching
 **Action Expert**. It supports three training paths and simulation evaluation on RoboTwin.
@@ -453,7 +453,7 @@ Run-config vars (top of the script):
 | `actions_to_keep` (n_fixed) | future actions kept for soft-inpainting | `4` |
 | `time_threshold_inpaint` | inpainting time threshold | `0.3` |
 | `gripper_var_threshold` | skip spline compression above this single-step gripper change | `0.3` |
-| `swap_rb_channels` | swap R↔B before feeding images — **keep `false`** (our videos are already RGB) | `false` |
+| `swap_rb_channels` | swap R↔B before feeding images — **keep `false`** (images are already RGB) | `false` |
 | `debug_video_path` | save an mp4 of the frames fed to the model (debug); `""` = skip | `""` |
 
 ### Stats (per task — required)

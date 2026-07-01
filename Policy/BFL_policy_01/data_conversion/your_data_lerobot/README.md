@@ -62,7 +62,7 @@ i.e. it subtracts the **state at the chunk start** from each future **action**. 
 you provide state/action matters:
 
 - **Your action == your state, per timestep** (your "action" is just the observed
-  joint/eef position): this **aligns naturally** with our pipeline. Set
+  joint/eef position): this **aligns naturally** with this pipeline. Set
   `ACTION_CONVENTION = "same_frame"` (step1 stores `action := state`). The delta becomes
   `state(t+1+i) − state(t)` = future displacement from the current pose. *(This is the
   RoboTwin case.)*
