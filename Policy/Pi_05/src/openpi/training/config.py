@@ -20,6 +20,7 @@ import openpi.models.tokenizer as _tokenizer
 import openpi.policies.aloha_policy as aloha_policy
 import openpi.policies.droid_policy as droid_policy
 import openpi.policies.libero_policy as libero_policy
+import openpi.policies.single_arm_policy as single_arm_policy
 import openpi.shared.download as _download
 import openpi.shared.normalize as _normalize
 import openpi.training.droid_rlds_dataset as droid_rlds_dataset
@@ -264,6 +265,72 @@ class LeRobotAlohaDataConfig(DataConfigFactory):
         )
         if self.use_delta_joint_actions:
             delta_action_mask = _transforms.make_bool_mask(6, -1, 6, -1)
+            data_transforms = data_transforms.push(
+                inputs=[_transforms.DeltaActions(delta_action_mask)],
+                outputs=[_transforms.AbsoluteActions(delta_action_mask)],
+            )
+
+        model_transforms = ModelTransformFactory(default_prompt=self.default_prompt)(model_config)
+
+        return dataclasses.replace(
+            self.create_base_config(assets_dirs, model_config),
+            repack_transforms=self.repack_transforms,
+            data_transforms=data_transforms,
+            model_transforms=model_transforms,
+            action_sequence_keys=self.action_sequence_keys,
+        )
+
+
+@dataclasses.dataclass(frozen=True)
+class LeRobotSingleArmDataConfig(DataConfigFactory):
+    """Data config for a single-arm robot (6-DoF arm + 1 gripper = 7-dim).
+
+    This is the single-arm analogue of `LeRobotAlohaDataConfig`:
+      - `SingleArmInputs/Outputs` (7-dim state/action, one base + optional wrist cam)
+        instead of the dual-arm Aloha transforms, and
+      - a 7-dim delta mask `make_bool_mask(6, -1)` (joints are trained as deltas,
+        gripper stays absolute) instead of the 14-dim dual-arm mask.
+
+    To point it at YOUR dataset, override `repack_transforms` in the TrainConfig so
+    the LeRobot column names map onto "base"/"wrist"/"state"/"actions" (see the
+    `pi05_single_arm_*` configs below). Nothing else needs editing per-robot.
+    """
+
+    # Train joints as deltas w.r.t. the current state (gripper stays absolute).
+    use_delta_joint_actions: bool = True
+    # Injected as the prompt if the data has no "prompt" key.
+    default_prompt: str | None = None
+
+    # Maps LeRobot dataset columns → the keys SingleArmInputs expects. Override in
+    # the TrainConfig to match your converter's camera / state / action names.
+    repack_transforms: tyro.conf.Suppress[_transforms.Group] = dataclasses.field(
+        default=_transforms.Group(
+            inputs=[
+                _transforms.RepackTransform(
+                    {
+                        "images": {
+                            "base": "observation.images.cam_high",
+                            "wrist": "observation.images.cam_left_wrist",
+                        },
+                        "state": "observation.state",
+                        "actions": "action",
+                        "prompt": "prompt",
+                    }
+                )
+            ]
+        )
+    )
+    action_sequence_keys: Sequence[str] = ("action",)
+
+    @override
+    def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        data_transforms = _transforms.Group(
+            inputs=[single_arm_policy.SingleArmInputs(model_type=model_config.model_type)],
+            outputs=[single_arm_policy.SingleArmOutputs()],
+        )
+        if self.use_delta_joint_actions:
+            # 6 joint dims → delta; final gripper dim stays absolute.
+            delta_action_mask = _transforms.make_bool_mask(6, -1)
             data_transforms = data_transforms.push(
                 inputs=[_transforms.DeltaActions(delta_action_mask)],
                 outputs=[_transforms.AbsoluteActions(delta_action_mask)],
@@ -675,6 +742,71 @@ _CONFIGS = [
         batch_size=32,
         weight_loader=weight_loaders.CheckpointWeightLoader("s3://openpi-assets/checkpoints/pi05_base/params"),
         num_train_steps=30000,
+        fsdp_devices=1,
+    ),
+    ###
+    ### Single-arm (6-DoF + 1 gripper, 7-dim) fine-tune — YOUR OWN robot data.
+    ### See Pi_05/README §"Single-arm pipeline". Copy, then edit repo_id + repack.
+    ###
+    # full fine-tune
+    TrainConfig(
+        name="pi05_single_arm_full",
+        project_name="pi05_single_arm",
+        model=pi0_config.Pi0Config(pi05=True, dtype="bfloat16"),
+        data=LeRobotSingleArmDataConfig(
+            repo_id="my_single_arm",  # ← your merged LeRobot repo_id
+            repack_transforms=_transforms.Group(inputs=[
+                _transforms.RepackTransform({
+                    # LEFT = key SingleArmInputs wants · RIGHT = column in YOUR dataset.
+                    # Drop the "wrist" line if your robot has no wrist camera.
+                    "images": {
+                        "base":  "observation.images.cam_high",
+                        "wrist": "observation.images.cam_left_wrist",
+                    },
+                    "state": "observation.state",
+                    "actions": "action",
+                    "prompt": "prompt",
+                })
+            ]),
+            base_config=DataConfig(
+                prompt_from_task=True,   # use the task string as the language prompt
+            ),
+        ),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),
+        lr_schedule=_optimizer.CosineDecaySchedule(warmup_steps=1000, peak_lr=2.5e-5, decay_steps=20_000, decay_lr=2.5e-6),
+        num_train_steps=20_000,
+        batch_size=32,
+        fsdp_devices=1,
+        save_interval=500,
+        keep_period=2500,
+    ),
+    # LoRA fine-tune (lighter GPU footprint)
+    TrainConfig(
+        name="pi05_single_arm_lora",
+        project_name="pi05_single_arm",
+        model=pi0_config.Pi0Config(pi05=True, paligemma_variant="gemma_2b_lora", action_expert_variant="gemma_300m_lora"),
+        data=LeRobotSingleArmDataConfig(
+            repo_id="my_single_arm",  # ← your merged LeRobot repo_id
+            repack_transforms=_transforms.Group(inputs=[
+                _transforms.RepackTransform({
+                    "images": {
+                        "base":  "observation.images.cam_high",
+                        "wrist": "observation.images.cam_left_wrist",
+                    },
+                    "state": "observation.state",
+                    "actions": "action",
+                    "prompt": "prompt",
+                })
+            ]),
+            base_config=DataConfig(
+                prompt_from_task=True,
+            ),
+        ),
+        freeze_filter=pi0_config.Pi0Config(paligemma_variant="gemma_2b_lora",
+                                    action_expert_variant="gemma_300m_lora").get_freeze_filter(),
+        weight_loader=weight_loaders.CheckpointWeightLoader("gs://openpi-assets/checkpoints/pi05_base/params"),
+        num_train_steps=30000,
+        batch_size=32,
         fsdp_devices=1,
     ),
     # pi0_base by lora

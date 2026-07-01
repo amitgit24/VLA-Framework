@@ -173,6 +173,77 @@ this way):
 
 ---
 
+## 2.6 Single-arm pipeline (6-DoF arm + 1 gripper = 7-dim) — full walkthrough
+
+The RoboTwin lanes and the `pi05_multi_task_*` configs are **dual-arm** (14/16-dim,
+`cam_high` + two wrist cams). **Do not train single-arm data on them** — the ALOHA
+transforms assume two arms, so a 7-dim dataset gets silently mangled. Instead use
+the single-arm building blocks added for exactly this case:
+
+| Piece | Where | Analogue of |
+|---|---|---|
+| `SingleArmInputs` / `SingleArmOutputs` (7-dim, base + optional wrist cam) | [`src/openpi/policies/single_arm_policy.py`](src/openpi/policies/single_arm_policy.py) | `AlohaInputs/Outputs` |
+| `LeRobotSingleArmDataConfig` (delta mask `make_bool_mask(6, -1)`) | [`src/openpi/training/config.py`](src/openpi/training/config.py) | `LeRobotAlohaDataConfig` |
+| `pi05_single_arm_full` / `pi05_single_arm_lora` train configs | `src/openpi/training/config.py` (`_CONFIGS`) | `pi05_multi_task_full/lora` |
+| example converter config | [`examples/convert_your_data/single_arm_config.example.json`](examples/convert_your_data/single_arm_config.example.json) | — |
+
+**Your state/action layout (7-dim):** `[j1 j2 j3 j4 j5 j6, gripper]`. The 6 joints
+are trained as deltas (relative to the current state); the gripper stays absolute —
+the model converts back to absolute joints at inference, so your dataset stores
+plain **absolute** values and you don't handle deltas yourself.
+
+### Case A — your data is ALREADY in LeRobot v2.x format
+1. Put it where LeRobot looks: `~/.cache/huggingface/lerobot/my_single_arm/`
+   (must have `data/chunk-000/*.parquet` + `meta/{info,tasks,episodes,episodes_stats}`).
+   Confirm `observation.state` and `action` are width **7**, and note your camera
+   column names (e.g. `observation.images.cam_high`, `.cam_left_wrist`).
+2. In [`src/openpi/training/config.py`](src/openpi/training/config.py) open
+   `pi05_single_arm_full` and set:
+   - `repo_id="my_single_arm"` (match the folder above),
+   - the **RepackTransform** `images` map so `"base"`/`"wrist"` point at YOUR camera
+     columns (delete the `"wrist"` line if you have no wrist camera).
+3. Compute norm stats (writes `assets/pi05_single_arm_full/my_single_arm/norm_stats.json`):
+   ```bash
+   cd Policy/Pi_05
+   .venv/bin/python scripts/compute_norm_stats.py pi05_single_arm_full
+   ```
+4. Train — see §3.3 (`bash finetune.sh pi05_single_arm_full my_run_001 0`).
+
+### Case B — your data is NOT in LeRobot format (e.g. custom HDF5)
+1. Copy the example and edit it for your files:
+   ```bash
+   cd Policy/Pi_05/examples/convert_your_data
+   cp single_arm_config.example.json my_dataset_config.json
+   # edit: data_root, state_keys/action_keys (or action_convention="next_frame"),
+   #       camera source_key→lerobot_name, instruction, tasks/repo_id, fps, motors.
+   ```
+   Keep `lerobot_name: "cam_high"` / `"cam_left_wrist"` so they match the config's
+   default repack (or change both sides to agree). Keep `state_dim/action_dim = 7`
+   and `norm_stats_config_name = "pi05_single_arm_full"`.
+2. Run the converter (uses the `.venv`; produces the LeRobot dataset **and** norm stats):
+   ```bash
+   bash run_pipeline.sh my_dataset_config.json
+   ```
+   Sanity-probe first without a full run: `python 0_setup_wizard.py` prints detected
+   `state`/`action`/image shapes for your first episode.
+3. Set `repo_id` in `pi05_single_arm_full` to the repo you created (`my_single_arm`).
+4. Train — §3.3.
+
+> **No wrist camera?** Delete the `"wrist"` line from the config's RepackTransform;
+> `SingleArmInputs` pads + masks that slot automatically.
+> **Different action width** (e.g. 6-DoF EE + gripper vs 7 joints)? Set `state_dim`/
+> `action_dim` and `SingleArmOutputs.action_dim` to match, and adjust the delta mask
+> (`make_bool_mask(N_joint, -1)`).
+
+### Evaluating a single-arm policy
+§5's `eval.sh` is the **RoboTwin dual-arm simulator** — it does **not** apply to a
+real single-arm robot. To deploy your checkpoint, load it and call `policy.infer(obs)`
+from your own robot runtime (feed `base`/`wrist` images + the 7-dim `state`; apply the
+returned 7-dim action). See [`examples/simple_client/`](examples/simple_client/) and
+[`src/openpi/policies/policy.py`](src/openpi/policies/policy.py) for the serving API.
+
+---
+
 ## 3. Training
 
 ### 3.1 Choose / edit a training config
@@ -181,8 +252,10 @@ Training configs live in [`src/openpi/training/config.py`](src/openpi/training/c
 
 | Config name | What |
 |---|---|
-| `pi05_multi_task_full` | full fine-tune, multi-task `all_tasks_robotwin` |
-| `pi05_multi_task_lora` | LoRA fine-tune, multi-task |
+| `pi05_multi_task_full` | full fine-tune, multi-task `all_tasks_robotwin` (**dual-arm**) |
+| `pi05_multi_task_lora` | LoRA fine-tune, multi-task (**dual-arm**) |
+| `pi05_single_arm_full` | full fine-tune, **single-arm 7-dim** (your own robot — see §2.6) |
+| `pi05_single_arm_lora` | LoRA fine-tune, **single-arm 7-dim** |
 
 **Common changes** (edit the chosen `TrainConfig(...)`):
 

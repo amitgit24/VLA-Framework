@@ -1,0 +1,34 @@
+{
+  "source_format": "hdf5",
+  "data_root": "/ABS/PATH/TO/your_single_arm_dataset",
+  "episode_glob": "data/episode*.hdf5",
+
+  "state_keys": ["/observations/qpos"],
+  "action_keys": ["/action"],
+  "state_dim": 7,
+  "action_dim": 7,
+  "action_convention": "same_frame",
+
+  "cameras": [
+    { "source_key": "/observations/images/cam_high",       "lerobot_name": "cam_high",       "encoded": false },
+    { "source_key": "/observations/images/cam_wrist",       "lerobot_name": "cam_left_wrist", "encoded": false }
+  ],
+  "image_shape": null,
+
+  "instruction_mode": "fixed",
+  "instruction_fixed": "pick up the object and place it on the target",
+  "instruction_path": null,
+  "instruction_key_template": null,
+  "instruction_field": null,
+
+  "tasks": [["your_task", "my_single_arm"]],
+  "output_mode": "individual",
+  "merged_repo_id": "my_single_arm",
+
+  "fps": 20,
+  "robot_type": "single_arm_6dof_gripper",
+  "motor_names": ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6", "gripper"],
+  "episodes_per_task": null,
+  "val_per_task": 5,
+  "norm_stats_config_name": "pi05_single_arm_full"
+}
