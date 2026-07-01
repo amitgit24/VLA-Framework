@@ -94,10 +94,10 @@ class PretrainConfig:
     use_wandb: bool = False
 
     # Logging / checkpointing
-    wandb_name: Optional[str] = None
-    wandb_run_id: Optional[str] = None
-    log_freq: int = 10
-    save_steps: int = 1000
+    wandb_name: Optional[str] = None                ## required when use_wandb = True
+    wandb_run_id: Optional[str] = None              ## required when resume_from_checkpoint is not None
+    log_freq: int = 10                              ## log every 10 steps
+    save_steps: int = 1000                          ## save model checkpoint every 1000 steps
 
 
 # ---------------------------------------------------------------------------

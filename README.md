@@ -66,61 +66,6 @@ The framework was **built and tested on**:
 > possible **version mismatches** (PyTorch, CuRobo, Vulkan, pytorch3d, mplib) that
 > need manual attention. Match versions to your hardware before filing issues.
 
-### Estimating VRAM & RAM for training
-
-Two separate budgets: **VRAM** (GPU) is set by the *model + optimizer + activations*;
-**system RAM** (CPU) is set by the *data loader*, not by the total dataset size.
-
-#### π0.5's published requirements (reference)
-
-From the [`Policy/Pi_05`](Policy/Pi_05/) README — single GPU (multi-GPU model
-parallelism via `fsdp_devices` lowers per-GPU memory; multi-node not yet supported):
-
-| Mode | Memory required | Example GPU |
-|---|---|---|
-| Inference | > 8 GB | RTX 4090 |
-| Fine-Tuning (LoRA) | > 22.5 GB | RTX 4090 |
-| Fine-Tuning (Full) | > 70 GB | A100 (80GB) / H100 |
-
-#### What determines the VRAM you need
-
-VRAM for a given model is driven by these factors (not a single formula — they vary
-per model and config):
-
-- **Trainable parameter count** — full fine-tuning updates all weights (most memory);
-  **LoRA** trains a small adapter on a frozen backbone (much less); **inference** stores
-  weights only (least).
-- **What's kept per parameter during training** — beyond the weights, the optimizer
-  (AdamW) also stores **gradients + momentum/variance states**, which multiply the
-  per-parameter memory versus inference.
-- **Numerical precision** — bf16/fp16 vs fp32 changes how many bytes each value takes.
-- **Activation memory** — grows with **batch size, image resolution, number of cameras,
-  sequence/token length, and action horizon**; lowered by **gradient checkpointing**.
-- **Parallelism** — sharding across GPUs via **`fsdp_devices`** reduces per-GPU memory.
-
-**Levers to shrink VRAM:** lower `batch_size`, raise `fsdp_devices`, use **LoRA**,
-enable gradient checkpointing, or use fewer/smaller camera images.
-
-#### System RAM (for loading data)
-
-LeRobot **memory-maps** the parquet files, so you do **not** need RAM equal to the
-dataset size (your data can be TBs on disk). RAM scales with how many samples are
-*in flight* in the data loader:
-
-```
-RAM ≈ baseline (a few GB) + num_workers × prefetch × batch_size × per_sample_bytes
-per_sample_bytes ≈ Σ_cameras (3 × H × W) decoded uint8  +  state/action floats
-```
-
-Example: 3 cameras × `3×480×640` ≈ **~8 MB per decoded sample**; with `batch_size=32`,
-~10 workers and a small prefetch/shuffle buffer that's a few GB in flight, so
-**~32–64 GB system RAM is comfortable**. Raise it if you increase workers, the
-shuffle buffer, image resolution, or camera count.
-
-> Rule of thumb: **VRAM** follows the *model size* (params × 16 B for full FT, plus
-> activations); **system RAM** follows the *batch in flight* (workers × batch ×
-> image size), **not** the dataset size on disk.
-
 ---
 
 ## Clone the repository
@@ -134,105 +79,27 @@ cd accenture_vla_framework
 
 ## Set up the simulation environment
 
-This sets up **one** environment (`framework_sim`) for RoboTwin simulation. Policy
-training/inference dependencies are added **per policy** afterwards.
+To test a policy on the RoboTwin evaluation simulator, you first build **one** shared
+environment (`framework_sim`) — the base simulation stack used to evaluate every
+policy. Policy training/inference dependencies are added **per policy** afterwards.
 
-### Requirements
+> 📖 **Full setup guide:** the complete, step-by-step instructions for building
+> `framework_sim` (Vulkan, conda env, CuRobo, asset download, manual install, and the
+> mplib patch) live in
+> [`RoboTwin_Evaluation/README.md`](RoboTwin_Evaluation/README.md#set-up-the-simulation-environment).
+> **Head there to set up the simulator and evaluate a policy on RoboTwin.**
 
-- **Python:** 3.10
-- **CUDA:** 12.1 (recommended for the simulation env)
-- **Hardware**
-  - Rendering: NVIDIA or AMD GPU
-  - Ray tracing: NVIDIA RTX GPU (or AMD equivalent)
-  - Ray-tracing denoising: NVIDIA GPU
-  - GPU simulation: NVIDIA GPU
-- **Drivers**
-  - Ray tracing: NVIDIA Driver ≥ 470
-  - Denoising (OIDN): NVIDIA Driver ≥ 520
+In short:
 
-### 1. Install Vulkan (if not already installed)
+- **Requirements:** Python 3.10, CUDA 12.1 (recommended for the sim env), an NVIDIA/AMD
+  GPU (RTX for ray tracing), NVIDIA Driver ≥ 470 (≥ 520 for OIDN denoising).
+- **Build it:** `conda create -n framework_sim python=3.10 -y`, then
+  `cd RoboTwin_Evaluation && bash script/_install.sh`, then
+  `bash script/_download_assets.sh`.
 
-```bash
-sudo apt install libvulkan1 mesa-vulkan-drivers vulkan-tools
-vulkaninfo            # verify it works
-```
-
-### 2. Create the conda environment
-
-```bash
-conda create -n framework_sim python=3.10 -y
-conda activate framework_sim
-```
-
-### 3. Install simulation deps + CuRobo
-
-```bash
-cd RoboTwin_Evaluation
-bash script/_install.sh
-```
-
-- If you hit a **CuRobo config path** error, run:
-  ```bash
-  python script/update_embodiment_config_path.py
-  ```
-- If 3D features fail to install, a failed **pytorch3d** build will not affect core
-  functionality (only 3D data paths).
-- **ffmpeg** is required — install from https://ffmpeg.org/ and verify with
-  `ffmpeg -version`.
-
-> ⚠️ **CuRobo is the trickiest dependency.** Install it carefully — it is prone to
-> **version mismatches with your PyTorch/CUDA build**. If `_install.sh` fails on
-> CuRobo, use the manual installation below and pin versions to match your PyTorch.
-
-### 4. Download assets (RoboTwin-OD, texture library, embodiments)
-
-```bash
-bash script/_download_assets.sh
-```
-If you hit Hugging Face rate limits, log in first: `huggingface-cli login`.
-
-Expected layout:
-```
-assets
-├── background_texture
-├── embodiments
-│   ├── embodiment_1
-│   │   ├── config.yml
-│   │   └── ...
-│   └── ...
-├── objects
-└── ...
-```
-
-### 5. Manual installation (only if step 3 failed)
-
-```bash
-# requirements
-pip install -r requirements.txt
-
-# pytorch3d
-pip install "git+https://github.com/facebookresearch/pytorch3d.git@stable"
-
-# CuRobo (install carefully — watch PyTorch version compatibility)
-cd envs
-git clone https://github.com/NVlabs/curobo.git
-cd curobo
-pip install -e . --no-build-isolation
-cd ../..
-```
-
-**Patch mplib (important).** Find where mplib is installed with `pip show mplib`,
-then edit `mplib/planner.py` around line 807 to remove `or collide`:
-
-```python
-# before
-if np.linalg.norm(delta_twist) < 1e-4 or collide or not within_joint_limit:
-    return {"status": "screw plan failed"}
-
-# after
-if np.linalg.norm(delta_twist) < 1e-4 or not within_joint_limit:
-    return {"status": "screw plan failed"}
-```
+See the [RoboTwin_Evaluation README](RoboTwin_Evaluation/README.md#set-up-the-simulation-environment)
+for the exact commands, troubleshooting (CuRobo version mismatches, pytorch3d, ffmpeg),
+and the manual-install fallback.
 
 ---
 
@@ -280,3 +147,30 @@ Per-policy entry points:
 
 > Tip: start with a single task and a small number of episodes to confirm the full
 > convert → train → eval loop works before scaling to all tasks.
+
+---
+
+## Estimating VRAM & RAM for training
+
+Two separate budgets: **VRAM** (GPU) is set by the *model + optimizer + activations*;
+**system RAM** (CPU) is set by the *data loader*, not by the total dataset size.
+
+### π0.5's published requirements (reference)
+
+From the [`Policy/Pi_05`](Policy/Pi_05/) README — single GPU (multi-GPU model
+parallelism via `fsdp_devices` lowers per-GPU memory; multi-node not yet supported):
+
+| Mode | Memory required | Example GPU |
+|---|---|---|
+| Inference | > 8 GB | RTX 4090 |
+| Fine-Tuning (LoRA) | > 22.5 GB | RTX 4090 |
+| Fine-Tuning (Full) | > 70 GB | A100 (80GB) / H100 |
+
+### BFL_policy_01's requirements (reference)
+
+Measured on a 2-GPU setup (VRAM split evenly across the two GPUs):
+
+| Stage | Effective batch | Total VRAM | Per GPU |
+|---|---|---|---|
+| Qwen model pretraining | 256 | 130 GB | 65 GB |
+| Qwen VLM + action expert | 128 | 140 GB | 70 GB |
