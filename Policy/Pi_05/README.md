@@ -183,14 +183,15 @@ the single-arm building blocks added for exactly this case:
 | Piece | Where | Analogue of |
 |---|---|---|
 | `SingleArmInputs` / `SingleArmOutputs` (7-dim, base + optional wrist cam) | [`src/openpi/policies/single_arm_policy.py`](src/openpi/policies/single_arm_policy.py) | `AlohaInputs/Outputs` |
-| `LeRobotSingleArmDataConfig` (delta mask `make_bool_mask(6, -1)`) | [`src/openpi/training/config.py`](src/openpi/training/config.py) | `LeRobotAlohaDataConfig` |
+| `LeRobotSingleArmDataConfig` (joint action space, no delta) | [`src/openpi/training/config.py`](src/openpi/training/config.py) | `LeRobotAlohaDataConfig` |
 | `pi05_single_arm_full` / `pi05_single_arm_lora` train configs | `src/openpi/training/config.py` (`_CONFIGS`) | `pi05_multi_task_full/lora` |
 | example converter config | [`examples/convert_your_data/single_arm_config.example.json`](examples/convert_your_data/single_arm_config.example.json) | — |
 
-**Your state/action layout (7-dim):** `[j1 j2 j3 j4 j5 j6, gripper]`. The 6 joints
-are trained as deltas (relative to the current state); the gripper stays absolute —
-the model converts back to absolute joints at inference, so your dataset stores
-plain **absolute** values and you don't handle deltas yourself.
+**Your state/action layout (7-dim):** `[j1 j2 j3 j4 j5 j6, gripper]`. Single-arm uses
+the **joint action space**: both state and action are **pure (absolute) joint angles
++ gripper — no delta**. pi05 supports two action spaces — *endpose state → delta-endpose
+action* and *joint state → pure-joint action*; single-arm data uses the joint one. Store
+absolute joint values in both `observation.state` and `action`.
 
 ### Case A — your data is ALREADY in LeRobot v2.x format
 1. Put it where LeRobot looks: `~/.cache/huggingface/lerobot/my_single_arm/`
@@ -231,9 +232,9 @@ plain **absolute** values and you don't handle deltas yourself.
 
 > **No wrist camera?** Delete the `"wrist"` line from the config's RepackTransform;
 > `SingleArmInputs` pads + masks that slot automatically.
-> **Different action width** (e.g. 6-DoF EE + gripper vs 7 joints)? Set `state_dim`/
-> `action_dim` and `SingleArmOutputs.action_dim` to match, and adjust the delta mask
-> (`make_bool_mask(N_joint, -1)`).
+> **Different action width** (e.g. a 6-joint arm + gripper = 6-dim)? Set `state_dim`/
+> `action_dim` and `SingleArmOutputs.action_dim` to match. (Joint action space stays
+> pure/absolute — no delta mask to adjust.)
 
 ### Evaluating a single-arm policy
 §5's `eval.sh` is the **RoboTwin dual-arm simulator** — it does **not** apply to a

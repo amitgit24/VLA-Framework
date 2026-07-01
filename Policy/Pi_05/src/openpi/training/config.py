@@ -285,19 +285,19 @@ class LeRobotAlohaDataConfig(DataConfigFactory):
 class LeRobotSingleArmDataConfig(DataConfigFactory):
     """Data config for a single-arm robot (6-DoF arm + 1 gripper = 7-dim).
 
-    This is the single-arm analogue of `LeRobotAlohaDataConfig`:
-      - `SingleArmInputs/Outputs` (7-dim state/action, one base + optional wrist cam)
-        instead of the dual-arm Aloha transforms, and
-      - a 7-dim delta mask `make_bool_mask(6, -1)` (joints are trained as deltas,
-        gripper stays absolute) instead of the 14-dim dual-arm mask.
+    Single-arm uses the **joint action space**: state = joint angles + gripper, and
+    action = **pure (absolute) joint angles + gripper** — no delta transform. (pi05
+    is trained on two action spaces: endpose state → delta-endpose action, and
+    joint state → pure-joint action; single-arm collected data uses the joint one.)
+
+    It is the single-arm analogue of `LeRobotAlohaDataConfig`, but with
+    `SingleArmInputs/Outputs` (7-dim, one base + optional wrist cam) and no delta.
 
     To point it at YOUR dataset, override `repack_transforms` in the TrainConfig so
     the LeRobot column names map onto "base"/"wrist"/"state"/"actions" (see the
     `pi05_single_arm_*` configs below). Nothing else needs editing per-robot.
     """
 
-    # Train joints as deltas w.r.t. the current state (gripper stays absolute).
-    use_delta_joint_actions: bool = True
     # Injected as the prompt if the data has no "prompt" key.
     default_prompt: str | None = None
 
@@ -324,17 +324,11 @@ class LeRobotSingleArmDataConfig(DataConfigFactory):
 
     @override
     def create(self, assets_dirs: pathlib.Path, model_config: _model.BaseModelConfig) -> DataConfig:
+        # Joint action space = pure absolute joint angles: no DeltaActions transform.
         data_transforms = _transforms.Group(
             inputs=[single_arm_policy.SingleArmInputs(model_type=model_config.model_type)],
             outputs=[single_arm_policy.SingleArmOutputs()],
         )
-        if self.use_delta_joint_actions:
-            # 6 joint dims → delta; final gripper dim stays absolute.
-            delta_action_mask = _transforms.make_bool_mask(6, -1)
-            data_transforms = data_transforms.push(
-                inputs=[_transforms.DeltaActions(delta_action_mask)],
-                outputs=[_transforms.AbsoluteActions(delta_action_mask)],
-            )
 
         model_transforms = ModelTransformFactory(default_prompt=self.default_prompt)(model_config)
 
