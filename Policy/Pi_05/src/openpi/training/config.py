@@ -310,7 +310,7 @@ class LeRobotSingleArmDataConfig(DataConfigFactory):
                     {
                         "images": {
                             "base": "observation.images.cam_high",
-                            "wrist": "observation.images.cam_left_wrist",
+                            "wrist": "observation.images.cam_wrist",
                         },
                         "state": "observation.state",
                         "actions": "action",
@@ -761,7 +761,7 @@ _CONFIGS = [
                     # Drop the "wrist" line if your robot has no wrist camera.
                     "images": {
                         "base":  "observation.images.cam_high",
-                        "wrist": "observation.images.cam_left_wrist",
+                        "wrist": "observation.images.cam_wrist",
                     },
                     "state": "observation.state",
                     "actions": "action",
@@ -791,7 +791,7 @@ _CONFIGS = [
                 _transforms.RepackTransform({
                     "images": {
                         "base":  "observation.images.cam_high",
-                        "wrist": "observation.images.cam_left_wrist",
+                        "wrist": "observation.images.cam_wrist",
                     },
                     "state": "observation.state",
                     "actions": "action",

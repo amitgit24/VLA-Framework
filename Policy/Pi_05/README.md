@@ -196,7 +196,7 @@ plain **absolute** values and you don't handle deltas yourself.
 1. Put it where LeRobot looks: `~/.cache/huggingface/lerobot/my_single_arm/`
    (must have `data/chunk-000/*.parquet` + `meta/{info,tasks,episodes,episodes_stats}`).
    Confirm `observation.state` and `action` are width **7**, and note your camera
-   column names (e.g. `observation.images.cam_high`, `.cam_left_wrist`).
+   column names (single-arm convention: `observation.images.cam_high`, `.cam_wrist`).
 2. In [`src/openpi/training/config.py`](src/openpi/training/config.py) open
    `pi05_single_arm_full` and set:
    - `repo_id="my_single_arm"` (match the folder above),
@@ -217,7 +217,7 @@ plain **absolute** values and you don't handle deltas yourself.
    # edit: data_root, state_keys/action_keys (or action_convention="next_frame"),
    #       camera source_key→lerobot_name, instruction, tasks/repo_id, fps, motors.
    ```
-   Keep `lerobot_name: "cam_high"` / `"cam_left_wrist"` so they match the config's
+   Keep `lerobot_name: "cam_high"` / `"cam_wrist"` so they match the config's
    default repack (or change both sides to agree). Keep `state_dim/action_dim = 7`
    and `norm_stats_config_name = "pi05_single_arm_full"`.
 2. Run the converter (uses the `.venv`; produces the LeRobot dataset **and** norm stats):

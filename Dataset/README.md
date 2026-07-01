@@ -7,7 +7,7 @@ someone new to robot data collection.
 All data is stored in the **LeRobot v2 format** (`codebase_version` `v2.1`), the same
 format consumed by the training pipelines here.
 
-> The actual data is **not stored in git** (it is large and is transferred separately
+> The actual data used in the training is **not stored in git** (it is large and is transferred separately
 > via SSD / Hugging Face). Only this folder skeleton and README are tracked, so the
 > expected layout stays clear. Place real data into the matching folders described in
 > [Step 4](#step-4--where-to-place-the-data).
@@ -17,7 +17,8 @@ format consumed by the training pipelines here.
 2. [The LeRobot v2 format — what is stored where](#step-2--the-lerobot-v2-format--what-is-stored-where)
 3. [Collecting teleoperation data directly into LeRobot v2](#step-3--collecting-teleoperation-data-directly-into-lerobot-v2)
 4. [Where to place the data](#step-4--where-to-place-the-data)
-5. [Folder layout reference](#folder-layout-reference)
+5. [Using the collected data to train pi05 (single-arm)](#step-5--using-the-collected-data-to-train-pi05-single-arm)
+6. [Folder layout reference](#folder-layout-reference)
 
 ---
 
@@ -297,6 +298,85 @@ Guidelines:
 
 ---
 
+## Step 5 — Using the collected data to train **pi05** (single-arm)
+
+Step 4's `QWEN_ACTION_DATA` / `norm_stats_delta/` path is for **`BFL_policy_01`**.
+**pi05 loads data differently** — this step bridges a dataset you collected above
+(or converted) into a pi05 fine-tune. Assume a single-arm rig (7-dim, cameras
+`cam_high` + `cam_wrist`), collected via Step 3.
+
+> Full pi05 details live in [`Policy/Pi_05/README.md`](../Policy/Pi_05/README.md)
+> (§1 env, §2.6 single-arm pipeline). This step is only the data hand-off.
+
+### 5.1 pi05 finds datasets by `repo_id` in the LeRobot cache — not by folder path
+The pi05 trainer calls `LeRobotDataset(repo_id)` with **no root path**, so it reads
+from the LeRobot cache home:
+
+```
+~/.cache/huggingface/lerobot/<repo_id>/       # = $HF_LEROBOT_HOME/<repo_id>
+```
+
+A dataset sitting only in `Dataset/converted_data/Training_data/<name>/` will **not**
+be found (pi05 would try to download `<repo_id>` from the Hub and fail). Two ways to
+fix this — pick one:
+
+- **Record/convert straight into the cache** — set the collection `--control.repo_id`
+  to the id you will train on and let LeRobot write to its default home, e.g.
+  `--control.repo_id=my_single_arm` (omit `--control.root`, or set it to
+  `~/.cache/huggingface/lerobot/my_single_arm`).
+- **Or symlink an existing collected folder into the cache:**
+  ```bash
+  mkdir -p ~/.cache/huggingface/lerobot
+  ln -s "$PWD/Dataset/converted_data/Training_data/Dataset_MyArm" \
+        ~/.cache/huggingface/lerobot/my_single_arm
+  ```
+  Here `my_single_arm` is the **`repo_id`** pi05 will use. If you collected with
+  `repo_id=local/<task>`, the cache path is `~/.cache/huggingface/lerobot/local/<task>/`
+  and the pi05 `repo_id` must be the exact string `local/<task>`.
+
+> pi05 reads MP4 (video-mode) LeRobot datasets directly — no need to convert video
+> → image mode. Just confirm the MP4s are **H.264** (see the codec note in Step 3);
+> re-encode if they are AV1.
+
+### 5.2 Point a pi05 train config at your `repo_id`
+pi05 ships single-arm configs. In
+[`Policy/Pi_05/src/openpi/training/config.py`](../Policy/Pi_05/src/openpi/training/config.py)
+open `pi05_single_arm_full` (or `_lora`) and set:
+- `repo_id="my_single_arm"` — must equal the cache folder name from §5.1;
+- the **RepackTransform** so its `"base"`/`"wrist"` map to your camera columns. The
+  defaults already match the single-arm collection convention
+  (`base → observation.images.cam_high`, `wrist → observation.images.cam_wrist`);
+  delete the `"wrist"` line if you recorded no wrist camera.
+
+Confirm your `observation.state` / `action` are width **7**. (fps may differ from the
+project's 30 — pi05 just needs it consistent inside the dataset; it derives the action
+horizon from `meta/info.json`'s `fps`.)
+
+### 5.3 Compute pi05 norm stats (this is pi05's own stats file, not `norm_stats_delta/`)
+```bash
+cd Policy/Pi_05
+GIT_LFS_SKIP_SMUDGE=1 uv sync          # once, builds .venv (see Pi_05 README §1)
+.venv/bin/python scripts/compute_norm_stats.py pi05_single_arm_full
+# → writes assets/pi05_single_arm_full/my_single_arm/norm_stats.json
+```
+The folder name **must** be `assets/<train_config_name>/<repo_id>/` or training fails
+with "Norm stats not found".
+
+### 5.4 Train
+```bash
+cd Policy/Pi_05
+bash finetune.sh pi05_single_arm_full my_run_001 0     # <config> <exp_name> <gpu_ids>
+```
+Checkpoints land in `Policy/Pi_05/checkpoints/pi05_single_arm_full/my_run_001/<step>/`.
+
+### 5.5 Deploy (not RoboTwin)
+pi05's `eval.sh` is the RoboTwin **dual-arm simulator** and does not apply to a real
+single-arm robot. Serve the checkpoint from your own robot loop via `policy.infer(obs)`
+(feed `cam_high`/`cam_wrist` + the 7-dim state; apply the returned 7-dim action).
+See `Policy/Pi_05/examples/simple_client/`.
+
+---
+
 ## Folder layout reference
 
 ```
@@ -338,7 +418,8 @@ Replace/fill them with the real data after collecting or copying from the SSD.
 |------|-----|
 | Recording into LeRobot v2 (new teleop data) | `lerobot_collect` — created from [`requirements-data-collection.txt`](requirements-data-collection.txt) (LeRobot **0.1.0**) |
 | Converting existing RoboTwin HDF5 → LeRobot v2 | `openpi` (already has LeRobot 0.1.0) |
-| Training / validating the policies | `qwen3vl` |
+| Training / validating **`BFL_policy_01`** | `qwen3vl` |
+| Training **pi05** (norm stats + finetune) | `Policy/Pi_05/.venv` — built by `uv sync` (see [Pi_05 README §1](../Policy/Pi_05/README.md)); **not** `qwen3vl` |
 
 > Both `lerobot_collect` and `openpi` use the same pinned LeRobot 0.1.0 — pick either; the
 > dedicated `lerobot_collect` env is the portable, git-friendly choice for new machines.

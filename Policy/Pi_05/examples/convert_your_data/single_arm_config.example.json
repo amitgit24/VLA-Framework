@@ -11,7 +11,7 @@
 
   "cameras": [
     { "source_key": "/observations/images/cam_high",       "lerobot_name": "cam_high",       "encoded": false },
-    { "source_key": "/observations/images/cam_wrist",       "lerobot_name": "cam_left_wrist", "encoded": false }
+    { "source_key": "/observations/images/cam_wrist",       "lerobot_name": "cam_wrist", "encoded": false }
   ],
   "image_shape": null,
 
