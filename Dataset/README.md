@@ -175,41 +175,95 @@ Once the env exists, there are two ways to record:
 
 ### Option A — the built-in `control_robot.py` record script (recommended)
 
-LeRobot ships `lerobot/scripts/control_robot.py`. Its `record` control mode teleoperates
-the robot and writes a complete LeRobot v2 dataset for you (Parquet + MP4 + `meta/`).
+#### What it is (plain language)
+`control_robot.py` is a **ready-made program that ships with LeRobot**. You run one command
+and it does the whole data-collection session for you: it teleoperates the robot (you move
+the leader arm by hand, the follower copies it), reads the cameras and both arms in sync,
+and writes a complete, training-ready LeRobot v2 dataset (Parquet + MP4 + `meta/`). You do
+not write any code. This is the recommended path **if your robot is one LeRobot already
+knows about** (see the table below).
 
-```bash
-conda activate lerobot_collect
+#### Which robots can it be used for?
+The `--robot.type=<name>` you pass must be a robot LeRobot 0.1.0 has a built-in config for.
+The pinned version supports exactly these (verified in the installed package):
 
-python -m lerobot.scripts.control_robot record \
-  --robot.type=<your_robot>           # e.g. aloha / so100 — must match your hardware config
-  --control.fps=30 \                  # 30 fps as required for this project
-  --control.repo_id=local/<task_name> \
-  --control.root=Dataset/converted_data/Training_data/<dataset_name> \
-  --control.single_task="Pick up the bottle and keep it upright." \
-  --control.num_episodes=50 \
-  --control.warmup_time_s=5 \
-  --control.episode_time_s=20 \
-  --control.reset_time_s=10 \
-  --control.push_to_hub=false
-```
+| `--robot.type` | Arms | Motors → **state/action dim** | Hardware family | Extras to install |
+|---|---|---|---|---|
+| `so100` | single | 5 arm joints + gripper → **6-dim** | Feetech (low-cost SO-100) | `lerobot[feetech]==0.1.0` |
+| `so101` | single | 5 arm joints + gripper → **6-dim** | Feetech (SO-101) | `lerobot[feetech]==0.1.0` |
+| `koch` | single | 5 arm joints + gripper → **6-dim** | Dynamixel (Koch v1.1) | `lerobot[dynamixel]==0.1.0` |
+| `moss` | single | 5 arm joints + gripper → **6-dim** | Feetech (Moss v1) | `lerobot[feetech]==0.1.0` |
+| `koch_bimanual` | dual | 2×(5+gripper) → **12-dim** | Dynamixel | `lerobot[dynamixel]==0.1.0` |
+| `aloha` | dual | **14-dim** (6 joints + gripper per arm) | Dynamixel (ALOHA/Trossen) | `lerobot[aloha]==0.1.0` |
+| `stretch` | mobile + arm | robot-specific | Hello-Robot Stretch | `lerobot[stretch]==0.1.0` |
+| `lekiwi` | mobile base + arm | robot-specific | Feetech LeKiwi | `lerobot[feetech]==0.1.0` |
 
-What this does for you automatically:
-- runs **teleoperation** (you move the leader, the follower mirrors),
-- samples cameras + leader (action) + follower (state) **synchronized at 30 fps**,
-- encodes each camera to MP4 and writes per-episode Parquet,
-- maintains `meta/info.json`, `tasks.jsonl`, `episodes.jsonl` and statistics,
-- gives you keyboard control during recording (e.g. right-arrow = end episode early,
-  left-arrow = re-record the current episode, ESC = stop).
+> ⚠️ **Important for "6-DoF arm + 1 gripper = 7-dim" robots.** The built-in **single-arm**
+> robots (`so100`/`so101`/`koch`/`moss`) are **6-dim** (5 arm joints + gripper), **not**
+> 7-dim. So:
+> - If you own one of those, Option A works out of the box — but your data is **6-dim**, so
+>   set the pi05 config's `state_dim`/`action_dim` to **6** and delta mask
+>   `make_bool_mask(5, -1)` (see Step 5 / Pi_05 README §2.6).
+> - If you have a **true 6-DoF industrial-style arm + gripper (7-dim)** (UR, xArm, Franka,
+>   Piper, etc.), LeRobot 0.1.0 has **no built-in config** for it → Option A cannot drive it.
+>   Use **Option B** (write the loop with the `LeRobotDataset` API), or add a custom robot
+>   config. The 7-dim pi05 defaults in this repo are aimed at that case.
 
-> **Camera & robot keys must match the format above.** Configure your cameras so they map
+#### How to use it — step by step (no prior experience assumed)
+1. **Install the hardware extras** for your robot (the plain `lerobot==0.1.0` has no motor/
+   camera drivers). In the `lerobot_collect` env, uncomment the matching line in
+   [`requirements-data-collection.txt`](requirements-data-collection.txt) (see the table's
+   "Extras" column) and re-run `pip install -r requirements-data-collection.txt`.
+2. **Plug in** the leader arm, the follower arm, and your USB cameras. Find the serial ports
+   LeRobot should use (it has a helper: `python -m lerobot.scripts.find_motors_bus_port`),
+   then set them in the robot config if they differ from the defaults.
+3. **Calibrate** each arm once (aligns the leader and follower zero positions):
+   ```bash
+   conda activate lerobot_collect
+   python -m lerobot.scripts.control_robot --robot.type=so100 --control.type=calibrate
+   ```
+4. **(Optional) Test teleoperation** before recording — move the leader, watch the follower
+   copy it, and check the camera windows:
+   ```bash
+   python -m lerobot.scripts.control_robot --robot.type=so100 --control.type=teleoperate
+   ```
+5. **Record your dataset.** Note the mode is `--control.type=record` (a config field), and
+   set `--control.repo_id` to the name you will train on (see Step 5.1 about the cache):
+   ```bash
+   python -m lerobot.scripts.control_robot \
+     --robot.type=so100 \                  # ← your robot from the table above
+     --control.type=record \
+     --control.fps=30 \                    # 30 fps for this project
+     --control.repo_id=my_single_arm \     # this becomes the pi05 repo_id (Step 5)
+     --control.single_task="Pick up the bottle and keep it upright." \
+     --control.num_episodes=50 \
+     --control.warmup_time_s=5 \
+     --control.episode_time_s=20 \
+     --control.reset_time_s=10 \
+     --control.push_to_hub=false
+   ```
+   Leaving out `--control.root` writes to LeRobot's cache
+   (`~/.cache/huggingface/lerobot/my_single_arm/`), which is exactly where pi05 looks — see
+   Step 5.1. Add `--control.resume=true` to append more episodes to an existing dataset.
+
+**During recording, you control it from the keyboard:**
+- **right arrow** — end the current episode early and move to the reset,
+- **left arrow** — discard and re-record the current episode,
+- **Esc** — stop the whole session.
+
+What it produces automatically: synchronized 30 fps frames (cameras + follower→state +
+leader→action), one MP4 per camera, per-episode Parquet, and a maintained `meta/`
+(`info.json`, `tasks.jsonl`, `episodes.jsonl`, stats).
+
+> **Camera & robot keys must match the format in Step 2.** Configure your cameras so they map
 > to `cam_high` / `cam_left_wrist` / `cam_right_wrist` (dual-arm) or `cam_high` / `cam_wrist`
-> (single-arm). The robot config also sets the state/action dimensions (14 dual, 7 single).
+> (single-arm). The `--robot.type` sets the state/action dimensions.
 
-> **Codec note:** LeRobot defaults to AV1 (`libsvtav1`), which the decoders used here
-> (decord / OpenCV) **cannot read**. Encode to **H.264** instead (the conversion scripts in
-> this repo monkeypatch `encode_video_frames` to h264 for exactly this reason). If you use
-> `control_robot.py` directly, verify the produced MP4s are H.264 and re-encode if not.
+> **Codec note:** LeRobot defaults to AV1 (`libsvtav1`), which the decoders used in the
+> `BFL_policy_01` conversion scripts (decord / OpenCV) **cannot read** (those scripts
+> monkeypatch `encode_video_frames` to h264 for this reason). pi05 reads MP4 directly and is
+> more tolerant, but H.264 is the safe choice — verify the produced MP4s are H.264 and
+> re-encode if they are AV1.
 
 ### Option B — the `LeRobotDataset` Python API (custom rig)
 
