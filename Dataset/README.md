@@ -167,10 +167,9 @@ pip install -r requirements-data-collection.txt
 > [`requirements-data-collection.txt`](requirements-data-collection.txt) — uncomment the
 > ones matching your rig and re-run the install.
 
-You record by writing a **small Python script** that drives your own teleop loop and hands
-each frame to LeRobot's `LeRobotDataset` API. This is the only method used here — it works
-for **any** robot (there is no dependency on a built-in robot config), which is why we use it
-for our single-arm rig.
+You record by writing a **small Python script** that drives your teleop loop and hands each
+frame to LeRobot's `LeRobotDataset` API. It works for **any** robot — there is no dependency
+on a built-in robot config.
 
 The API has exactly three calls:
 
@@ -513,9 +512,9 @@ Replace/fill them with the real data after collecting or copying from the SSD.
 | Task | Env |
 |------|-----|
 | Recording into LeRobot v2 (new teleop data) | `lerobot_collect` — created from [`requirements-data-collection.txt`](requirements-data-collection.txt) (LeRobot **0.1.0**) |
-| Converting existing RoboTwin HDF5 → LeRobot v2 | `openpi` (already has LeRobot 0.1.0) |
+| Converting existing RoboTwin HDF5 → LeRobot v2 | `lerobot_collect` (same pinned LeRobot 0.1.0) |
 | Training / validating **`BFL_policy_01`** | `qwen3vl` |
 | Training **pi05** (norm stats + finetune) | `Policy/Pi_05/.venv` — built by `uv sync` (see [Pi_05 README §1](../Policy/Pi_05/README.md)); **not** `qwen3vl` |
 
-> Both `lerobot_collect` and `openpi` use the same pinned LeRobot 0.1.0 — pick either; the
-> dedicated `lerobot_collect` env is the portable, git-friendly choice for new machines.
+> Use `lerobot_collect` for data collection and conversion; keep it on the pinned
+> LeRobot **0.1.0**.

@@ -379,9 +379,9 @@ Results: `Policy/Pi_05/eval_results/<train_config>/<checkpoint_id>/<task>/<run_i
   is missing or the config `name` ≠ the assets folder. Recompute (§3.2) or fix the name.
 - **State/action dim mismatch (14 vs 16)** → dataset, norm stats, lane, and
   checkpoint must agree. Don't mix lanes; rebuild + recompute after switching.
-- **Eval import error / can't find openpi or sapien** → `PYTHON` in `eval.sh` must
-  be an env with both. The conda `openpi` env lacks `sapien`; `RoboTwin_pi` lacks
-  `openpi`; rebuild `Policy/Pi_05/.venv` via `uv sync` and install curobo (§1.2).
+- **Eval import error / can't find openpi or sapien** → `PYTHON` in `eval.sh` must point
+  at an env that has **both** openpi and sapien. `Policy/Pi_05/.venv` (built by `uv sync`)
+  includes both; also install curobo into it (§1.2).
 - **`uv` uses the wrong env** → `finetune.sh` sets `UV_PROJECT_ENVIRONMENT=.venv`;
   run training from `Policy/Pi_05`.
 - **GPU OOM** → lower `batch_size`, raise `fsdp_devices`, or
