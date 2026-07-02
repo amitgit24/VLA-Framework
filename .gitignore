@@ -8,6 +8,8 @@ Dataset/**
 !Dataset/**/
 !Dataset/**/.gitkeep
 !Dataset/**/README.md
+# data-collection env spec (referenced by Dataset/README.md) — keep it tracked
+!Dataset/requirements-data-collection.txt
 **/checkpoints/
 **/checkpoint_robotwin/
 **/checkpoint-*/

@@ -1,4 +1,4 @@
-# Simulation eval — wire your policy into the RoboTwin evaluator
+# Simulation_eval — wire your policy into the RoboTwin evaluator
 
 This connects your trained model to the RoboTwin simulator so it runs episodes and
 reports success rate + videos. The evaluator is `RoboTwin_Evaluation/script/eval_policy.py`;
@@ -6,7 +6,7 @@ you provide a small **deploy module** implementing four functions, a **YAML** of
 and a **shell launcher**.
 
 > Working reference: `Policy/BFL_policy_01/inference/Simulation_eval/Qwen_action_expert_behaviour_code/`
-> (`eval code/deploy_policy_behaviour_code.py` + `eval script/{*.yml,*.sh}`). Mirror it.
+> (`eval_code/deploy_policy_behaviour_code.py` + `eval_script/{*.yml,*.sh}`). Mirror it.
 
 ---
 
@@ -24,8 +24,8 @@ reset_model = policy_model.reset_model
 So:
 - `policy_name` is the **module name** (e.g. `deploy_policy`), *not* a path.
 - The **directory containing your deploy module must be on `PYTHONPATH`** when eval runs.
-  (This folder is named `Simulation eval` — note the space; it is not importable as a
-  package, so you put it on `PYTHONPATH` and import the file by name. `eval.sh` does this.)
+  (This folder is put on `PYTHONPATH` and the deploy module is imported by filename —
+  `eval.sh` does this for you.)
 - Eval must be launched **from the `RoboTwin_Evaluation/` repo root** so it can import the
   task environments (`envs.<task_name>`).
 

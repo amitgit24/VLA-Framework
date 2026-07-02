@@ -9,7 +9,7 @@ from scipy.interpolate import interp1d
 # Default PRETRAINING_ROOT resolves relative to this file so the path stays
 # valid when accenture_vla_framework is moved to a different disk/mount.
 # This file lives at: <accenture_vla_framework>/Policy/BFL_policy_01/inference/
-#                     Simulation_eval/Qwen_.../eval code/qwen_model_behaviour_code.py
+#                     Simulation_eval/Qwen_.../eval_code/qwen_model_behaviour_code.py
 # Four dirname calls up from this file's directory → BFL_policy_01/
 _this_dir = os.path.dirname(os.path.abspath(__file__))
 _DEFAULT_PRETRAIN_ROOT = os.path.normpath(os.path.join(_this_dir, "../../../.."))

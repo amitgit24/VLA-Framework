@@ -1,0 +1,36 @@
+# Data-collection environment for this repo
+# -------------------------------------------------------------------
+# Produces datasets in the LeRobot v2.1 format that the training
+# pipelines here (Policy/BFL_policy_01, pi05) consume.
+#
+# Install with:   pip install -r requirements-data-collection.txt
+#
+# IMPORTANT: install LeRobot from the SAME git revision the trainers use
+# (openpi pins this exact commit). The `LeRobotDataset` v2.1 API
+# (`lerobot.common.datasets.lerobot_dataset`) that the collection script
+# in Dataset/README.md relies on lives in this commit. The PyPI release
+# `lerobot==0.1.0` is a DIFFERENT, much older API (no LeRobotDataset) and
+# will NOT work. `datasets`/`pyarrow` are pinned because newer versions
+# break LeRobot v2.1 loading (datasets>=4 returns Column, not tensors).
+# -------------------------------------------------------------------
+
+# Core LeRobot (git rev matching Policy/Pi_05's openpi lock). Pulls torch, av, opencv, etc.
+lerobot @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+
+# Pinned transitive deps (same line as the trainers so datasets are cross-loadable):
+datasets>=3,<4
+pyarrow>=15,<17
+
+# --- Hardware extras: UNCOMMENT the ones that match your rig ---
+# (re-run pip install -r ... after editing). Use the extras form of the git URL:
+#
+# Dual-arm ALOHA:
+#   lerobot[aloha] @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+# Dynamixel-based arms:
+#   lerobot[dynamixel] @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+# Feetech-based arms (e.g. SO-100 / SO-101):
+#   lerobot[feetech] @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+# Intel RealSense cameras:
+#   lerobot[intelrealsense] @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+#
+# You can combine extras, e.g. lerobot[aloha,intelrealsense] @ git+...@0cf8648...

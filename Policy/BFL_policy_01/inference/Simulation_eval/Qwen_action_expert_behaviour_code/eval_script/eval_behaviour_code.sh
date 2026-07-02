@@ -30,8 +30,8 @@ fi
 ACCENTURE_VLA_FRAMEWORK="$_d"
 
 SIMULATION_EVAL_DIR="${ACCENTURE_VLA_FRAMEWORK}/Policy/BFL_policy_01/inference/Simulation_eval"
-EVAL_CODE_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval code"
-EVAL_SCRIPT_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval script"
+EVAL_CODE_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval_code"
+EVAL_SCRIPT_DIR="${SIMULATION_EVAL_DIR}/Qwen_action_expert_behaviour_code/eval_script"
 STATS_BASE="${SIMULATION_EVAL_DIR}/data_stats"
 ROBOTWIN_ROOT="${ACCENTURE_VLA_FRAMEWORK}/RoboTwin_Evaluation"
 
@@ -111,7 +111,7 @@ echo -e "\033[33mgpu: ${gpu_id}  |  task: ${task_name}  |  ckpt: ${ckpt}\033[0m"
 echo -e "\033[33mstats: ${stats_path}\033[0m"
 echo -e "\033[33mresults: ${eval_result_dir}\033[0m"
 
-# PYTHONPATH includes the eval code dir so `import deploy_policy_behaviour_code` works.
+# PYTHONPATH includes the eval_code dir so `import deploy_policy_behaviour_code` works.
 export PYTHONPATH="${EVAL_CODE_DIR}:${PYTHONPATH}"
 
 # Run from the RoboTwin_Evaluation repo root so script/eval_policy.py is found.

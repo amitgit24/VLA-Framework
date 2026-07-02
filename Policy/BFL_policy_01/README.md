@@ -384,14 +384,14 @@ inference/Simulation_eval/
 ├── data_stats/<your_dataset>/         # place eval stats here (see below)
 ├── eval_result/                       # ← results are written here (per model/run/ckpt/task)
 └── Qwen_action_expert_behaviour_code/
-    ├── eval code/   (deploy_policy_behaviour_code.py, qwen_model_behaviour_code.py)
-    └── eval script/ (eval_behaviour_code.sh, deploy_policy_behaviour_code.yml)
+    ├── eval_code/   (deploy_policy_behaviour_code.py, qwen_model_behaviour_code.py)
+    └── eval_script/ (eval_behaviour_code.sh, deploy_policy_behaviour_code.yml)
 ```
 
 ### Single-task eval
 Driver script:
 ```
-inference/Simulation_eval/Qwen_action_expert_behaviour_code/eval script/eval_behaviour_code.sh
+inference/Simulation_eval/Qwen_action_expert_behaviour_code/eval_script/eval_behaviour_code.sh
 ```
 ```bash
 conda activate framework_sim
@@ -407,7 +407,7 @@ Policy/BFL_policy_01/checkpoints/qwen_action_expert_frozen_vlm/checkpoint-XXXXX
 
 ### Parameters you can change
 
-Eval is driven by two files in `eval script/`. **(A)** `eval_behaviour_code.sh` controls the
+Eval is driven by two files in `eval_script/`. **(A)** `eval_behaviour_code.sh` controls the
 run setup; **(B)** `deploy_policy_behaviour_code.yml` controls the inference / behavioral knobs.
 
 **A. `eval_behaviour_code.sh`**

@@ -512,9 +512,15 @@ Replace/fill them with the real data after collecting or copying from the SSD.
 | Task | Env |
 |------|-----|
 | Recording into LeRobot v2 (new teleop data) | `lerobot_collect` — created from [`requirements-data-collection.txt`](requirements-data-collection.txt) (LeRobot **0.1.0**) |
-| Converting existing RoboTwin HDF5 → LeRobot v2 | `lerobot_collect` (same pinned LeRobot 0.1.0) |
+| Converting raw data → LeRobot v2 **for BFL_policy_01** | `openpi` — the BFL converter env; see [`Policy/BFL_policy_01/data_conversion/`](../Policy/BFL_policy_01/data_conversion/) |
+| Converting raw data → LeRobot v2 **for pi05** | `Policy/Pi_05/.venv` (built by `uv sync`) — see [`Policy/Pi_05/examples/`](../Policy/Pi_05/examples/) |
 | Training / validating **`BFL_policy_01`** | `qwen3vl` |
 | Training **pi05** (norm stats + finetune) | `Policy/Pi_05/.venv` — built by `uv sync` (see [Pi_05 README §1](../Policy/Pi_05/README.md)); **not** `qwen3vl` |
 
-> Use `lerobot_collect` for data collection and conversion; keep it on the pinned
-> LeRobot **0.1.0**.
+> **Collection vs. conversion — which env?** *Recording* new teleop data uses
+> `lerobot_collect`. *Converting* an existing raw source (e.g. RoboTwin HDF5) is done by
+> the **target policy's own converter**, in that policy's env — `openpi` for
+> BFL_policy_01, the `Pi_05/.venv` for pi05. The env name differs by tool/policy, but they
+> all produce the **same LeRobot v2.1 on-disk layout** (Step 2), so any of them is loadable
+> by the trainers here. (LeRobot **0.1.0** is the package version that writes the v2.1
+> format; "LeRobot v2.x" elsewhere in the repo refers to that same on-disk format.)

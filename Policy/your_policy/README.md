@@ -20,7 +20,7 @@ extraction, and the eval contract, and gives you commented skeletons to fill in.
   RAW ROBOTWIN DATA                  YOUR POLICY REPO                 ROBOTWIN SIM
   (HDF5 episodes)                    (training code)                  (eval_policy.py)
         │                                  │                                │
-        │  1. data_conversion/             │  2. train (your code,          │  3. Simulation eval/
+        │  1. data_conversion/             │  2. train (your code,          │  3. Simulation_eval/
         │     raw → your format            │     not in this template)      │     deploy_policy.py + eval.sh
         ▼                                  ▼                                ▼
    per-frame state/action/         your checkpoint(s)               eval_results/
@@ -32,8 +32,8 @@ extraction, and the eval contract, and gives you commented skeletons to fill in.
 2. **Train** with your own codebase (out of scope for this template). Drop the
    resulting checkpoint(s) into this folder — see *Where to put your model* below.
 3. **Evaluate** on the RoboTwin simulator by implementing the eval contract —
-   see [`Simulation eval/GUIDE.md`](Simulation%20eval/GUIDE.md). Results are written to
-   [`Simulation eval/eval_results/`](Simulation%20eval/eval_results/).
+   see [`Simulation_eval/GUIDE.md`](Simulation_eval/GUIDE.md). Results are written to
+   [`Simulation_eval/eval_results/`](Simulation_eval/eval_results/).
 
 ---
 
@@ -50,7 +50,7 @@ your_policy/
 │       ├── config.py
 │       ├── step1_convert.py
 │       └── run_pipeline.sh
-├── Simulation eval/
+├── Simulation_eval/
 │   ├── GUIDE.md                   ← how to wire your model into RoboTwin eval
 │   ├── deploy_policy.py           ← implement get_model / encode_obs / eval / reset_model
 │   ├── deploy_policy.yml          ← inference + run config (model paths, params)
@@ -73,8 +73,8 @@ your_policy/
 ```
 
 Then set `model_path:` (and any extra `*_path:` keys you add) in
-[`Simulation eval/deploy_policy.yml`](Simulation%20eval/deploy_policy.yml), or pass them
-as `--overrides` from [`eval.sh`](Simulation%20eval/eval.sh). Keep weights **out of git**
+[`Simulation_eval/deploy_policy.yml`](Simulation_eval/deploy_policy.yml), or pass them
+as `--overrides` from [`eval.sh`](Simulation_eval/eval.sh). Keep weights **out of git**
 (add them to `.gitignore`); commit only code, configs, and small stats files.
 
 ## Prerequisites
