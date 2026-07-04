@@ -1,8 +1,9 @@
 # your_policy — policy integration template
 
 This folder is a **template** for integrating *any* new VLA / manipulation policy
-into the framework so it can be **trained on RoboTwin data** and **evaluated in the
-RoboTwin simulator**.
+into the framework, covering **both pipelines**: train on RoboTwin data and
+**evaluate in the RoboTwin simulator** (Pipeline A), and finetune on your own data
+and **deploy on a real robot** (Pipeline B).
 
 Copy this folder, rename it to your policy (e.g. `Policy/MyPolicy`), and fill in the
 `[TODO]` hooks. Nothing here is policy-specific — it documents the data, the
@@ -14,7 +15,7 @@ extraction, and the eval contract, and gives you commented skeletons to fill in.
 
 ---
 
-## The three stages
+## Pipeline A — the three stages
 
 ```
   RAW ROBOTWIN DATA                  YOUR POLICY REPO                 ROBOTWIN SIM
@@ -34,6 +35,16 @@ extraction, and the eval contract, and gives you commented skeletons to fill in.
 3. **Evaluate** on the RoboTwin simulator by implementing the eval contract —
    see [`Simulation_eval/GUIDE.md`](Simulation_eval/GUIDE.md). Results are written to
    [`Simulation_eval/eval_results/`](Simulation_eval/eval_results/).
+
+## Pipeline B — real robot
+
+Same policy, real hardware: collect/convert LeRobot data (framework
+[`Dataset/`](../../Dataset/) guide or your converter from stage 1), finetune with
+your codebase (stage 2), then deploy with the runner skeleton in
+[`real_robot/`](real_robot/) — it reuses your `Simulation_eval/deploy_policy.py`
+`get_model()` and adds the standard three hardware functions
+(`read_cameras` / `read_state` / `send_action`). See
+[`real_robot/README.md`](real_robot/README.md).
 
 ---
 
@@ -57,6 +68,9 @@ your_policy/
 │   ├── eval.sh                    ← launches RoboTwin_Evaluation/script/eval_policy.py
 │   ├── deploy_policy_double_env.py / eval_double_env.sh   ← dual-env variants (optional)
 │   └── eval_results/              ← eval outputs land here (see its README)
+├── real_robot/
+│   ├── README.md                  ← Pipeline B: deploy on a real robot
+│   └── deploy_real_robot.py       ← runner skeleton (3 hardware functions + control loop)
 └── checkpoints/  (you create)     ← drop your trained weights here
 ```
 

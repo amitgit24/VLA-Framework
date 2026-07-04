@@ -91,7 +91,7 @@ environment and instructions:
 | **π0.5 (Pi_05)** | [`Policy/Pi_05/`](Policy/Pi_05/) | Full RoboTwin data → train → eval pipeline (dual-arm), plus a single-arm path for real robots. See [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md). |
 | **BFL_policy_01** | [`Policy/BFL_policy_01/`](Policy/BFL_policy_01/) | Qwen3-VL-2B VLM + flow-matching action expert. See [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md). |
 | **H-RDT** | [`Policy/HRDT/`](Policy/HRDT/) | Diffusion-transformer manipulation policy. See [`Policy/HRDT/README.md`](Policy/HRDT/README.md). |
-| **ABot-Manipulation** | [`Policy/ABot-Manipulation/`](Policy/ABot-Manipulation/) | ABot manipulation policy. See [`Policy/ABot-Manipulation/README.md`](Policy/ABot-Manipulation/README.md). |
+| **ABot-Manipulation** | [`Policy/ABot-Manipulation/`](Policy/ABot-Manipulation/) | ABot-M0 VLA (Qwen3-VL-4B + 3D spatial + DiT). See [`Policy/ABot-Manipulation/README_FRAMEWORK.md`](Policy/ABot-Manipulation/README_FRAMEWORK.md). |
 | **your_policy** | [`Policy/your_policy/`](Policy/your_policy/) | Template for integrating a new policy into the framework. See [`Policy/your_policy/README.md`](Policy/your_policy/README.md). |
 
 > Each policy defines its **own** environment and dependencies. For Pipeline A, build the
@@ -172,6 +172,7 @@ Per-policy entry points:
 |---|---|---|---|
 | **π0.5** | [`Policy/Pi_05/examples/convert_robotwin/`](Policy/Pi_05/examples/convert_robotwin/) | `Policy/Pi_05/finetune.sh` | [`Policy/Pi_05/inference/simualation_inference/eval.sh`](Policy/Pi_05/inference/simualation_inference/eval.sh) |
 | **BFL_policy_01** | [`Policy/BFL_policy_01/data_conversion/`](Policy/BFL_policy_01/data_conversion/) | `Policy/BFL_policy_01/scripts/` (`launch_*_training.sh`) | `Policy/BFL_policy_01/inference/Simulation_eval/` (`eval_behaviour_code.sh`) |
+| **ABot-Manipulation** | framework converter (joint lane) + [`framework_tools/prepare_robotwin_for_abot.py`](Policy/ABot-Manipulation/framework_tools/prepare_robotwin_for_abot.py) | `Policy/ABot-Manipulation/examples/Robotwin/train_files/run_robotwin_train.sh` | policy server + [`Policy/ABot-Manipulation/examples/Robotwin/eval_files/`](Policy/ABot-Manipulation/examples/Robotwin/eval_files/) (`eval.sh`) |
 
 Start here:
 - **π0.5:** [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) — env setup, RoboTwin data
@@ -179,6 +180,9 @@ Start here:
 - **BFL_policy_01:** [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md) —
   `qwen3vl` env, dataset conversion, pre-/action-/full(KI)-training, and behaviour-code
   evaluation in simulation.
+- **ABot-Manipulation:** [`Policy/ABot-Manipulation/README_FRAMEWORK.md`](Policy/ABot-Manipulation/README_FRAMEWORK.md) —
+  `ABot` env, checkpoints, adding `meta/modality.json` to converted data, training, and
+  client/server evaluation in simulation.
 
 > Tip: start with a single task and a small number of episodes to confirm the full
 > convert → train → eval loop works before scaling to all tasks.
@@ -203,16 +207,22 @@ Per-policy entry points:
 |---|---|---|---|
 | **π0.5 (single-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 3–5) | [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) §2.6 (single-arm) | [`Policy/Pi_05/inference/real_robot_inference/`](Policy/Pi_05/inference/real_robot_inference/) |
 | **BFL_policy_01 (dual-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 1–4) | [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md) (action / full training) | [`Policy/BFL_policy_01/inference/real_robot/`](Policy/BFL_policy_01/inference/real_robot/) |
+| **ABot-Manipulation (dual-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 1–4) + [`prepare_robotwin_for_abot.py`](Policy/ABot-Manipulation/framework_tools/prepare_robotwin_for_abot.py) (modality file) | [`Policy/ABot-Manipulation/README_FRAMEWORK.md`](Policy/ABot-Manipulation/README_FRAMEWORK.md) §5 (finetune) | [`Policy/ABot-Manipulation/deployment/real_robot/`](Policy/ABot-Manipulation/deployment/real_robot/) (client/server) |
 
 The real-robot runners reuse the **same tested model-loading and inference code** as
 simulation, so on-robot behaviour matches what you validated in sim — only the camera/state
 reads and action commands are yours to wire up. See each runner's README for the exact run
 command and the three functions to implement.
 
+> **Integrating your own policy?** The [`Policy/your_policy/`](Policy/your_policy/) template
+> covers Pipeline B too: [`Policy/your_policy/real_robot/`](Policy/your_policy/real_robot/)
+> is a runner skeleton with the same three hardware functions and a control loop that reuses
+> your `Simulation_eval` model code.
+
 > **Embodiment support:** the pi05 real-robot runner targets a **single-arm** robot
-> (7-dim: 6 joints + 1 gripper), while the BFL_policy_01 real-robot runner targets a
-> **dual-arm** robot (14-dim: 6 joints + 1 gripper per arm). BFL_policy_01 has no single-arm
-> real-robot path; for a single-arm robot use pi05.
+> (7-dim: 6 joints + 1 gripper), while the BFL_policy_01 and ABot-Manipulation real-robot
+> runners target a **dual-arm** robot (14-dim: 6 joints + 1 gripper per arm). Neither
+> BFL_policy_01 nor ABot has a single-arm real-robot path; for a single-arm robot use pi05.
 
 > Tip: confirm the full collect → finetune loop on a handful of episodes and one task first,
 > and dry-run the deploy script's model load before connecting live hardware.
