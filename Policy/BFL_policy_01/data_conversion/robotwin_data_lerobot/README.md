@@ -24,8 +24,19 @@ Differences from the Pi_05 `convert_robotwin` pipeline:
 
 ## Environment
 
-Run the **conversion** (step1–4) in the **`openpi` conda env** — LeRobot v2.x
-(`lerobot.common`, v0.1.0). The newer `lerobot.datasets` (v0.5+) writes an
+Run the **conversion** (step1–4) in a dedicated **LeRobot v2.x** env
+(`lerobot.common.datasets`) — build it from
+[`../../requirements-conversion.txt`](../../requirements-conversion.txt):
+
+```bash
+conda create -n bfl_convert python=3.11 -y
+conda activate bfl_convert
+pip install -r Policy/BFL_policy_01/requirements-conversion.txt
+```
+
+This is **separate** from the `qwen3vl` training env (which has no LeRobot). If you
+already ran `uv sync` in `Policy/Pi_05`, you can reuse `Policy/Pi_05/.venv` instead —
+it pins the same LeRobot commit. The newer `lerobot.datasets` (v0.5+) writes an
 incompatible layout; step1 errors out clearly if only that is present.
 Loader/training validation uses the **`qwen3vl`** env.
 
@@ -44,7 +55,7 @@ Loader/training validation uses the **`qwen3vl`** env.
 
 ```bash
 cd Policy/BFL_policy_01/data_conversion/robotwin_data_lerobot
-conda activate openpi
+conda activate bfl_convert        # the LeRobot v2.x env (requirements-conversion.txt)
 
 # smoke-test on a few episodes of one task
 python step1_convert_to_lerobot.py handover_block handover_block_robotwin --num-episodes 5

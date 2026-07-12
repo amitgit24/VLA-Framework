@@ -136,7 +136,10 @@ Camera keys in the `images` dict **must be the values of `config.CAMERA_MAP`**
 ## 6. Run
 
 ```bash
-conda activate openpi        # LeRobot v2.x (lerobot.common); NOT the v0.5+ lerobot
+# LeRobot v2.x env — build once from Policy/BFL_policy_01/requirements-conversion.txt
+# (conda create -n bfl_convert python=3.11 -y && pip install -r ../../requirements-conversion.txt)
+# NOT the v0.5+ lerobot; or reuse Policy/Pi_05/.venv (same pinned commit).
+conda activate bfl_convert
 
 # one subset, a few episodes, to validate your step1 readers
 python step1_convert_to_lerobot.py my_subset_a my_subset_a_lerobot --num-episodes 5

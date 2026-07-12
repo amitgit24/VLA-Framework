@@ -218,6 +218,7 @@ motor SDK (Dynamixel/Feetech/RealSense/your vendor API) to read joint positions.
 ```python
 # collect_single_arm.py  —  run in the `lerobot_collect` env
 import time
+import threading
 import numpy as np
 import cv2  # for USB cameras; swap for your camera SDK if different
 from lerobot.common.datasets.lerobot_dataset import LeRobotDataset
@@ -228,7 +229,6 @@ FPS       = 30                   # sampling rate (this project uses 30)
 D         = 7                    # 7 = 6-DoF arm + gripper; use 6 for a 5-joint arm
 H, W      = 480, 640            # camera resolution you will capture
 NUM_EPISODES    = 50
-EPISODE_SECONDS = 20            # length of each demonstration
 INSTRUCTION     = "pick up the bottle and keep it upright"
 MOTORS = ["joint1", "joint2", "joint3", "joint4", "joint5", "joint6", "gripper"]  # len == D
 CAMERAS = ["cam_high", "cam_wrist"]   # drop "cam_wrist" if you have no wrist cam
@@ -277,12 +277,25 @@ def read_cameras() -> dict:
         out[cam] = cv2.resize(rgb, (W, H)).astype(np.uint8)   # (H, W, 3) uint8
     return out
 
-# ---- 3) record episodes at a fixed rate ----
+# ---- 3) record episodes at a fixed rate (free-running length) ----
+# Each episode records continuously — there is NO fixed duration. You press Enter
+# to START, the loop captures frames at ~FPS Hz until you press Enter AGAIN to STOP
+# that episode; it is then saved and the next episode begins. A background thread
+# watches stdin for the stop Enter so the capture loop never blocks.
 dt = 1.0 / FPS
+
+def wait_for_enter(stop_event: threading.Event) -> None:
+    input()                 # blocks in this thread until the operator hits Enter
+    stop_event.set()        # signal the capture loop to stop this episode
+
 for ep in range(NUM_EPISODES):
-    input(f"\nEpisode {ep}: set up the scene, then press Enter to start...")
-    t_end = time.time() + EPISODE_SECONDS
-    while time.time() < t_end:
+    input(f"\nEpisode {ep}: set up the scene, then press Enter to START recording...")
+    print("  recording… press Enter again to STOP and save this episode")
+
+    stop_event = threading.Event()
+    threading.Thread(target=wait_for_enter, args=(stop_event,), daemon=True).start()
+
+    while not stop_event.is_set():         # record until the operator presses Enter
         t0 = time.time()
         frame = {
             "observation.state": read_follower().astype(np.float32),   # (D,)

@@ -205,7 +205,7 @@ Per-policy entry points:
 
 | Policy | Collect / convert data | Finetune | Deploy on a real robot |
 |---|---|---|---|
-| **π0.5 (single-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 3–5) | [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) §2.6 (single-arm) | [`Policy/Pi_05/inference/real_robot_inference/`](Policy/Pi_05/inference/real_robot_inference/) |
+| **π0.5 (single-arm/dual-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 3–5) | [`Policy/Pi_05/README.md`](Policy/Pi_05/README.md) §2.6 (single-arm) | [`Policy/Pi_05/inference/real_robot_inference/`](Policy/Pi_05/inference/real_robot_inference/) |
 | **BFL_policy_01 (dual-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 1–4) | [`Policy/BFL_policy_01/README.md`](Policy/BFL_policy_01/README.md) (action / full training) | [`Policy/BFL_policy_01/inference/real_robot/`](Policy/BFL_policy_01/inference/real_robot/) |
 | **ABot-Manipulation (dual-arm)** | [`Dataset/README.md`](Dataset/README.md) (Steps 1–4) + [`prepare_robotwin_for_abot.py`](Policy/ABot-Manipulation/framework_tools/prepare_robotwin_for_abot.py) (modality file) | [`Policy/ABot-Manipulation/README_FRAMEWORK.md`](Policy/ABot-Manipulation/README_FRAMEWORK.md) §5 (finetune) | [`Policy/ABot-Manipulation/deployment/real_robot/`](Policy/ABot-Manipulation/deployment/real_robot/) (client/server) |
 

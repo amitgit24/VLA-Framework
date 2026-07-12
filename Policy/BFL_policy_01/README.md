@@ -3,7 +3,8 @@
 A Vision-Language-Action stack built on **Qwen3-VL-2B-Instruct** plus a flow-matching
 **Action Expert**. It supports three training paths and simulation evaluation on RoboTwin.
 
-> Conda envs: **`qwen3vl`** for all training, **`framework_sim`** for evaluation.
+> Conda envs: **`qwen3vl`** for all training, **`bfl_convert`** for data conversion,
+> **`framework_sim`** for evaluation. See [Environment setup](#environment-setup--create-the-conda-envs-do-this-first).
 
 ---
 
@@ -24,7 +25,47 @@ All three read hyperparameters from a config in `src/configs/` and overrides fro
 
 ---
 
-## Machine setup — `paths.env` (do this first, every fresh clone)
+## Environment setup — create the conda envs (do this first)
+
+This repo uses **three separate environments** — one per stage. They are intentionally
+distinct: training does **not** need LeRobot, and conversion does **not** need the
+training stack. Create only the one(s) you need.
+
+| Env | Used for | Requirements file | Python |
+|---|---|---|---|
+| **`qwen3vl`** | all **training** (pretraining, action, full/KI) + loader validation | [`requirements.txt`](requirements.txt) | 3.11 |
+| **`bfl_convert`** | **data conversion** (`data_conversion/*` → LeRobot v2.x) | [`requirements-conversion.txt`](requirements-conversion.txt) | 3.11 |
+| **`framework_sim`** | **evaluation** in RoboTwin sim | *(no file here — shared RoboTwin sim env)* | see below |
+
+```bash
+cd Policy/BFL_policy_01
+
+# 1) Training env (qwen3vl) — needed for all three training modes.
+conda create -n qwen3vl python=3.11 -y
+conda activate qwen3vl
+pip install -r requirements.txt
+#   NOTE: requirements.txt pins the exact tested versions (Ubuntu 24.04, CUDA 12.8).
+#   torch/torchvision pins may need to match YOUR CUDA build — see the header in the file.
+
+# 2) Conversion env (bfl_convert) — only if you will convert raw data to LeRobot.
+conda create -n bfl_convert python=3.11 -y
+conda activate bfl_convert
+pip install -r requirements-conversion.txt
+#   Pins LeRobot v2.x (the git commit the trainers use). If you already ran
+#   `uv sync` in Policy/Pi_05, you can reuse Policy/Pi_05/.venv instead of this env.
+```
+
+**3) Evaluation env (`framework_sim`)** — this is the **shared RoboTwin simulation
+environment**, not built from a file in this folder. Set it up as described in the
+repo's top-level README ("Set up the simulation environment"); eval runs against the
+`RoboTwin_Evaluation/` harness. See the [Evaluation](#6-evaluation-robotwin-simulation) section below.
+
+> **Which env for which command?** Every runnable section below states its env. Quick map:
+> training → `qwen3vl`, `data_conversion/*` → `bfl_convert`, eval → `framework_sim`.
+
+---
+
+## Machine setup — `paths.env` (do this after creating the env, every fresh clone)
 
 All scripts read machine-specific paths from environment variables (resolved in `paths.py`).
 They are **not** committed (only `paths.env.example` is), so on a new clone you **must create and
@@ -149,7 +190,10 @@ data_conversion/
 ```
 
 - Output goes to `Dataset/converted_data/Training_data/<MERGED_REPO_ID>/`.
-- Run conversion in the **`openpi`** conda env (LeRobot v2.x). See each folder's `README.md`.
+- Conversion needs its own env (LeRobot v2.x) — **separate from the `qwen3vl` training env**.
+  Build it from [`requirements-conversion.txt`](requirements-conversion.txt):
+  `conda create -n bfl_convert python=3.11 -y && conda activate bfl_convert && pip install -r requirements-conversion.txt`
+  (or reuse `Policy/Pi_05/.venv` from `uv sync` — it pins the same LeRobot commit). See each folder's `README.md`.
 - Each produces: `data/` (parquet incl. `subtask_annotation` column), `videos/` (h264, RGB),
   `meta/` (`tasks.jsonl` = instructions, `episodes.jsonl`), `dataset_stats.json`,
   and `norm_stats_delta/` (delta stats + Cholesky).
@@ -306,41 +350,155 @@ source paths.env
 
 ### Example: full / KI training (VLM + Expert jointly), step by step
 
-KI = full joint training: the Qwen backbone is trained on CE (subtask + web text) while the
-Action Expert is trained on flow matching, with Knowledge Insulation (stop-grad) between them.
+#### What KI training is, and what it updates
 
-1. **Point at your data** — set `QWEN_ACTION_DATA` (in `paths.env`) to the folder that holds the
-   embodiment dataset(s); the subtask stream reads `$QWEN_ACTION_DATA/Dataset_Robotwin_Subtask`.
-   For full/KI training this folder must contain **only** embodiment folders (strict
-   child-weights), each with `norm_stats_delta/action_correlation_cholesky.npy` — see
-   [KI dataset mix](#ki-dataset-mix--streams-children--weights).
-2. **Set the starting checkpoint** — KI starts from the pretraining output (`checkpoint-30000`).
-   The config default is `$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000`. If your
-   checkpoint lives elsewhere, set `FT_model_path` in `env/full_training.env` to the exact folder:
-   ```bash
-   # env/full_training.env
-   export FT_model_path="/abs/path/to/checkpoints/checkpoint-30000"
-   ```
-   > The folder must contain `config.json` + `preprocessor_config.json` + `model.safetensors`.
-   > If the path doesn't exist, `transformers` treats it as a Hugging Face repo id and fails with
-   > `HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name'` — that
-   > error means the checkpoint path is wrong, not that it's trying to download anything.
-3. **(Optional) tweak hyperparameters** in `env/full_training.env` (e.g. `FT_max_steps`,
-   `FT_batch_size`, `FT_gradient_accumulation_steps`, `FT_action_loss_weight`, the mix weights
-   `FT_subtask_weight`/`FT_web_weight`).
-4. **Launch:**
-   ```bash
-   bash scripts/launch_full_training.sh
-   ```
-   Common options:
-   ```bash
-   NUM_GPUS=1 bash scripts/launch_full_training.sh                                   # use 1 GPU
-   bash scripts/launch_full_training.sh --override max_steps=5000 batch_size=2       # quick override
-   CONFIG_NAME=ki_debug bash scripts/launch_full_training.sh                         # tiny smoke run
-   ```
-   > KI is heavier than action training (VLM unfrozen, `batch 4 × GA 16` by default). If you OOM,
-   > lower `FT_batch_size` / raise `FT_gradient_accumulation_steps`, or enable gradient checkpointing.
-5. **Checkpoints** land in `checkpoints/qwen_ki_joint__robotwin_full/checkpoint-XXXXX`.
+**KI = Knowledge Insulation** — full **joint** fine-tuning of the whole VLA, starting from the
+pretraining checkpoint (`checkpoint-30000`). Unlike action training (mode 2, where the VLM is
+**frozen** and only the Action Expert learns), KI trains **everything at once**:
+
+| Component | Trained? | Objective | LR (default) |
+|---|---|---|---|
+| **Action Expert** (+ KV-mixed transform) | ✅ updated | flow matching (FM) on action chunks | `FT_lr_action` = 1e-4 |
+| **Vision encoder** | ✅ updated | (via CE gradients) | `FT_lr_vision` = 1e-5 |
+| **Language decoder + embeddings** (Qwen backbone) | ✅ updated | cross-entropy (CE) on subtask + web text | `FT_lr_vlm` = 1e-5 |
+
+The "insulation" is a **stop-gradient** between the two objectives: the Action Expert's
+flow-matching gradients are **not** allowed to flow back into and corrupt the VLM backbone.
+So the VLM keeps improving on language/vision (CE) while the Expert learns actions (FM) on the
+same forward pass — you get action skill **without** degrading the pretrained
+language/grounding. Three independent LR groups (action / vision / vlm) let the Expert learn
+fast (1e-4) while the backbone is nudged gently (1e-5).
+
+> **Training note (reference only):** for the RoboTwin dataset this was trained up to
+> **1 epoch ≈ 46,000 steps**. This is just an observed data point for scale — the config
+> default `FT_max_steps` is 200000; set your own budget per dataset size (see step 3).
+
+---
+
+#### Step 1 — Get your data into the LeRobot format (with stats + Cholesky)
+
+KI reads the **same per-embodiment LeRobot v2.x dataset** as action training, and additionally
+**requires** each embodiment to have `norm_stats_delta/action_correlation_cholesky.npy` (the
+per-embodiment correlated-noise factor). Run conversion in the **`bfl_convert`** env
+([Environment setup](#environment-setup--create-the-conda-envs-do-this-first)).
+
+**(a) If your source is raw RoboTwin HDF5** → use
+[`data_conversion/robotwin_data_lerobot/`](data_conversion/robotwin_data_lerobot/README.md):
+
+```bash
+conda activate bfl_convert
+cd Policy/BFL_policy_01/data_conversion/robotwin_data_lerobot
+# edit config.py: TASKS, EPISODES_PER_TASK, VAL_PER_TASK, MERGED_REPO_ID
+bash run_pipeline.sh          # step1 (all tasks) → step3 merge → step2a → step2b → step4
+```
+
+**(b) If you have ANY OTHER dataset** (custom HDF5, etc.) → use the generic template
+[`data_conversion/your_data_lerobot/`](data_conversion/your_data_lerobot/README.md). You only
+edit **two files** — `config.py` (paths, `TASKS`, `ACTION_CONVENTION`, cameras, `STATE_DIM`) and
+`step1_convert_to_lerobot.py` (fill in the readers that yield your raw state/action/images/
+instruction). Steps 2–4 are dataset-agnostic (they run on the LeRobot **output**), so you do
+**not** touch them:
+
+```bash
+conda activate bfl_convert
+cd Policy/BFL_policy_01/data_conversion/your_data_lerobot
+# edit config.py + step1_convert_to_lerobot.py only
+bash run_pipeline.sh
+```
+
+**How the stats files are created** (same for both paths — see
+[step2a](data_conversion/robotwin_data_lerobot/step2a_compute_norm_stats.py) /
+[step2b](data_conversion/robotwin_data_lerobot/step2b_compute_delta_stats.py)):
+
+| Produced by | File(s) | Contents | Used for |
+|---|---|---|---|
+| `step2a_compute_norm_stats.py` | `dataset_stats.json` | per-dim `p01/p99/min/max/mean/std` of state & action | min-max normalize state → [-1,1] |
+| `step2b_compute_delta_stats.py` | `norm_stats_delta/` → `delta_mu`, `delta_sigma`, `action_mu`, `action_sigma`, **`action_correlation_cholesky.npy`** (420×420) | z-score delta stats + correlation Cholesky | Action-Expert FM target norm + **correlated noise (required by KI)** |
+
+Both run over the **merged** dataset (after step3), so the stats cover all tasks. Output lands
+in `Dataset/converted_data/Training_data/<MERGED_REPO_ID>/`. **Every embodiment folder KI trains
+on must contain its own `norm_stats_delta/action_correlation_cholesky.npy`** — if it's missing,
+KI cannot build the per-embodiment noise stack.
+
+> **Layout requirement:** for KI, `QWEN_ACTION_DATA` must contain **only** embodiment folders
+> (strict child-weights). See [KI dataset mix](#ki-dataset-mix--streams-children--weights).
+
+---
+
+#### Step 2 — Point paths at your data + starting checkpoint
+
+```bash
+conda activate qwen3vl
+cd Policy/BFL_policy_01
+source paths.env      # QWEN_ACTION_DATA must hold Dataset_Robotwin_Subtask/ (+ its norm_stats_delta/)
+```
+
+KI starts from the pretraining output (`checkpoint-30000`); the config default is
+`$QWEN_OUTPUT_DIR/QWEN_pretraining_checkpoint/checkpoint-30000`. If your checkpoint lives
+elsewhere, set it in `env/full_training.env`:
+
+```bash
+# env/full_training.env
+export FT_model_path="/abs/path/to/checkpoints/checkpoint-30000"
+```
+> The folder must contain `config.json` + `preprocessor_config.json` + `model.safetensors`.
+> A wrong path makes `transformers` treat it as an HF repo id →
+> `HFValidationError: Repo id must be in the form 'repo_name' or 'namespace/repo_name'`
+> (means the path is wrong, **not** that it's downloading).
+
+---
+
+#### Step 3 — Parameters to tweak (`env/full_training.env`)
+
+All live in [`env/full_training.env`](env/full_training.env) (override the config defaults in
+[`src/configs/full_training_config.py`](src/configs/full_training_config.py)). The ones you
+usually touch:
+
+| What | Variable | Default | Notes |
+|---|---|---|---|
+| **Total steps** | `FT_max_steps` | `200000` | training budget (RoboTwin 1 epoch ≈ 46000) |
+| **Warmup** | `FT_warmup_steps` | `3000` | LR warmup before decay |
+| **LR — Action Expert** | `FT_lr_action` | `1e-4` | fast (the head is learning from ~scratch) |
+| **LR — Vision** | `FT_lr_vision` | `1e-5` | gentle |
+| **LR — VLM (language)** | `FT_lr_vlm` | `1e-5` | gentle (protect pretrained knowledge) |
+| **Weight decay / grad clip** | `FT_weight_decay` / `FT_max_grad_norm` | `0.01` / `1.0` | |
+| **Batch size (per GPU)** | `FT_batch_size` | `4` | raise if VRAM allows |
+| **Grad accumulation** | `FT_gradient_accumulation_steps` | `16` | **effective batch = batch_size × GPUs × this** |
+| **Data workers** | `FT_workers` | `12` | dataloader processes |
+| **Prefetch buffer** | `FT_buffer_size` | `300` | streaming shuffle buffer |
+| **Validation data split** | `FT_val_split_ratio` | `0.10` | fraction held out; **`0.0` = no validation** |
+| **Validation frequency** | `FT_val_steps` | `500` | run validation every N steps |
+| **Validation batches** | `FT_val_batches` | `600` | how many batches per validation pass (uses `FT_batch_size`) |
+| **Checkpoint save freq** | `FT_save_steps` | `500` | write a checkpoint every N steps |
+| **Loss weights** | `FT_text_loss_weight` / `FT_action_loss_weight` | `1.0` / `10.0` | CE vs. FM balance |
+| **FM samples / chunk** | `FT_num_fm_samples` | `1` | flow-matching samples per step |
+| **Mix weights** | `FT_subtask_weight` / `FT_web_weight` | `1.0` / `0.0` | subtask vs. web stream (web off by default) |
+| **W&B on/off** | `FT_use_wandb` | `False` | set `True` to log to Weights & Biases |
+| **W&B run name** | `FT_wandb_name` | `ki_robotwin_full` | uncomment `export FT_wandb_name=...` to rename the run |
+| **Precision / attn** | `FT_bf16` / `FT_use_flash_attention` | `True` / `True` | |
+| **Resume** | `FT_resume_from_checkpoint` | `None` | e.g. `$QWEN_OUTPUT_DIR/qwen_ki_joint__robotwin_full/checkpoint-5000` |
+| **Action shape** | `FT_action_dim` / `FT_chunk_size` | `14` / `30` | must match your dataset / stats |
+
+---
+
+#### Step 4 — Start training
+
+```bash
+conda activate qwen3vl
+cd Policy/BFL_policy_01
+bash scripts/launch_full_training.sh
+```
+Common options:
+```bash
+NUM_GPUS=1 bash scripts/launch_full_training.sh                              # use 1 GPU
+bash scripts/launch_full_training.sh --override max_steps=5000 batch_size=2  # quick override
+CONFIG_NAME=ki_debug bash scripts/launch_full_training.sh                    # tiny smoke run
+```
+> KI is heavier than action training (VLM unfrozen, `batch 4 × GA 16` by default). If you OOM,
+> lower `FT_batch_size` / raise `FT_gradient_accumulation_steps`, or enable gradient checkpointing.
+
+**Checkpoints** land in `checkpoints/qwen_ki_joint__robotwin_full/checkpoint-XXXXX`
+(every `FT_save_steps`).
 
 ### The other modes work the same way — just a different script / config / env
 
@@ -473,8 +631,8 @@ Re-running the same command **auto-resumes** from the last completed seed
 
 ## Environments summary
 
-| Purpose | Conda env |
-|---|---|
-| Data conversion (`data_conversion/*`) | `openpi` (LeRobot v2.x) |
-| Training (all three) | `qwen3vl` |
-| Evaluation (RoboTwin sim) | `framework_sim` |
+| Purpose | Env | How to build |
+|---|---|---|
+| Data conversion (`data_conversion/*`) | `bfl_convert` (LeRobot v2.x) | `pip install -r requirements-conversion.txt` (or reuse `Policy/Pi_05/.venv`) |
+| Training (all three) | `qwen3vl` | `pip install -r requirements.txt` |
+| Evaluation (RoboTwin sim) | `framework_sim` | shared RoboTwin sim env (see §Evaluation) |

@@ -1,0 +1,40 @@
+# Data-CONVERSION environment for Policy/BFL_policy_01
+# -------------------------------------------------------------------
+# Use this ONLY for the data_conversion/ pipeline (RoboTwin/your-data →
+# LeRobot v2.x). It is SEPARATE from requirements.txt (the qwen3vl
+# training env), because conversion needs LeRobot and the QWEN trainers
+# do not.
+#
+# Create an isolated env and install:
+#     conda create -n bfl_convert python=3.11 -y
+#     conda activate bfl_convert
+#     pip install -r requirements-conversion.txt
+#
+# (You can name the env anything; the docs previously called this the
+# "openpi" env because it is the SAME LeRobot commit Policy/Pi_05 pins
+# in its uv.lock. If you already have Pi_05's `.venv` from `uv sync`,
+# you can just use that instead of installing this file.)
+#
+# WHY the git pin (NOT `pip install lerobot`):
+#   The conversion scripts import `lerobot.common.datasets.lerobot_dataset`
+#   (the LeRobot v2.x API). The PyPI release `lerobot==0.1.0` is a DIFFERENT,
+#   older API without `lerobot.common.datasets` and will NOT work. This is
+#   the exact commit the trainers (Policy/Pi_05 uv.lock) use, so datasets
+#   produced here are byte-compatible with what training consumes.
+#   `datasets`/`pyarrow` are pinned because newer versions break LeRobot
+#   v2.1 loading (datasets>=4 returns Column, not tensors).
+# -------------------------------------------------------------------
+
+# Core LeRobot v2.x (pulls torch, av/ffmpeg bindings, opencv, numpy, ...).
+lerobot @ git+https://github.com/huggingface/lerobot@0cf864870cf29f4738d3ade893e6fd13fbd7cdb5
+
+# Pinned transitive deps (same line as the trainers so datasets are cross-loadable):
+datasets>=3,<4
+pyarrow>=15,<17
+
+# Explicit conversion-script deps (imported directly by step1–step4):
+h5py            # read raw RoboTwin HDF5 episodes (step1)
+pandas          # read/write the LeRobot parquet columns (step2a/step2b)
+numpy           # stats / delta / Cholesky math (step2a/step2b)
+opencv-python   # cv2 — decode HDF5 camera frames, resize (step1)
+tqdm            # progress bars (step1)

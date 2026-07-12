@@ -12,8 +12,9 @@ What step1 produces per subset:
     videos/chunk-000/observation.images.<cam>/episode_XXXXXX.mp4   (h264, RGB)
     meta/info.json, tasks.jsonl, episodes.jsonl, episodes_stats.jsonl
 
-Run in the SAME env as the robotwin pipeline (LeRobot v2.x `lerobot.common`, e.g. the
-`openpi` conda env).
+Run in the SAME env as the robotwin pipeline (LeRobot v2.x `lerobot.common`) — the
+`bfl_convert` env built from Policy/BFL_policy_01/requirements-conversion.txt (or
+Policy/Pi_05/.venv).
 
 Usage:
   python step1_convert_to_lerobot.py my_subset_a my_subset_a_lerobot
@@ -56,7 +57,8 @@ try:
 except ModuleNotFoundError as exc:  # pragma: no cover - environment guard
     raise SystemExit(
         "Could not import `lerobot.common.datasets` (LeRobot v2.x).\n"
-        "Activate the same environment used for the robotwin pipeline (e.g. `openpi`).\n"
+        "Activate the conversion env: `bfl_convert` "
+        "(pip install -r Policy/BFL_policy_01/requirements-conversion.txt), or Policy/Pi_05/.venv.\n"
         "The newer `lerobot.datasets` (v0.5+) writes an incompatible layout."
     ) from exc
 
