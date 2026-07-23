@@ -95,6 +95,21 @@ cd Policy/Pi_05/examples/convert_robotwin
 bash run_pipeline.sh        # convert all tasks → merge → norm stats → validate
 ```
 
+> **Raw data & instructions:** the raw RoboTwin data this pipeline reads lives in
+> `Dataset/raw_data/` — see [Dataset/raw_data/README.md](../../Dataset/raw_data/README.md)
+> for its layout. That same raw data is also used by `Policy/BFL_policy_01`. Each task's
+> `instruction.json` there holds **custom-curated instructions** (not RoboTwin's
+> auto-generated ones) written for BFL_policy_01/Pi_05 — see
+> `Dataset/raw_data/task_instruction_map.txt` for the full per-task/episode mapping.
+> If you instead download raw data directly from the
+> [RoboTwin2.0 HF repo](https://huggingface.co/datasets/TianxingChen/RoboTwin2.0/tree/main/dataset),
+> its instruction format differs: a per-task `instructions/` folder with ~100
+> `episode{i}.json` files (`{"seen": [...], "unseen": [...]}`), not 1:1 with episodes.
+> `load_instruction()` in `step1_convert_to_lerobot.py` already handles this — it uses
+> the exact per-episode file when present, otherwise **randomly assigns** one of the
+> available instruction files (and a random string from its `"seen"` list) to that
+> episode, seeded by `(task, episode)` for reproducibility.
+
 ## Where converted data lands
 - **Per-task + merged datasets:** `~/.cache/huggingface/lerobot/<repo_id>/`
   - per task: `<task>_robotwin/`

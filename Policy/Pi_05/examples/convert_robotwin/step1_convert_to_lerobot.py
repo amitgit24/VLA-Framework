@@ -30,6 +30,7 @@ Usage:
 import argparse
 import dataclasses
 import json
+import random
 import re
 import shutil
 from pathlib import Path
@@ -138,12 +139,22 @@ def load_instruction(raw_task_dir: Path, episode_idx: int) -> str:
     """Resolve the language instruction for one episode.
 
     Handles the canonical RoboTwin form and several "little difference" variants:
-      {"task": ..., "instructions": {"episode_0": "..."}}        ← canonical
+      {"task": ..., "instructions": {"episode_0": "..."}}        ← canonical, custom-curated
+                                                                     (see Dataset/raw_data/README.md
+                                                                     and task_instruction_map.txt)
       {"instructions": {"0": "..."}}                              ← bare index keys
       {"instructions": ["...", "..."]}                            ← flat list (use first)
       {"instructions": "..."}                                     ← single string
-      instructions/episode{i}.json  with {"seen": [...]}          ← legacy per-episode files
+      instructions/episode{i}.json  with {"seen": [...]}          ← RoboTwin2.0 HF download format
     Falls back to the task folder name.
+
+    The RoboTwin2.0 HF dataset (huggingface.co/datasets/TianxingChen/RoboTwin2.0) ships
+    per-task `instructions/episode{i}.json` files, but typically only ~100 of them even
+    when a task has more episodes than that. So when the exact per-episode file is
+    missing, we randomly pick one of the available instruction files for that task (and
+    randomly pick a string from its "seen" pool) instead of falling back to the bare
+    task name. The pick is seeded by (task, episode) so re-running the conversion is
+    reproducible.
     """
     fallback = raw_task_dir.name.replace("_", " ")
 
@@ -159,14 +170,30 @@ def load_instruction(raw_task_dir: Path, episode_idx: int) -> str:
         elif isinstance(instr, str) and instr:
             return instr
 
-    legacy = raw_task_dir / "instructions" / f"episode{episode_idx}.json"
-    if legacy.exists():
-        data = json.loads(legacy.read_text())
+    instructions_dir = raw_task_dir / "instructions"
+
+    def _pick(pool_path: Path) -> str | None:
+        data = json.loads(pool_path.read_text())
         pool = data.get("seen") or data.get("instructions")
         if isinstance(pool, list) and pool:
-            return pool[0]
+            return random.Random((raw_task_dir.name, episode_idx, pool_path.name)).choice(pool)
         if isinstance(pool, str) and pool:
             return pool
+        return None
+
+    exact = instructions_dir / f"episode{episode_idx}.json"
+    if exact.exists():
+        picked = _pick(exact)
+        if picked:
+            return picked
+
+    if instructions_dir.is_dir():
+        available = sorted(instructions_dir.glob("episode*.json"))
+        if available:
+            chosen = random.Random((raw_task_dir.name, episode_idx)).choice(available)
+            picked = _pick(chosen)
+            if picked:
+                return picked
 
     return fallback
 

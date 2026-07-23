@@ -2,7 +2,7 @@
 ##
 
 policy_name: ""
-task_name: null
+task_name: ""    ## set the RoboTwin task to evaluate here (e.g. "handover_block"); must match custom_instruction below
 task_config: ""
 ckpt_setting: null
 seed: null
@@ -23,8 +23,9 @@ action_horizon: 30
 action_step: 20  # Base action step (ignored if using behavioral tricks)
 action_type: "delta"
 use_ema: false
-custom_instruction: ""
-
+custom_instruction: ""  ## manually enter the instruction text for task_name above, matching what
+## the model was trained on — see Dataset/raw_data/task_instruction_map.txt for the
+## instruction curated per task. Leave "" to let RoboTwin decide the instruction itself.
 
 # inference Evaluation Tricks
 actions_to_execute: 26    # Number of raw actions to chunk (H_e)

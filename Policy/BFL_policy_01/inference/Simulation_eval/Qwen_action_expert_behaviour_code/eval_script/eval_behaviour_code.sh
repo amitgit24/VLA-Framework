@@ -41,9 +41,9 @@ export XLA_PYTHON_CLIENT_MEM_FRACTION=0.4
 # ---------------------------------------------------------------------------
 # Arguments
 # ---------------------------------------------------------------------------
-model_path=${1:-""}                ## input the model path here
+model_path=${1:-"/mnt/3466ADC766AD8A66/Accenture_Project/Policy/BFL_policy_01/checkpoints/temp_testing/checkpoint-6000-full"}                ## input the model path here
 task_name=${2:-"handover_block"}   ## input the task name here
-ckpt=${3:-"checkpoint"}          ## input the ckpt label here
+ckpt=${3:-"checkpoint-10000-full"}          ## input the ckpt label here
 gpu_id=${4:-0}                   ## input the gpu id here
 
 if [ -z "$model_path" ]; then
@@ -67,11 +67,20 @@ gpu_id=${4:-0}                                           ## gpu id
 attn_layer=28                                            ## not to change the attn layer
 
 action_expert_path="${model_path}/action_expert.pth"
-mixed_transform_path="${model_path}/mixed_transform.pth" 
+mixed_transform_path="${model_path}/mixed_transform.pth"
 
-# Use per-task stats 
-if [ -d "${STATS_BASE}/Robotwin_${task_name}/norm_stats_delta" ]; then
-    stats_path="${STATS_BASE}/Robotwin_${task_name}/norm_stats_delta"
+# ---------------------------------------------------------------------------
+# NOTE — custom instruction: if the checkpoint was trained on the custom
+# instructions curated in Dataset/raw_data/task_instruction_map.txt (see
+# Dataset/raw_data/README.md), set `custom_instruction` in
+# deploy_policy_behaviour_code.yml by hand to match this run's task_name — it
+# must match what the model saw during training. Leave it "" there to let
+# RoboTwin decide the instruction itself instead of a custom one.
+# ---------------------------------------------------------------------------
+
+# Use per-task stats
+if [ -d "${STATS_BASE}/Robotwin_stats/norm_stats_delta" ]; then
+    stats_path="${STATS_BASE}/Robotwin_stats/norm_stats_delta"
 else
     echo -e "\033[31mERROR: Task ${task_name} does not have per-task stats. Please run `generate_stats_per_task.py` first.\033[0m"
     exit 1

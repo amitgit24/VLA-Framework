@@ -55,6 +55,15 @@ echo -e "\033[33mcheckpoint: ${checkpoint_dir}\033[0m"
 
 cd "${ROBOTWIN_ROOT}"
 
+# ── Custom per-task instructions ──────────────────────────────────────────────
+# TASK_INSTRUCTIONS below is passed to eval_policy.py as --custom_instruction, which
+# deploy_policy.py forwards as Pi05Policy's `default_instruction`. The text for each
+# task here comes from the curated mapping in
+#   Dataset/raw_data/task_instruction_map.txt
+# (see Dataset/raw_data/README.md and Pi_05/README.md for how those instructions were
+# curated). If a task has NO entry here, the intent is for its instruction to resolve
+# to None so the policy falls back to RoboTwin's own auto-generated task instruction
+# (TASK_ENV.get_instruction() in deploy_policy.py) instead of a custom one.
 declare -A TASK_INSTRUCTIONS
 TASK_INSTRUCTIONS["handover_block"]="Grasp the block in your left arm, pass it into the right, and place it onto the blue pad."
 TASK_INSTRUCTIONS["adjust_bottle"]="Pick up the smooth bottle up from the table with the one arm and ensuring it stays head-up on the table."
