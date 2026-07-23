@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Water Bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Water Bottle",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Water Bottle to Dustbin",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach Dustbin",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change Dustbin lid position",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Water Bottle in Dustbin",
+        "start_frame": 285,
+        "end_frame": 330,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 330,
+        "end_frame": 450,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Coca-Cola Bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle to Dustbin",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "change Dustbin lid position",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle in Dustbin",
+        "start_frame": 630,
+        "end_frame": 666,
+        "duration_seconds": 1.2
+    }
+]

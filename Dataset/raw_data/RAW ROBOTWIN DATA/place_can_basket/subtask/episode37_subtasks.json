@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach lightweight cylindrical metal can",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp lightweight cylindrical metal can",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up lightweight cylindrical metal can",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position lightweight cylindrical metal can to yellow rectangular basket",
+        "start_frame": 90,
+        "end_frame": 144,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place lightweight cylindrical metal can into yellow rectangular basket",
+        "start_frame": 144,
+        "end_frame": 153,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach yellow rectangular basket",
+        "start_frame": 153,
+        "end_frame": 195,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp yellow rectangular basket",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow rectangular basket",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    }
+]

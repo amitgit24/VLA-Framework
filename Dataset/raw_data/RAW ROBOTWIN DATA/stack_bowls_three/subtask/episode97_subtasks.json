@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl 1",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position Bowl 1 slightly towards the center target location",
+        "start_frame": 60,
+        "end_frame": 128,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Place Bowl 1",
+        "start_frame": 128,
+        "end_frame": 155,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Bowl 2 (lower right)",
+        "start_frame": 155,
+        "end_frame": 236,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp Bowl 2",
+        "start_frame": 236,
+        "end_frame": 245,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl 2 towards Bowl 1",
+        "start_frame": 245,
+        "end_frame": 299,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Place Bowl 2 onto Bowl 1",
+        "start_frame": 299,
+        "end_frame": 336,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach Bowl 3 (upper right)",
+        "start_frame": 336,
+        "end_frame": 393,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 393,
+        "end_frame": 402,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl 3 towards the stacked bowls",
+        "start_frame": 402,
+        "end_frame": 440,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place Bowl 3 onto the stack",
+        "start_frame": 440,
+        "end_frame": 453,
+        "duration_seconds": 0.43
+    }
+]

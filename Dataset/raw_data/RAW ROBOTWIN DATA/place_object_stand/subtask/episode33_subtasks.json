@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the blue toy car.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Touch: Robot touches the blue toy car.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change: Robot changes the position of the blue toy car by pressing it onto the black stand.",
+        "start_frame": 90,
+        "end_frame": 137,
+        "duration_seconds": 1.57
+    }
+]

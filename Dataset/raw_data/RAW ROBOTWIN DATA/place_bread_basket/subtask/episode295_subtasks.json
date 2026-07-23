@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 18,
+        "end_frame": 36,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 36,
+        "end_frame": 48,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position sandwich to bowl",
+        "start_frame": 48,
+        "end_frame": 78,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place sandwich in bowl",
+        "start_frame": 78,
+        "end_frame": 90,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach sandwich in bowl",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp sandwich in bowl",
+        "start_frame": 102,
+        "end_frame": 114,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up sandwich from bowl",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position sandwich to table on right",
+        "start_frame": 126,
+        "end_frame": 150,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place sandwich on table on right",
+        "start_frame": 150,
+        "end_frame": 162,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach sandwich on table on right",
+        "start_frame": 162,
+        "end_frame": 186,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp sandwich on table on right",
+        "start_frame": 186,
+        "end_frame": 198,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up sandwich from table on right",
+        "start_frame": 198,
+        "end_frame": 210,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position sandwich upwards",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    }
+]

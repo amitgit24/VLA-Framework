@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the left can with the left gripper and the right can with the right gripper",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up the left can with the left gripper and the right can with the right gripper",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position both cans over the plastic box",
+        "start_frame": 126,
+        "end_frame": 156,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the left can into the plastic box",
+        "start_frame": 156,
+        "end_frame": 189,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the right can into the plastic box",
+        "start_frame": 189,
+        "end_frame": 288,
+        "duration_seconds": 3.3
+    }
+]

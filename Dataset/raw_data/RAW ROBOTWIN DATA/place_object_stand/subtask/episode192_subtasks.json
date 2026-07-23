@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black stand",
+        "start_frame": 60,
+        "end_frame": 81,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp black stand",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up black stand",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position black stand",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place black stand",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach (retract arm)",
+        "start_frame": 126,
+        "end_frame": 139,
+        "duration_seconds": 0.43
+    }
+]

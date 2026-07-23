@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach red-capped bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red-capped bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up red-capped bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red-capped bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red-capped bottle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow bottle holder/cage",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp yellow bottle holder/cage",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow bottle holder/cage",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle holder/cage",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow bottle holder/cage",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach textured bottle",
+        "start_frame": 360,
+        "end_frame": 480,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp textured bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up textured bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position textured bottle",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place textured bottle",
+        "start_frame": 570,
+        "end_frame": 670,
+        "duration_seconds": 3.33
+    }
+]

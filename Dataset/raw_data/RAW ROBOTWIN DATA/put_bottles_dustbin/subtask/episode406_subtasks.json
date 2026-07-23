@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach (Cola bottle)",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp (Cola bottle)",
+        "start_frame": 54,
+        "end_frame": 63,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position (Cola bottle)",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place (Cola bottle)",
+        "start_frame": 96,
+        "end_frame": 153,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach (Water bottle)",
+        "start_frame": 153,
+        "end_frame": 222,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp (Water bottle)",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position (Water bottle)",
+        "start_frame": 240,
+        "end_frame": 279,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Place (Water bottle)",
+        "start_frame": 279,
+        "end_frame": 300,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach (Oil bottle)",
+        "start_frame": 300,
+        "end_frame": 333,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp (Oil bottle)",
+        "start_frame": 333,
+        "end_frame": 360,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position (Oil bottle)",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place (Oil bottle)",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (Dustbin Lid)",
+        "start_frame": 420,
+        "end_frame": 431,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Grasp (Dustbin Lid)",
+        "start_frame": 431,
+        "end_frame": 450,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "change (Dustbin Lid position)",
+        "start_frame": 450,
+        "end_frame": 482,
+        "duration_seconds": 1.04
+    },
+    {
+        "subtask": "Move/Position (Hands away from objects)",
+        "start_frame": 482,
+        "end_frame": 525,
+        "duration_seconds": 1.43
+    }
+]

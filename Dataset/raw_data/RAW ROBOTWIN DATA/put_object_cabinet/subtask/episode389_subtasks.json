@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle on the light wood cabinet",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the drawer handle on the light wood cabinet",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change the position of the drawer by pulling it open",
+        "start_frame": 96,
+        "end_frame": 168,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position the object (gray backpack) over the open drawer",
+        "start_frame": 168,
+        "end_frame": 210,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the object (gray backpack) into the open drawer",
+        "start_frame": 210,
+        "end_frame": 268,
+        "duration_seconds": 1.93
+    }
+]

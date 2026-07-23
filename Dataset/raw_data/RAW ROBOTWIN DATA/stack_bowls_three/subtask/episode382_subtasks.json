@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Front Center bowl (C1) for initial positioning",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Touch Front Center bowl (C1) for calibration or check",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position away from the Front Center bowl (C1)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Bottom Right bowl (C2)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp the Bottom Right bowl (C2)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the Bottom Right bowl (C2)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Bottom Right bowl (C2) towards the Front Center bowl (C1) location",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the Bottom Right bowl (C2) onto the Front Center bowl (C1)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the Top Right bowl (C3)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp the Top Right bowl (C3)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the Top Right bowl (C3)",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Top Right bowl (C3) over the stacked bowls (C1 and C2)",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the Top Right bowl (C3) onto the stacked bowls",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position gripper away and stabilize after stacking bowls",
+        "start_frame": 5,
+        "end_frame": 460,
+        "duration_seconds": 15.16
+    }
+]

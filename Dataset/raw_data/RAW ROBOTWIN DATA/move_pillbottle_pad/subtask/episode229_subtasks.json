@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Robot approaches the cylindrical bottle.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Robot picks up the cylindrical bottle from its initial position.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot moves the cylindrical bottle towards the blue pad.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot places the cylindrical bottle onto the blue pad.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    }
+]

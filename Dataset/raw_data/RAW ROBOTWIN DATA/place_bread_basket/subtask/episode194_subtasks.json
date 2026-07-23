@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the left toast",
+        "start_frame": 0,
+        "end_frame": 58,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Approach the right toast",
+        "start_frame": 0,
+        "end_frame": 58,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp the left toast",
+        "start_frame": 58,
+        "end_frame": 70,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp the right toast",
+        "start_frame": 58,
+        "end_frame": 70,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the left toast",
+        "start_frame": 70,
+        "end_frame": 84,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up the right toast",
+        "start_frame": 70,
+        "end_frame": 84,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position the left toast towards the basket",
+        "start_frame": 84,
+        "end_frame": 122,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the right toast towards the basket",
+        "start_frame": 84,
+        "end_frame": 122,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the left toast into the basket",
+        "start_frame": 122,
+        "end_frame": 154,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position the right toast above the left toast in the basket",
+        "start_frame": 154,
+        "end_frame": 195,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the right toast on top of the left toast in the basket",
+        "start_frame": 195,
+        "end_frame": 227,
+        "duration_seconds": 1.07
+    }
+]

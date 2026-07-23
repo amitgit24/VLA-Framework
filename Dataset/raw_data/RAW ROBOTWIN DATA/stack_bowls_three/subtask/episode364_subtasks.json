@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the bowl located on the upper right side.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the upper right bowl.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the upper right bowl.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the upper right bowl over the lower right bowl.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the upper right bowl onto the lower right bowl.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the arm away from the initial stack position.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the stack of two bowls.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the stack of two bowls.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the stack of two bowls.",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the stack of two bowls toward the third bowl located at the center.",
+        "start_frame": 300,
+        "end_frame": 420,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the stack of two bowls onto the third bowl, completing the stack of three bowls at the center.",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    }
+]

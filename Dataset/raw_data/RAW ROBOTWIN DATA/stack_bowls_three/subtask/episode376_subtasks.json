@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the Right Bowl (B3)",
+        "start_frame": 0,
+        "end_frame": 180,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Pick up the Right Bowl (B3)",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Right Bowl (B3) to be stacked onto the Bottom Left Bowl (B2)",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the Right Bowl (B3) onto the Bottom Left Bowl (B2)",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Top Left Bowl (B1)",
+        "start_frame": 330,
+        "end_frame": 420,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up and Move/Position the Top Left Bowl (B1) towards the stacked bowls (B2+B3)",
+        "start_frame": 420,
+        "end_frame": 467,
+        "duration_seconds": 1.57
+    }
+]

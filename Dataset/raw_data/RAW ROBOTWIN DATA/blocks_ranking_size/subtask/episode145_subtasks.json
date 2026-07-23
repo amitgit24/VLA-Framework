@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach light blue block",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 51,
+        "end_frame": 63,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 63,
+        "end_frame": 72,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position light blue block to the left end",
+        "start_frame": 72,
+        "end_frame": 144,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Place light blue block",
+        "start_frame": 144,
+        "end_frame": 162,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach light purple block",
+        "start_frame": 162,
+        "end_frame": 189,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp light purple block",
+        "start_frame": 189,
+        "end_frame": 201,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up light purple block",
+        "start_frame": 201,
+        "end_frame": 210,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position light purple block to the middle",
+        "start_frame": 210,
+        "end_frame": 276,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place light purple block",
+        "start_frame": 276,
+        "end_frame": 288,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach brown block",
+        "start_frame": 288,
+        "end_frame": 309,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp brown block",
+        "start_frame": 309,
+        "end_frame": 321,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up brown block",
+        "start_frame": 321,
+        "end_frame": 330,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position brown block to the right end",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place brown block",
+        "start_frame": 390,
+        "end_frame": 402,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position arm away",
+        "start_frame": 402,
+        "end_frame": 472,
+        "duration_seconds": 2.33
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the leftmost bowl",
+        "start_frame": 0,
+        "end_frame": 12,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Reposition the leftmost bowl and approach the upper right bowl",
+        "start_frame": 12,
+        "end_frame": 24,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the upper right bowl",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Stack the upper right bowl onto the lower right bowl",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move the leftmost bowl and place it onto the stacked bowls",
+        "start_frame": 42,
+        "end_frame": 117,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the stacked bowls (retreat)",
+        "start_frame": 117,
+        "end_frame": 457,
+        "duration_seconds": 11.33
+    }
+]

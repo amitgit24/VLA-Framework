@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach bottom drawer handle",
+        "start_frame": 60,
+        "end_frame": 102,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Touch bottom drawer handle",
+        "start_frame": 102,
+        "end_frame": 105,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Grasp bottom drawer handle",
+        "start_frame": 105,
+        "end_frame": 108,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Change bottom drawer position",
+        "start_frame": 108,
+        "end_frame": 153,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach white object",
+        "start_frame": 153,
+        "end_frame": 183,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Touch white object",
+        "start_frame": 183,
+        "end_frame": 186,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp white object",
+        "start_frame": 186,
+        "end_frame": 189,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Pick up white object",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position white object",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Place white object",
+        "start_frame": 228,
+        "end_frame": 243,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change bottom drawer position",
+        "start_frame": 243,
+        "end_frame": 249,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Release bottom drawer handle",
+        "start_frame": 249,
+        "end_frame": 273,
+        "duration_seconds": 0.2
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach playing cards",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp playing cards",
+        "start_frame": 30,
+        "end_frame": 35,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up playing cards",
+        "start_frame": 35,
+        "end_frame": 60,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "change drawer position",
+        "start_frame": 96,
+        "end_frame": 150,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Move/Position playing cards",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place playing cards",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release playing cards",
+        "start_frame": 210,
+        "end_frame": 216,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move away from drawer",
+        "start_frame": 216,
+        "end_frame": 265,
+        "duration_seconds": 1.63
+    }
+]

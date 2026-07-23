@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Left arm approaches the scanner, which is on the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm approaches the yellow/white package, which is on the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm grasps the scanner from its position on the table.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps the yellow/white package from its position on the table.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions the scanner towards the yellow/white package for scanning.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm moves/positions the yellow/white package towards the scanner for scanning.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm touches the yellow/white package with the scanner to perform the scan; contact between the scanner and package is crucial for this action.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves/positions the scanner away from the yellow/white package after scanning.",
+        "start_frame": 135,
+        "end_frame": 171,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Right arm moves/positions the yellow/white package away from the scanner after being scanned.",
+        "start_frame": 135,
+        "end_frame": 172,
+        "duration_seconds": 1.23
+    }
+]

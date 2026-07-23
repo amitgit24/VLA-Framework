@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach long bun",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up long bun",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position long bun to container",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place long bun into container",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach toast",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up toast",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position toast to container",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place toast into container next to long bun",
+        "start_frame": 300,
+        "end_frame": 321,
+        "duration_seconds": 0.7
+    }
+]

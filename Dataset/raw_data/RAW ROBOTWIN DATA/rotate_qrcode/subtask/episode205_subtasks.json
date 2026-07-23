@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the general area where the payment-sign is located.",
+        "start_frame": 0,
+        "end_frame": 6,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach the payment-sign.",
+        "start_frame": 6,
+        "end_frame": 54,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach and position gripper near the payment-sign base for grasping.",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign.",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up and raise the payment-sign.",
+        "start_frame": 96,
+        "end_frame": 116,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "change the orientation of the payment-sign so the qr-code faces the robot.",
+        "start_frame": 116,
+        "end_frame": 152,
+        "duration_seconds": 1.2
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the rightmost bowl",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the rightmost bowl",
+        "start_frame": 63,
+        "end_frame": 92,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the rightmost bowl to the center of the table",
+        "start_frame": 92,
+        "end_frame": 120,
+        "duration_seconds": 0.96
+    },
+    {
+        "subtask": "Place the rightmost bowl at the center of the table to establish the stack base",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach the leftmost bowl",
+        "start_frame": 153,
+        "end_frame": 210,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Grasp the leftmost bowl",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the leftmost bowl towards the center stacking location",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place the leftmost bowl onto the base bowl",
+        "start_frame": 273,
+        "end_frame": 330,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Approach the middle bowl",
+        "start_frame": 330,
+        "end_frame": 363,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp the middle bowl",
+        "start_frame": 363,
+        "end_frame": 393,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the middle bowl towards the stacked bowls",
+        "start_frame": 393,
+        "end_frame": 422,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place the middle bowl onto the stack of two bowls",
+        "start_frame": 422,
+        "end_frame": 462,
+        "duration_seconds": 1.33
+    }
+]

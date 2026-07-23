@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the first bread on the left",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the first bread",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the first bread",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the first bread above the container",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the first bread into the container",
+        "start_frame": 114,
+        "end_frame": 150,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the second bread on the left",
+        "start_frame": 150,
+        "end_frame": 186,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the second bread",
+        "start_frame": 186,
+        "end_frame": 204,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the second bread",
+        "start_frame": 204,
+        "end_frame": 234,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the second bread above the container",
+        "start_frame": 234,
+        "end_frame": 264,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the second bread into the container",
+        "start_frame": 264,
+        "end_frame": 320,
+        "duration_seconds": 1.86
+    }
+]

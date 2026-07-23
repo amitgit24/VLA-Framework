@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Mug with Left Arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Mug with Left Arm",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up Mug with Left Arm",
+        "start_frame": 39,
+        "end_frame": 62,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Change Mug Orientation with Left Arm",
+        "start_frame": 62,
+        "end_frame": 90,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place Mug on Table with Left Arm",
+        "start_frame": 90,
+        "end_frame": 126,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach Mug with Right Arm",
+        "start_frame": 126,
+        "end_frame": 183,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp Mug with Right Arm",
+        "start_frame": 183,
+        "end_frame": 213,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Mug with Right Arm",
+        "start_frame": 213,
+        "end_frame": 242,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position Mug to Metallic Rack with Right Arm",
+        "start_frame": 242,
+        "end_frame": 270,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place Mug on Metallic Rack with Right Arm",
+        "start_frame": 270,
+        "end_frame": 331,
+        "duration_seconds": 2.03
+    }
+]

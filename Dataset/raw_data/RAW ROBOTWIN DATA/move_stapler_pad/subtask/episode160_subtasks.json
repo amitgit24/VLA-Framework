@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the small handheld stapler, which is located on the table to the right of the mat.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up: Robot grasps and lifts the small handheld stapler from its initial position on the table.",
+        "start_frame": 45,
+        "end_frame": 105,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position: Robot carries the small handheld stapler from its initial lifted position to directly over the mat.",
+        "start_frame": 105,
+        "end_frame": 147,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the small handheld stapler onto the mat.",
+        "start_frame": 147,
+        "end_frame": 160,
+        "duration_seconds": 0.43
+    }
+]

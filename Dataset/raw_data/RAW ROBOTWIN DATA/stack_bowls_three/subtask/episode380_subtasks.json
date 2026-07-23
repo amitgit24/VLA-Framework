@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the bowl on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the bowl on the left side of the table",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the grasped bowl",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the bowl to a temporary off-center location",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the bowl at the temporary off-center location",
+        "start_frame": 159,
+        "end_frame": 180,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the bowl on the right side of the table",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the bowl on the right side of the table",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the grasped bowl",
+        "start_frame": 240,
+        "end_frame": 260,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the bowl over the center bowl",
+        "start_frame": 260,
+        "end_frame": 279,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the bowl onto the center bowl to form a stack of two bowls; Position is important",
+        "start_frame": 279,
+        "end_frame": 339,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position to retrieve the temporarily placed bowl (Bowl 1)",
+        "start_frame": 339,
+        "end_frame": 410,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Move/Position the retrieved bowl (Bowl 1) towards the existing stack at the center",
+        "start_frame": 410,
+        "end_frame": 429,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the bowl (Bowl 1) onto the top of the existing stack; Position is important",
+        "start_frame": 429,
+        "end_frame": 490,
+        "duration_seconds": 2.0
+    }
+]

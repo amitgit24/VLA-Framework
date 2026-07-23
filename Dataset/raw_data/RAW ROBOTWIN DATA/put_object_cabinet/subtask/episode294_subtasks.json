@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach top drawer handle of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp top drawer handle of the light wood cabinet.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the state of the top drawer by pulling it open. The drawer's position changes from closed to open.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach bottom drawer handle of the light wood cabinet. The top drawer is open.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp bottom drawer handle of the light wood cabinet.",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the state of the bottom drawer by pulling it open. The drawer's position changes from closed to open.",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow box held by the right arm towards the open bottom drawer.",
+        "start_frame": 225,
+        "end_frame": 245,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the yellow box into the open bottom drawer. The object's final position is inside the drawer.",
+        "start_frame": 245,
+        "end_frame": 278,
+        "duration_seconds": 1.07
+    }
+]

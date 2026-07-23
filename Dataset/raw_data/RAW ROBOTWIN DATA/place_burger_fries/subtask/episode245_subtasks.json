@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Grasp (Grasping the green/white object and the fries box)",
+        "start_frame": 0,
+        "end_frame": 3,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position (Carrying the green/white object and the fries box towards the tray)",
+        "start_frame": 3,
+        "end_frame": 12,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place (Placing the green/white object onto the tray)",
+        "start_frame": 12,
+        "end_frame": 15,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position (Positioning the fries box above the tray)",
+        "start_frame": 15,
+        "end_frame": 20,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Place (Placing the fries box onto the tray)",
+        "start_frame": 20,
+        "end_frame": 26,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach (Moving both arms away from the tray)",
+        "start_frame": 26,
+        "end_frame": 242,
+        "duration_seconds": 7.2
+    }
+]

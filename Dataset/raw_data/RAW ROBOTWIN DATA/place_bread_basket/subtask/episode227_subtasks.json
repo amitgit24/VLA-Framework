@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the left square block and the right square block",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp the left square block and the right square block",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the left square block and the right square block",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the left square block towards the center bowl",
+        "start_frame": 49,
+        "end_frame": 85,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the left square block into the center bowl",
+        "start_frame": 85,
+        "end_frame": 102,
+        "duration_seconds": 0.54
+    },
+    {
+        "subtask": "Approach the square block in the center bowl",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the square block in the center bowl",
+        "start_frame": 126,
+        "end_frame": 135,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the square block from the center bowl",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position the square block towards its original left position",
+        "start_frame": 153,
+        "end_frame": 183,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place the square block at its original left position",
+        "start_frame": 183,
+        "end_frame": 199,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the left robot arm away from the placed object",
+        "start_frame": 199,
+        "end_frame": 231,
+        "duration_seconds": 1.04
+    }
+]

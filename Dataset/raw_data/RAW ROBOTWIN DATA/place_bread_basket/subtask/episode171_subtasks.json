@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot approaches the orange object (left arm) and the yellow object (right arm). The initial position of these objects is important for the approach.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the orange object with the left arm and the yellow object with the right arm.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot picks up the grasped orange object with the left arm and the grasped yellow object with the right arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot carries the orange object and the yellow object towards the pink tray, positioning them over the tray. The target area, the pink tray, is important for this movement.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the orange object into the pink tray. The position inside the pink tray is important for placement.",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the yellow object into the pink tray. The position inside the pink tray is important for placement, with the orange object already present.",
+        "start_frame": 147,
+        "end_frame": 230,
+        "duration_seconds": 1.1
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach clear bottle located on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp clear bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position clear bottle towards the dustbin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place clear bottle into the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach dark bottle located centrally on the table",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp dark bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position dark bottle towards the dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place dark bottle into the dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach yellow container located on the right side of the table",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp yellow container",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position yellow container towards the dustbin",
+        "start_frame": 4,
+        "end_frame": 6,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place yellow container into the dustbin",
+        "start_frame": 6,
+        "end_frame": 660,
+        "duration_seconds": 0.02
+    }
+]

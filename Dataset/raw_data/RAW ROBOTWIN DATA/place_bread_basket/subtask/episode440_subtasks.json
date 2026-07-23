@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Move/Position cracker to container",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place cracker on cracker in container",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach cracker on table",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp cracker on table",
+        "start_frame": 210,
+        "end_frame": 230,
+        "duration_seconds": 0.67
+    }
+]

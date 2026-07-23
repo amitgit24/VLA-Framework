@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the green bottle",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the green bottle",
+        "start_frame": 42,
+        "end_frame": 75,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the green bottle to the left side of the table",
+        "start_frame": 75,
+        "end_frame": 111,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the green bottle on the table",
+        "start_frame": 111,
+        "end_frame": 146,
+        "duration_seconds": 1.16
+    }
+]

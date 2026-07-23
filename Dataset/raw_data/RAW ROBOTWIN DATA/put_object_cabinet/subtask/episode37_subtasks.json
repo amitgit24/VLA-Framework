@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Change the position of the drawer by pulling it open.",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the bread object.",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the bread object.",
+        "start_frame": 204,
+        "end_frame": 210,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move the bread object towards the open drawer.",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the bread object into the drawer.",
+        "start_frame": 228,
+        "end_frame": 240,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Release the bread object into the drawer.",
+        "start_frame": 240,
+        "end_frame": 269,
+        "duration_seconds": 0.97
+    }
+]

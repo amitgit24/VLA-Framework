@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the microphone with rounded mesh head located on the right side of the fan",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the microphone with rounded mesh head using the right arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the microphone towards the left arm for transfer",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the microphone with rounded mesh head using the left arm, completing the transfer",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped microphone by slightly retracting both arms",
+        "start_frame": 180,
+        "end_frame": 220,
+        "duration_seconds": 1.33
+    }
+]

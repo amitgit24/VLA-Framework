@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up the purple block",
+        "start_frame": 0,
+        "end_frame": 102,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Place the purple block on the right side",
+        "start_frame": 102,
+        "end_frame": 188,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Pick up the orange block",
+        "start_frame": 188,
+        "end_frame": 302,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Place the orange block in the middle",
+        "start_frame": 302,
+        "end_frame": 368,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the white block",
+        "start_frame": 368,
+        "end_frame": 472,
+        "duration_seconds": 3.46
+    }
+]

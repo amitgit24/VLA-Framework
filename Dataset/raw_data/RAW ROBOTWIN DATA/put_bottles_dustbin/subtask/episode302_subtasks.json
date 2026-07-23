@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to dustbin",
+        "start_frame": 60,
+        "end_frame": 104,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin",
+        "start_frame": 104,
+        "end_frame": 132,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach water bottle",
+        "start_frame": 132,
+        "end_frame": 180,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Grasp water bottle",
+        "start_frame": 180,
+        "end_frame": 215,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position water bottle to dustbin",
+        "start_frame": 215,
+        "end_frame": 257,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place water bottle in dustbin",
+        "start_frame": 257,
+        "end_frame": 299,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 299,
+        "end_frame": 360,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle to dustbin",
+        "start_frame": 390,
+        "end_frame": 467,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 467,
+        "end_frame": 504,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position end effector away from dustbin",
+        "start_frame": 504,
+        "end_frame": 527,
+        "duration_seconds": 0.77
+    }
+]

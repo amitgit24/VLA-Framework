@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach hot dog bun",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp hot dog bun",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up hot dog bun",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position hot dog bun to plate",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place hot dog bun on plate",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position sandwich over hot dog bun on plate",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place sandwich on hot dog bun on plate",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot arm away",
+        "start_frame": 270,
+        "end_frame": 312,
+        "duration_seconds": 1.4
+    }
+]

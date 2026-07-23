@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach red cylindrical can: Robot moves towards the red cylindrical can on the left side of the plastic box.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp red cylindrical can: Robot grasps the red cylindrical can.",
+        "start_frame": 63,
+        "end_frame": 69,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up red cylindrical can: Robot lifts the red cylindrical can from the table.",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position red cylindrical can: Robot moves the red cylindrical can to position it over the plastic box.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red cylindrical can: Robot lowers and releases the red cylindrical can into the plastic box. The position inside the plastic box is important.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach white/gold cylindrical can: Robot moves towards the white/gold cylindrical can on the right side of the plastic box.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp white/gold cylindrical can: Robot grasps the white/gold cylindrical can.",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up white/gold cylindrical can: Robot lifts the white/gold cylindrical can from the table.",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position white/gold cylindrical can: Robot moves the white/gold cylindrical can to position it over the plastic box.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place white/gold cylindrical can: Robot lowers and releases the white/gold cylindrical can into the plastic box, next to the red cylindrical can. The relative position inside the plastic box is important.",
+        "start_frame": 240,
+        "end_frame": 286,
+        "duration_seconds": 1.0
+    }
+]

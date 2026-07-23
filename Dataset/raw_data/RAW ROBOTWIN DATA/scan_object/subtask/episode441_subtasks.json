@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach (left arm towards small beige box)",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach (right arm towards black scanner with yellow accents)",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp (left arm grasps small beige box)",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp (right arm grasps black scanner with yellow accents)",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up (left arm lifts small beige box)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (right arm lifts black scanner with yellow accents)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (both arms move objects for scanning interaction)",
+        "start_frame": 75,
+        "end_frame": 126,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Touch (black scanner with yellow accents touches small beige box)",
+        "start_frame": 126,
+        "end_frame": 164,
+        "duration_seconds": 1.27
+    }
+]

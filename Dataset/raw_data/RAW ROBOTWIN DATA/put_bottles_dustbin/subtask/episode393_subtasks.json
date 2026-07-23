@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach White/Blue bottle",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp White/Blue bottle",
+        "start_frame": 21,
+        "end_frame": 27,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position White/Blue bottle to Dustbin",
+        "start_frame": 27,
+        "end_frame": 122,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Place White/Blue bottle",
+        "start_frame": 122,
+        "end_frame": 141,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position end effector for transition",
+        "start_frame": 141,
+        "end_frame": 420,
+        "duration_seconds": 9.3
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 420,
+        "end_frame": 495,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to Dustbin",
+        "start_frame": 525,
+        "end_frame": 621,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Place Coca-Cola bottle",
+        "start_frame": 621,
+        "end_frame": 670,
+        "duration_seconds": 1.63
+    }
+]

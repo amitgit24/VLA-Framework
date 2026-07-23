@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the water bottle located on the left side of the table using the left arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the water bottle using the left arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the water bottle towards the dustbin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the water bottle into the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the soda bottle located near the center of the table using the left arm",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up the soda bottle using the left arm",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the soda bottle towards the dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place the soda bottle into the dustbin",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the yellow bottle located on the right side of the table using both arms",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp the yellow bottle using both arms",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the yellow bottle towards the dustbin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the yellow bottle into the dustbin",
+        "start_frame": 6,
+        "end_frame": 660,
+        "duration_seconds": 21.79
+    }
+]

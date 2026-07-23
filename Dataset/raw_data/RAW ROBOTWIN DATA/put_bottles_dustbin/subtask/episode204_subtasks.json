@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow Bottle.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle towards the dustbin (off-screen left).",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Yellow Bottle into the dustbin.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red Bottle on the right side of the table.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Red Bottle.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red Bottle towards the dustbin (off-screen left).",
+        "start_frame": 240,
+        "end_frame": 330,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Red Bottle into the dustbin.",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Textured Bottle located centrally on the table.",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Textured Bottle.",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Textured Bottle towards the dustbin (off-screen left).",
+        "start_frame": 480,
+        "end_frame": 600,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place Textured Bottle into the dustbin.",
+        "start_frame": 600,
+        "end_frame": 668,
+        "duration_seconds": 2.27
+    }
+]

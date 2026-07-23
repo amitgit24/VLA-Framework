@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach and Pick up the clear water bottle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move and Place clear water bottle into the dustbin",
+        "start_frame": 90,
+        "end_frame": 270,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Approach and Pick up the yellow mesh bottle",
+        "start_frame": 270,
+        "end_frame": 390,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Move and Place yellow mesh bottle into the dustbin",
+        "start_frame": 390,
+        "end_frame": 510,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach and Pick up the Coca-Cola bottle",
+        "start_frame": 510,
+        "end_frame": 522,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move and Place Coca-Cola bottle into the dustbin",
+        "start_frame": 522,
+        "end_frame": 528,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Close the dustbin lid",
+        "start_frame": 528,
+        "end_frame": 529,
+        "duration_seconds": 0.03
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach: The AGILE X robot arm approaches the stand.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: The AGILE X robot arm moves and positions itself over the stand.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: The AGILE X robot arm places itself onto the stand.",
+        "start_frame": 90,
+        "end_frame": 139,
+        "duration_seconds": 1.63
+    }
+]

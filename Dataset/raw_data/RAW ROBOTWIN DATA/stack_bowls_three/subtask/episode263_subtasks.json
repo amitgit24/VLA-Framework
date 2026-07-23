@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Bowl (Left)",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Bowl (Left)",
+        "start_frame": 27,
+        "end_frame": 63,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up Bowl (Left)",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl (Left)",
+        "start_frame": 93,
+        "end_frame": 144,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place Bowl (Left)",
+        "start_frame": 144,
+        "end_frame": 173,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach Bowl (Right)",
+        "start_frame": 173,
+        "end_frame": 240,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Grasp Bowl (Right)",
+        "start_frame": 240,
+        "end_frame": 261,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Bowl (Right)",
+        "start_frame": 261,
+        "end_frame": 279,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Bowl (Right)",
+        "start_frame": 279,
+        "end_frame": 426,
+        "duration_seconds": 4.87
+    },
+    {
+        "subtask": "Place Bowl (Right)",
+        "start_frame": 426,
+        "end_frame": 476,
+        "duration_seconds": 1.67
+    }
+]

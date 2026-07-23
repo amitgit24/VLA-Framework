@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach (Blue/White patterned bottle)",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp (Blue/White patterned bottle)",
+        "start_frame": 54,
+        "end_frame": 72,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up (Blue/White patterned bottle)",
+        "start_frame": 72,
+        "end_frame": 84,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Blue/White patterned bottle towards dustbin)",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position (Empty arm returns to Yellow patterned bottle position)",
+        "start_frame": 126,
+        "end_frame": 195,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach (Yellow patterned bottle)",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Yellow patterned bottle)",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Yellow patterned bottle)",
+        "start_frame": 240,
+        "end_frame": 249,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (Yellow patterned bottle towards dustbin)",
+        "start_frame": 249,
+        "end_frame": 294,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Empty arm returns to Black/Red Coke bottle position)",
+        "start_frame": 294,
+        "end_frame": 330,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach (Black/Red Coke bottle)",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp (Black/Red Coke bottle)",
+        "start_frame": 345,
+        "end_frame": 354,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (Black/Red Coke bottle)",
+        "start_frame": 354,
+        "end_frame": 360,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position (Black/Red Coke bottle towards dustbin)",
+        "start_frame": 360,
+        "end_frame": 417,
+        "duration_seconds": 1.9
+    }
+]

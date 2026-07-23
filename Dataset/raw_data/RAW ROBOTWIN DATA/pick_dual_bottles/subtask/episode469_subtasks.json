@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Left arm approaches the coke bottle and right arm approaches the sprite bottle",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Left arm grasps the coke bottle and right arm grasps the sprite bottle",
+        "start_frame": 63,
+        "end_frame": 87,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Left arm picks up the coke bottle and right arm picks up the sprite bottle",
+        "start_frame": 87,
+        "end_frame": 125,
+        "duration_seconds": 1.27
+    }
+]

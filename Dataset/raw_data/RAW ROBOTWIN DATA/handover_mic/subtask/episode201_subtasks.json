@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Microphone",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up Microphone",
+        "start_frame": 36,
+        "end_frame": 96,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Microphone",
+        "start_frame": 96,
+        "end_frame": 147,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp Microphone",
+        "start_frame": 147,
+        "end_frame": 201,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position Arm",
+        "start_frame": 201,
+        "end_frame": 223,
+        "duration_seconds": 0.73
+    }
+]

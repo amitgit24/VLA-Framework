@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position green block to the right end",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 195,
+        "end_frame": 240,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position purple block on top of green block",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place purple block on green block",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach white block",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up white block",
+        "start_frame": 405,
+        "end_frame": 472,
+        "duration_seconds": 2.23
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Both robots approach 'golden block 1' and 'golden block 2' from their initial positions on the table.",
+        "start_frame": 0,
+        "end_frame": 49,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Both robots grasp 'golden block 1' (left) and 'golden block 2' (right).",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Both robots pick up 'golden block 1' (left) and 'golden block 2' (right) from the table.",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "The left robot carries 'golden block 1' to the center of the 'hat' object. The 'hat' is the target area.",
+        "start_frame": 69,
+        "end_frame": 99,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "The left robot places 'golden block 1' onto the 'hat' object. The 'hat' is the final position for 'golden block 1'.",
+        "start_frame": 99,
+        "end_frame": 119,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "The right robot carries 'golden block 2' towards the 'hat' object, aiming to place it on top of 'golden block 1'.",
+        "start_frame": 119,
+        "end_frame": 180,
+        "duration_seconds": 2.01
+    },
+    {
+        "subtask": "The right robot places 'golden block 2' onto 'golden block 1', which is already on the 'hat' object. The final position for 'golden block 2' is on top of 'golden block 1'.",
+        "start_frame": 180,
+        "end_frame": 223,
+        "duration_seconds": 1.43
+    }
+]

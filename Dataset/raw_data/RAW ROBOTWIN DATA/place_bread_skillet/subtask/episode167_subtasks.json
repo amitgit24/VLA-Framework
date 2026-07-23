@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the bread with the left hand and the skillet with the right hand",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the bread with the left hand",
+        "start_frame": 36,
+        "end_frame": 69,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the skillet with the right hand",
+        "start_frame": 69,
+        "end_frame": 114,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the bread and the skillet to the center",
+        "start_frame": 114,
+        "end_frame": 156,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the bread into the skillet",
+        "start_frame": 156,
+        "end_frame": 194,
+        "duration_seconds": 1.26
+    }
+]

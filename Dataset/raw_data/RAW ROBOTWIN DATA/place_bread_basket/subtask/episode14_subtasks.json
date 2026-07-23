@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach small orange object",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp small orange object",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up small orange object",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position small orange object to pink tray",
+        "start_frame": 60,
+        "end_frame": 109,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Place small orange object into pink tray",
+        "start_frame": 109,
+        "end_frame": 159,
+        "duration_seconds": 1.64
+    }
+]

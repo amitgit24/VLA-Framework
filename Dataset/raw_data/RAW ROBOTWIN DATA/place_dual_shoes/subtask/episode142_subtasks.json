@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: left shoe and right shoe on the table",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp: left shoe and right shoe on the table",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up: left shoe and right shoe from the table",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: left shoe to cardboard shoe box with tip pointing leftward",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place: left shoe into cardboard shoe box",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position: right shoe to cardboard shoe box with tip pointing leftward",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place: right shoe into cardboard shoe box",
+        "start_frame": 156,
+        "end_frame": 180,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach: robot arms retract from the scene",
+        "start_frame": 180,
+        "end_frame": 215,
+        "duration_seconds": 1.17
+    }
+]

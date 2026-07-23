@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach left shoe and right shoe: Both robot arms simultaneously approach the 'left red shoe' on the table to the left of the 'cardboard shoe box' and the 'right red shoe' on the table to the right of the 'cardboard shoe box'.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp left shoe and right shoe: Both robot arms simultaneously grasp the 'left red shoe' and the 'right red shoe'.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up left shoe and right shoe: Both robot arms simultaneously pick up the 'left red shoe' and the 'right red shoe' from the table.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position left shoe: The robot's left arm moves and positions the 'left red shoe' inside the 'cardboard shoe box', orienting its tip leftward. During this period, the right arm holds the 'right red shoe' in an elevated position.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left shoe: The robot's left arm releases the 'left red shoe' into the 'cardboard shoe box'. The right arm continues to hold and carry the 'right red shoe'.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right shoe: The robot's right arm moves and positions the 'right red shoe' inside the 'cardboard shoe box', ensuring its tip points leftward, adjacent to the already placed 'left red shoe'.",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place right shoe: The robot's right arm releases the 'right red shoe' into the 'cardboard shoe box'.",
+        "start_frame": 195,
+        "end_frame": 220,
+        "duration_seconds": 0.83
+    }
+]

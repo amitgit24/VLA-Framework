@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Rubik's Cube",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Rubik's Cube",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Rubik's Cube to black stand",
+        "start_frame": 51,
+        "end_frame": 96,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Rubik's Cube on black stand",
+        "start_frame": 96,
+        "end_frame": 137,
+        "duration_seconds": 1.37
+    }
+]

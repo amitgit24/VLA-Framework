@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up the small white and red can with the left gripper and the red can with the right gripper",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the small white and red can over the blue container with the left gripper",
+        "start_frame": 60,
+        "end_frame": 114,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the small white and red can inside the blue container with the left gripper",
+        "start_frame": 114,
+        "end_frame": 156,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the red can over the blue container with the right gripper",
+        "start_frame": 156,
+        "end_frame": 204,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the red can inside the blue container with the right gripper",
+        "start_frame": 204,
+        "end_frame": 286,
+        "duration_seconds": 2.73
+    }
+]

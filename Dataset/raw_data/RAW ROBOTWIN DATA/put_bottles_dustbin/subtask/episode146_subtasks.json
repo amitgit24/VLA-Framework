@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the blue speckled bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the blue speckled bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the blue speckled bottle towards the dustbin",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the red-capped bottle",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the red-capped bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the red-capped bottle towards the dustbin",
+        "start_frame": 210,
+        "end_frame": 330,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach the yellow caged bottle",
+        "start_frame": 330,
+        "end_frame": 420,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the yellow caged bottle",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the yellow caged bottle",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the yellow caged bottle towards the dustbin",
+        "start_frame": 540,
+        "end_frame": 648,
+        "duration_seconds": 3.6
+    }
+]

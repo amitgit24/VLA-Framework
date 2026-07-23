@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red cylindrical can located to the left of the plastic box.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the red cylindrical can (grasping and lifting).",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the red cylindrical can to the area above the plastic box.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the red cylindrical can into the plastic box (lowering and releasing). The position inside the box is important for safe placement.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the brown cylindrical can located to the right of the plastic box.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the brown cylindrical can (grasping and lifting).",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the brown cylindrical can to the area above the plastic box.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the brown cylindrical can into the plastic box (lowering and releasing) next to the red cylindrical can. The position relative to other items in the box is important for safe placement.",
+        "start_frame": 240,
+        "end_frame": 286,
+        "duration_seconds": 1.53
+    }
+]

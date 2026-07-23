@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the yellow box on the table.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the yellow box from the table.",
+        "start_frame": 19,
+        "end_frame": 60,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position the yellow box to a new holding position.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the yellow box, holding it steady.",
+        "start_frame": 90,
+        "end_frame": 163,
+        "duration_seconds": 2.43
+    }
+]

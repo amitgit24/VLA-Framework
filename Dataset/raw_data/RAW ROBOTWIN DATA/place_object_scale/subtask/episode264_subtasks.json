@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the grey mouse",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the grey mouse",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move the grey mouse to the electronic scale",
+        "start_frame": 99,
+        "end_frame": 114,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the grey mouse on the electronic scale",
+        "start_frame": 114,
+        "end_frame": 140,
+        "duration_seconds": 0.84
+    }
+]

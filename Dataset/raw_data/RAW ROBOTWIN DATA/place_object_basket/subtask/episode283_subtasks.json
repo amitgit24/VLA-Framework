@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the rectangular playingcards case",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the rectangular playingcards case to the oval basket",
+        "start_frame": 27,
+        "end_frame": 122,
+        "duration_seconds": 3.17
+    },
+    {
+        "subtask": "Place the rectangular playingcards case in the oval basket",
+        "start_frame": 122,
+        "end_frame": 155,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the initial position",
+        "start_frame": 155,
+        "end_frame": 268,
+        "duration_seconds": 3.76
+    }
+]

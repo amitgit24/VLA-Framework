@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach blue mug",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp blue mug",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up blue mug",
+        "start_frame": 60,
+        "end_frame": 87,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "change blue mug",
+        "start_frame": 87,
+        "end_frame": 185,
+        "duration_seconds": 3.27
+    },
+    {
+        "subtask": "Move/Position blue mug",
+        "start_frame": 185,
+        "end_frame": 233,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place blue mug",
+        "start_frame": 233,
+        "end_frame": 264,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position left arm",
+        "start_frame": 264,
+        "end_frame": 344,
+        "duration_seconds": 2.67
+    }
+]

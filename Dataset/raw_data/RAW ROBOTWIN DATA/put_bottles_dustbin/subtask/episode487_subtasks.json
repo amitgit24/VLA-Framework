@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach (Yellow bottle)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Yellow bottle)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Yellow bottle)",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Dark/Red bottle)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Dark/Red bottle)",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach (Left hand to Dark/Red bottle)",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position (Dark/Red bottle)",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach (Patterned bottle)",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Patterned bottle)",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach (Left hand to Patterned bottle)",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch (Adjusting grip on Patterned bottle)",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position (Patterned bottle)",
+        "start_frame": 600,
+        "end_frame": 665,
+        "duration_seconds": 2.17
+    }
+]

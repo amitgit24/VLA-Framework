@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach red block (smallest) on the right end",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch and change position of red block (smallest) on the right end",
+        "start_frame": 45,
+        "end_frame": 135,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach white block (medium) in the middle",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch and change position of white block (medium) in the middle",
+        "start_frame": 180,
+        "end_frame": 270,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach blue block (largest) on the left end",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch and change position of blue block (largest) on the left end",
+        "start_frame": 330,
+        "end_frame": 443,
+        "duration_seconds": 3.77
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach general workspace and align with Blue block",
+        "start_frame": 0,
+        "end_frame": 210,
+        "duration_seconds": 7.0
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Blue block towards the target right position",
+        "start_frame": 270,
+        "end_frame": 420,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place Blue block",
+        "start_frame": 420,
+        "end_frame": 433,
+        "duration_seconds": 0.43
+    }
+]

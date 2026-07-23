@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach white_block",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp white_block",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up white_block",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position white_block to the left end",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place white_block on the left end",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach purple_block",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp purple_block",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up purple_block",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position purple_block to the middle",
+        "start_frame": 270,
+        "end_frame": 390,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place purple_block in the middle",
+        "start_frame": 390,
+        "end_frame": 463,
+        "duration_seconds": 1.0
+    }
+]

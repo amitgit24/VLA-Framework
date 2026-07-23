@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Touch light wood cabinet's drawer handle",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 90,
+        "end_frame": 156,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Move/Position shirt and tie into open drawer",
+        "start_frame": 156,
+        "end_frame": 243,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Place shirt and tie inside open drawer",
+        "start_frame": 243,
+        "end_frame": 274,
+        "duration_seconds": 1.03
+    }
+]

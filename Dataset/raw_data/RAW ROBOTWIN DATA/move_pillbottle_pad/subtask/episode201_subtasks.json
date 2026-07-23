@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the cylindrical bottle.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the cylindrical bottle.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up: Robot lifts the cylindrical bottle from its initial position.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: Robot carries the cylindrical bottle to the blue pad. The blue pad's position is important as the target.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the cylindrical bottle onto the blue pad. The blue pad's position is important as the target.",
+        "start_frame": 120,
+        "end_frame": 169,
+        "duration_seconds": 1.63
+    }
+]

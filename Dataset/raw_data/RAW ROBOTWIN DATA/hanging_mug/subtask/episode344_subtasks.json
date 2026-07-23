@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the grey mug",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the grey mug",
+        "start_frame": 63,
+        "end_frame": 135,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position the grey mug to the right while turning it upside down",
+        "start_frame": 135,
+        "end_frame": 255,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the grey mug on the table",
+        "start_frame": 255,
+        "end_frame": 340,
+        "duration_seconds": 2.83
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the bread",
+        "start_frame": 28,
+        "end_frame": 66,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp the bread",
+        "start_frame": 66,
+        "end_frame": 87,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the bread",
+        "start_frame": 87,
+        "end_frame": 108,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the bread to the bowl",
+        "start_frame": 108,
+        "end_frame": 120,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place the bread into the bowl",
+        "start_frame": 120,
+        "end_frame": 163,
+        "duration_seconds": 0.5
+    }
+]

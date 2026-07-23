@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red items in the white bin",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the red items from the white bin",
+        "start_frame": 54,
+        "end_frame": 105,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Reposition arm to grab the bin",
+        "start_frame": 105,
+        "end_frame": 204,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Pick up the white bin",
+        "start_frame": 204,
+        "end_frame": 264,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move the white bin to the left",
+        "start_frame": 264,
+        "end_frame": 332,
+        "duration_seconds": 2.26
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow bottle",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Yellow bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Soda bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Soda bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Soda bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Soda bottle",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Soda bottle",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Speckled bottle",
+        "start_frame": 405,
+        "end_frame": 495,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Speckled bottle",
+        "start_frame": 495,
+        "end_frame": 540,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Speckled bottle",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Speckled bottle",
+        "start_frame": 570,
+        "end_frame": 660,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Speckled bottle",
+        "start_frame": 660,
+        "end_frame": 704,
+        "duration_seconds": 1.47
+    }
+]

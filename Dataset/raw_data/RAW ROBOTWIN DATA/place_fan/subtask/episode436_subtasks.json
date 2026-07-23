@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the fan",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the fan",
+        "start_frame": 24,
+        "end_frame": 42,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move the fan to the yellow mat",
+        "start_frame": 42,
+        "end_frame": 90,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place the fan on the yellow mat",
+        "start_frame": 90,
+        "end_frame": 131,
+        "duration_seconds": 1.33
+    }
+]

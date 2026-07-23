@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red block with the left arm",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the red block with the left arm",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the red block with the left arm for handoff",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the red block with the right arm (handoff from left arm)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the red block towards the blue pad with the right arm",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the red block onto the blue pad",
+        "start_frame": 270,
+        "end_frame": 303,
+        "duration_seconds": 1.1
+    }
+]

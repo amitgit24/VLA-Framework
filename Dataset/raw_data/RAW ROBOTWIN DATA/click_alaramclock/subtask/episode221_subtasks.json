@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the alarm clock near the globe",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the arm above the alarm clock",
+        "start_frame": 21,
+        "end_frame": 36,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch the top center of the alarm clock",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach away from the alarm clock",
+        "start_frame": 60,
+        "end_frame": 78,
+        "duration_seconds": 0.6
+    }
+]

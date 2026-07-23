@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's drawer",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer (open)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the black book towards the open light wood cabinet's drawer",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the black book into the light wood cabinet's drawer",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.1
+    }
+]

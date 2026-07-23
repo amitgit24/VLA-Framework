@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the yellow tea box on the right.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the yellow tea box.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the yellow tea box.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the light wood cabinet's drawer handle on the right.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the drawer handle.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the cabinet drawer to open position.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow tea box inside the cabinet drawer.",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the yellow tea box into the cabinet drawer.",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.1
+    }
+]

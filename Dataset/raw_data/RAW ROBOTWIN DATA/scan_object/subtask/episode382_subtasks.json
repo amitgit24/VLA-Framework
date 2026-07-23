@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach white scanner with left arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach brown rectangular object with right arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp white scanner with left arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp brown rectangular object with right arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up white scanner with left arm",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up brown rectangular object with right arm",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position brown rectangular object closer to the white scanner",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position white scanner closer to the brown rectangular object",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch brown rectangular object with white scanner to scan it",
+        "start_frame": 105,
+        "end_frame": 167,
+        "duration_seconds": 2.07
+    }
+]

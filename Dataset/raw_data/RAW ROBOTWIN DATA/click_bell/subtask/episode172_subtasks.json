@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the bell",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the top button on the bell",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move away from the bell",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    }
+]

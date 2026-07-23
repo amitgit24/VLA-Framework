@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach lower drawer handle",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp lower drawer handle",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change lower drawer to open position",
+        "start_frame": 111,
+        "end_frame": 186,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach box of snacks",
+        "start_frame": 186,
+        "end_frame": 204,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up box of snacks",
+        "start_frame": 204,
+        "end_frame": 219,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position box of snacks towards open drawer",
+        "start_frame": 219,
+        "end_frame": 237,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place box of snacks into open drawer",
+        "start_frame": 237,
+        "end_frame": 276,
+        "duration_seconds": 1.3
+    }
+]

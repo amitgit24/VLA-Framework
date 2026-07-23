@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Black Scanner",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Red Tissue Box",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Black Scanner",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Red Tissue Box",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Black Scanner",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Red Tissue Box",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Black Scanner to scan Red Tissue Box",
+        "start_frame": 51,
+        "end_frame": 111,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Red Tissue Box for scanning with Black Scanner",
+        "start_frame": 51,
+        "end_frame": 111,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch Red Tissue Box with Black Scanner",
+        "start_frame": 111,
+        "end_frame": 171,
+        "duration_seconds": 2.0
+    }
+]

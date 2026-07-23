@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach olive block (medium) on the left",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp olive block (medium)",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up olive block (medium)",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position olive block (medium) to the middle",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place olive block (medium) in the middle",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach red block (small) in the middle",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp red block (small)",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up red block (small)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red block (small) to the right",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red block (small) on the right",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach light green block (large) on the right",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp light green block (large)",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up light green block (large)",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light green block (large) to the left",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place light green block (large) on the left",
+        "start_frame": 450,
+        "end_frame": 471,
+        "duration_seconds": 0.7
+    }
+]

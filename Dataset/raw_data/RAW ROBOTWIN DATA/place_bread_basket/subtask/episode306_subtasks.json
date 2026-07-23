@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the right bread slice",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the right bread slice",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the right bread slice to the container",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the right bread slice into the container",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.63
+    }
+]

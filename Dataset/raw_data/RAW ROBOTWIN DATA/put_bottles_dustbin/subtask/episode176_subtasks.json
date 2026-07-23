@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach yellow bottle on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 32,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 32,
+        "end_frame": 51,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position yellow bottle towards the dustbin for disposal",
+        "start_frame": 51,
+        "end_frame": 102,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Approach soda bottle (red/black) in the middle of the table",
+        "start_frame": 102,
+        "end_frame": 170,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Grasp soda bottle",
+        "start_frame": 170,
+        "end_frame": 192,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position soda bottle towards the dustbin for disposal",
+        "start_frame": 192,
+        "end_frame": 390,
+        "duration_seconds": 6.6
+    },
+    {
+        "subtask": "Approach textured bottle (blue top) on the right side of the table",
+        "start_frame": 390,
+        "end_frame": 440,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp textured bottle",
+        "start_frame": 440,
+        "end_frame": 459,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position textured bottle towards the dustbin for disposal",
+        "start_frame": 459,
+        "end_frame": 652,
+        "duration_seconds": 6.4
+    }
+]

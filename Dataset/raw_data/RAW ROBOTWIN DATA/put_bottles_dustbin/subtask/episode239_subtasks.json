@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle to Dustbin",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow Bottle",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle to Dustbin",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Patterned Bottle",
+        "start_frame": 375,
+        "end_frame": 465,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Patterned Bottle",
+        "start_frame": 465,
+        "end_frame": 510,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Patterned Bottle to Dustbin",
+        "start_frame": 510,
+        "end_frame": 585,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Patterned Bottle",
+        "start_frame": 585,
+        "end_frame": 656,
+        "duration_seconds": 2.37
+    }
+]

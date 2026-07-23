@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the red block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the red block",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the red block",
+        "start_frame": 54,
+        "end_frame": 66,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move the red block to the center",
+        "start_frame": 66,
+        "end_frame": 102,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the red block in the center",
+        "start_frame": 102,
+        "end_frame": 135,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach the green block",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 2.97
+    },
+    {
+        "subtask": "Grasp the green block",
+        "start_frame": 225,
+        "end_frame": 244,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 244,
+        "end_frame": 255,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move the green block to the center",
+        "start_frame": 255,
+        "end_frame": 291,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the green block over the red block",
+        "start_frame": 291,
+        "end_frame": 327,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach the blue block",
+        "start_frame": 327,
+        "end_frame": 375,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Grasp the blue block",
+        "start_frame": 375,
+        "end_frame": 393,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the blue block",
+        "start_frame": 393,
+        "end_frame": 405,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move the blue block to the center",
+        "start_frame": 405,
+        "end_frame": 438,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the blue block over the green block",
+        "start_frame": 438,
+        "end_frame": 473,
+        "duration_seconds": 1.17
+    }
+]

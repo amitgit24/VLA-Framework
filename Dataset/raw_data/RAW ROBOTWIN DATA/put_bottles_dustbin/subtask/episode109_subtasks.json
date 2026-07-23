@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the Coca-Cola bottle located at the center of the table.",
+        "start_frame": 0,
+        "end_frame": 174,
+        "duration_seconds": 5.8
+    },
+    {
+        "subtask": "Grasp the Coca-Cola bottle.",
+        "start_frame": 174,
+        "end_frame": 183,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle.",
+        "start_frame": 183,
+        "end_frame": 213,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the dustbin (left of table).",
+        "start_frame": 213,
+        "end_frame": 273,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin (left of table).",
+        "start_frame": 273,
+        "end_frame": 360,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Approach the Yellow bottle located on the right of the table.",
+        "start_frame": 360,
+        "end_frame": 453,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Grasp the Yellow bottle.",
+        "start_frame": 453,
+        "end_frame": 471,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the Yellow bottle.",
+        "start_frame": 471,
+        "end_frame": 494,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the dustbin (left of table).",
+        "start_frame": 494,
+        "end_frame": 557,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the Yellow bottle into the dustbin (left of table).",
+        "start_frame": 557,
+        "end_frame": 611,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position the arm away, indicating the completion of the sequential bottle placement task.",
+        "start_frame": 611,
+        "end_frame": 657,
+        "duration_seconds": 1.53
+    }
+]

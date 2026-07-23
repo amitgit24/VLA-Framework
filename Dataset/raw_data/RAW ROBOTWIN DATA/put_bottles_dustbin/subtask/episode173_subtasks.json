@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach speckled bottle located on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up speckled bottle from the table",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position speckled bottle towards the dustbin",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place speckled bottle in the dustbin",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow striped bottle located on the right side of the table",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp yellow striped bottle from the table",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow striped bottle towards the dustbin",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow striped bottle in the dustbin",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach red label bottle located on the top right side of the table",
+        "start_frame": 360,
+        "end_frame": 480,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp red label bottle from the table",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red label bottle towards the dustbin",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place red label bottle in the dustbin",
+        "start_frame": 600,
+        "end_frame": 674,
+        "duration_seconds": 1.0
+    }
+]

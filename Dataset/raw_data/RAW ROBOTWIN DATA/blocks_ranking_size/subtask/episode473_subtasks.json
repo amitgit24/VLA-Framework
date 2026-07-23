@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the smallest block",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Move and place the smallest block on the right end",
+        "start_frame": 84,
+        "end_frame": 189,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Pick up the medium size block",
+        "start_frame": 189,
+        "end_frame": 279,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move and place the medium size block in the middle",
+        "start_frame": 279,
+        "end_frame": 345,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the biggest size block",
+        "start_frame": 345,
+        "end_frame": 426,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Move and place the biggest size block on the left end",
+        "start_frame": 426,
+        "end_frame": 482,
+        "duration_seconds": 1.86
+    }
+]

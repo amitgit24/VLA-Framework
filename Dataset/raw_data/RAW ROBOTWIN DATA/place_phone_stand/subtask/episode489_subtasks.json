@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the orange bottle",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the orange bottle",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move the orange bottle",
+        "start_frame": 66,
+        "end_frame": 102,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Approach the phone",
+        "start_frame": 102,
+        "end_frame": 125,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up the phone",
+        "start_frame": 125,
+        "end_frame": 152,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the phone to the phone-stand",
+        "start_frame": 152,
+        "end_frame": 192,
+        "duration_seconds": 1.36
+    },
+    {
+        "subtask": "Place the phone on the phone-stand",
+        "start_frame": 192,
+        "end_frame": 246,
+        "duration_seconds": 1.77
+    }
+]

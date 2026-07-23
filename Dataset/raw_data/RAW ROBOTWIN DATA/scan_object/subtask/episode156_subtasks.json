@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner and yellow object",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner and yellow object",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner and yellow object",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position yellow object towards black scanner for scanning",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch yellow object with black scanner to scan",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner and yellow object apart after scanning",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.63
+    }
+]

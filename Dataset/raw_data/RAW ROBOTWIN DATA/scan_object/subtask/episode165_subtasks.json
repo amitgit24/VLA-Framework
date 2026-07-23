@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area and yellow box",
+        "start_frame": 19,
+        "end_frame": 37,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow box from the table",
+        "start_frame": 37,
+        "end_frame": 60,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area from the table",
+        "start_frame": 43,
+        "end_frame": 60,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area to the yellow box",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch yellow box with black scanner with blue scanning area for scanning",
+        "start_frame": 72,
+        "end_frame": 81,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area away from the yellow box",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Place yellow box on its original position on the table",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area to its original position",
+        "start_frame": 99,
+        "end_frame": 109,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place black scanner with blue scanning area on its original position on the table",
+        "start_frame": 109,
+        "end_frame": 169,
+        "duration_seconds": 0.53
+    }
+]

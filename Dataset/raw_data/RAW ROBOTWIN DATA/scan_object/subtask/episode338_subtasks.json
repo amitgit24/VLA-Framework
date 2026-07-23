@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Black Scanner with left arm",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Beige Box with right arm",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Black Scanner with left arm",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Beige Box with right arm",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Black Scanner with left arm from the table",
+        "start_frame": 45,
+        "end_frame": 66,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Beige Box with right arm from the table",
+        "start_frame": 45,
+        "end_frame": 66,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Black Scanner with left arm towards the Beige Box for scanning",
+        "start_frame": 66,
+        "end_frame": 135,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move/Position Beige Box with right arm to be scanned by the Black Scanner",
+        "start_frame": 66,
+        "end_frame": 135,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Touch Beige Box with the blue scanning area of the Black Scanner to scan it",
+        "start_frame": 135,
+        "end_frame": 170,
+        "duration_seconds": 1.17
+    }
+]

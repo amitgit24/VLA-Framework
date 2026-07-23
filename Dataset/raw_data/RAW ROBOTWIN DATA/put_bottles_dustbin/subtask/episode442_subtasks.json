@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 12,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 12,
+        "end_frame": 60,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position yellow bottle",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow bottle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Coca-cola bottle",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Coca-cola bottle",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Coca-cola bottle",
+        "start_frame": 285,
+        "end_frame": 360,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Coca-cola bottle",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach water bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up water bottle",
+        "start_frame": 450,
+        "end_frame": 495,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position water bottle",
+        "start_frame": 495,
+        "end_frame": 600,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place water bottle",
+        "start_frame": 600,
+        "end_frame": 615,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 615,
+        "end_frame": 657,
+        "duration_seconds": 1.4
+    }
+]

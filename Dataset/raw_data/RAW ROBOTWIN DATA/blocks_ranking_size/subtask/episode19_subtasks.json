@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green block to the right end",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block to the middle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place purple block",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach white block",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp white block",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up white block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position white block to the left end",
+        "start_frame": 420,
+        "end_frame": 453,
+        "duration_seconds": 1.1
+    }
+]

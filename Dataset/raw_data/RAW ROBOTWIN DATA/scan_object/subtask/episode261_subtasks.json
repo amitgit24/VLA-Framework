@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach black scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach red box with left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner with right arm",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp red box with left arm",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up black scanner with right arm",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up red box with left arm",
+        "start_frame": 39,
+        "end_frame": 48,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position black scanner towards red box with right arm",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position red box for scanning with left arm",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch red box with black scanner (scan) using right arm",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner away from red box with right arm",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red box away from scanning area with left arm",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner to original position with right arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red box to original position with left arm",
+        "start_frame": 99,
+        "end_frame": 129,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place black scanner with right arm",
+        "start_frame": 120,
+        "end_frame": 141,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place red box with left arm",
+        "start_frame": 129,
+        "end_frame": 163,
+        "duration_seconds": 0.7
+    }
+]

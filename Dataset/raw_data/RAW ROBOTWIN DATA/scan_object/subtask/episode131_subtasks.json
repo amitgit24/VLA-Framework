@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach (red box, initially on the table)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp (red box)",
+        "start_frame": 21,
+        "end_frame": 45,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up (red box)",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (black scanner with blue scanning area, initially on the table)",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp (black scanner with blue scanning area)",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up (black scanner with blue scanning area)",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (red box and black scanner to enable scanning interaction)",
+        "start_frame": 120,
+        "end_frame": 141,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch (scanner to red box to perform scan)",
+        "start_frame": 141,
+        "end_frame": 171,
+        "duration_seconds": 1.0
+    }
+]

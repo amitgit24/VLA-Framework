@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place Yellow bottle in dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Textured bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp Textured bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up Textured bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Textured bottle to dustbin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place Textured bottle in dustbin",
+        "start_frame": 6,
+        "end_frame": 675,
+        "duration_seconds": 0.02
+    }
+]

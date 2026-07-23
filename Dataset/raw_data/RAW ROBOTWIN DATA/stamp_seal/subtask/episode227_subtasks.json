@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the stamp",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Pick up the stamp",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the stamp to the sticky note",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the sticky note with the stamp",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Lift the stamp",
+        "start_frame": 135,
+        "end_frame": 144,
+        "duration_seconds": 0.3
+    }
+]

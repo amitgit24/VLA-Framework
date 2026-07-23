@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach purple block (smallest)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp purple block (smallest)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up purple block (smallest)",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block (smallest)",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place purple block (smallest)",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach green block (medium)",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp green block (medium)",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up green block (medium)",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green block (medium)",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place green block (medium)",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach light blue block (largest)",
+        "start_frame": 315,
+        "end_frame": 360,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp light blue block (largest)",
+        "start_frame": 360,
+        "end_frame": 375,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up light blue block (largest)",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light blue block (largest)",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place light blue block (largest)",
+        "start_frame": 435,
+        "end_frame": 465,
+        "duration_seconds": 1.0
+    }
+]

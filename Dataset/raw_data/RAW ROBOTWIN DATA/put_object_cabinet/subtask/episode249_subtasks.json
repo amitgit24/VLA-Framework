@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the drawer handle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change position of the drawer (open)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the toast",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the toast",
+        "start_frame": 210,
+        "end_frame": 219,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the toast",
+        "start_frame": 219,
+        "end_frame": 225,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the toast into the drawer",
+        "start_frame": 225,
+        "end_frame": 234,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place the toast into the drawer",
+        "start_frame": 234,
+        "end_frame": 263,
+        "duration_seconds": 0.2
+    }
+]

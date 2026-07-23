@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the cylindrical cup",
+        "start_frame": 0,
+        "end_frame": 86,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Grasp the cylindrical cup",
+        "start_frame": 86,
+        "end_frame": 105,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Pick up the cylindrical cup",
+        "start_frame": 105,
+        "end_frame": 114,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move the cylindrical cup to the round coaster",
+        "start_frame": 114,
+        "end_frame": 147,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the cylindrical cup on the round coaster",
+        "start_frame": 147,
+        "end_frame": 170,
+        "duration_seconds": 0.74
+    }
+]

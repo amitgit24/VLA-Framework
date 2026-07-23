@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the yellow cubic object with the right arm and the black scanner with the left arm.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the yellow cubic object with the right arm and the black scanner with the left arm.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the grasped yellow cubic object and black scanner from the table surface.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the yellow cubic object and the black scanner into a relative position for scanning. The specific relative position of the objects is crucial for the scanning operation.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the yellow cubic object with the black scanner to perform the scanning action. Physical contact between the scanner and the object is essential.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the yellow cubic object. Separating the objects is important after the scan.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow cubic object and the black scanner back onto their original positions on the table. The return to the initial positions is important.",
+        "start_frame": 180,
+        "end_frame": 213,
+        "duration_seconds": 1.1
+    }
+]

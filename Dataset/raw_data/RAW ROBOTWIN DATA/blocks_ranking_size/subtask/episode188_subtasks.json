@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small cyan block",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the small cyan block",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the small cyan block to the left",
+        "start_frame": 120,
+        "end_frame": 189,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach the medium purple block",
+        "start_frame": 189,
+        "end_frame": 231,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the medium purple block",
+        "start_frame": 231,
+        "end_frame": 276,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move and Place the medium purple block",
+        "start_frame": 276,
+        "end_frame": 345,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach the large tan block",
+        "start_frame": 345,
+        "end_frame": 399,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the large tan block",
+        "start_frame": 399,
+        "end_frame": 444,
+        "duration_seconds": 1.5
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach red cube",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red cube",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up red cube",
+        "start_frame": 51,
+        "end_frame": 84,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position red cube",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 144,
+        "end_frame": 166,
+        "duration_seconds": 0.73
+    }
+]

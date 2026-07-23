@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl 1 (Leftmost)",
+        "start_frame": 0,
+        "end_frame": 99,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Bowl 1 over Bowl 2",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl 1 onto Bowl 2",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Bowl 3 (Rightmost)",
+        "start_frame": 165,
+        "end_frame": 240,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 240,
+        "end_frame": 257,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Bowl 3 onto the stack of 2",
+        "start_frame": 257,
+        "end_frame": 315,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Place Bowl 3 onto the stack",
+        "start_frame": 315,
+        "end_frame": 333,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach Stack of 3",
+        "start_frame": 333,
+        "end_frame": 377,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Pick up Stack of 3 bowls",
+        "start_frame": 377,
+        "end_frame": 396,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Stack of 3 to center",
+        "start_frame": 396,
+        "end_frame": 426,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Stack of 3 at center",
+        "start_frame": 426,
+        "end_frame": 465,
+        "duration_seconds": 1.3
+    }
+]

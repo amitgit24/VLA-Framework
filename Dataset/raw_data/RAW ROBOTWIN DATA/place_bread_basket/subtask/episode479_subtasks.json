@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach bread",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 69,
+        "end_frame": 96,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position bread",
+        "start_frame": 96,
+        "end_frame": 117,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place bread",
+        "start_frame": 117,
+        "end_frame": 171,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach cake",
+        "start_frame": 171,
+        "end_frame": 195,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp cake",
+        "start_frame": 195,
+        "end_frame": 222,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up cake",
+        "start_frame": 222,
+        "end_frame": 243,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position cake",
+        "start_frame": 243,
+        "end_frame": 261,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place cake",
+        "start_frame": 261,
+        "end_frame": 315,
+        "duration_seconds": 1.8
+    }
+]

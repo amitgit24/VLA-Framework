@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach purple block at its initial middle position",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up purple block from its initial middle position",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block to a temporary far-right holding position",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place purple block at a temporary far-right holding position",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach blue block at its initial left position",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up blue block from its initial left position",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position blue block to the middle position",
+        "start_frame": 225,
+        "end_frame": 285,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place blue block at the middle position",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach green block at its initial right position",
+        "start_frame": 315,
+        "end_frame": 405,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up green block from its initial right position",
+        "start_frame": 405,
+        "end_frame": 478,
+        "duration_seconds": 2.43
+    }
+]

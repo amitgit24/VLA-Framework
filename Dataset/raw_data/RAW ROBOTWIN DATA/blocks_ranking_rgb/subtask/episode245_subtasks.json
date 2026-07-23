@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up the red block and place it in the leftmost position.",
+        "start_frame": 0,
+        "end_frame": 216,
+        "duration_seconds": 7.2
+    },
+    {
+        "subtask": "Pick up the green block and place it to the right of the red block.",
+        "start_frame": 216,
+        "end_frame": 354,
+        "duration_seconds": 4.6
+    },
+    {
+        "subtask": "Pick up the blue block and place it to the right of the green block.",
+        "start_frame": 354,
+        "end_frame": 471,
+        "duration_seconds": 3.9
+    }
+]

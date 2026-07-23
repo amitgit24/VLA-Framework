@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the remote",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the remote",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the remote to the black base",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the remote on the black base",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    }
+]

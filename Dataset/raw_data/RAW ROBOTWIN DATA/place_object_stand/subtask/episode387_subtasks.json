@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach mouse",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp mouse",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up mouse",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position mouse to stand",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place mouse on stand",
+        "start_frame": 126,
+        "end_frame": 140,
+        "duration_seconds": 0.47
+    }
+]

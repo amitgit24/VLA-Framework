@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the smooth ceramic mug with the left arm",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the smooth ceramic mug with the left arm",
+        "start_frame": 39,
+        "end_frame": 105,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Approach the mug held by the left arm with the right arm for a hand-off",
+        "start_frame": 105,
+        "end_frame": 210,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp the mug with the right arm and release it from the left arm",
+        "start_frame": 210,
+        "end_frame": 261,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move the mug towards the metallic rack with the right arm",
+        "start_frame": 261,
+        "end_frame": 338,
+        "duration_seconds": 2.57
+    }
+]

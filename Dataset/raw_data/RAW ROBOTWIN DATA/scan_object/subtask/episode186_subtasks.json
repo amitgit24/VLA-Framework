@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the black scanner with the left arm and approach the small box with the right arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the black scanner with the left arm and grasp the small box with the right arm",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm and pick up the small box with the right arm",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with the left arm and Move/Position the small box with the right arm for scanning; the relative position of the scanner and the small box is important",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch the small box with the blue scanning area of the black scanner to scan it; the position where the small box is held is important",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner away with the left arm and Move/Position the small box away with the right arm",
+        "start_frame": 150,
+        "end_frame": 167,
+        "duration_seconds": 0.57
+    }
+]

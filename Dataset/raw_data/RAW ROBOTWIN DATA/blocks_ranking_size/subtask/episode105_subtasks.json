@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach purple block which is in the middle of the table",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp purple block at its current middle position",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up purple block from its original middle position",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block from the middle to the right side, next to the light blue block",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place purple block at the new position on the right side of the table, next to the light blue block",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release purple block at its new position on the right side of the table",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow block which is on the left side of the table",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp yellow block at its current position on the left side of the table",
+        "start_frame": 360,
+        "end_frame": 457,
+        "duration_seconds": 3.23
+    }
+]

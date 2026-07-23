@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach speckled bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp speckled bottle",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position speckled bottle towards dustbin with lid",
+        "start_frame": 96,
+        "end_frame": 210,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Place speckled bottle in dustbin with lid",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow striped bottle",
+        "start_frame": 240,
+        "end_frame": 354,
+        "duration_seconds": 3.83
+    },
+    {
+        "subtask": "Grasp yellow striped bottle",
+        "start_frame": 354,
+        "end_frame": 372,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow striped bottle towards dustbin with lid",
+        "start_frame": 372,
+        "end_frame": 480,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Place yellow striped bottle in dustbin with lid",
+        "start_frame": 480,
+        "end_frame": 525,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Approach soda bottle",
+        "start_frame": 525,
+        "end_frame": 609,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Grasp soda bottle",
+        "start_frame": 609,
+        "end_frame": 639,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position soda bottle towards dustbin with lid",
+        "start_frame": 639,
+        "end_frame": 729,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place soda bottle in dustbin with lid",
+        "start_frame": 729,
+        "end_frame": 799,
+        "duration_seconds": 2.3
+    }
+]

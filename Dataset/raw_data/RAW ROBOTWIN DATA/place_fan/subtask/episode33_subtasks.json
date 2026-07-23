@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the rounded fan",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the rounded fan",
+        "start_frame": 42,
+        "end_frame": 63,
+        "duration_seconds": 0.69
+    },
+    {
+        "subtask": "Move the rounded fan to the Olive mat",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 0.99
+    },
+    {
+        "subtask": "Place the rounded fan on the Olive mat facing the robot",
+        "start_frame": 93,
+        "end_frame": 132,
+        "duration_seconds": 1.29
+    }
+]

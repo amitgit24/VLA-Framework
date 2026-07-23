@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach cracker (bottom left) and cracker (top right)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cracker (bottom left) and cracker (top right)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position cracker (bottom left) towards tray and cracker (top right) away from its initial position",
+        "start_frame": 60,
+        "end_frame": 135,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place cracker (bottom left) into tray",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position cracker (top right) away from its initial position",
+        "start_frame": 150,
+        "end_frame": 237,
+        "duration_seconds": 2.9
+    }
+]

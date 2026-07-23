@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Both robots approach the bread slices",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Both robots grasp the bread slices",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Both robots pick up the bread slices",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Both robots move the bread slices above the basket",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left robot places the bread slice into the basket",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Left robot moves away from the basket",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right robot places the bread slice into the basket",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right robot moves away from the basket",
+        "start_frame": 165,
+        "end_frame": 228,
+        "duration_seconds": 2.1
+    }
+]

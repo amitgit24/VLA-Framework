@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach red stapler, which is on the table.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp red stapler from its position on the table.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up red stapler by lifting it from its initial position.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position red stapler towards the white mat.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Place red stapler onto the white mat.",
+        "start_frame": 1,
+        "end_frame": 163,
+        "duration_seconds": 0.01
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Silver Bottle (left side of the table)",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Silver Bottle",
+        "start_frame": 33,
+        "end_frame": 60,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up Silver Bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Silver Bottle towards Dustbin (target area is important)",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Silver Bottle in Dustbin (target area is important)",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle (center of the table)",
+        "start_frame": 129,
+        "end_frame": 192,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 192,
+        "end_frame": 209,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up Coca-Cola Bottle",
+        "start_frame": 209,
+        "end_frame": 240,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle towards Dustbin (target area is important)",
+        "start_frame": 240,
+        "end_frame": 282,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle in Dustbin (target area is important)",
+        "start_frame": 282,
+        "end_frame": 300,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach Yellow Caged Bottle (right side of the table)",
+        "start_frame": 300,
+        "end_frame": 444,
+        "duration_seconds": 4.8
+    },
+    {
+        "subtask": "Grasp Yellow Caged Bottle",
+        "start_frame": 444,
+        "end_frame": 465,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Yellow Caged Bottle",
+        "start_frame": 465,
+        "end_frame": 495,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Caged Bottle towards Dustbin (target area is important)",
+        "start_frame": 495,
+        "end_frame": 540,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow Caged Bottle in Dustbin (target area is important)",
+        "start_frame": 540,
+        "end_frame": 560,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Robot Arm away from work area",
+        "start_frame": 560,
+        "end_frame": 659,
+        "duration_seconds": 3.3
+    }
+]

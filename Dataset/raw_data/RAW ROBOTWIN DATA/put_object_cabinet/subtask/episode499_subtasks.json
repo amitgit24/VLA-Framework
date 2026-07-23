@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small rectangular box",
+        "start_frame": 0,
+        "end_frame": 37,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Grasp the small rectangular box",
+        "start_frame": 37,
+        "end_frame": 81,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Approach the cabinet drawer",
+        "start_frame": 81,
+        "end_frame": 103,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Touch the cabinet drawer handle",
+        "start_frame": 103,
+        "end_frame": 127,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change (open) the cabinet drawer",
+        "start_frame": 127,
+        "end_frame": 198,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Move/Position the small rectangular box into the cabinet drawer",
+        "start_frame": 198,
+        "end_frame": 249,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the small rectangular box into the cabinet drawer",
+        "start_frame": 249,
+        "end_frame": 262,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Approach away from the cabinet drawer",
+        "start_frame": 262,
+        "end_frame": 292,
+        "duration_seconds": 0.97
+    }
+]

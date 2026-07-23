@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach square cake",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp square cake",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up square cake",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position square cake to plate",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place square cake on plate",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach round cake",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp round cake",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up round cake",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position round cake to plate",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place round cake on plate",
+        "start_frame": 225,
+        "end_frame": 229,
+        "duration_seconds": 0.13
+    }
+]

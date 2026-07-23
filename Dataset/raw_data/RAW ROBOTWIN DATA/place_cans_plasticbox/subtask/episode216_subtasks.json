@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Simultaneously approach and pick up the left and right red cans",
+        "start_frame": 15,
+        "end_frame": 96,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Move and place the left red can into the blue plastic box",
+        "start_frame": 96,
+        "end_frame": 156,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move and place the right red can into the blue plastic box",
+        "start_frame": 156,
+        "end_frame": 240,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Both robot arms retract from the plastic box",
+        "start_frame": 240,
+        "end_frame": 288,
+        "duration_seconds": 1.6
+    }
+]

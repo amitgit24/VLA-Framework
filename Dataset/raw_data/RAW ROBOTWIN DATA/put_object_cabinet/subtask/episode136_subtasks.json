@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the top drawer handle of the light wood cabinet with the left arm",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.73
+    },
+    {
+        "subtask": "Grasp the top drawer handle with the left arm",
+        "start_frame": 81,
+        "end_frame": 102,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Change the top drawer to an open position by pulling it out, which is important for depositing the object",
+        "start_frame": 102,
+        "end_frame": 165,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Move/Position the golden cube held by the right arm over the open top drawer, preparing for placement",
+        "start_frame": 165,
+        "end_frame": 198,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the golden cube into the top drawer, where its final position is inside the drawer",
+        "start_frame": 198,
+        "end_frame": 225,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Change the top drawer to a closed position by pushing it in with the left arm, securing the stored object",
+        "start_frame": 225,
+        "end_frame": 275,
+        "duration_seconds": 1.64
+    }
+]

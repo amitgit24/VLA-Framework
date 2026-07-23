@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the small brown block.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the small brown block.",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the small brown block from its initial position.",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the small brown block on top of the orange block.",
+        "start_frame": 120,
+        "end_frame": 225,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place the small brown block on top of the orange block.",
+        "start_frame": 225,
+        "end_frame": 249,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the blue block.",
+        "start_frame": 249,
+        "end_frame": 315,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Grasp the blue block.",
+        "start_frame": 315,
+        "end_frame": 339,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the blue block from its initial position.",
+        "start_frame": 339,
+        "end_frame": 369,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the blue block on top of the small brown block.",
+        "start_frame": 369,
+        "end_frame": 460,
+        "duration_seconds": 3.03
+    }
+]

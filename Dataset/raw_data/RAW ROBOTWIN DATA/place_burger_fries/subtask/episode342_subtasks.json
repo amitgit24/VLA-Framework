@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach (left arm towards Box, right arm towards Fries)",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Pick up Box using left arm",
+        "start_frame": 69,
+        "end_frame": 79,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Box using left arm towards the Tray",
+        "start_frame": 79,
+        "end_frame": 120,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place Box onto the Tray using left arm",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp Fries using right arm",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Fries using right arm",
+        "start_frame": 139,
+        "end_frame": 150,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Fries using right arm towards the Tray",
+        "start_frame": 150,
+        "end_frame": 199,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Fries onto the Tray using right arm",
+        "start_frame": 199,
+        "end_frame": 210,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position arms away from the workspace",
+        "start_frame": 210,
+        "end_frame": 241,
+        "duration_seconds": 1.03
+    }
+]

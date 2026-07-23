@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach Patterned bottle on the left",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Patterned bottle",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Pick up Patterned bottle",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Patterned bottle towards Dustbin",
+        "start_frame": 102,
+        "end_frame": 207,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach Dustbin Lid",
+        "start_frame": 207,
+        "end_frame": 224,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Change Dustbin Lid position (open lid)",
+        "start_frame": 224,
+        "end_frame": 225,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Move/Position Patterned bottle over Dustbin",
+        "start_frame": 224,
+        "end_frame": 263,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place Patterned bottle into Dustbin",
+        "start_frame": 263,
+        "end_frame": 279,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position hand away from Dustbin and Approach Coca-Cola bottle on the middle",
+        "start_frame": 279,
+        "end_frame": 435,
+        "duration_seconds": 5.2
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 435,
+        "end_frame": 495,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 495,
+        "end_frame": 527,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards Dustbin",
+        "start_frame": 527,
+        "end_frame": 552,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Approach Dustbin Lid",
+        "start_frame": 552,
+        "end_frame": 582,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change Dustbin Lid position (open lid)",
+        "start_frame": 582,
+        "end_frame": 583,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle over Dustbin",
+        "start_frame": 582,
+        "end_frame": 609,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into Dustbin",
+        "start_frame": 609,
+        "end_frame": 630,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position hand away from Dustbin",
+        "start_frame": 630,
+        "end_frame": 669,
+        "duration_seconds": 1.27
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "subtask": "Move/Position the robot arm above the stapler",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Touch and change the position of the stapler by pressing it down",
+        "start_frame": 90,
+        "end_frame": 119,
+        "duration_seconds": 0.97
+    }
+]

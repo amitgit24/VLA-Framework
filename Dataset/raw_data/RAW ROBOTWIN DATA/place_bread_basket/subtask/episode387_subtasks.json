@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Toast",
+        "start_frame": 30,
+        "end_frame": 63,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Toast",
+        "start_frame": 63,
+        "end_frame": 87,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Toast",
+        "start_frame": 87,
+        "end_frame": 122,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "change Toast Position",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Toast",
+        "start_frame": 153,
+        "end_frame": 186,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place Toast",
+        "start_frame": 186,
+        "end_frame": 210,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach away from Toast",
+        "start_frame": 210,
+        "end_frame": 231,
+        "duration_seconds": 0.7
+    }
+]

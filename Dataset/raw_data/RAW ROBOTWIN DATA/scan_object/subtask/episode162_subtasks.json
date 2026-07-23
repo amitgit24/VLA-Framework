@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the light blue box",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the light blue box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the black cylindrical scanner",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the black cylindrical scanner",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the black cylindrical scanner and the light blue box for scanning",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Touch the light blue box with the black cylindrical scanner to scan it",
+        "start_frame": 109,
+        "end_frame": 129,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the black cylindrical scanner and the light blue box away after scanning",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place the black cylindrical scanner",
+        "start_frame": 139,
+        "end_frame": 159,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the light blue box",
+        "start_frame": 159,
+        "end_frame": 173,
+        "duration_seconds": 0.43
+    }
+]

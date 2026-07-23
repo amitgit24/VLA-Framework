@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the orange bottle",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the orange bottle",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the orange bottle to the left",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach the black ball",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the black ball",
+        "start_frame": 156,
+        "end_frame": 177,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the black ball to the left",
+        "start_frame": 177,
+        "end_frame": 254,
+        "duration_seconds": 2.56
+    }
+]

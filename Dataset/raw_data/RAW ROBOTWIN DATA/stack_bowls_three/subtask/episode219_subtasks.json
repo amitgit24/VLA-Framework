@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the right side bowls (B_R_T and B_R_B)",
+        "start_frame": 0,
+        "end_frame": 113,
+        "duration_seconds": 3.77
+    },
+    {
+        "subtask": "Grasp B_R_T (Upper right bowl)",
+        "start_frame": 113,
+        "end_frame": 125,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up B_R_T",
+        "start_frame": 125,
+        "end_frame": 135,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position B_R_T laterally toward B_R_B",
+        "start_frame": 135,
+        "end_frame": 167,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place B_R_T adjacent to B_R_B",
+        "start_frame": 167,
+        "end_frame": 183,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach B_R_T to prepare for stacking onto B_R_B",
+        "start_frame": 183,
+        "end_frame": 225,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp B_R_T",
+        "start_frame": 225,
+        "end_frame": 243,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up B_R_T",
+        "start_frame": 243,
+        "end_frame": 255,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position B_R_T over B_R_B",
+        "start_frame": 255,
+        "end_frame": 303,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place B_R_T onto B_R_B (creating S2 stack)",
+        "start_frame": 303,
+        "end_frame": 345,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach S2 stack (two bowls stacked) to prepare for final move",
+        "start_frame": 345,
+        "end_frame": 375,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp S2 stack by holding B_R_B (the bottom bowl)",
+        "start_frame": 375,
+        "end_frame": 396,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up S2 stack",
+        "start_frame": 396,
+        "end_frame": 405,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position S2 stack toward the center location (B_L)",
+        "start_frame": 405,
+        "end_frame": 450,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place S2 stack onto B_L, completing the final stack at the center",
+        "start_frame": 450,
+        "end_frame": 464,
+        "duration_seconds": 0.47
+    }
+]

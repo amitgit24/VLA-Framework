@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position sandwich to box_of_crackers",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place sandwich in box_of_crackers",
+        "start_frame": 135,
+        "end_frame": 147,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 147,
+        "end_frame": 180,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position sandwich to box_of_crackers",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place sandwich in box_of_crackers",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Left arm picks up pan",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Right arm picks up sandwich",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move and place sandwich into pan",
+        "start_frame": 105,
+        "end_frame": 174,
+        "duration_seconds": 2.3
+    }
+]

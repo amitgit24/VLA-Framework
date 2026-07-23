@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach square object",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach long object",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp square object",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp long object",
+        "start_frame": 21,
+        "end_frame": 39,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up long object",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up square object",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position long object to bowl",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position square object to bowl",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place long object in bowl",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place square object in bowl",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change position of long object in bowl",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "change position of square object in bowl",
+        "start_frame": 90,
+        "end_frame": 232,
+        "duration_seconds": 2.0
+    }
+]

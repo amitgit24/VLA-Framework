@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the Hamburg and the Golden fries in red carton box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Hamburg with the left arm and the Golden fries in red carton box with the right arm",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Hamburg toward the green tray",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Hamburg onto the green tray",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Golden fries in red carton box toward the green tray",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Golden fries in red carton box onto the green tray",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot arms away from the tray",
+        "start_frame": 210,
+        "end_frame": 245,
+        "duration_seconds": 1.17
+    }
+]

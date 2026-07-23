@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 69,
+        "end_frame": 102,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to dustbin",
+        "start_frame": 102,
+        "end_frame": 155,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Approach Blue/White bottle",
+        "start_frame": 155,
+        "end_frame": 183,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Pick up Blue/White bottle",
+        "start_frame": 183,
+        "end_frame": 213,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position Blue/White bottle to dustbin",
+        "start_frame": 213,
+        "end_frame": 257,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Approach Black/Red bottle",
+        "start_frame": 257,
+        "end_frame": 297,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up Black/Red bottle",
+        "start_frame": 297,
+        "end_frame": 353,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Move/Position Black/Red bottle towards dustbin",
+        "start_frame": 353,
+        "end_frame": 395,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "change position of dustbin lid (Open lid)",
+        "start_frame": 395,
+        "end_frame": 426,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place Black/Red bottle",
+        "start_frame": 426,
+        "end_frame": 444,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "change position of dustbin lid (Close lid)",
+        "start_frame": 444,
+        "end_frame": 465,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position arms away from the workspace",
+        "start_frame": 465,
+        "end_frame": 526,
+        "duration_seconds": 2.0
+    }
+]

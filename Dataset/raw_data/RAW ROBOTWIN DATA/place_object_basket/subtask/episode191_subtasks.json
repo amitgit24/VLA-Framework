@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the pink car",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the pink car",
+        "start_frame": 96,
+        "end_frame": 126,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move the pink car to the yellow basket",
+        "start_frame": 126,
+        "end_frame": 159,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place the pink car in the yellow basket",
+        "start_frame": 159,
+        "end_frame": 204,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Move away from the yellow basket",
+        "start_frame": 204,
+        "end_frame": 244,
+        "duration_seconds": 1.3
+    }
+]

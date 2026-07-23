@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach 'black scanner with blue scanning area'",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach 'small box'",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp 'black scanner with blue scanning area'",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp 'small box'",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up 'black scanner with blue scanning area'",
+        "start_frame": 39,
+        "end_frame": 57,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up 'small box'",
+        "start_frame": 39,
+        "end_frame": 57,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position 'black scanner with blue scanning area'",
+        "start_frame": 57,
+        "end_frame": 87,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position 'small box'",
+        "start_frame": 57,
+        "end_frame": 87,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch 'small box' with 'black scanner with blue scanning area'",
+        "start_frame": 87,
+        "end_frame": 99,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position 'black scanner with blue scanning area'",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position 'small box'",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place 'black scanner with blue scanning area'",
+        "start_frame": 120,
+        "end_frame": 164,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place 'small box'",
+        "start_frame": 120,
+        "end_frame": 164,
+        "duration_seconds": 1.47
+    }
+]

@@ -1,0 +1,248 @@
+[
+    {
+        "subtask": "Approach (Both robot arms to general work area)",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach (Robot_right_arm approaches the first yellow cylindrical cell)",
+        "start_frame": 54,
+        "end_frame": 89,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Grasp (Robot_right_arm grasps the first yellow cylindrical cell)",
+        "start_frame": 89,
+        "end_frame": 96,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up (Robot_right_arm picks up the first yellow cylindrical cell)",
+        "start_frame": 96,
+        "end_frame": 108,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_right_arm moves the first yellow cylindrical cell to the black case)",
+        "start_frame": 108,
+        "end_frame": 126,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place (Robot_right_arm places the first yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 126,
+        "end_frame": 152,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach (Robot_right_arm approaches the second yellow cylindrical cell)",
+        "start_frame": 152,
+        "end_frame": 182,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Robot_right_arm grasps the second yellow cylindrical cell)",
+        "start_frame": 182,
+        "end_frame": 191,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (Robot_right_arm picks up the second yellow cylindrical cell)",
+        "start_frame": 191,
+        "end_frame": 203,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_right_arm moves the second yellow cylindrical cell to the black case)",
+        "start_frame": 203,
+        "end_frame": 222,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place (Robot_right_arm places the second yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 222,
+        "end_frame": 252,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Robot_right_arm retracts from the black case)",
+        "start_frame": 252,
+        "end_frame": 300,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach (Robot_left_arm approaches the first yellow cylindrical cell)",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Robot_left_arm grasps the first yellow cylindrical cell)",
+        "start_frame": 330,
+        "end_frame": 342,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up (Robot_left_arm picks up the first yellow cylindrical cell)",
+        "start_frame": 342,
+        "end_frame": 354,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm moves the first yellow cylindrical cell to the black case)",
+        "start_frame": 354,
+        "end_frame": 384,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (Robot_left_arm places the first yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 384,
+        "end_frame": 407,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach (Robot_left_arm approaches the second yellow cylindrical cell)",
+        "start_frame": 407,
+        "end_frame": 437,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Robot_left_arm grasps the second yellow cylindrical cell)",
+        "start_frame": 437,
+        "end_frame": 449,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up (Robot_left_arm picks up the second yellow cylindrical cell)",
+        "start_frame": 449,
+        "end_frame": 461,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm moves the second yellow cylindrical cell to the black case)",
+        "start_frame": 461,
+        "end_frame": 480,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place (Robot_left_arm places the second yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm retracts from the black case)",
+        "start_frame": 510,
+        "end_frame": 546,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach (Robot_right_arm approaches the third yellow cylindrical cell)",
+        "start_frame": 546,
+        "end_frame": 579,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp (Robot_right_arm grasps the third yellow cylindrical cell)",
+        "start_frame": 579,
+        "end_frame": 588,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (Robot_right_arm picks up the third yellow cylindrical cell)",
+        "start_frame": 588,
+        "end_frame": 600,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_right_arm moves the third yellow cylindrical cell to the black case)",
+        "start_frame": 600,
+        "end_frame": 621,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (Robot_right_arm places the third yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 621,
+        "end_frame": 650,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position (Robot_right_arm retracts from the black case)",
+        "start_frame": 650,
+        "end_frame": 686,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach (Robot_left_arm approaches the third yellow cylindrical cell)",
+        "start_frame": 686,
+        "end_frame": 717,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp (Robot_left_arm grasps the third yellow cylindrical cell)",
+        "start_frame": 717,
+        "end_frame": 726,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (Robot_left_arm picks up the third yellow cylindrical cell)",
+        "start_frame": 726,
+        "end_frame": 738,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm moves the third yellow cylindrical cell to the black case)",
+        "start_frame": 738,
+        "end_frame": 759,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place (Robot_left_arm places the third yellow cylindrical cell into a slot in the black case)",
+        "start_frame": 759,
+        "end_frame": 786,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm retracts from the black case)",
+        "start_frame": 786,
+        "end_frame": 828,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Approach (Robot_left_arm approaches the black case-top)",
+        "start_frame": 828,
+        "end_frame": 855,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Grasp (Robot_left_arm grasps the black case-top)",
+        "start_frame": 855,
+        "end_frame": 870,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up (Robot_left_arm picks up the black case-top)",
+        "start_frame": 870,
+        "end_frame": 885,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm moves the black case-top to the black case)",
+        "start_frame": 885,
+        "end_frame": 906,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (Robot_left_arm places the black case-top on the black case, securing the assembly)",
+        "start_frame": 906,
+        "end_frame": 932,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position (Robot_left_arm retracts to home position)",
+        "start_frame": 932,
+        "end_frame": 1055,
+        "duration_seconds": 4.1
+    }
+]

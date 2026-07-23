@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bottle 1 on table",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Bottle 1",
+        "start_frame": 15,
+        "end_frame": 20,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position Bottle 1 towards dustbin",
+        "start_frame": 20,
+        "end_frame": 35,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Bottle 1 into dustbin",
+        "start_frame": 35,
+        "end_frame": 45,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Bottle 2 on table",
+        "start_frame": 45,
+        "end_frame": 155,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Grasp Bottle 2",
+        "start_frame": 155,
+        "end_frame": 170,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bottle 2 towards dustbin",
+        "start_frame": 170,
+        "end_frame": 290,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place Bottle 2 into dustbin",
+        "start_frame": 290,
+        "end_frame": 345,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Approach Bottle 3 on table",
+        "start_frame": 345,
+        "end_frame": 459,
+        "duration_seconds": 3.83
+    },
+    {
+        "subtask": "Grasp Bottle 3",
+        "start_frame": 459,
+        "end_frame": 500,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Bottle 3 towards dustbin",
+        "start_frame": 500,
+        "end_frame": 600,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Place Bottle 3 into dustbin",
+        "start_frame": 600,
+        "end_frame": 659,
+        "duration_seconds": 1.97
+    }
+]

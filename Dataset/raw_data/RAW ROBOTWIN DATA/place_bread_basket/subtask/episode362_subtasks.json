@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach round bread",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp round bread",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up round bread",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position round bread",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place round bread",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach long bread",
+        "start_frame": 150,
+        "end_frame": 225,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp long bread",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up long bread",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position long bread",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place long bread",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    }
+]

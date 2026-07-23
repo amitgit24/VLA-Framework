@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the horizontally lying bottle",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Pick up the horizontally lying bottle",
+        "start_frame": 57,
+        "end_frame": 81,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "change the horizontally lying bottle's position by shaking it",
+        "start_frame": 81,
+        "end_frame": 231,
+        "duration_seconds": 4.97
+    },
+    {
+        "subtask": "Place the horizontally lying bottle on the table",
+        "start_frame": 231,
+        "end_frame": 279,
+        "duration_seconds": 1.6
+    }
+]

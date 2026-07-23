@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cracker and orange. The robot arms move towards the cracker (left) and the orange (right).",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp cracker and orange. The robot arms grasp and lift the cracker (left) and the orange (right).",
+        "start_frame": 27,
+        "end_frame": 54,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move cracker and orange. The robot arms carry the grasped cracker and orange towards the white container. The position of the white container is important as the target area.",
+        "start_frame": 54,
+        "end_frame": 102,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Position cracker and orange. The robot arms position the cracker and orange over the white container, preparing for placement. The position of the white container is important.",
+        "start_frame": 102,
+        "end_frame": 132,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place cracker and orange. The robot arms lower and release the cracker and orange into the white container. The position of the white container is important as the destination.",
+        "start_frame": 132,
+        "end_frame": 150,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Retract arms. The robot arms move away from the white container after placing the objects.",
+        "start_frame": 150,
+        "end_frame": 234,
+        "duration_seconds": 2.8
+    }
+]

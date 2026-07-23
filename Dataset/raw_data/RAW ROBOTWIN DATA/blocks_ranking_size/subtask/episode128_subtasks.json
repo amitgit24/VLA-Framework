@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach small block",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp small block",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up small block",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position small block",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place small block",
+        "start_frame": 120,
+        "end_frame": 168,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach big block",
+        "start_frame": 168,
+        "end_frame": 227,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp big block",
+        "start_frame": 227,
+        "end_frame": 240,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up big block",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position big block",
+        "start_frame": 255,
+        "end_frame": 332,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Place big block",
+        "start_frame": 332,
+        "end_frame": 390,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Move/Position to idle",
+        "start_frame": 390,
+        "end_frame": 462,
+        "duration_seconds": 2.4
+    }
+]

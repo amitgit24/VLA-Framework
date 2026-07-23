@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the car toy.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp: Robot arm grasps the car toy.",
+        "start_frame": 75,
+        "end_frame": 93,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up: Robot arm lifts the grasped car toy.",
+        "start_frame": 93,
+        "end_frame": 96,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position: Robot arm carries the car toy to the black stand.",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place: Robot arm lowers and releases the car toy onto the black stand.",
+        "start_frame": 120,
+        "end_frame": 140,
+        "duration_seconds": 0.66
+    }
+]

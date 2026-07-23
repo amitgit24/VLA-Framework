@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer handle",
+        "start_frame": 45,
+        "end_frame": 105,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change light wood cabinet's drawer to open",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach pink car",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp pink car",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position pink car",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place pink car",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    }
+]

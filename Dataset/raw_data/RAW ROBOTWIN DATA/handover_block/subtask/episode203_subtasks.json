@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the Red Block",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Grasp the Red Block",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp the Used Can",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Used Can and Red Block",
+        "start_frame": 2,
+        "end_frame": 307,
+        "duration_seconds": 0.02
+    }
+]

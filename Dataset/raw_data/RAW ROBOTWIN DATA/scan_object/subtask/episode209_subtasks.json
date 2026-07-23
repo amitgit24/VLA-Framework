@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the black scanner with the left arm",
+        "start_frame": 18,
+        "end_frame": 36,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm",
+        "start_frame": 36,
+        "end_frame": 48,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach the green tea box with the right arm",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the green tea box with the right arm",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the black scanner and the green tea box for scanning",
+        "start_frame": 72,
+        "end_frame": 102,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the state of the green tea box by scanning it with the black scanner",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the green tea box back to its original area",
+        "start_frame": 126,
+        "end_frame": 138,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place the green tea box",
+        "start_frame": 138,
+        "end_frame": 150,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place the black scanner",
+        "start_frame": 150,
+        "end_frame": 166,
+        "duration_seconds": 0.53
+    }
+]

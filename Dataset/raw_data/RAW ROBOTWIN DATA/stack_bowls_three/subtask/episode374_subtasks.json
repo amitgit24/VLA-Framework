@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the bowl located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Pick up the bowl.",
+        "start_frame": 93,
+        "end_frame": 121,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the bowl to the center of the table.",
+        "start_frame": 121,
+        "end_frame": 154,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the bowl at the center to start the stack.",
+        "start_frame": 154,
+        "end_frame": 180,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the remaining bowl located on the right side of the table.",
+        "start_frame": 180,
+        "end_frame": 234,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the bowl.",
+        "start_frame": 234,
+        "end_frame": 256,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the bowl above the center stack.",
+        "start_frame": 256,
+        "end_frame": 273,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place the bowl onto the stack.",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the bowl located on the left side of the table.",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Pick up the bowl.",
+        "start_frame": 360,
+        "end_frame": 382,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the bowl above the center stack.",
+        "start_frame": 382,
+        "end_frame": 399,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Place the bowl onto the stack.",
+        "start_frame": 399,
+        "end_frame": 426,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the gripper away from the final stack.",
+        "start_frame": 426,
+        "end_frame": 456,
+        "duration_seconds": 0.97
+    }
+]

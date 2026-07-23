@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the rightmost bowl",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the rightmost bowl",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the bowl over the center-right bowl",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the bowl onto the center-right bowl",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the stacked bowls (two bowls)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the stacked bowls",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the stacked bowls towards the leftmost bowl",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the stack onto the leftmost bowl (final stack)",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the final stack for adjustment",
+        "start_frame": 330,
+        "end_frame": 410,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "change the position of the stacked bowls (adjustment)",
+        "start_frame": 410,
+        "end_frame": 450,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position away from the final stack",
+        "start_frame": 450,
+        "end_frame": 475,
+        "duration_seconds": 0.83
+    }
+]

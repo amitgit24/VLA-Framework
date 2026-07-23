@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach drawer with right arm",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Grasp drawer handle with right arm",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "change drawer state to open with right arm",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach Starbucks box with left arm",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Starbucks box with left arm",
+        "start_frame": 204,
+        "end_frame": 210,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position Starbucks box into drawer with left arm",
+        "start_frame": 210,
+        "end_frame": 237,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place Starbucks box into drawer with left arm",
+        "start_frame": 237,
+        "end_frame": 274,
+        "duration_seconds": 1.23
+    }
+]

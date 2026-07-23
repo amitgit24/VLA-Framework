@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the clear bottle on the left",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the clear bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the clear bottle towards the dustbin with lid",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the clear bottle into the dustbin with lid",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the cola bottle in the middle",
+        "start_frame": 180,
+        "end_frame": 300,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up the cola bottle",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the cola bottle towards the dustbin with lid",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the cola bottle into the dustbin with lid",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm away after task completion",
+        "start_frame": 450,
+        "end_frame": 531,
+        "duration_seconds": 2.7
+    }
+]

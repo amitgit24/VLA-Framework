@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach pink car",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp pink car",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change drawer state to open",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position pink car into drawer",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place pink car into drawer",
+        "start_frame": 210,
+        "end_frame": 263,
+        "duration_seconds": 1.0
+    }
+]

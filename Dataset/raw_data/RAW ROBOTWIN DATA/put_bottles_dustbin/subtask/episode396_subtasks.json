@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the yellow bottle on the table",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the yellow bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow bottle towards the dustbin with lid",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow bottle in the dustbin with lid",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the clear/glittery bottle on the table",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the clear/glittery bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the clear/glittery bottle towards the dustbin with lid",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the clear/glittery bottle in the dustbin with lid",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the dark soda bottle on the table",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the dark soda bottle",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the dark soda bottle towards the dustbin with lid",
+        "start_frame": 360,
+        "end_frame": 480,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the dark soda bottle in the dustbin with lid",
+        "start_frame": 480,
+        "end_frame": 531,
+        "duration_seconds": 1.7
+    }
+]

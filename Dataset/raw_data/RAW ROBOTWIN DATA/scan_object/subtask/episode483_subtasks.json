@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach objects",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp objects",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up objects",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position for scanning",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch (scan) object",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position scanner away from object",
+        "start_frame": 120,
+        "end_frame": 162,
+        "duration_seconds": 1.4
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the White/Blue patterned bottle",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the White/Blue patterned bottle",
+        "start_frame": 42,
+        "end_frame": 81,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position the White/Blue patterned bottle to the dustbin",
+        "start_frame": 81,
+        "end_frame": 104,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place the White/Blue patterned bottle into the dustbin",
+        "start_frame": 104,
+        "end_frame": 122,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach the Red/Black soda bottle",
+        "start_frame": 122,
+        "end_frame": 164,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Pick up the Red/Black soda bottle",
+        "start_frame": 164,
+        "end_frame": 185,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the Red/Black soda bottle to the dustbin",
+        "start_frame": 185,
+        "end_frame": 224,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the Red/Black soda bottle into the dustbin",
+        "start_frame": 224,
+        "end_frame": 263,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach the Yellow cage bottle (Right Hand)",
+        "start_frame": 263,
+        "end_frame": 300,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Pick up the Yellow cage bottle (Right Hand)",
+        "start_frame": 300,
+        "end_frame": 336,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position the Yellow cage bottle towards the center interaction zone",
+        "start_frame": 336,
+        "end_frame": 383,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Approach the Yellow cage bottle with the second manipulator (Left Hand)",
+        "start_frame": 383,
+        "end_frame": 402,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp the Yellow cage bottle (Left Hand cooperative grasp)",
+        "start_frame": 402,
+        "end_frame": 429,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the Yellow cage bottle to the dustbin (Cooperative Move)",
+        "start_frame": 429,
+        "end_frame": 459,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Yellow cage bottle into the dustbin (Cooperative Place)",
+        "start_frame": 459,
+        "end_frame": 527,
+        "duration_seconds": 2.27
+    }
+]

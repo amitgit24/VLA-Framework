@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach: Moving towards the cracker on the left side of the table. The initial position of the cracker on the left is important.",
+        "start_frame": 0,
+        "end_frame": 49,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Grasp: Grasping the cracker on the left side of the table. The position of the cracker on the left is important.",
+        "start_frame": 49,
+        "end_frame": 63,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up: Lifting the cracker that was on the left side of the table.",
+        "start_frame": 63,
+        "end_frame": 72,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position: Carrying the cracker (from the left) to the bowl in the center of the table. The target area (bowl) is important.",
+        "start_frame": 72,
+        "end_frame": 102,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Lowering and releasing the cracker into the bowl. The target area (bowl) is important.",
+        "start_frame": 102,
+        "end_frame": 138,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach: Moving towards the cracker on the right side of the table. The initial position of the cracker on the right is important.",
+        "start_frame": 138,
+        "end_frame": 175,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp: Grasping the cracker on the right side of the table. The position of the cracker on the right is important.",
+        "start_frame": 175,
+        "end_frame": 186,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up: Lifting the cracker that was on the right side of the table.",
+        "start_frame": 186,
+        "end_frame": 195,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position: Carrying the cracker (from the right) to the bowl in the center of the table. The target area (bowl) is important.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place: Lowering and releasing the cracker into the bowl. The target area (bowl) is important.",
+        "start_frame": 210,
+        "end_frame": 232,
+        "duration_seconds": 0.73
+    }
+]

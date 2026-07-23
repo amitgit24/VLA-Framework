@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the Coca-Cola bottle near the dustbin",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "change the position of the Coca-Cola bottle by pushing it into the dustbin",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the Frozen Blue/White bottle on the table",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the Frozen Blue/White bottle",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the Frozen Blue/White bottle towards the dustbin",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Frozen Blue/White bottle into the dustbin",
+        "start_frame": 285,
+        "end_frame": 360,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the Yellow bottle on the table",
+        "start_frame": 360,
+        "end_frame": 450,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the Yellow bottle",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the dustbin",
+        "start_frame": 510,
+        "end_frame": 585,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the Yellow bottle into the dustbin",
+        "start_frame": 585,
+        "end_frame": 671,
+        "duration_seconds": 2.87
+    }
+]

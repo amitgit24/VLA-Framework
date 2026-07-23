@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle to dustbin",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach speckled bottle",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up speckled bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position speckled bottle to dustbin",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place speckled bottle in dustbin",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach black bottle",
+        "start_frame": 390,
+        "end_frame": 510,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up black bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black bottle to dustbin",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place black bottle in dustbin",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm away from area",
+        "start_frame": 630,
+        "end_frame": 672,
+        "duration_seconds": 1.4
+    }
+]

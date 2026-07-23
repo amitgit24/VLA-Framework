@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach (Bread)",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp (Bread)",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Bread)",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Bread)",
+        "start_frame": 180,
+        "end_frame": 228,
+        "duration_seconds": 1.6
+    }
+]

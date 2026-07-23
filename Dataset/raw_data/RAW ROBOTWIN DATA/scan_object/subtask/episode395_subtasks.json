@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot approaches the black scanner with blue scanning area with the left arm and the red box with the right arm. The initial positions of the black scanner with blue scanning area and the red box on the table are important for this action.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp: Robot grasps the black scanner with blue scanning area with the left arm and grasps the red box with the right arm. The specific grip points on the objects are important.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot picks up the black scanner with blue scanning area and picks up the red box from the table.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot moves the red box and positions it for scanning, while simultaneously moving and positioning the black scanner with blue scanning area towards the red box to prepare for scanning. The relative positions of the two objects are important for the scanning operation.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch: Robot uses the black scanner with blue scanning area to touch the red box, initiating the scanning process. The contact area of the scanner on the red box is important for a successful scan.",
+        "start_frame": 135,
+        "end_frame": 173,
+        "duration_seconds": 1.27
+    }
+]

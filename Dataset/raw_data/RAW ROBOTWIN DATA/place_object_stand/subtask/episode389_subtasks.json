@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the mouse on the table.",
+        "start_frame": 19,
+        "end_frame": 60,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp the mouse.",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the mouse from the table.",
+        "start_frame": 72,
+        "end_frame": 102,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the mouse towards the gray stand.",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the mouse onto the gray stand.",
+        "start_frame": 126,
+        "end_frame": 137,
+        "duration_seconds": 0.37
+    }
+]

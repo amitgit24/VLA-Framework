@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Rubik's cube",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Touch Rubik's cube",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "change Rubik's cube position onto black stand",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position robot arm",
+        "start_frame": 99,
+        "end_frame": 137,
+        "duration_seconds": 1.24
+    }
+]

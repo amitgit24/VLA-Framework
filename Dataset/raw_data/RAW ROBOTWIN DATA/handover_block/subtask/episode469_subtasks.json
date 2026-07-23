@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach and Pick up yellow block with Left arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp yellow block with Right arm (Transfer)",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position yellow block towards blue pad",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow block onto blue pad",
+        "start_frame": 240,
+        "end_frame": 284,
+        "duration_seconds": 1.47
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the shoes with both grippers",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up both shoes simultaneously",
+        "start_frame": 51,
+        "end_frame": 96,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move and place the left shoe into the box",
+        "start_frame": 96,
+        "end_frame": 150,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move and place the right shoe into the box",
+        "start_frame": 150,
+        "end_frame": 221,
+        "duration_seconds": 2.37
+    }
+]

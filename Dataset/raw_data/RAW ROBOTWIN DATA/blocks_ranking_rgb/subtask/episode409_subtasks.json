@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach red block",
+        "start_frame": 0,
+        "end_frame": 41,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp red block",
+        "start_frame": 41,
+        "end_frame": 92,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position red block",
+        "start_frame": 92,
+        "end_frame": 122,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place red block as the leftmost object",
+        "start_frame": 122,
+        "end_frame": 155,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach green block",
+        "start_frame": 155,
+        "end_frame": 189,
+        "duration_seconds": 1.16
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 189,
+        "end_frame": 257,
+        "duration_seconds": 2.24
+    },
+    {
+        "subtask": "Move/Position green block",
+        "start_frame": 257,
+        "end_frame": 300,
+        "duration_seconds": 1.46
+    },
+    {
+        "subtask": "Place green block next to red block",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 315,
+        "end_frame": 372,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 372,
+        "end_frame": 396,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position blue block",
+        "start_frame": 396,
+        "end_frame": 447,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Place blue block next to green block",
+        "start_frame": 447,
+        "end_frame": 456,
+        "duration_seconds": 0.27
+    }
+]

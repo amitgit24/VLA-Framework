@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the remote control",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp the remote control",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the remote control",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the remote control to the black rectangular object",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the remote control on the black rectangular object",
+        "start_frame": 120,
+        "end_frame": 140,
+        "duration_seconds": 0.67
+    }
+]

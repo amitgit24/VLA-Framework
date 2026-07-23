@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the shoe with the left arm",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the shoe with the left arm",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the shoe over the blue mat",
+        "start_frame": 93,
+        "end_frame": 126,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the shoe on the blue mat",
+        "start_frame": 126,
+        "end_frame": 180,
+        "duration_seconds": 1.8
+    }
+]

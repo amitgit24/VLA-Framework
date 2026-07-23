@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Grasping and lifting the Yellow packaged item",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Moving and placing the Yellow packaged item onto the tray",
+        "start_frame": 51,
+        "end_frame": 84,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasping and lifting the Fries in red carton box",
+        "start_frame": 84,
+        "end_frame": 134,
+        "duration_seconds": 1.64
+    },
+    {
+        "subtask": "Moving and placing the Fries in red carton box onto the tray",
+        "start_frame": 134,
+        "end_frame": 180,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Approach (Arms retracting from the tray)",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    }
+]

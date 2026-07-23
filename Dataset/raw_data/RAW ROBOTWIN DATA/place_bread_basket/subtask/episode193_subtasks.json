@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot approaches the yellow object.",
+        "start_frame": 30,
+        "end_frame": 69,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp: Robot grasps the yellow object.",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Robot carries the grasped yellow object to the target area, above the bowl.",
+        "start_frame": 90,
+        "end_frame": 108,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Touch: Robot dips the yellow object into the liquid inside the bowl and slightly lifts it.",
+        "start_frame": 108,
+        "end_frame": 126,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "change: Robot lowers the yellow object back into the liquid and holds it submerged in the bowl.",
+        "start_frame": 126,
+        "end_frame": 164,
+        "duration_seconds": 1.27
+    }
+]

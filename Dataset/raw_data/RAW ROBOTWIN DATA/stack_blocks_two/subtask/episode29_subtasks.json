@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach red block",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.23
+    },
+    {
+        "subtask": "Grasp red block",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position red block to the center plate",
+        "start_frame": 114,
+        "end_frame": 152,
+        "duration_seconds": 1.24
+    },
+    {
+        "subtask": "Place red block on the center plate",
+        "start_frame": 152,
+        "end_frame": 171,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach green block",
+        "start_frame": 171,
+        "end_frame": 234,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 234,
+        "end_frame": 252,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position green block over the red block",
+        "start_frame": 252,
+        "end_frame": 312,
+        "duration_seconds": 1.97
+    }
+]

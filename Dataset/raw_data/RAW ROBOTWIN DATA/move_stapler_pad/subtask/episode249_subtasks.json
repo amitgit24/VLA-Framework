@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the small handheld stapler. The initial position of the small handheld stapler on the table is important.",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up: Robot grasps and lifts the small handheld stapler. The small handheld stapler's position on the table is important for accurate grasping and lifting.",
+        "start_frame": 54,
+        "end_frame": 78,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position: Robot carries the small handheld stapler to the yellow mat. The position of the yellow mat is important as the target location.",
+        "start_frame": 78,
+        "end_frame": 111,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the small handheld stapler onto the yellow mat. The position of the yellow mat is important for final placement.",
+        "start_frame": 111,
+        "end_frame": 126,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach: Robot arm moves away from the yellow mat. The position of the yellow mat is important as the point of reference for movement.",
+        "start_frame": 126,
+        "end_frame": 155,
+        "duration_seconds": 0.97
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red block",
+        "start_frame": 0,
+        "end_frame": 117,
+        "duration_seconds": 3.9
+    },
+    {
+        "subtask": "Place the red block in the center",
+        "start_frame": 117,
+        "end_frame": 165,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 165,
+        "end_frame": 245,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Stack the green block on top of the red block",
+        "start_frame": 245,
+        "end_frame": 322,
+        "duration_seconds": 2.53
+    }
+]

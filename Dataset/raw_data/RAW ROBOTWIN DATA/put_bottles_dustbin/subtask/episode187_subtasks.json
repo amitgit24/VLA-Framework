@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle on table",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Yellow Bottle on table",
+        "start_frame": 90,
+        "end_frame": 159,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle from table to Dustbin location",
+        "start_frame": 159,
+        "end_frame": 210,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Yellow Bottle into Dustbin",
+        "start_frame": 210,
+        "end_frame": 222,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach Dark Bottle on table",
+        "start_frame": 222,
+        "end_frame": 255,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp Dark Bottle on table",
+        "start_frame": 255,
+        "end_frame": 336,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Move/Position Dark Bottle from table to Dustbin location",
+        "start_frame": 336,
+        "end_frame": 381,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place Dark Bottle into Dustbin",
+        "start_frame": 381,
+        "end_frame": 390,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Approach Clear Bottle on table",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Clear Bottle on table",
+        "start_frame": 420,
+        "end_frame": 495,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position Clear Bottle from table to Dustbin location",
+        "start_frame": 495,
+        "end_frame": 600,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place Clear Bottle into Dustbin",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Robot arm returning to neutral position",
+        "start_frame": 630,
+        "end_frame": 668,
+        "duration_seconds": 1.27
+    }
+]

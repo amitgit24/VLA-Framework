@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red items from the cup",
+        "start_frame": 0,
+        "end_frame": 114,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Approach the cup",
+        "start_frame": 114,
+        "end_frame": 204,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the cup",
+        "start_frame": 204,
+        "end_frame": 249,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the cup to the left",
+        "start_frame": 249,
+        "end_frame": 327,
+        "duration_seconds": 2.6
+    }
+]

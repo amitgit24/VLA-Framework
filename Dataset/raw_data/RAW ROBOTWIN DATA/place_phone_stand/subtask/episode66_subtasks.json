@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the smartphone",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the smartphone",
+        "start_frame": 45,
+        "end_frame": 54,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the smartphone",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the smartphone to the pink phone stand",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the smartphone on the pink phone stand",
+        "start_frame": 99,
+        "end_frame": 129,
+        "duration_seconds": 0.97
+    }
+]

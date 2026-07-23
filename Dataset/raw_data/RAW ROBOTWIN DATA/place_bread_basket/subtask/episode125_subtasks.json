@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the sandwich on the left",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the sandwich on the left",
+        "start_frame": 15,
+        "end_frame": 30,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the sandwich on the left",
+        "start_frame": 30,
+        "end_frame": 33,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move the sandwich on the left to the plate",
+        "start_frame": 33,
+        "end_frame": 90,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Place the sandwich on the plate",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the sandwich on the right",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the sandwich on the right",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the sandwich on the right",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the sandwich on the right on top of the sandwich on the plate",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the sandwich on top of the sandwich on the plate",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

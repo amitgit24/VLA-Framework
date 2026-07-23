@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the bell",
+        "start_frame": 60,
+        "end_frame": 88,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp the bell",
+        "start_frame": 88,
+        "end_frame": 90,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Pick up the bell",
+        "start_frame": 90,
+        "end_frame": 94,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position the bell to the black platform",
+        "start_frame": 94,
+        "end_frame": 111,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place the bell onto the black platform (lowering part)",
+        "start_frame": 111,
+        "end_frame": 115,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Touch the bell to the black platform",
+        "start_frame": 115,
+        "end_frame": 116,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Change the bell to ringing state and release it",
+        "start_frame": 116,
+        "end_frame": 139,
+        "duration_seconds": 0.12
+    }
+]

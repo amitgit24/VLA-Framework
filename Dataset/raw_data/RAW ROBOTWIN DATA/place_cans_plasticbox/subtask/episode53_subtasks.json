@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Move/Position robot arms for task initiation",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach red cylindrical can (left)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red cylindrical can (left)",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up red cylindrical can (left)",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position red cylindrical can (left) over plastic box",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place red cylindrical can (left) in plastic box",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach red cylindrical can (right)",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red cylindrical can (right)",
+        "start_frame": 180,
+        "end_frame": 186,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up red cylindrical can (right)",
+        "start_frame": 186,
+        "end_frame": 195,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position red cylindrical can (right) over plastic box",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place red cylindrical can (right) in plastic box",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position both robot arms to a neutral position",
+        "start_frame": 240,
+        "end_frame": 284,
+        "duration_seconds": 1.47
+    }
+]

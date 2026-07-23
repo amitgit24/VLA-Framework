@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the Cola bottle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the Cola bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Cola bottle towards the dustbin",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the Yellow object (next bottle) after placing the Cola bottle",
+        "start_frame": 210,
+        "end_frame": 360,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Grasp the Yellow object (bottle)",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Yellow object towards the dustbin",
+        "start_frame": 390,
+        "end_frame": 480,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the Snowy bottle after placing the Yellow object",
+        "start_frame": 480,
+        "end_frame": 630,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Grasp the Snowy bottle",
+        "start_frame": 630,
+        "end_frame": 660,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Snowy bottle towards the dustbin",
+        "start_frame": 660,
+        "end_frame": 794,
+        "duration_seconds": 4.47
+    }
+]

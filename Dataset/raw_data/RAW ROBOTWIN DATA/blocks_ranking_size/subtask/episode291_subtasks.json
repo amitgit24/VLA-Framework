@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Attempt to pick up the purple block",
+        "start_frame": 0,
+        "end_frame": 126,
+        "duration_seconds": 4.2
+    },
+    {
+        "subtask": "Pick up the light pink block",
+        "start_frame": 126,
+        "end_frame": 240,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Place the light pink block next to the purple block",
+        "start_frame": 240,
+        "end_frame": 309,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up the dark pink block",
+        "start_frame": 309,
+        "end_frame": 405,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Move the dark pink block to the left position",
+        "start_frame": 405,
+        "end_frame": 458,
+        "duration_seconds": 1.77
+    }
+]

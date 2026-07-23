@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach bread slices (left robot approaches bread on the left side of the table, right robot approaches bread in the basket on the right side of the table)",
+        "start_frame": 30,
+        "end_frame": 105,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp bread slices (left robot grasps bread on the left side of the table, right robot grasps bread in the basket on the right side of the table)",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up bread slices (left robot picks up bread from the left side of the table, right robot picks up bread from the basket on the right side of the table)",
+        "start_frame": 150,
+        "end_frame": 229,
+        "duration_seconds": 2.63
+    }
+]

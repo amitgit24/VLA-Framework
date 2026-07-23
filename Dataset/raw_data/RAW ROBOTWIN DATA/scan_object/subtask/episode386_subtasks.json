@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Yellow Box and Flashlight",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Yellow Box",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Flashlight",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Yellow Box",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Flashlight",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Yellow Box and Flashlight",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch Yellow Box with Flashlight",
+        "start_frame": 135,
+        "end_frame": 181,
+        "duration_seconds": 1.53
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach light purple block which is on the right end.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light purple block.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light purple block to the right end.",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place light purple block on the right end.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach purple block which is in the middle-right.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp purple block.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block to the middle.",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place purple block in the middle.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach red block which is on the left end.",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red block.",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red block to the left end.",
+        "start_frame": 390,
+        "end_frame": 445,
+        "duration_seconds": 1.83
+    }
+]

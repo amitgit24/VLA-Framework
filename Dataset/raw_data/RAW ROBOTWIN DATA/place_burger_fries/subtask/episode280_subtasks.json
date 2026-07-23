@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach (Left Arm towards Hamburg)",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Pick up (Hamburg)",
+        "start_frame": 84,
+        "end_frame": 95,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position (Hamburg to Tray)",
+        "start_frame": 95,
+        "end_frame": 140,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Hamburg onto Tray)",
+        "start_frame": 140,
+        "end_frame": 150,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach (Right Arm towards Fries Box)",
+        "start_frame": 150,
+        "end_frame": 170,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up (Fries Box)",
+        "start_frame": 170,
+        "end_frame": 185,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Fries Box to Tray)",
+        "start_frame": 185,
+        "end_frame": 215,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (Fries Box onto Tray)",
+        "start_frame": 215,
+        "end_frame": 242,
+        "duration_seconds": 0.9
+    }
+]

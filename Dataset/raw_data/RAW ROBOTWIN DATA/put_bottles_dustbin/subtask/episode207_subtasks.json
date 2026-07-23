@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach (Bottle 1)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach (Bottle 1)",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.69
+    },
+    {
+        "subtask": "Pick up (Bottle 1)",
+        "start_frame": 51,
+        "end_frame": 66,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Bottle 1)",
+        "start_frame": 66,
+        "end_frame": 104,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Place (Bottle 1)",
+        "start_frame": 104,
+        "end_frame": 126,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach (Bottle 2)",
+        "start_frame": 126,
+        "end_frame": 198,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Grasp (Bottle 2)",
+        "start_frame": 198,
+        "end_frame": 210,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "change (Position of Bottle 2)",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach (Bottle 2)",
+        "start_frame": 234,
+        "end_frame": 285,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp (Bottle 2)",
+        "start_frame": 285,
+        "end_frame": 300,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Bottle 2)",
+        "start_frame": 300,
+        "end_frame": 351,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place (Bottle 2)",
+        "start_frame": 351,
+        "end_frame": 411,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach (Bottle 3)",
+        "start_frame": 411,
+        "end_frame": 465,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up (Bottle 3)",
+        "start_frame": 465,
+        "end_frame": 483,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position (Left Hand aligns to assist disposal)",
+        "start_frame": 483,
+        "end_frame": 540,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Move/Position (Bottle 3)",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place (Bottle 3)",
+        "start_frame": 600,
+        "end_frame": 652,
+        "duration_seconds": 1.73
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the Block with the left arm (initial movement and clearing obstacles)",
+        "start_frame": 0,
+        "end_frame": 59,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Approach the Block with the left arm (positioning for grasp)",
+        "start_frame": 59,
+        "end_frame": 90,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up the Block with the left arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position the Block held by the left arm towards the right arm for handover",
+        "start_frame": 120,
+        "end_frame": 152,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "change the ownership of the Block (Right arm grasps the Block from the left arm)",
+        "start_frame": 152,
+        "end_frame": 210,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Move/Position the Block held by the right arm towards the blue pad",
+        "start_frame": 210,
+        "end_frame": 242,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach the Blue Pad area while holding the Block",
+        "start_frame": 242,
+        "end_frame": 270,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place the Block onto the blue pad",
+        "start_frame": 270,
+        "end_frame": 302,
+        "duration_seconds": 1.03
+    }
+]

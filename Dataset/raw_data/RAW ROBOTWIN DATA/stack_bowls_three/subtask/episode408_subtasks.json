@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl B (bottom right)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Bowl B",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Bowl B towards Center Target",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl B at Center Target",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl C (top right)",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Bowl C",
+        "start_frame": 195,
+        "end_frame": 240,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Bowl C above Bowl B",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl C onto Bowl B",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl A (center left)",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl A",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Bowl A above stack",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl A onto stack",
+        "start_frame": 450,
+        "end_frame": 467,
+        "duration_seconds": 0.57
+    }
+]

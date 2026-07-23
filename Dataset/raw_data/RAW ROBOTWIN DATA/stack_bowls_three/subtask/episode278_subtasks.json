@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the bowl on the left and Grasp it.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position the bowl to the center position and Place it (as the stack base).",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the stacked bowls on the right and Grasp the top bowl.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the grabbed bowl towards the center stack and Place it on top of the first bowl.",
+        "start_frame": 210,
+        "end_frame": 300,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the remaining bowl on the right and Grasp it.",
+        "start_frame": 300,
+        "end_frame": 390,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position the final bowl towards the center stack and Place it on top of the existing stack.",
+        "start_frame": 390,
+        "end_frame": 460,
+        "duration_seconds": 2.33
+    }
+]

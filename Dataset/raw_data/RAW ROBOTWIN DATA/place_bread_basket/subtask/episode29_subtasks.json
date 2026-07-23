@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach: Left robot approaches the square bread; Right robot approaches the round bread. The breads are on the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp: Left robot grasps the square bread; Right robot grasps the round bread. The breads are still on the table.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach: Main robot arm approaches the square bread which is in the bowl.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch: Main robot arm touches the square bread within the bowl.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change: Main robot arm changes the position of the square bread by pressing it down inside the bowl.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Main robot arm moves away from the square bread in the bowl.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach: Main robot arm approaches the square bread in the bowl for a second time.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Main robot arm changes the position of the square bread by pressing it down inside the bowl again.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Main robot arm moves away from the square bread in the bowl, concluding the task.",
+        "start_frame": 210,
+        "end_frame": 229,
+        "duration_seconds": 0.63
+    }
+]

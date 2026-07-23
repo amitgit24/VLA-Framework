@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the hamburg substitute (left arm) and the golden fries in red carton box (right arm)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the hamburg substitute (left arm)",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped hamburg substitute (left arm) towards the tray",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the hamburg substitute (left arm) onto the tray",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the golden fries in red carton box (right arm)",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped golden fries in red carton box (right arm) towards the tray",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the golden fries in red carton box (right arm) onto the tray",
+        "start_frame": 195,
+        "end_frame": 243,
+        "duration_seconds": 1.6
+    }
+]

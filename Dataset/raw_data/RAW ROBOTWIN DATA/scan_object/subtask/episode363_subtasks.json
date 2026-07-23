@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach objects",
+        "start_frame": 21,
+        "end_frame": 33,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp objects",
+        "start_frame": 33,
+        "end_frame": 39,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up objects",
+        "start_frame": 39,
+        "end_frame": 51,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 51,
+        "end_frame": 96,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch yellow cube",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 111,
+        "end_frame": 122,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place objects",
+        "start_frame": 122,
+        "end_frame": 135,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Release objects",
+        "start_frame": 135,
+        "end_frame": 169,
+        "duration_seconds": 0.3
+    }
+]

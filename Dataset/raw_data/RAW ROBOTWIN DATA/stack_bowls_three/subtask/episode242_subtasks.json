@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl located at the bottom left",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Bowl from the bottom left position",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl to the center of the table",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl at the center position",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Bowl located at the right center",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Bowl from the right center position",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl towards the center stack",
+        "start_frame": 225,
+        "end_frame": 285,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl onto the stack at the center position",
+        "start_frame": 285,
+        "end_frame": 300,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Bowl located at the top left",
+        "start_frame": 300,
+        "end_frame": 375,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up Bowl from the top left position",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl towards the center stack",
+        "start_frame": 390,
+        "end_frame": 465,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Bowl onto the existing stack at the center position",
+        "start_frame": 465,
+        "end_frame": 500,
+        "duration_seconds": 1.17
+    }
+]

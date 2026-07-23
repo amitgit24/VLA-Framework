@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Robot's left arm towards the handle of the top drawer of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Grasp the handle of the top drawer of the light wood cabinet with the robot's left arm.",
+        "start_frame": 93,
+        "end_frame": 117,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "change the state of the top drawer from closed to open by pulling it with the robot's left arm. The top drawer of the light wood cabinet is involved.",
+        "start_frame": 117,
+        "end_frame": 154,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Approach Robot's right arm towards the handle of the bottom drawer of the light wood cabinet.",
+        "start_frame": 154,
+        "end_frame": 183,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp the handle of the bottom drawer of the light wood cabinet with the robot's right arm.",
+        "start_frame": 183,
+        "end_frame": 199,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "change the state of the bottom drawer from closed to open by pulling it with the robot's right arm. The bottom drawer of the light wood cabinet is involved, and a PlayingCardDeck appears inside it.",
+        "start_frame": 199,
+        "end_frame": 266,
+        "duration_seconds": 2.2
+    }
+]

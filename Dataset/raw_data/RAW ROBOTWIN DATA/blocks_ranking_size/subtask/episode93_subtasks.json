@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach green cube",
+        "start_frame": 30,
+        "end_frame": 84,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp green cube",
+        "start_frame": 84,
+        "end_frame": 117,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up green cube",
+        "start_frame": 117,
+        "end_frame": 147,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green cube over purple cube",
+        "start_frame": 147,
+        "end_frame": 210,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Touch purple cube with green cube",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up green cube from purple cube",
+        "start_frame": 255,
+        "end_frame": 297,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position green cube to left end",
+        "start_frame": 297,
+        "end_frame": 363,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place green cube",
+        "start_frame": 363,
+        "end_frame": 405,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position arm away from placed block",
+        "start_frame": 405,
+        "end_frame": 476,
+        "duration_seconds": 2.37
+    }
+]

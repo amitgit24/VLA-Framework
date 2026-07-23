@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach bread slice (left)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp bread slice (left)",
+        "start_frame": 21,
+        "end_frame": 45,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up bread slice",
+        "start_frame": 45,
+        "end_frame": 63,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position bread slice (to basket)",
+        "start_frame": 63,
+        "end_frame": 102,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place bread slice (into basket)",
+        "start_frame": 102,
+        "end_frame": 165,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Approach (home position)",
+        "start_frame": 165,
+        "end_frame": 228,
+        "duration_seconds": 2.1
+    }
+]

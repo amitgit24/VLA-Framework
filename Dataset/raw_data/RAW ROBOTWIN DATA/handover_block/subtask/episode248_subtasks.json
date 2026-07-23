@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Red Block with Left Arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up Red Block with Left Arm",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Approach Red Block for transfer with Right Arm",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Red Block with Right Arm",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Red Block to the Blue Pad",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red Block onto the Blue Pad",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    }
+]

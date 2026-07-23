@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach (Red bottle)",
+        "start_frame": 0,
+        "end_frame": 49,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Grasp (Red bottle)",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up (Red bottle)",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (Red bottle to dustbin)",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place (Red bottle in dustbin)",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach (Clear bottle)",
+        "start_frame": 147,
+        "end_frame": 229,
+        "duration_seconds": 2.76
+    },
+    {
+        "subtask": "Grasp (Clear bottle)",
+        "start_frame": 229,
+        "end_frame": 240,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up (Clear bottle)",
+        "start_frame": 240,
+        "end_frame": 249,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (Clear bottle to dustbin)",
+        "start_frame": 249,
+        "end_frame": 330,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Place (Clear bottle in dustbin)",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Yellow bottle)",
+        "start_frame": 360,
+        "end_frame": 469,
+        "duration_seconds": 3.66
+    },
+    {
+        "subtask": "Grasp (Yellow bottle)",
+        "start_frame": 469,
+        "end_frame": 480,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up (Yellow bottle)",
+        "start_frame": 480,
+        "end_frame": 499,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position (Yellow bottle to dustbin)",
+        "start_frame": 499,
+        "end_frame": 600,
+        "duration_seconds": 3.34
+    },
+    {
+        "subtask": "Place (Yellow bottle in dustbin)",
+        "start_frame": 600,
+        "end_frame": 661,
+        "duration_seconds": 2.03
+    }
+]

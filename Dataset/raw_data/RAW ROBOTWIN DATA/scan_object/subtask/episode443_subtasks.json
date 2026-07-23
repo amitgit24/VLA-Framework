@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot's left arm approaches the small rectangular box.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot's left arm picks up the small rectangular box.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot's left arm moves and positions the small rectangular box to hold it for scanning.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Robot's right arm approaches the black scanner.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot's right arm picks up the black scanner.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: Robot's right arm moves and positions the black scanner towards the small rectangular box for scanning.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    }
+]

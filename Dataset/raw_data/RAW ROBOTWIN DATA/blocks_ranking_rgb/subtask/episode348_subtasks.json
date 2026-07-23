@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Arrange red block in the starting position",
+        "start_frame": 0,
+        "end_frame": 150,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Move green block to the middle position beside the red block",
+        "start_frame": 150,
+        "end_frame": 300,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Move blue block to the rightmost position beside the green block",
+        "start_frame": 300,
+        "end_frame": 479,
+        "duration_seconds": 5.97
+    }
+]

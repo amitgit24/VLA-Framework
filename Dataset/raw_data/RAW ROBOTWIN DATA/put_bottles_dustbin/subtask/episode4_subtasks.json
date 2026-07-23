@@ -1,0 +1,110 @@
+[
+    {
+        "subtask": "Approach Blue/Clear Bottle (Left Hand)",
+        "start_frame": 0,
+        "end_frame": 59,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Pick up Blue/Clear Bottle (Left Hand)",
+        "start_frame": 59,
+        "end_frame": 96,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position Blue/Clear Bottle (Left Hand)",
+        "start_frame": 96,
+        "end_frame": 147,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach Red/Black Bottle (Right Hand)",
+        "start_frame": 147,
+        "end_frame": 194,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Pick up Red/Black Bottle (Right Hand)",
+        "start_frame": 194,
+        "end_frame": 228,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position Red/Black Bottle (Right Hand)",
+        "start_frame": 228,
+        "end_frame": 267,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Approach Dustbin Lid (Left Hand)",
+        "start_frame": 267,
+        "end_frame": 282,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Grasp Dustbin Lid (Left Hand)",
+        "start_frame": 282,
+        "end_frame": 291,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "change Dustbin Lid position (Left Hand)",
+        "start_frame": 291,
+        "end_frame": 329,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Move/Position (Retract Hands)",
+        "start_frame": 329,
+        "end_frame": 365,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach Yellow Bottle (Right Hand)",
+        "start_frame": 365,
+        "end_frame": 435,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp Yellow Bottle (Right Hand)",
+        "start_frame": 435,
+        "end_frame": 468,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle (Right Hand)",
+        "start_frame": 468,
+        "end_frame": 525,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Approach Dustbin Lid (Left Hand)",
+        "start_frame": 525,
+        "end_frame": 569,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp Dustbin Lid (Left Hand)",
+        "start_frame": 569,
+        "end_frame": 596,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "change Dustbin Lid position (Left Hand)",
+        "start_frame": 596,
+        "end_frame": 609,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Place Yellow Bottle (Right Hand)",
+        "start_frame": 609,
+        "end_frame": 621,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position (Retract Hands)",
+        "start_frame": 621,
+        "end_frame": 659,
+        "duration_seconds": 1.23
+    }
+]

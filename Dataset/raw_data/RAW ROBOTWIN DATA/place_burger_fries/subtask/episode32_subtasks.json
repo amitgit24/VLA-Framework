@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Left arm approaching the hamburg (yellow box) located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp: Left arm grasping the hamburg.",
+        "start_frame": 54,
+        "end_frame": 87,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position: Left arm moving the hamburg towards the green tray.",
+        "start_frame": 87,
+        "end_frame": 116,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place: Left arm placing the hamburg onto the green tray.",
+        "start_frame": 116,
+        "end_frame": 144,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Approach: Right arm approaching the Golden fries (red carton box) located on the right side of the table.",
+        "start_frame": 144,
+        "end_frame": 162,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp: Right arm grasping the Golden fries.",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position: Right arm moving the Golden fries towards the green tray, next to the hamburg.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place: Right arm placing the Golden fries onto the green tray.",
+        "start_frame": 210,
+        "end_frame": 244,
+        "duration_seconds": 1.13
+    }
+]

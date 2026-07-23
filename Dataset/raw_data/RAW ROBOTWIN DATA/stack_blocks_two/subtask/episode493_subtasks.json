@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red block",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the red block",
+        "start_frame": 66,
+        "end_frame": 117,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move the red block",
+        "start_frame": 117,
+        "end_frame": 144,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the red block",
+        "start_frame": 144,
+        "end_frame": 162,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the green block",
+        "start_frame": 162,
+        "end_frame": 204,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 204,
+        "end_frame": 249,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the green block",
+        "start_frame": 249,
+        "end_frame": 276,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the green block on the red block",
+        "start_frame": 276,
+        "end_frame": 331,
+        "duration_seconds": 1.83
+    }
+]

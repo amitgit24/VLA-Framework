@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Hamburg and Fries",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp and Pick up Hamburg",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Hamburg",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place Hamburg",
+        "start_frame": 126,
+        "end_frame": 150,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp and Pick up Fries",
+        "start_frame": 150,
+        "end_frame": 201,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position Fries",
+        "start_frame": 201,
+        "end_frame": 216,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Fries",
+        "start_frame": 216,
+        "end_frame": 231,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Retract Arms",
+        "start_frame": 231,
+        "end_frame": 244,
+        "duration_seconds": 0.43
+    }
+]

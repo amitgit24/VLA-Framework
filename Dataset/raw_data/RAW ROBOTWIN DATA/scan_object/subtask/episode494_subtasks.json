@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the black scanner with yellow handle with the left arm and the red box with the right arm.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the black scanner with yellow handle with the left arm and the red box with the right arm.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with yellow handle with the left arm towards the red box held by the right arm, positioning both for scanning.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch the black scanner with yellow handle to the red box to scan it.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with yellow handle away from the red box and move the red box back to its approximate original position.",
+        "start_frame": 135,
+        "end_frame": 168,
+        "duration_seconds": 1.1
+    }
+]

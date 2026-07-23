@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red trash inside the white bin",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the red trash",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the red trash back into the white bin",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the white bin",
+        "start_frame": 135,
+        "end_frame": 234,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Pick up the white bin",
+        "start_frame": 234,
+        "end_frame": 276,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move the white bin",
+        "start_frame": 276,
+        "end_frame": 333,
+        "duration_seconds": 1.9
+    }
+]

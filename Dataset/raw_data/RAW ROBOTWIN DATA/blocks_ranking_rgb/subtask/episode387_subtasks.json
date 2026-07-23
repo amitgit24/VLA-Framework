@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the Milk Carton to clear space for block arrangement",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the Milk Carton",
+        "start_frame": 120,
+        "end_frame": 146,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the Milk Carton away",
+        "start_frame": 146,
+        "end_frame": 171,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the Milk Carton down",
+        "start_frame": 171,
+        "end_frame": 189,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the Green Block",
+        "start_frame": 189,
+        "end_frame": 240,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up the Green Block",
+        "start_frame": 240,
+        "end_frame": 260,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the Green Block next to the Red Block",
+        "start_frame": 260,
+        "end_frame": 297,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Place the Green Block",
+        "start_frame": 297,
+        "end_frame": 312,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Approach the Blue Block",
+        "start_frame": 312,
+        "end_frame": 378,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the Blue Block",
+        "start_frame": 378,
+        "end_frame": 396,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the Blue Block next to the Green Block",
+        "start_frame": 396,
+        "end_frame": 431,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place the Blue Block",
+        "start_frame": 431,
+        "end_frame": 448,
+        "duration_seconds": 0.57
+    }
+]

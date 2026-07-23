@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position sandwich to basket",
+        "start_frame": 72,
+        "end_frame": 114,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place sandwich in basket",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach bread",
+        "start_frame": 135,
+        "end_frame": 210,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position bread to basket",
+        "start_frame": 240,
+        "end_frame": 276,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place bread in basket",
+        "start_frame": 276,
+        "end_frame": 316,
+        "duration_seconds": 1.33
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the black scanner",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the object (light green box)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the black scanner",
+        "start_frame": 21,
+        "end_frame": 39,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the object (light green box)",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the object (light green box)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the object (light green box) for scanning",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner towards the object (light green box)",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch the object (light green box) with the black scanner to scan",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the object (light green box)",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the object (light green box)",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the black scanner",
+        "start_frame": 150,
+        "end_frame": 172,
+        "duration_seconds": 0.73
+    }
+]

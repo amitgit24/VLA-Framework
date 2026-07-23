@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 12,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 12,
+        "end_frame": 36,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Yellow bottle",
+        "start_frame": 36,
+        "end_frame": 84,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place Yellow bottle",
+        "start_frame": 84,
+        "end_frame": 135,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach Red/Black bottle",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Red/Black bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red/Black bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red/Black bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Grey/Blue bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Grey/Blue bottle",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Grey/Blue bottle",
+        "start_frame": 315,
+        "end_frame": 345,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Grey/Blue bottle",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach dustbin lid structure",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp dustbin lid structure",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position dustbin lid structure",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change dustbin lid position",
+        "start_frame": 465,
+        "end_frame": 514,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Red/Black Bottle",
+        "start_frame": 0,
+        "end_frame": 95,
+        "duration_seconds": 3.17
+    },
+    {
+        "subtask": "Grasp Red/Black Bottle",
+        "start_frame": 95,
+        "end_frame": 104,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Red/Black Bottle",
+        "start_frame": 104,
+        "end_frame": 114,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Red/Black Bottle towards dustbin",
+        "start_frame": 114,
+        "end_frame": 164,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Red/Black Bottle in dustbin",
+        "start_frame": 164,
+        "end_frame": 224,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 224,
+        "end_frame": 321,
+        "duration_seconds": 3.27
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 321,
+        "end_frame": 339,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 339,
+        "end_frame": 357,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle towards dustbin",
+        "start_frame": 357,
+        "end_frame": 399,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place Yellow Bottle in dustbin",
+        "start_frame": 399,
+        "end_frame": 480,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Approach White/Blue Bottle",
+        "start_frame": 480,
+        "end_frame": 639,
+        "duration_seconds": 5.3
+    },
+    {
+        "subtask": "Grasp White/Blue Bottle",
+        "start_frame": 639,
+        "end_frame": 663,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up White/Blue Bottle",
+        "start_frame": 663,
+        "end_frame": 693,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position White/Blue Bottle towards dustbin",
+        "start_frame": 693,
+        "end_frame": 729,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place White/Blue Bottle in dustbin",
+        "start_frame": 729,
+        "end_frame": 793,
+        "duration_seconds": 2.1
+    }
+]

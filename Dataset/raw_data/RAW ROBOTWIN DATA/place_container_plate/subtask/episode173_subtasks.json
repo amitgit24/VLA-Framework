@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the cup with round base",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the cup with round base",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the cup with round base to the round plate",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place the cup with round base on the round plate",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the round plate",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    }
+]

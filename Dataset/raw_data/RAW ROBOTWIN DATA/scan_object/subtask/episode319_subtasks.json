@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach green box and scanner: Left arm moves towards the green box, and right arm moves towards the black scanner.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp green box: Left arm grasps the green box.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up green box: Left arm picks up the green box.",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp scanner: Right arm grasps the black scanner.",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up scanner: Right arm picks up the black scanner.",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position scanner: Right arm moves the black scanner towards the green box, which is held by the left arm.",
+        "start_frame": 126,
+        "end_frame": 147,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch scanner to green box: Right arm touches the black scanner to the green box, which is held by the left arm, to simulate scanning.",
+        "start_frame": 147,
+        "end_frame": 170,
+        "duration_seconds": 0.77
+    }
+]

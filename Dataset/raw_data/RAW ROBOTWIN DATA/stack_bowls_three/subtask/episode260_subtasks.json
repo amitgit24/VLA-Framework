@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the left bowl (front position)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the left bowl (front position)",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the bowl to the center target location",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the bowl at the center location",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the left bowl (back position)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the left bowl (back position)",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bowl onto the first bowl at the center",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the bowl onto the stack",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position and Place the bowl onto the stack at the center",
+        "start_frame": 450,
+        "end_frame": 489,
+        "duration_seconds": 1.3
+    }
+]

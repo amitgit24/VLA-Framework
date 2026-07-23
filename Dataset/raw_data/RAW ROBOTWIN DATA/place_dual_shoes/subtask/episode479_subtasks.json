@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up both the left shoe and the right shoe",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the left shoe into the shoebox",
+        "start_frame": 63,
+        "end_frame": 135,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Place the right shoe into the shoebox",
+        "start_frame": 135,
+        "end_frame": 291,
+        "duration_seconds": 5.2
+    }
+]

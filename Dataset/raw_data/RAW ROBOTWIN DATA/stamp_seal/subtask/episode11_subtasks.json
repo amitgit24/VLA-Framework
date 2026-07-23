@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the seal",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Pick up the seal",
+        "start_frame": 27,
+        "end_frame": 66,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Move the seal to the teal square pad",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Touch the seal to the teal square pad",
+        "start_frame": 90,
+        "end_frame": 108,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place the seal back on the table",
+        "start_frame": 108,
+        "end_frame": 137,
+        "duration_seconds": 0.93
+    }
+]

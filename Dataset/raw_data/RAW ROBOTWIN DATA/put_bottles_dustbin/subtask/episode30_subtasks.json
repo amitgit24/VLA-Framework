@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Dark Bottle",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Dark Bottle",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow Bottle",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Dark Bottle",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Dark Bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Textured Bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Textured Bottle",
+        "start_frame": 480,
+        "end_frame": 570,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Textured Bottle",
+        "start_frame": 570,
+        "end_frame": 630,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Textured Bottle",
+        "start_frame": 630,
+        "end_frame": 661,
+        "duration_seconds": 1.03
+    }
+]

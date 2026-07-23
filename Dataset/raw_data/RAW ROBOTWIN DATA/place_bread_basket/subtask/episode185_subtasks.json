@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach both bread objects",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp both bread objects",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left and right bread objects to bowl",
+        "start_frame": 105,
+        "end_frame": 144,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place left bread object into bowl",
+        "start_frame": 144,
+        "end_frame": 159,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right bread object to bowl",
+        "start_frame": 159,
+        "end_frame": 189,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right bread object into bowl",
+        "start_frame": 189,
+        "end_frame": 228,
+        "duration_seconds": 1.3
+    }
+]

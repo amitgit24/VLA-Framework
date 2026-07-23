@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach clear bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up clear bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position clear bottle towards the bin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place clear bottle into the bin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards the bin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into the bin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach yellow netted bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up yellow netted bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position yellow netted bottle towards the bin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place yellow netted bottle into the bin",
+        "start_frame": 5,
+        "end_frame": 655,
+        "duration_seconds": 0.03
+    }
+]

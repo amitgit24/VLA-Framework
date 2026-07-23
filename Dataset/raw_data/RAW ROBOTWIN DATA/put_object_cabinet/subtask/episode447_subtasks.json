@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change drawer position",
+        "start_frame": 60,
+        "end_frame": 180,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach open drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Starbucks box",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Starbucks box",
+        "start_frame": 240,
+        "end_frame": 267,
+        "duration_seconds": 0.9
+    }
+]

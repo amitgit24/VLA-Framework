@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "approach the hammer",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "pick up the hammer",
+        "start_frame": 39,
+        "end_frame": 65,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "move the hammer to hit the block",
+        "start_frame": 65,
+        "end_frame": 90,
+        "duration_seconds": 0.86
+    },
+    {
+        "subtask": "touch the block with the hammer",
+        "start_frame": 90,
+        "end_frame": 116,
+        "duration_seconds": 0.84
+    }
+]

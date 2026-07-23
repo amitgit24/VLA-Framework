@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the cube on the left of the table",
+        "start_frame": 0,
+        "end_frame": 28,
+        "duration_seconds": 0.96
+    },
+    {
+        "subtask": "Pick up the cube",
+        "start_frame": 28,
+        "end_frame": 34,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the cube to the black stand",
+        "start_frame": 34,
+        "end_frame": 96,
+        "duration_seconds": 2.04
+    },
+    {
+        "subtask": "Place the cube on the black stand",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the black stand",
+        "start_frame": 111,
+        "end_frame": 140,
+        "duration_seconds": 0.96
+    }
+]

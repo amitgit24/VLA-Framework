@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach lightweight cylindrical metal can: Robot approaches the lightweight cylindrical metal can, which is on the table.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up lightweight cylindrical metal can: Robot grasps and lifts the lightweight cylindrical metal can from the table.",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position lightweight cylindrical metal can: Robot carries the lightweight cylindrical metal can to position it over the yellow rectangular basket.",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place lightweight cylindrical metal can: Robot lowers and releases the lightweight cylindrical metal can into the yellow rectangular basket. The can is now inside the basket.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow rectangular basket: Robot approaches the handle of the yellow rectangular basket, which is on the table.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp yellow rectangular basket: Robot grasps the handle of the yellow rectangular basket.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow rectangular basket: Robot lifts the yellow rectangular basket from the table.",
+        "start_frame": 210,
+        "end_frame": 264,
+        "duration_seconds": 1.8
+    }
+]

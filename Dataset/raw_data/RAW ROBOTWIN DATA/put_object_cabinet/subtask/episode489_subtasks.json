@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the lower drawer of the light wood cabinet",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the handle of the lower drawer",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the position of the lower drawer by pulling it open",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the pink car towards the open lower drawer",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the pink car inside the lower drawer",
+        "start_frame": 240,
+        "end_frame": 283,
+        "duration_seconds": 1.43
+    }
+]

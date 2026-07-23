@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Robot's left arm approaches the black scanner and the right arm approaches the rectangular object.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot's left arm grasps the black scanner and the right arm grasps the rectangular object.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot's left arm picks up the black scanner and the right arm picks up the rectangular object.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot moves the black scanner with its left arm towards the rectangular object held by its right arm, positioning the scanner to scan the rectangular object. The position of the rectangular object relative to the scanner is important for scanning.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Robot uses the black scanner to touch (scan) the rectangular object.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot moves the black scanner away from the rectangular object and moves both objects towards their original placement positions.",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot places the black scanner with its left arm and the rectangular object with its right arm back to their original positions.",
+        "start_frame": 195,
+        "end_frame": 215,
+        "duration_seconds": 0.67
+    }
+]

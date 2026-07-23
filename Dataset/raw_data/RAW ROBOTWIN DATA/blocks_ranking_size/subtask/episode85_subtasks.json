@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach light blue block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position light blue block to above reddish block",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place light blue block on reddish block",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach reddish block and light blue block",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp reddish block and light blue block",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up reddish block and light blue block",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position reddish block and light blue block to the middle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place reddish block and light blue block in the middle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach white block",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp white block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up white block",
+        "start_frame": 420,
+        "end_frame": 435,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position white block to the left end",
+        "start_frame": 435,
+        "end_frame": 450,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place white block on the left end",
+        "start_frame": 450,
+        "end_frame": 469,
+        "duration_seconds": 0.63
+    }
+]

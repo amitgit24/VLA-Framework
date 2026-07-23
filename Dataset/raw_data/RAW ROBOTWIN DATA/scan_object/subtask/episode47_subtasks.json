@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the black scanner with the left arm and the green tea box with the right arm.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the black scanner with the left arm and the green tea box with the right arm.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm and the green tea box with the right arm.",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the green tea box with the right arm for scanning and the black scanner with the left arm towards the green tea box.",
+        "start_frame": 49,
+        "end_frame": 63,
+        "duration_seconds": 0.44
+    },
+    {
+        "subtask": "Touch the green tea box with the black scanner using the left arm to simulate scanning.",
+        "start_frame": 63,
+        "end_frame": 79,
+        "duration_seconds": 0.56
+    },
+    {
+        "subtask": "Move/Position the black scanner with the left arm away from the green tea box and the green tea box with the right arm back towards its initial placement.",
+        "start_frame": 79,
+        "end_frame": 90,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Place the black scanner with the left arm and the green tea box with the right arm back on the table.",
+        "start_frame": 90,
+        "end_frame": 171,
+        "duration_seconds": 0.33
+    }
+]

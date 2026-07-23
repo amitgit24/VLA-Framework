@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the rectangular plastic payment-sign",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign",
+        "start_frame": 30,
+        "end_frame": 63,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Pick up and Move/Position the rectangular plastic payment-sign",
+        "start_frame": 63,
+        "end_frame": 126,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Change the orientation of the rectangular plastic payment-sign (to face the robot/viewer)",
+        "start_frame": 126,
+        "end_frame": 157,
+        "duration_seconds": 1.0
+    }
+]

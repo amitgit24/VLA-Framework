@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Robot moves the first sandwich towards the brown tray",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Robot places the first sandwich into the brown tray",
+        "start_frame": 93,
+        "end_frame": 150,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Robot moves the second sandwich towards the first sandwich in the brown tray",
+        "start_frame": 150,
+        "end_frame": 207,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Robot places the second sandwich on top of the first sandwich in the brown tray",
+        "start_frame": 207,
+        "end_frame": 230,
+        "duration_seconds": 0.77
+    }
+]

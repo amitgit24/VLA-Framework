@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Rubik's Cube: Robot moves towards the Rubik's Cube on the table.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Rubik's Cube: Robot grasps the Rubik's Cube.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Rubik's Cube: Robot lifts the Rubik's Cube and moves it over the black stand.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Rubik's Cube: Robot lowers and releases the Rubik's Cube onto the black stand, which is the designated position.",
+        "start_frame": 90,
+        "end_frame": 140,
+        "duration_seconds": 1.67
+    }
+]

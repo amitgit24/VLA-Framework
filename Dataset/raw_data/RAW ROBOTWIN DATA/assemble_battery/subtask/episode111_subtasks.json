@@ -1,0 +1,122 @@
+[
+    {
+        "subtask": "Both robot arms approach the first two yellow cylindrical cells on the table, one on the left and one on the right, preparing to pick them up.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Both robot arms grasp the first two yellow cylindrical cells from their current positions on the table.",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Both robot arms pick up the grasped yellow cylindrical cells from the table surface.",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Both robot arms carry the first two yellow cylindrical cells towards the slots of the black case located in the center of the table.",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Both robot arms lower and release the first two yellow cylindrical cells into the designated slots within the black case.",
+        "start_frame": 102,
+        "end_frame": 144,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Both robot arms retract from the black case and approach the next two yellow cylindrical cells on the table.",
+        "start_frame": 144,
+        "end_frame": 180,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Both robot arms grasp the second two yellow cylindrical cells from their positions on the table.",
+        "start_frame": 180,
+        "end_frame": 198,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Both robot arms pick up the grasped second set of yellow cylindrical cells.",
+        "start_frame": 198,
+        "end_frame": 222,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Both robot arms carry the second two yellow cylindrical cells towards the empty slots of the black case.",
+        "start_frame": 222,
+        "end_frame": 249,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Both robot arms lower and release the second two yellow cylindrical cells into the designated slots within the black case, adjacent to the previously placed cells.",
+        "start_frame": 249,
+        "end_frame": 294,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Both robot arms retract from the black case and approach the last two yellow cylindrical cells on the table.",
+        "start_frame": 294,
+        "end_frame": 330,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Both robot arms grasp the last two yellow cylindrical cells from their positions on the table.",
+        "start_frame": 330,
+        "end_frame": 348,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Both robot arms pick up the grasped third set of yellow cylindrical cells.",
+        "start_frame": 348,
+        "end_frame": 369,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Both robot arms carry the last two yellow cylindrical cells towards the remaining empty slots of the black case.",
+        "start_frame": 369,
+        "end_frame": 396,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Both robot arms lower and release the last two yellow cylindrical cells into the final two slots of the black case, completing the cell placement.",
+        "start_frame": 396,
+        "end_frame": 444,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "The left robot arm moves towards the black case-top, which is positioned in front of the filled black case.",
+        "start_frame": 444,
+        "end_frame": 480,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "The left robot arm grasps the black case-top.",
+        "start_frame": 480,
+        "end_frame": 495,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "The left robot arm picks up the grasped black case-top.",
+        "start_frame": 495,
+        "end_frame": 516,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "The left robot arm carries the black case-top to position it directly over the black case, preparing to secure the cells.",
+        "start_frame": 516,
+        "end_frame": 546,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "The left robot arm lowers and releases the black case-top onto the black case, securing the assembly of the yellow cylindrical cells.",
+        "start_frame": 546,
+        "end_frame": 1054,
+        "duration_seconds": 1.8
+    }
+]

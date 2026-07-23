@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the Green/White Box with the left arm.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up the Green/White Box with the left arm.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Green/White Box and Place it onto the tray.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach the Golden Fries in red carton box with the right arm.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the Golden Fries in red carton box with the right arm.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Golden Fries in red carton box and Place it onto the tray.",
+        "start_frame": 2,
+        "end_frame": 243,
+        "duration_seconds": 0.01
+    }
+]

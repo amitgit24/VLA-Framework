@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bottle on the left",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Bottle on the left",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position Bottle on the left (towards dustbin with lid)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Bottle in the center",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Bottle in the center",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Bottle in the center (towards dustbin with lid)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Approach Bottle on the right",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp Bottle on the right",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Bottle on the right (towards dustbin with lid)",
+        "start_frame": 4,
+        "end_frame": 664,
+        "duration_seconds": 0.05
+    }
+]

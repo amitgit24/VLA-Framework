@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the block (Starbucks box) with the left arm.",
+        "start_frame": 0,
+        "end_frame": 3,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up the block (Starbucks box) with the left arm.",
+        "start_frame": 3,
+        "end_frame": 6,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position the block (Starbucks box) for transfer.",
+        "start_frame": 6,
+        "end_frame": 9,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Grasp the block (Starbucks box) with the right arm.",
+        "start_frame": 9,
+        "end_frame": 30,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the block (Starbucks box) to the blue pad.",
+        "start_frame": 30,
+        "end_frame": 111,
+        "duration_seconds": 2.73
+    },
+    {
+        "subtask": "Place the block (Starbucks box) onto the blue pad.",
+        "start_frame": 111,
+        "end_frame": 135,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the right arm away from the placement location.",
+        "start_frame": 135,
+        "end_frame": 305,
+        "duration_seconds": 5.67
+    }
+]

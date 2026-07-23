@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the smooth ceramic mug",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the smooth ceramic mug",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "change the smooth ceramic mug's orientation",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the smooth ceramic mug to the metallic rack",
+        "start_frame": 120,
+        "end_frame": 240,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the smooth ceramic mug on the metallic rack",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the metallic rack",
+        "start_frame": 270,
+        "end_frame": 334,
+        "duration_seconds": 2.13
+    }
+]

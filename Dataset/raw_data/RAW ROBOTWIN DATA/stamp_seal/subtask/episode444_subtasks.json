@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red seal",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up the red seal",
+        "start_frame": 51,
+        "end_frame": 81,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the red seal to the white plate",
+        "start_frame": 81,
+        "end_frame": 117,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch the white plate with the red seal",
+        "start_frame": 117,
+        "end_frame": 138,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the red seal away from the white plate",
+        "start_frame": 138,
+        "end_frame": 152,
+        "duration_seconds": 0.46
+    }
+]

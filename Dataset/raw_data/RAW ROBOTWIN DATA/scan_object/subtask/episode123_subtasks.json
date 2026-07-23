@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach (black scanner and blue box)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (black scanner and blue box)",
+        "start_frame": 30,
+        "end_frame": 49,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position (scanner and object for scanning)",
+        "start_frame": 49,
+        "end_frame": 99,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Change (scan object with scanner)",
+        "start_frame": 99,
+        "end_frame": 150,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position (scanner away from object)",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.63
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the alarm clock, located on the lower right of the table.",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Touch the top center of the alarm clock.",
+        "start_frame": 51,
+        "end_frame": 60,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the tool away from the alarm clock.",
+        "start_frame": 60,
+        "end_frame": 82,
+        "duration_seconds": 0.73
+    }
+]

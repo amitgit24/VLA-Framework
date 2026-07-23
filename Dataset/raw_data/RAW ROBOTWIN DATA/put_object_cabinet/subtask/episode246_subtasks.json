@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cabinet drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp cabinet drawer handle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change cabinet drawer position to open",
+        "start_frame": 120,
+        "end_frame": 195,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach open cabinet drawer with phone",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position phone into open cabinet drawer",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place phone in cabinet drawer",
+        "start_frame": 255,
+        "end_frame": 277,
+        "duration_seconds": 0.73
+    }
+]

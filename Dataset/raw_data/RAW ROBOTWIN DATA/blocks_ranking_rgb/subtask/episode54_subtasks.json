@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach and Pick up red block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position and Place red block (defining the leftmost arrangement position)",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach and Pick up green block",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position and Place green block next to red block (defining the middle arrangement position)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach and Pick up blue block",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position and Place blue block next to green block (defining the rightmost arrangement position)",
+        "start_frame": 360,
+        "end_frame": 443,
+        "duration_seconds": 2.77
+    }
+]

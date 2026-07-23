@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach black rectangular stand",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position gripper over black rectangular stand",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Grasp black rectangular stand",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black rectangular stand",
+        "start_frame": 105,
+        "end_frame": 137,
+        "duration_seconds": 1.07
+    }
+]

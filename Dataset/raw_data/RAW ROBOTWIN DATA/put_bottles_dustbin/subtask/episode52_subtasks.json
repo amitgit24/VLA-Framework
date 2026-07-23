@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Red/Black bottle located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp Red/Black bottle.",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Red/Black bottle towards the dustbin.",
+        "start_frame": 96,
+        "end_frame": 126,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red/Black bottle into the dustbin.",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Blue/White bottle located in the center of the table.",
+        "start_frame": 153,
+        "end_frame": 189,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Blue/White bottle.",
+        "start_frame": 189,
+        "end_frame": 213,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Blue/White bottle towards the dustbin.",
+        "start_frame": 213,
+        "end_frame": 267,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Blue/White bottle into the dustbin.",
+        "start_frame": 267,
+        "end_frame": 354,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Approach Yellow object located on the right side of the table.",
+        "start_frame": 354,
+        "end_frame": 441,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Grasp Yellow object.",
+        "start_frame": 441,
+        "end_frame": 495,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position Yellow object towards the dustbin.",
+        "start_frame": 495,
+        "end_frame": 585,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Yellow object into the dustbin.",
+        "start_frame": 585,
+        "end_frame": 658,
+        "duration_seconds": 2.43
+    }
+]

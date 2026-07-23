@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the Cola bottle",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the Cola bottle",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the Cola bottle",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position the Cola bottle towards the Dustbin",
+        "start_frame": 96,
+        "end_frame": 128,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place the Cola bottle into the Dustbin",
+        "start_frame": 128,
+        "end_frame": 150,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach the Yellow bottle",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp the Yellow bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Yellow bottle",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the Dustbin",
+        "start_frame": 225,
+        "end_frame": 251,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the Yellow bottle into the Dustbin",
+        "start_frame": 251,
+        "end_frame": 273,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach the Spotted bottle",
+        "start_frame": 273,
+        "end_frame": 303,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Spotted bottle",
+        "start_frame": 303,
+        "end_frame": 336,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the Spotted bottle",
+        "start_frame": 336,
+        "end_frame": 362,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the Spotted bottle towards the Dustbin",
+        "start_frame": 362,
+        "end_frame": 392,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Spotted bottle into the Dustbin",
+        "start_frame": 392,
+        "end_frame": 441,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Move/Position the arm away from Dustbin",
+        "start_frame": 441,
+        "end_frame": 529,
+        "duration_seconds": 2.93
+    }
+]

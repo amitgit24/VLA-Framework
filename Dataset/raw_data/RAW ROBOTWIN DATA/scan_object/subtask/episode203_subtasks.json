@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Scanner",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach Object",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up Scanner",
+        "start_frame": 19,
+        "end_frame": 54,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Pick up Object",
+        "start_frame": 19,
+        "end_frame": 54,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Move/Position Scanner",
+        "start_frame": 54,
+        "end_frame": 63,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Touch Object with Scanner",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Scanner",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Object",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position Scanner",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Place Scanner",
+        "start_frame": 109,
+        "end_frame": 160,
+        "duration_seconds": 0.34
+    }
+]

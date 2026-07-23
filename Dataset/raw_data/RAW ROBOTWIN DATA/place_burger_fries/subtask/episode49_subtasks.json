@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach (Left arm moves towards the items on the left side of the table)",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Pick up (Left arm grasps and lifts the grey item and the teal/white item cluster)",
+        "start_frame": 105,
+        "end_frame": 122,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position (Left arm carries the grey item and the teal/white item cluster over the tray)",
+        "start_frame": 122,
+        "end_frame": 144,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place (Left arm releases the grey item and the teal/white item cluster onto the tray)",
+        "start_frame": 144,
+        "end_frame": 150,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach (Right arm moves towards the Golden fries in red carton box)",
+        "start_frame": 150,
+        "end_frame": 174,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up (Right arm grasps and lifts the Golden fries in red carton box)",
+        "start_frame": 174,
+        "end_frame": 186,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Right arm carries the Golden fries in red carton box over the tray, next to the previously placed items)",
+        "start_frame": 186,
+        "end_frame": 201,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place (Right arm releases the Golden fries in red carton box onto the tray)",
+        "start_frame": 201,
+        "end_frame": 210,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (Both arms retract from the task area)",
+        "start_frame": 210,
+        "end_frame": 243,
+        "duration_seconds": 1.1
+    }
+]

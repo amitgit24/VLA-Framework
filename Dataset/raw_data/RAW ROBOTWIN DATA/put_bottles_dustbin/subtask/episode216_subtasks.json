@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Mottled Bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Mottled Bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Mottled Bottle",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Mottled Bottle",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "change Lid Position (Open)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Mottled Bottle",
+        "start_frame": 270,
+        "end_frame": 315,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change Lid Position (Close)",
+        "start_frame": 315,
+        "end_frame": 360,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 360,
+        "end_frame": 435,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 435,
+        "end_frame": 465,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up/Move/Position Coca-Cola Bottle",
+        "start_frame": 465,
+        "end_frame": 525,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Lid",
+        "start_frame": 525,
+        "end_frame": 555,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change Lid Position (Open)",
+        "start_frame": 555,
+        "end_frame": 585,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle",
+        "start_frame": 585,
+        "end_frame": 630,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change Lid Position (Close)",
+        "start_frame": 630,
+        "end_frame": 661,
+        "duration_seconds": 1.03
+    }
+]

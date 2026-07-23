@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach light wood cabinet drawer handle",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp light wood cabinet drawer handle",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change light wood cabinet drawer to open position",
+        "start_frame": 99,
+        "end_frame": 180,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Approach beige box",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp beige box",
+        "start_frame": 210,
+        "end_frame": 216,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up beige box",
+        "start_frame": 216,
+        "end_frame": 222,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position beige box to the open drawer",
+        "start_frame": 222,
+        "end_frame": 234,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place beige box inside the drawer",
+        "start_frame": 234,
+        "end_frame": 271,
+        "duration_seconds": 1.23
+    }
+]

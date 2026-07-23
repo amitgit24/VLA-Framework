@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach: Moving towards the purple block (small) in the middle.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Grasping the purple block.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Grasping and lifting the purple block from the middle.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position: Carrying the purple block to the right end of the table.",
+        "start_frame": 60,
+        "end_frame": 129,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Place: Lowering and releasing the purple block at the right end of the table.",
+        "start_frame": 129,
+        "end_frame": 165,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Approach: Moving towards the orange block (medium) at the right end.",
+        "start_frame": 165,
+        "end_frame": 199,
+        "duration_seconds": 1.16
+    },
+    {
+        "subtask": "Grasp: Grasping the orange block.",
+        "start_frame": 199,
+        "end_frame": 219,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up: Grasping and lifting the orange block from the right end.",
+        "start_frame": 219,
+        "end_frame": 249,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Carrying the orange block to the middle of the table.",
+        "start_frame": 249,
+        "end_frame": 319,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Place: Lowering and releasing the orange block in the middle of the table.",
+        "start_frame": 319,
+        "end_frame": 349,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Moving towards the white block (biggest) at the left end.",
+        "start_frame": 349,
+        "end_frame": 399,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp: Grasping the white block.",
+        "start_frame": 399,
+        "end_frame": 420,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up: Grasping and lifting the white block from the left end.",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Carrying the white block towards the left end of the table.",
+        "start_frame": 450,
+        "end_frame": 470,
+        "duration_seconds": 0.67
+    }
+]

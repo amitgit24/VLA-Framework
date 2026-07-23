@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the white and red can with the left gripper",
+        "start_frame": 0,
+        "end_frame": 117,
+        "duration_seconds": 3.9
+    },
+    {
+        "subtask": "Place the white and red can into the blue plastic box",
+        "start_frame": 117,
+        "end_frame": 162,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the red can with the right gripper",
+        "start_frame": 162,
+        "end_frame": 207,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the red can into the blue plastic box",
+        "start_frame": 207,
+        "end_frame": 289,
+        "duration_seconds": 2.73
+    }
+]

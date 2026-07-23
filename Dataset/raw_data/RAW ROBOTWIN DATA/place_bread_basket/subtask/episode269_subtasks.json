@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach (left and right bread items)",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp (left and right bread items)",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up (left and right bread items)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (left bread item to basket)",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (left bread item into basket)",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (left arm retracts)",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position (right bread item to basket)",
+        "start_frame": 147,
+        "end_frame": 180,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place (right bread item into basket)",
+        "start_frame": 180,
+        "end_frame": 201,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position (right arm retracts)",
+        "start_frame": 201,
+        "end_frame": 226,
+        "duration_seconds": 0.83
+    }
+]

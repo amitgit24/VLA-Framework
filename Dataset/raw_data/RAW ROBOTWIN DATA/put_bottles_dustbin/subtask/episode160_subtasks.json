@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the White/Blue patterned bottle on the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the White/Blue patterned bottle from the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the White/Blue patterned bottle towards the dustbin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the White/Blue patterned bottle into the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach the Red capped bottle on the table",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the Red capped bottle from the table",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the Red capped bottle towards the dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the Red capped bottle into the dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the Yellow slotted bottle on the table",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up the Yellow slotted bottle from the table",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the Yellow slotted bottle towards the dustbin",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the Yellow slotted bottle into the dustbin",
+        "start_frame": 5,
+        "end_frame": 654,
+        "duration_seconds": 0.02
+    }
+]

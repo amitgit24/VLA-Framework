@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the bread",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the bread",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the bread towards the brown rectangular box",
+        "start_frame": 99,
+        "end_frame": 135,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the bread into the brown rectangular box",
+        "start_frame": 135,
+        "end_frame": 161,
+        "duration_seconds": 0.5
+    }
+]

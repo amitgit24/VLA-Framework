@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small size block with the left gripper",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Pick up the small size block with the left gripper",
+        "start_frame": 87,
+        "end_frame": 111,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the small size block to the right end",
+        "start_frame": 111,
+        "end_frame": 165,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the small size block on the right end",
+        "start_frame": 165,
+        "end_frame": 201,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the medium size block with the right gripper",
+        "start_frame": 201,
+        "end_frame": 270,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up the medium size block with the right gripper",
+        "start_frame": 270,
+        "end_frame": 294,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the medium size block to the middle position",
+        "start_frame": 294,
+        "end_frame": 318,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the medium size block in the middle position",
+        "start_frame": 318,
+        "end_frame": 345,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the biggest size block with the left gripper",
+        "start_frame": 345,
+        "end_frame": 369,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the biggest size block with the left gripper",
+        "start_frame": 369,
+        "end_frame": 399,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the biggest size block to the left end",
+        "start_frame": 399,
+        "end_frame": 441,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the biggest size block on the left end",
+        "start_frame": 441,
+        "end_frame": 473,
+        "duration_seconds": 1.07
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach yellow box with left arm and black scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp yellow box with left arm and grasp black scanner with right arm",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up yellow box with left arm and pick up black scanner with right arm",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position yellow box with left arm and black scanner with right arm for scanning",
+        "start_frame": 96,
+        "end_frame": 144,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Touch yellow box with black scanner while left arm maintains grasp",
+        "start_frame": 144,
+        "end_frame": 172,
+        "duration_seconds": 0.93
+    }
+]

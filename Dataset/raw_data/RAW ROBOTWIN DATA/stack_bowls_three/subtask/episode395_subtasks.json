@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Left Bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Left Bowl",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Left Bowl",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Left Bowl to Center Bowl",
+        "start_frame": 63,
+        "end_frame": 87,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Left Bowl onto Center Bowl",
+        "start_frame": 87,
+        "end_frame": 120,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 120,
+        "end_frame": 195,
+        "duration_seconds": 2.47
+    },
+    {
+        "subtask": "Approach Right Bowl",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Right Bowl",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Right Bowl",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Right Bowl to Stack",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Right Bowl onto Stack",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Stack",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Stack",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change Stack Position",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Stack",
+        "start_frame": 420,
+        "end_frame": 455,
+        "duration_seconds": 1.17
+    }
+]

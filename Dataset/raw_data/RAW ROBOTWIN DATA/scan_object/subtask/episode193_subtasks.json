@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the green box",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the green box",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the green box",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the black scanner",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the black scanner",
+        "start_frame": 144,
+        "end_frame": 166,
+        "duration_seconds": 0.73
+    }
+]

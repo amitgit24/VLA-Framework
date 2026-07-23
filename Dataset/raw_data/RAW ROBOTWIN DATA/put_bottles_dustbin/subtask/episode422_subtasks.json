@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the Red/Black bottle",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the Red/Black bottle",
+        "start_frame": 15,
+        "end_frame": 60,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the Red/Black bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Red/Black bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Red/Black bottle in the dustbin",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Speckled bottle",
+        "start_frame": 150,
+        "end_frame": 225,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the Speckled bottle",
+        "start_frame": 225,
+        "end_frame": 270,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the Speckled bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Speckled bottle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Speckled bottle in the dustbin",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the Yellow bottle",
+        "start_frame": 390,
+        "end_frame": 510,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the Yellow bottle",
+        "start_frame": 510,
+        "end_frame": 570,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the Yellow bottle",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Yellow bottle in the dustbin",
+        "start_frame": 630,
+        "end_frame": 670,
+        "duration_seconds": 1.33
+    }
+]

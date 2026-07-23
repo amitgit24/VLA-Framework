@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach: Moving towards the stapler area",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position: Positioning the arm directly above the stapler. The position of the stapler is important.",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Touch: Touching the stapler, followed by change: pressing down on the stapler. The stable position of the stapler is important for this action.",
+        "start_frame": 63,
+        "end_frame": 118,
+        "duration_seconds": 1.83
+    }
+]

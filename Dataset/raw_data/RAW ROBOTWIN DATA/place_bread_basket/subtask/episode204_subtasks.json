@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the orange bread located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp: Robot closes its gripper around the orange bread.",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Robot lifts the grasped orange bread from the table.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position: Robot carries the orange bread towards the basket in the center-bottom of the table.",
+        "start_frame": 39,
+        "end_frame": 80,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the orange bread into the basket.",
+        "start_frame": 80,
+        "end_frame": 99,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach: Robot arm moves away from the basket and towards the square pastry located to the right of the basket.",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp: Robot closes its gripper around the square pastry.",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Robot lifts the grasped square pastry from the table.",
+        "start_frame": 129,
+        "end_frame": 140,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position: Robot carries the square pastry towards the basket, which now contains the orange bread.",
+        "start_frame": 140,
+        "end_frame": 162,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the square pastry into the basket, next to the orange bread.",
+        "start_frame": 162,
+        "end_frame": 183,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach: Robot arm moves towards the orange bread, which is now in the basket.",
+        "start_frame": 183,
+        "end_frame": 203,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp: Robot closes its gripper around the orange bread inside the basket.",
+        "start_frame": 203,
+        "end_frame": 215,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up: Robot lifts the grasped orange bread from the basket.",
+        "start_frame": 215,
+        "end_frame": 227,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position: Robot carries the orange bread towards the spot where the square pastry was originally located on the table.",
+        "start_frame": 227,
+        "end_frame": 242,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the orange bread onto the table in the previous location of the square pastry.",
+        "start_frame": 242,
+        "end_frame": 266,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position: Robot retracts its arm to a neutral position, not carrying any object.",
+        "start_frame": 266,
+        "end_frame": 313,
+        "duration_seconds": 1.57
+    }
+]

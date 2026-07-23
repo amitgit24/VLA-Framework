@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach yellow box",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp yellow box",
+        "start_frame": 27,
+        "end_frame": 42,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow box",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow box",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place yellow box",
+        "start_frame": 99,
+        "end_frame": 117,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 117,
+        "end_frame": 150,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.63
+    }
+]

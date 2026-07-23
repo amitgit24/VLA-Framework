@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach black scanner and green box",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp black scanner and green box",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up black scanner and green box",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner and green box for scanning",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch green box with black scanner",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner away from green box",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place green box",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 135,
+        "end_frame": 163,
+        "duration_seconds": 0.5
+    }
+]

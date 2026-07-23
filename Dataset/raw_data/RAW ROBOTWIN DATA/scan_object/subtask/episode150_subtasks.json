@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the green box with the left arm and the black scanner with the right arm. The initial positions of both objects are important for the robot to approach them correctly.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the green box with the left arm and the black scanner with the right arm. The precise position of the objects is crucial for the grippers to close around them effectively.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the green box and the black scanner. The vertical displacement from the surface is the primary goal here.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the green box with the left arm and the black scanner with the right arm to bring them into the correct relative position for scanning. The relative position of the scanner to the green box is important for the scanning operation.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch the green box with the scanning area of the black scanner to perform the scan. The exact contact or close proximity point on the green box and the scanner's orientation are important for a successful scan.",
+        "start_frame": 120,
+        "end_frame": 160,
+        "duration_seconds": 1.33
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Drawer Handle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Drawer Handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change (Open Drawer)",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Object to Drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Object in Drawer",
+        "start_frame": 210,
+        "end_frame": 289,
+        "duration_seconds": 2.63
+    }
+]

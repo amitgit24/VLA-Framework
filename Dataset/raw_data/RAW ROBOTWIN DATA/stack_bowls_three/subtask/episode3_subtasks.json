@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the Right Upper Bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Right Upper Bowl",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the Right Upper Bowl",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the Right Upper Bowl to the center location",
+        "start_frame": 102,
+        "end_frame": 132,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Right Upper Bowl at the center (Base of Stack)",
+        "start_frame": 132,
+        "end_frame": 165,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the Left Bowl",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the Left Bowl",
+        "start_frame": 210,
+        "end_frame": 249,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the Left Bowl",
+        "start_frame": 249,
+        "end_frame": 279,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Left Bowl to stack on the Center Bowl",
+        "start_frame": 279,
+        "end_frame": 315,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the Left Bowl onto the center stack",
+        "start_frame": 315,
+        "end_frame": 345,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Right Lower Bowl",
+        "start_frame": 345,
+        "end_frame": 384,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp the Right Lower Bowl",
+        "start_frame": 384,
+        "end_frame": 414,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Right Lower Bowl",
+        "start_frame": 414,
+        "end_frame": 435,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the Right Lower Bowl to stack on the Center Stack",
+        "start_frame": 435,
+        "end_frame": 459,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the Right Lower Bowl onto the center stack",
+        "start_frame": 459,
+        "end_frame": 486,
+        "duration_seconds": 0.9
+    }
+]

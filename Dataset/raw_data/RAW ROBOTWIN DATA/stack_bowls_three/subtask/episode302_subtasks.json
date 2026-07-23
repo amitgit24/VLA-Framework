@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the upper-left bowl (Bowl 1)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 1 towards Bowl 2 (lower-left bowl) for stacking",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl 1 onto Bowl 2, stacking two bowls at the lower-left position",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the right bowl (Bowl 3)",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl 3 towards the stack of bowls (at lower-left position)",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl 3 onto the existing stack to complete the three-bowl stack at the center of the table",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position away from the stacked bowls",
+        "start_frame": 330,
+        "end_frame": 475,
+        "duration_seconds": 4.83
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach and attempt to pick up red balls from the bin",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Reposition arm over the small trash-bin",
+        "start_frame": 105,
+        "end_frame": 225,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up the small trash-bin",
+        "start_frame": 225,
+        "end_frame": 270,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the small trash-bin to the left",
+        "start_frame": 270,
+        "end_frame": 333,
+        "duration_seconds": 2.1
+    }
+]

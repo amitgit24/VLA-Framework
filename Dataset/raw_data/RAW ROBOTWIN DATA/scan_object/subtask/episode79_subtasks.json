@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red box, which is initially on the table.",
+        "start_frame": 0,
+        "end_frame": 34,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Pick up the red box from its initial position on the table.",
+        "start_frame": 34,
+        "end_frame": 60,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the red box to a new position on the left side of the table.",
+        "start_frame": 60,
+        "end_frame": 114,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the red box onto the table at the new position.",
+        "start_frame": 114,
+        "end_frame": 164,
+        "duration_seconds": 1.67
+    }
+]

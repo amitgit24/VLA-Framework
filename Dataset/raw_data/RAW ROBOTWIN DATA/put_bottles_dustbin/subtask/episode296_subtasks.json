@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the patterned bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the patterned bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the patterned bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the patterned bottle towards the dustbin",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the patterned bottle in the dustbin",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the black/red bottle",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the black/red bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black/red bottle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black/red bottle towards the dustbin",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the black/red bottle in the dustbin",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the yellow container",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the yellow container",
+        "start_frame": 510,
+        "end_frame": 570,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the yellow container",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow container towards the dustbin",
+        "start_frame": 600,
+        "end_frame": 645,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the yellow container in the dustbin",
+        "start_frame": 645,
+        "end_frame": 670,
+        "duration_seconds": 0.83
+    }
+]

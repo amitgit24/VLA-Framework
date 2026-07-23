@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Yellow Block and Scanner",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Yellow Block and Scanner",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Block and Scanner",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch and Change Scanner State",
+        "start_frame": 120,
+        "end_frame": 169,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Robot approaches the left bread and right bread.",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot grasps the left bread and right bread.",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot picks up the left bread and right bread.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot moves the left bread and right bread to position them over the bowl.",
+        "start_frame": 75,
+        "end_frame": 114,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Robot places the left bread and right bread into the bowl.",
+        "start_frame": 114,
+        "end_frame": 150,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Robot approaches the bread in the bowl.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot touches the bread in the bowl to adjust its position.",
+        "start_frame": 180,
+        "end_frame": 231,
+        "duration_seconds": 1.7
+    }
+]

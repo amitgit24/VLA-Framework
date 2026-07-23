@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue car",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Grasp the blue car",
+        "start_frame": 30,
+        "end_frame": 40,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the blue car",
+        "start_frame": 40,
+        "end_frame": 69,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the blue car over the black stand",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the blue car onto the black stand",
+        "start_frame": 90,
+        "end_frame": 139,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the light wood cabinet's drawer to an open position",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Rubik's cube towards the opened light wood cabinet's drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Rubik's cube inside the opened light wood cabinet's drawer",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the robot's left arm away from the opened drawer",
+        "start_frame": 240,
+        "end_frame": 267,
+        "duration_seconds": 0.9
+    }
+]

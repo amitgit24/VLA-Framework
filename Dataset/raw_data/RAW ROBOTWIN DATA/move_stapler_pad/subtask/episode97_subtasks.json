@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Robot approaches the small handheld stapler",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Robot picks up the small handheld stapler",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Robot moves the small handheld stapler towards the mat",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.63
+    }
+]

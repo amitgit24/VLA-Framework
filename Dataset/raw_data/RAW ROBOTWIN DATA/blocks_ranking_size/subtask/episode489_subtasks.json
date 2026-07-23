@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the light green block",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the light green block to the right of the pink block",
+        "start_frame": 63,
+        "end_frame": 174,
+        "duration_seconds": 3.73
+    },
+    {
+        "subtask": "Pick up the pink block",
+        "start_frame": 174,
+        "end_frame": 222,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Place the pink block to the left of the light green block",
+        "start_frame": 222,
+        "end_frame": 303,
+        "duration_seconds": 2.73
+    },
+    {
+        "subtask": "Pick up the white block",
+        "start_frame": 303,
+        "end_frame": 368,
+        "duration_seconds": 2.14
+    },
+    {
+        "subtask": "Place the white block to the left of the pink block",
+        "start_frame": 368,
+        "end_frame": 446,
+        "duration_seconds": 2.6
+    }
+]

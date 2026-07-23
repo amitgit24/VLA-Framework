@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the white paper cup on the table",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the white paper cup",
+        "start_frame": 27,
+        "end_frame": 33,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Pick up the white paper cup",
+        "start_frame": 33,
+        "end_frame": 62,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the white paper cup towards the gray box",
+        "start_frame": 62,
+        "end_frame": 84,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Place the white paper cup on top of the gray box",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the placed object",
+        "start_frame": 96,
+        "end_frame": 138,
+        "duration_seconds": 1.4
+    }
+]

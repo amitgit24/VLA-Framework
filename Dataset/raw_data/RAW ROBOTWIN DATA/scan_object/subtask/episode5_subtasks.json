@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach light blue juice box",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light blue juice box",
+        "start_frame": 60,
+        "end_frame": 66,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area",
+        "start_frame": 60,
+        "end_frame": 66,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up light blue juice box",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position light blue juice box for scanning",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area for scanning",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch light blue juice box with black scanner with blue scanning area",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position light blue juice box away from scanning area",
+        "start_frame": 135,
+        "end_frame": 166,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area away from light blue juice box",
+        "start_frame": 135,
+        "end_frame": 167,
+        "duration_seconds": 1.07
+    }
+]

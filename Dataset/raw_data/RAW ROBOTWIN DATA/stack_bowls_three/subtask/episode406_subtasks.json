@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach, Grasp, and Pick up the bowl on the far right (Bowl 3)",
+        "start_frame": 0,
+        "end_frame": 180,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Move/Position and Place Bowl 3 onto the central bowl (Bowl 2)",
+        "start_frame": 180,
+        "end_frame": 300,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach, Grasp, and Pick up the bowl on the left (Bowl 1)",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position and Place Bowl 1 onto the existing stack (Bowl 2 and 3)",
+        "start_frame": 360,
+        "end_frame": 452,
+        "duration_seconds": 3.07
+    }
+]

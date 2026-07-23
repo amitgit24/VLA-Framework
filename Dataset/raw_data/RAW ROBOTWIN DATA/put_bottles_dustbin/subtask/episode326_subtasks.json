@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow bottle on the table (left side)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards the dustbin",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow bottle in the dustbin",
+        "start_frame": 210,
+        "end_frame": 230,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach Coca-cola bottle on the table (right side)",
+        "start_frame": 230,
+        "end_frame": 260,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Coca-cola bottle",
+        "start_frame": 260,
+        "end_frame": 270,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Coca-cola bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-cola bottle towards the dustbin",
+        "start_frame": 300,
+        "end_frame": 350,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Coca-cola bottle in the dustbin",
+        "start_frame": 350,
+        "end_frame": 360,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Patterned white bottle on the table (right side)",
+        "start_frame": 360,
+        "end_frame": 510,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Grasp Patterned white bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Patterned white bottle",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Patterned white bottle towards the dustbin",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Patterned white bottle in the dustbin",
+        "start_frame": 600,
+        "end_frame": 669,
+        "duration_seconds": 2.3
+    }
+]

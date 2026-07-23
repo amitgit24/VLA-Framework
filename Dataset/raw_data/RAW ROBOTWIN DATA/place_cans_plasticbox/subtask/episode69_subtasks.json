@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach left red can",
+        "start_frame": 30,
+        "end_frame": 63,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp left red can",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up left red can",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move left red can to plastic box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left red can into plastic box",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach right red can",
+        "start_frame": 150,
+        "end_frame": 183,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp right red can",
+        "start_frame": 183,
+        "end_frame": 201,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up right red can",
+        "start_frame": 201,
+        "end_frame": 216,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move right red can to plastic box",
+        "start_frame": 216,
+        "end_frame": 249,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place right red can into plastic box",
+        "start_frame": 249,
+        "end_frame": 282,
+        "duration_seconds": 1.1
+    }
+]

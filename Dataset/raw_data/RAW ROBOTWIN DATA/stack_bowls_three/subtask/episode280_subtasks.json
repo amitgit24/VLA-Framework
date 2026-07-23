@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Bowl 3 located on the bottom right.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl 3 (bottom right).",
+        "start_frame": 30,
+        "end_frame": 86,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Move/Position Bowl 3 above Bowl 2 (center).",
+        "start_frame": 86,
+        "end_frame": 149,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place Bowl 3 onto Bowl 2, initiating the stack.",
+        "start_frame": 149,
+        "end_frame": 183,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Approach Bowl 1 located on the bottom left.",
+        "start_frame": 183,
+        "end_frame": 225,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Pick up Bowl 1 (bottom left).",
+        "start_frame": 225,
+        "end_frame": 267,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position Bowl 1 above the existing stack.",
+        "start_frame": 267,
+        "end_frame": 312,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl 1 onto the stack of two bowls.",
+        "start_frame": 312,
+        "end_frame": 350,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Approach the stacked bowls for final check/adjustment.",
+        "start_frame": 350,
+        "end_frame": 426,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Touch the stack of bowls.",
+        "start_frame": 426,
+        "end_frame": 453,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the arm away from the table.",
+        "start_frame": 453,
+        "end_frame": 495,
+        "duration_seconds": 1.4
+    }
+]

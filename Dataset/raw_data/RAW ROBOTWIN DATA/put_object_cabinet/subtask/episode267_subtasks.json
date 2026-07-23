@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle of the light wood cabinet",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the drawer handle of the light wood cabinet",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer by pulling it open",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the money bill into the open drawer",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the money bill into the drawer",
+        "start_frame": 210,
+        "end_frame": 262,
+        "duration_seconds": 1.73
+    }
+]

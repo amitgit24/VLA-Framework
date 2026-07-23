@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach cabinet drawer handle",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Grasp cabinet drawer handle",
+        "start_frame": 87,
+        "end_frame": 111,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change cabinet drawer position (open)",
+        "start_frame": 111,
+        "end_frame": 162,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach object (remote)",
+        "start_frame": 162,
+        "end_frame": 189,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp object (remote)",
+        "start_frame": 189,
+        "end_frame": 204,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position object (remote) to drawer",
+        "start_frame": 204,
+        "end_frame": 222,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place object (remote) in drawer",
+        "start_frame": 222,
+        "end_frame": 262,
+        "duration_seconds": 1.33
+    }
+]

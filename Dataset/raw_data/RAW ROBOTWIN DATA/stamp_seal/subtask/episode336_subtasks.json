@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the wooden block",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Pick up the wooden block",
+        "start_frame": 48,
+        "end_frame": 84,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the wooden block to the green square",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Touch the green square with the wooden block",
+        "start_frame": 126,
+        "end_frame": 152,
+        "duration_seconds": 0.83
+    }
+]

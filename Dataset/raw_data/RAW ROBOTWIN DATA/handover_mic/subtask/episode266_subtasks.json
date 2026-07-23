@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 60,
+        "end_frame": 102,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach",
+        "start_frame": 102,
+        "end_frame": 150,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp",
+        "start_frame": 150,
+        "end_frame": 177,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place",
+        "start_frame": 177,
+        "end_frame": 222,
+        "duration_seconds": 1.47
+    }
+]

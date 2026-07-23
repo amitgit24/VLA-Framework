@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Yellow Box",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Yellow Box",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Yellow Box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Yellow Box",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red Carton",
+        "start_frame": 150,
+        "end_frame": 174,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Red Carton",
+        "start_frame": 174,
+        "end_frame": 183,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Red Carton",
+        "start_frame": 183,
+        "end_frame": 210,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place Red Carton",
+        "start_frame": 210,
+        "end_frame": 242,
+        "duration_seconds": 1.07
+    }
+]

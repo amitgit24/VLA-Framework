@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach (cracker on the left)",
+        "start_frame": 45,
+        "end_frame": 84,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp (cracker on the left)",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up (cracker on the left)",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position (cracker to the bowl)",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place (cracker into the bowl)",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (cracker in the bowl)",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (cracker in the bowl)",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

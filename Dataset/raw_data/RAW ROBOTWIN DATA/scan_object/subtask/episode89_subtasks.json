@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach yellow box with left arm and scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up yellow box with left arm and scanner with right arm",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position yellow box and scanner for scanning",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch yellow box with scanner",
+        "start_frame": 135,
+        "end_frame": 163,
+        "duration_seconds": 0.93
+    }
+]

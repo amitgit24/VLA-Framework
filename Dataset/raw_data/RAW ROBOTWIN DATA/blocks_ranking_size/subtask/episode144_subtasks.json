@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach light purple block, initially at the right side of the three blocks.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up light purple block.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position light purple block to the rightmost end.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place light purple block at the rightmost end.",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach dark purple block, initially at the left of the light purple block.",
+        "start_frame": 159,
+        "end_frame": 210,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up dark purple block.",
+        "start_frame": 210,
+        "end_frame": 249,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position dark purple block to the middle position.",
+        "start_frame": 249,
+        "end_frame": 300,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place dark purple block at the middle position.",
+        "start_frame": 300,
+        "end_frame": 339,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach yellow block, initially at the leftmost position of the three blocks.",
+        "start_frame": 339,
+        "end_frame": 380,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up yellow block.",
+        "start_frame": 380,
+        "end_frame": 420,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position yellow block to the leftmost end.",
+        "start_frame": 420,
+        "end_frame": 459,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place yellow block at the leftmost end.",
+        "start_frame": 459,
+        "end_frame": 473,
+        "duration_seconds": 0.43
+    }
+]

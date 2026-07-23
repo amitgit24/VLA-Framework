@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Bowl originally located at the bottom right",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.03
+    },
+    {
+        "subtask": "Grasp Bowl originally located at the bottom right",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Bowl originally located at the bottom right",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Bowl towards the center location",
+        "start_frame": 126,
+        "end_frame": 225,
+        "duration_seconds": 3.27
+    },
+    {
+        "subtask": "Place Bowl onto the table at the center location",
+        "start_frame": 225,
+        "end_frame": 246,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach Bowl originally located at the left side of the table",
+        "start_frame": 246,
+        "end_frame": 351,
+        "duration_seconds": 3.47
+    },
+    {
+        "subtask": "Approach Bowl originally located at the left side of the table",
+        "start_frame": 351,
+        "end_frame": 394,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp Bowl originally located at the left side of the table",
+        "start_frame": 394,
+        "end_frame": 402,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up Bowl originally located at the left side of the table",
+        "start_frame": 402,
+        "end_frame": 429,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Bowl towards the stack at the center location",
+        "start_frame": 429,
+        "end_frame": 464,
+        "duration_seconds": 0.4
+    }
+]

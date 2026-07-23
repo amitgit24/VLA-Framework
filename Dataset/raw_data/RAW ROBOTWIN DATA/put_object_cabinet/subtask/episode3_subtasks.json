@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer handle with the robot's left arm.",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's drawer handle with the robot's left arm.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the position of the light wood cabinet's drawer by pulling it open with the robot's left arm.",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the object into the open light wood cabinet's drawer with the robot's right arm.",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the object into the light wood cabinet's drawer with the robot's right arm.",
+        "start_frame": 225,
+        "end_frame": 267,
+        "duration_seconds": 1.4
+    }
+]

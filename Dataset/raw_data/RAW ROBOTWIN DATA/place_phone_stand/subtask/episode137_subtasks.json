@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the coke bottle",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the coke bottle",
+        "start_frame": 39,
+        "end_frame": 84,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the coke bottle towards the service bell",
+        "start_frame": 84,
+        "end_frame": 144,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch the service bell with the coke bottle",
+        "start_frame": 144,
+        "end_frame": 246,
+        "duration_seconds": 3.4
+    }
+]

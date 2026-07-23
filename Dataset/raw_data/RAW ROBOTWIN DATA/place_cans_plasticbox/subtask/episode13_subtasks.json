@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the red cylindrical can on the left",
+        "start_frame": 0,
+        "end_frame": 34,
+        "duration_seconds": 1.16
+    },
+    {
+        "subtask": "Grasp the red cylindrical can on the left",
+        "start_frame": 34,
+        "end_frame": 45,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up the red cylindrical can on the left",
+        "start_frame": 45,
+        "end_frame": 69,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the red cylindrical can to the plastic box",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the red cylindrical can into the plastic box",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach the red cylindrical can on the right",
+        "start_frame": 105,
+        "end_frame": 139,
+        "duration_seconds": 1.16
+    },
+    {
+        "subtask": "Grasp the red cylindrical can on the right",
+        "start_frame": 139,
+        "end_frame": 154,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the red cylindrical can on the right",
+        "start_frame": 154,
+        "end_frame": 174,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the red cylindrical can to the plastic box (on top of the previous can)",
+        "start_frame": 174,
+        "end_frame": 210,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place the red cylindrical can into the plastic box (on top of the previous can)",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the plastic box",
+        "start_frame": 225,
+        "end_frame": 280,
+        "duration_seconds": 1.83
+    }
+]

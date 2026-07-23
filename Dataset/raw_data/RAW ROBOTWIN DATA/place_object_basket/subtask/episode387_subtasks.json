@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the green toy car",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the green toy car",
+        "start_frame": 75,
+        "end_frame": 114,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the green toy car to the orange basket",
+        "start_frame": 114,
+        "end_frame": 147,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the green toy car in the orange basket",
+        "start_frame": 147,
+        "end_frame": 246,
+        "duration_seconds": 3.3
+    }
+]

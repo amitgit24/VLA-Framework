@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach bread (on table)",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position bread towards tray",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place bread into tray",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach bread (in tray)",
+        "start_frame": 150,
+        "end_frame": 234,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position bread away from tray",
+        "start_frame": 255,
+        "end_frame": 313,
+        "duration_seconds": 1.93
+    }
+]

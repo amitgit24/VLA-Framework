@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 73,
+        "duration_seconds": 2.47
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 73,
+        "end_frame": 99,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 99,
+        "end_frame": 111,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position green block to the right end",
+        "start_frame": 111,
+        "end_frame": 126,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place green block at the right end",
+        "start_frame": 126,
+        "end_frame": 147,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 147,
+        "end_frame": 199,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 199,
+        "end_frame": 220,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 220,
+        "end_frame": 232,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position purple block to the middle",
+        "start_frame": 232,
+        "end_frame": 274,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place purple block in the middle",
+        "start_frame": 274,
+        "end_frame": 315,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Approach yellow block",
+        "start_frame": 315,
+        "end_frame": 363,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp yellow block",
+        "start_frame": 363,
+        "end_frame": 381,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 381,
+        "end_frame": 394,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position yellow block to the left end",
+        "start_frame": 394,
+        "end_frame": 408,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Place yellow block at the left end",
+        "start_frame": 408,
+        "end_frame": 420,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move arm away",
+        "start_frame": 420,
+        "end_frame": 470,
+        "duration_seconds": 1.63
+    }
+]

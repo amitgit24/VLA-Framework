@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Blue/White Bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Blue/White Bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Blue/White Bottle towards Dustbin",
+        "start_frame": 60,
+        "end_frame": 111,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place Blue/White Bottle into Dustbin",
+        "start_frame": 111,
+        "end_frame": 135,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 135,
+        "end_frame": 195,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 195,
+        "end_frame": 240,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle towards Dustbin",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Yellow Bottle into Dustbin",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red Bottle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Red Bottle",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Red Bottle Cap",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Red Bottle Cap",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change position of Red Bottle Cap (Uncapping)",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red Bottle and Cap",
+        "start_frame": 450,
+        "end_frame": 527,
+        "duration_seconds": 2.57
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change drawer position to open",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach open drawer with mouse",
+        "start_frame": 165,
+        "end_frame": 204,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move mouse into drawer",
+        "start_frame": 204,
+        "end_frame": 225,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place mouse into drawer",
+        "start_frame": 225,
+        "end_frame": 263,
+        "duration_seconds": 1.27
+    }
+]

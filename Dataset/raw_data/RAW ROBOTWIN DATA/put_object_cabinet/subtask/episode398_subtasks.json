@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer to open",
+        "start_frame": 75,
+        "end_frame": 150,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the pink car to the light wood cabinet's open drawer",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the pink car into the light wood cabinet's open drawer",
+        "start_frame": 210,
+        "end_frame": 273,
+        "duration_seconds": 2.1
+    }
+]

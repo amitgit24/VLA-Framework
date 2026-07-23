@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red box and the scanner",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the red box with the left arm and the scanner with the right arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the red box with the left arm and the scanner with the right arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the red box and the scanner for the scanning action",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Change the state of the red box by scanning it with the scanner",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    }
+]

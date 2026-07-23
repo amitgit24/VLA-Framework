@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach, Grasp, Pick up, Move/Position, and Place the bottom-left bowl at the center location.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.05
+    },
+    {
+        "subtask": "Approach, Grasp, Pick up, Move/Position, and Place the bottom-right bowl onto the center stack.",
+        "start_frame": 1,
+        "end_frame": 3,
+        "duration_seconds": 0.06
+    },
+    {
+        "subtask": "Approach, Grasp, and Pick up the top-right bowl.",
+        "start_frame": 3,
+        "end_frame": 457,
+        "duration_seconds": 0.03
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the red switch",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "change the state of the red switch to on",
+        "start_frame": 24,
+        "end_frame": 69,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Move away from the red switch",
+        "start_frame": 69,
+        "end_frame": 95,
+        "duration_seconds": 0.84
+    }
+]

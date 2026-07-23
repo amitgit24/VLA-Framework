@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the microphone located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the microphone.",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the microphone towards the center/left for hand-off to the second arm.",
+        "start_frame": 30,
+        "end_frame": 105,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the microphone with the second arm to receive the object.",
+        "start_frame": 105,
+        "end_frame": 153,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the microphone into the grasp of the second arm and release it.",
+        "start_frame": 153,
+        "end_frame": 225,
+        "duration_seconds": 2.4
+    }
+]

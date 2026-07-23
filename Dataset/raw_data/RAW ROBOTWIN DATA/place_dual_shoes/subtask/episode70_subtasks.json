@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the white shoe with black stripes",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the white shoe with black stripes",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the white shoe with black stripes towards the cardboard shoe box",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the white shoe with black stripes inside the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the white shoe",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the white shoe",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the white shoe towards the cardboard shoe box",
+        "start_frame": 204,
+        "end_frame": 210,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place the white shoe inside the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 210,
+        "end_frame": 220,
+        "duration_seconds": 0.33
+    }
+]

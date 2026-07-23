@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Eraser (hamburg proxy) on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Eraser (hamburg proxy)",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Eraser (hamburg proxy) over the tray",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Eraser (hamburg proxy) onto the tray",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Fries Box on the right side of the table",
+        "start_frame": 150,
+        "end_frame": 171,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Fries Box",
+        "start_frame": 171,
+        "end_frame": 180,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Fries Box over the tray",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Fries Box onto the tray",
+        "start_frame": 210,
+        "end_frame": 242,
+        "duration_seconds": 1.07
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer handle",
+        "start_frame": 0,
+        "end_frame": 102,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's drawer handle",
+        "start_frame": 102,
+        "end_frame": 119,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "change the light wood cabinet's drawer to open",
+        "start_frame": 119,
+        "end_frame": 155,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the mouse",
+        "start_frame": 155,
+        "end_frame": 207,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Pick up the mouse",
+        "start_frame": 207,
+        "end_frame": 222,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the mouse into the light wood cabinet's open drawer",
+        "start_frame": 222,
+        "end_frame": 242,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place the mouse into the light wood cabinet's open drawer",
+        "start_frame": 242,
+        "end_frame": 272,
+        "duration_seconds": 1.0
+    }
+]

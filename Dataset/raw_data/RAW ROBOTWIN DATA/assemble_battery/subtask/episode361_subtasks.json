@@ -1,0 +1,188 @@
+[
+    {
+        "subtask": "Approach yellow cylindrical cells",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cells",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cells",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cells to black case",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (left arm)",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (right arm)",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (left arm)",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (left arm)",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (left arm)",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case (left arm)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (left arm)",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (right arm)",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right arm)",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right arm)",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case (right arm)",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (right arm)",
+        "start_frame": 360,
+        "end_frame": 375,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (left arm)",
+        "start_frame": 375,
+        "end_frame": 420,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (left arm)",
+        "start_frame": 420,
+        "end_frame": 435,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (left arm)",
+        "start_frame": 435,
+        "end_frame": 450,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case (left arm)",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (left arm)",
+        "start_frame": 480,
+        "end_frame": 495,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (right arm)",
+        "start_frame": 495,
+        "end_frame": 540,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right arm)",
+        "start_frame": 540,
+        "end_frame": 555,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right arm)",
+        "start_frame": 555,
+        "end_frame": 570,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case (right arm)",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case (right arm)",
+        "start_frame": 600,
+        "end_frame": 615,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach black case-top (left arm)",
+        "start_frame": 615,
+        "end_frame": 660,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp black case-top (left arm)",
+        "start_frame": 660,
+        "end_frame": 675,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black case-top (left arm)",
+        "start_frame": 675,
+        "end_frame": 690,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black case-top to black case (left arm)",
+        "start_frame": 690,
+        "end_frame": 720,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place black case-top on black case (left arm)",
+        "start_frame": 720,
+        "end_frame": 1052,
+        "duration_seconds": 0.5
+    }
+]

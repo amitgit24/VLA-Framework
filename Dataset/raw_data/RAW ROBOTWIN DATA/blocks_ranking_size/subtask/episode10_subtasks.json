@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach light blue block",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 45,
+        "end_frame": 50,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 50,
+        "end_frame": 69,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position light blue block to the rightmost end",
+        "start_frame": 69,
+        "end_frame": 114,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place light blue block",
+        "start_frame": 114,
+        "end_frame": 125,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 125,
+        "end_frame": 155,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 155,
+        "end_frame": 159,
+        "duration_seconds": 0.16
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 159,
+        "end_frame": 180,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position purple block to the middle position",
+        "start_frame": 180,
+        "end_frame": 215,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place purple block",
+        "start_frame": 215,
+        "end_frame": 225,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 255,
+        "end_frame": 260,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 260,
+        "end_frame": 279,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position pink block to the leftmost end",
+        "start_frame": 279,
+        "end_frame": 315,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place pink block",
+        "start_frame": 315,
+        "end_frame": 324,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach home position",
+        "start_frame": 324,
+        "end_frame": 448,
+        "duration_seconds": 4.1
+    }
+]

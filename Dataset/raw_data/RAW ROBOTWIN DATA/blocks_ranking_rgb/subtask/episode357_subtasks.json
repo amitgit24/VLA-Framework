@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Red block, located far right, to initiate repositioning",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 90,
+        "end_frame": 110,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Red block to a temporary middle location",
+        "start_frame": 110,
+        "end_frame": 159,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Place Red block at the temporary middle location",
+        "start_frame": 159,
+        "end_frame": 176,
+        "duration_seconds": 0.54
+    },
+    {
+        "subtask": "Approach Green block, located right of the Red block",
+        "start_frame": 176,
+        "end_frame": 230,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 230,
+        "end_frame": 249,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position Green block to a temporary far right storage position",
+        "start_frame": 249,
+        "end_frame": 290,
+        "duration_seconds": 1.34
+    },
+    {
+        "subtask": "Place Green block at the temporary far right position",
+        "start_frame": 290,
+        "end_frame": 309,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach Blue block, located far left, to move it to the final right position",
+        "start_frame": 309,
+        "end_frame": 360,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 360,
+        "end_frame": 380,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Blue block to the final right position",
+        "start_frame": 380,
+        "end_frame": 410,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Blue block at the final right position (R)",
+        "start_frame": 410,
+        "end_frame": 429,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach Red block, located in the middle, to prepare moving it to the final left position (L)",
+        "start_frame": 429,
+        "end_frame": 453,
+        "duration_seconds": 0.77
+    }
+]

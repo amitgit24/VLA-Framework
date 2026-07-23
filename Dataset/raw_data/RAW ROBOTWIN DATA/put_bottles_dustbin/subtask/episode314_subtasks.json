@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach (Red/Black bottle)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Red/Black bottle)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Red/Black bottle)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Red/Black bottle towards dustbin) and Place (Lid/Accessory object)",
+        "start_frame": 90,
+        "end_frame": 240,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Approach (Yellow caged bottle)",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Yellow caged bottle) and Approach (Lid/Accessory object)",
+        "start_frame": 300,
+        "end_frame": 390,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up (Yellow caged bottle) and Grasp (Lid/Accessory object)",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Yellow caged bottle and Lid/Accessory object) towards dustbin",
+        "start_frame": 420,
+        "end_frame": 540,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach (Clear/Blue bottle)",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Clear/Blue bottle)",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Clear/Blue bottle)",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Clear/Blue bottle) towards dustbin and handling (Lid/Accessory object)",
+        "start_frame": 630,
+        "end_frame": 781,
+        "duration_seconds": 4.03
+    }
+]

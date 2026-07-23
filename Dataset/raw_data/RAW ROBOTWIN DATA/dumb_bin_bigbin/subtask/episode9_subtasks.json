@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the trash bin with the right arm",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch the content inside the trash bin with the right arm",
+        "start_frame": 45,
+        "end_frame": 144,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Approach the trash bin with the left arm",
+        "start_frame": 144,
+        "end_frame": 225,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp the trash bin with the left arm",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the trash bin with the left arm",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the trash bin to the left",
+        "start_frame": 255,
+        "end_frame": 325,
+        "duration_seconds": 2.33
+    }
+]

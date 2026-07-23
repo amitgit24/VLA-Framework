@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach small block on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp small block",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up small block",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position small block to the right of the medium (green) block",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place small block next to the medium (green) block on the right",
+        "start_frame": 225,
+        "end_frame": 270,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach big (purple) block on the left side of the table",
+        "start_frame": 270,
+        "end_frame": 375,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp big (purple) block",
+        "start_frame": 375,
+        "end_frame": 393,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up big (purple) block",
+        "start_frame": 393,
+        "end_frame": 411,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position big (purple) block to the left of the medium (green) block",
+        "start_frame": 411,
+        "end_frame": 441,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place big (purple) block next to the medium (green) block on the left",
+        "start_frame": 441,
+        "end_frame": 463,
+        "duration_seconds": 0.73
+    }
+]

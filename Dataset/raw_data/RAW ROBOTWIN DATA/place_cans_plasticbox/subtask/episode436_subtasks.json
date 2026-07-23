@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red cylindrical can from the left",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place the left red cylindrical can into the plastic box",
+        "start_frame": 84,
+        "end_frame": 147,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the red cylindrical can from the right",
+        "start_frame": 147,
+        "end_frame": 189,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the right red cylindrical can into the plastic box",
+        "start_frame": 189,
+        "end_frame": 288,
+        "duration_seconds": 3.3
+    }
+]

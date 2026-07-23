@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach (Bottom-Right Bowl)",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Grasp (Bottom-Right Bowl)",
+        "start_frame": 48,
+        "end_frame": 84,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Pick up (Bottom-Right Bowl)",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position (Bottom-Right Bowl) to Center-Left Bowl position",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (Bottom-Right Bowl) onto Center-Left Bowl",
+        "start_frame": 126,
+        "end_frame": 150,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach (Top-Right Bowl)",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Top-Right Bowl)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Pick up (Top-Right Bowl)",
+        "start_frame": 240,
+        "end_frame": 264,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position (Top-Right Bowl) to stack position",
+        "start_frame": 264,
+        "end_frame": 308,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place (Top-Right Bowl) onto stack",
+        "start_frame": 308,
+        "end_frame": 336,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position (Robot arm) away from workspace",
+        "start_frame": 336,
+        "end_frame": 486,
+        "duration_seconds": 5.0
+    }
+]

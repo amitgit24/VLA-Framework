@@ -1,0 +1,116 @@
+[
+    {
+        "subtask": "Approach the medium block (yellow) in the middle",
+        "start_frame": 0,
+        "end_frame": 40,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp the medium block (yellow)",
+        "start_frame": 40,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up the medium block (yellow)",
+        "start_frame": 63,
+        "end_frame": 70,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position the medium block (yellow) to its adjusted middle position",
+        "start_frame": 70,
+        "end_frame": 96,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place the medium block (yellow) in the middle",
+        "start_frame": 96,
+        "end_frame": 102,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Release the medium block (yellow)",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach the small block (teal) on the right",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the small block (teal)",
+        "start_frame": 153,
+        "end_frame": 175,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up the small block (teal)",
+        "start_frame": 175,
+        "end_frame": 187,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the small block (teal) to the right end",
+        "start_frame": 187,
+        "end_frame": 213,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the small block (teal) on the right end, next to the medium block",
+        "start_frame": 213,
+        "end_frame": 223,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Release the small block (teal)",
+        "start_frame": 223,
+        "end_frame": 245,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach the big block (red) on the left",
+        "start_frame": 245,
+        "end_frame": 273,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the big block (red)",
+        "start_frame": 273,
+        "end_frame": 282,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the big block (red)",
+        "start_frame": 282,
+        "end_frame": 294,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the big block (red) to the left end",
+        "start_frame": 294,
+        "end_frame": 321,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the big block (red) on the left end, next to the medium block",
+        "start_frame": 321,
+        "end_frame": 331,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Release the big block (red)",
+        "start_frame": 331,
+        "end_frame": 342,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the arm to a resting position",
+        "start_frame": 342,
+        "end_frame": 466,
+        "duration_seconds": 4.1
+    }
+]

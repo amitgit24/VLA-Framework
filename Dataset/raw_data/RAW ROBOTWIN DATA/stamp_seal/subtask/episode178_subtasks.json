@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the seal",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the seal",
+        "start_frame": 60,
+        "end_frame": 80,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move the seal to the Pink plate",
+        "start_frame": 80,
+        "end_frame": 104,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the seal on the Pink plate",
+        "start_frame": 104,
+        "end_frame": 140,
+        "duration_seconds": 1.2
+    }
+]

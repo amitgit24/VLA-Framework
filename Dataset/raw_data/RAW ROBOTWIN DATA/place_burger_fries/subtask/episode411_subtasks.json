@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the green/white box (hamburg) on the left side and the red fries carton on the right side",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp the green/white box (hamburg) using the left arm and Grasp the red fries carton using the right arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the green/white box (hamburg) towards the center of the tray",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the green/white box (hamburg) onto the tray",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the red fries carton towards the center of the tray",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the red fries carton onto the tray",
+        "start_frame": 1,
+        "end_frame": 242,
+        "duration_seconds": 0.02
+    }
+]

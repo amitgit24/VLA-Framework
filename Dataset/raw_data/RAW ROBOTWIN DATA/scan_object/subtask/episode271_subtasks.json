@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area: The robot's right arm moves towards the black scanner, which is in its initial position on the table.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach box: The robot's left arm moves towards the box, which is in its initial position on the table.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area: The robot's right gripper closes around the black scanner at its current position.",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp box: The robot's left gripper closes around the box at its current position.",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area: The robot's right arm lifts the grasped black scanner from the table surface.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up box: The robot's left arm lifts the grasped box from the table surface.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area: The robot's right arm carries the black scanner towards the box, positioning it for scanning. The box held by the left arm is the target area for the scanner.",
+        "start_frame": 60,
+        "end_frame": 135,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Touch box: The robot's right arm brings the black scanner into contact with the box, which is held by the left arm, to perform the scan. The position of the box is crucial for this contact.",
+        "start_frame": 135,
+        "end_frame": 166,
+        "duration_seconds": 1.03
+    }
+]

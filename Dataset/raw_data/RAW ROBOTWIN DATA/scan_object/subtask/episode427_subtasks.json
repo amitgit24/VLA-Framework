@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Black Scanner",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach Red Cube",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Black Scanner",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp Red Cube",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up Black Scanner",
+        "start_frame": 45,
+        "end_frame": 51,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up Red Cube",
+        "start_frame": 45,
+        "end_frame": 51,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position Black Scanner to Red Cube",
+        "start_frame": 51,
+        "end_frame": 81,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red Cube for Scanning",
+        "start_frame": 51,
+        "end_frame": 81,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch Red Cube with Black Scanner",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Black Scanner away from Red Cube",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red Cube to original position",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red Cube",
+        "start_frame": 120,
+        "end_frame": 132,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place Black Scanner",
+        "start_frame": 132,
+        "end_frame": 144,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach (Retract left arm)",
+        "start_frame": 144,
+        "end_frame": 168,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach (Retract right arm)",
+        "start_frame": 144,
+        "end_frame": 168,
+        "duration_seconds": 0.8
+    }
+]

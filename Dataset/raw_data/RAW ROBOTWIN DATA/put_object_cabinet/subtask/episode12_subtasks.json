@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp the drawer handle",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Change the drawer position to open",
+        "start_frame": 102,
+        "end_frame": 201,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Move/Position the object (blue car) into the drawer",
+        "start_frame": 201,
+        "end_frame": 261,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the object (blue car) into the drawer",
+        "start_frame": 261,
+        "end_frame": 290,
+        "duration_seconds": 0.97
+    }
+]

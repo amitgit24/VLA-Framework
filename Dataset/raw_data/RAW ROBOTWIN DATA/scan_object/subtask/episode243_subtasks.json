@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner with left arm and object with right arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner with left arm and object with right arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black scanner with left arm and object with right arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner towards object while object is held by right arm",
+        "start_frame": 60,
+        "end_frame": 114,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Touch object with black scanner to scan it",
+        "start_frame": 114,
+        "end_frame": 141,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position black scanner away from object",
+        "start_frame": 141,
+        "end_frame": 169,
+        "duration_seconds": 0.93
+    }
+]

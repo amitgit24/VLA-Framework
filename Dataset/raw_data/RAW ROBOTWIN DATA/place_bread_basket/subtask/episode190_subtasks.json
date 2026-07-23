@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot hands approach the cracker on the left and right sides of the table.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach: Robot arm approaches the cracker on the left.",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp: Robot grasps the cracker on the left.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot picks up the cracker.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot moves the cracker from the left side of the table to above the basket. The cracker is moved from its initial position to over the basket.",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place: Robot places the cracker into the basket. The cracker is placed inside the basket.",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.63
+    }
+]

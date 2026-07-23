@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the microphone with rounded mesh head using the left arm.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up the microphone with rounded mesh head using the left arm.",
+        "start_frame": 30,
+        "end_frame": 41,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the microphone with rounded mesh head using the left arm towards the right arm.",
+        "start_frame": 41,
+        "end_frame": 63,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach the microphone with rounded mesh head with the right arm for transfer.",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the microphone with rounded mesh head using the right arm.",
+        "start_frame": 90,
+        "end_frame": 104,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Place/Release the microphone with rounded mesh head using the left arm and Move/Position it with the right arm to complete the transfer.",
+        "start_frame": 104,
+        "end_frame": 223,
+        "duration_seconds": 3.97
+    }
+]

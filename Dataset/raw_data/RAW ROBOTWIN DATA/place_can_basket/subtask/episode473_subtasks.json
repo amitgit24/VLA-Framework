@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the coke can",
+        "start_frame": 0,
+        "end_frame": 26,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Pick up the coke can",
+        "start_frame": 26,
+        "end_frame": 51,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move the coke can to the basket",
+        "start_frame": 51,
+        "end_frame": 135,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place the coke can in the basket",
+        "start_frame": 135,
+        "end_frame": 164,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach the basket",
+        "start_frame": 164,
+        "end_frame": 195,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up the basket",
+        "start_frame": 195,
+        "end_frame": 264,
+        "duration_seconds": 2.3
+    }
+]

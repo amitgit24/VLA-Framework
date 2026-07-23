@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the bun",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the bun",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the bun",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bun to the cup",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the bun into the cup",
+        "start_frame": 225,
+        "end_frame": 317,
+        "duration_seconds": 3.07
+    }
+]

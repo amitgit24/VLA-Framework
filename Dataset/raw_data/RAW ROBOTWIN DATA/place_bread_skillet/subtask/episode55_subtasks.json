@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach bread with left arm and skillet with right arm",
+        "start_frame": 0,
+        "end_frame": 17,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Pick up bread with left arm",
+        "start_frame": 17,
+        "end_frame": 33,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up skillet with right arm",
+        "start_frame": 33,
+        "end_frame": 47,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move bread over the skillet",
+        "start_frame": 47,
+        "end_frame": 60,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Place bread into the skillet",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Hold final position",
+        "start_frame": 84,
+        "end_frame": 169,
+        "duration_seconds": 2.83
+    }
+]

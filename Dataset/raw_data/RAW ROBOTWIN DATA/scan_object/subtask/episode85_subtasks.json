@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach yellow cube and white scanner",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp and pick up yellow cube and white scanner",
+        "start_frame": 33,
+        "end_frame": 75,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position yellow cube and white scanner for scanning",
+        "start_frame": 75,
+        "end_frame": 117,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Touch yellow cube with white scanner",
+        "start_frame": 117,
+        "end_frame": 144,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position yellow cube and white scanner away",
+        "start_frame": 144,
+        "end_frame": 165,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place yellow cube and white scanner",
+        "start_frame": 165,
+        "end_frame": 191,
+        "duration_seconds": 0.87
+    }
+]

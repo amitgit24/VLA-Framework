@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach golden cube",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp golden cube",
+        "start_frame": 21,
+        "end_frame": 36,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 51,
+        "end_frame": 66,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up golden cube",
+        "start_frame": 66,
+        "end_frame": 81,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black scanner",
+        "start_frame": 81,
+        "end_frame": 96,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position golden cube",
+        "start_frame": 96,
+        "end_frame": 108,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 108,
+        "end_frame": 117,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Touch golden cube",
+        "start_frame": 117,
+        "end_frame": 126,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 126,
+        "end_frame": 135,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position golden cube",
+        "start_frame": 135,
+        "end_frame": 144,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 144,
+        "end_frame": 153,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place golden cube",
+        "start_frame": 153,
+        "end_frame": 163,
+        "duration_seconds": 0.33
+    }
+]

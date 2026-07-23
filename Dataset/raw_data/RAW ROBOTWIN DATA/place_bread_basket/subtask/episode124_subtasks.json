@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach orange",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp orange",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up orange",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position orange to container",
+        "start_frame": 135,
+        "end_frame": 195,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Change position of toast by pressing orange onto it",
+        "start_frame": 195,
+        "end_frame": 255,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place orange onto toast in container",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach home position (robot arm retracts)",
+        "start_frame": 285,
+        "end_frame": 310,
+        "duration_seconds": 0.83
+    }
+]

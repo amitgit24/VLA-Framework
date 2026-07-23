@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Scanner",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Scanner",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Scanner",
+        "start_frame": 48,
+        "end_frame": 75,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Red Box",
+        "start_frame": 75,
+        "end_frame": 114,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Red Box",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Scanner",
+        "start_frame": 144,
+        "end_frame": 172,
+        "duration_seconds": 0.93
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach cracker, moving towards the cracker located on the table.",
+        "start_frame": 33,
+        "end_frame": 84,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp cracker, closing gripper around the cracker.",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up cracker, lifting the cracker from the table.",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position cracker, carrying the cracker to the target container. The position of the container is important.",
+        "start_frame": 114,
+        "end_frame": 147,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place cracker, lowering and releasing the cracker into the container. The position inside the container is important.",
+        "start_frame": 147,
+        "end_frame": 167,
+        "duration_seconds": 0.3
+    }
+]

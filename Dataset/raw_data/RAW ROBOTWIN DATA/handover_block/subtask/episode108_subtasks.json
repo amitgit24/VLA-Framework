@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 3,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp Red block by Left Arm",
+        "start_frame": 3,
+        "end_frame": 9,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position Red block for transfer",
+        "start_frame": 9,
+        "end_frame": 12,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Grasp Red block by Right Arm",
+        "start_frame": 12,
+        "end_frame": 18,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change Red block grasp from Left Arm to Right Arm",
+        "start_frame": 18,
+        "end_frame": 23,
+        "duration_seconds": 0.14
+    },
+    {
+        "subtask": "Move/Position Red block to Blue pad",
+        "start_frame": 23,
+        "end_frame": 24,
+        "duration_seconds": 0.06
+    },
+    {
+        "subtask": "Place Red block onto Blue pad",
+        "start_frame": 24,
+        "end_frame": 27,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Approach (Right Arm retreats)",
+        "start_frame": 27,
+        "end_frame": 285,
+        "duration_seconds": 8.57
+    }
+]

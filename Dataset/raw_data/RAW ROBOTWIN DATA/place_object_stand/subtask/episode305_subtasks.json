@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach remote control",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp remote control",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up remote control",
+        "start_frame": 69,
+        "end_frame": 78,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position remote control to stand",
+        "start_frame": 78,
+        "end_frame": 105,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place remote control on stand",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arm away",
+        "start_frame": 120,
+        "end_frame": 139,
+        "duration_seconds": 0.63
+    }
+]

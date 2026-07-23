@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the Yellow cup/glass located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the Yellow cup/glass.",
+        "start_frame": 27,
+        "end_frame": 42,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Yellow cup/glass towards the off-screen dustbin.",
+        "start_frame": 42,
+        "end_frame": 114,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Place the Yellow cup/glass into the dustbin.",
+        "start_frame": 114,
+        "end_frame": 120,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle located on the right side of the table.",
+        "start_frame": 120,
+        "end_frame": 186,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle.",
+        "start_frame": 186,
+        "end_frame": 210,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the off-screen dustbin.",
+        "start_frame": 210,
+        "end_frame": 345,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin.",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach the Speckled Water bottle located in the center-right of the table.",
+        "start_frame": 360,
+        "end_frame": 435,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the Speckled Water bottle.",
+        "start_frame": 435,
+        "end_frame": 465,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Speckled Water bottle towards the off-screen dustbin.",
+        "start_frame": 465,
+        "end_frame": 615,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place the Speckled Water bottle into the dustbin.",
+        "start_frame": 615,
+        "end_frame": 660,
+        "duration_seconds": 1.5
+    }
+]

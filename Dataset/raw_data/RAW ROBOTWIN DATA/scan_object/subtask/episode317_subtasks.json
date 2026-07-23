@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach scanner (left arm) and green box (right arm)",
+        "start_frame": 19,
+        "end_frame": 36,
+        "duration_seconds": 0.54
+    },
+    {
+        "subtask": "Grasp scanner (left arm) and green box (right arm)",
+        "start_frame": 36,
+        "end_frame": 45,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up scanner (left arm) and green box (right arm)",
+        "start_frame": 45,
+        "end_frame": 64,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position scanner (left arm) towards green box (held by right arm)",
+        "start_frame": 64,
+        "end_frame": 75,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Touch green box (held by right arm) with scanner (held by left arm)",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner (left arm) away from green box (held by right arm)",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place scanner (left arm) and green box (right arm)",
+        "start_frame": 120,
+        "end_frame": 174,
+        "duration_seconds": 0.5
+    }
+]

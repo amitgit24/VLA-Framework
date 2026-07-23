@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 84,
+        "end_frame": 93,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 93,
+        "end_frame": 114,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position purple block to the right end",
+        "start_frame": 114,
+        "end_frame": 174,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place purple block",
+        "start_frame": 174,
+        "end_frame": 195,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach orange block",
+        "start_frame": 195,
+        "end_frame": 249,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp orange block",
+        "start_frame": 249,
+        "end_frame": 264,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up orange block",
+        "start_frame": 264,
+        "end_frame": 275,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position orange block to the middle",
+        "start_frame": 275,
+        "end_frame": 324,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place orange block",
+        "start_frame": 324,
+        "end_frame": 348,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position robot arm to home",
+        "start_frame": 348,
+        "end_frame": 467,
+        "duration_seconds": 3.93
+    }
+]

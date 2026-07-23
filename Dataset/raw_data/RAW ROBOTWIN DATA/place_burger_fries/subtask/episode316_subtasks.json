@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Hamburg and Golden fries",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Hamburg and Golden fries",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Hamburg and Golden fries towards the tray",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Hamburg on the tray",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Golden fries for placement on the tray",
+        "start_frame": 144,
+        "end_frame": 195,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place Golden fries on the tray",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arms away from the tray",
+        "start_frame": 225,
+        "end_frame": 243,
+        "duration_seconds": 0.6
+    }
+]

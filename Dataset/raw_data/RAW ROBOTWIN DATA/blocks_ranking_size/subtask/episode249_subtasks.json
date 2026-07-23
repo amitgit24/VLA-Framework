@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach small size block with left gripper",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up small size block with left gripper",
+        "start_frame": 45,
+        "end_frame": 105,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position small size block",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place small size block on the table",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach medium size block with left gripper",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up medium size block with left gripper",
+        "start_frame": 195,
+        "end_frame": 234,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position medium size block to the left of the small size block",
+        "start_frame": 234,
+        "end_frame": 264,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place medium size block on the table",
+        "start_frame": 264,
+        "end_frame": 300,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach biggest size block with right gripper",
+        "start_frame": 300,
+        "end_frame": 345,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up biggest size block with right gripper",
+        "start_frame": 345,
+        "end_frame": 390,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position biggest size block to the left of the medium size block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place biggest size block on the table",
+        "start_frame": 420,
+        "end_frame": 460,
+        "duration_seconds": 1.33
+    }
+]

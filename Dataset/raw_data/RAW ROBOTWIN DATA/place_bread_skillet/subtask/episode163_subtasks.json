@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "pick up the bread",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "grasp the skillet",
+        "start_frame": 63,
+        "end_frame": 114,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "place the bread into the skillet",
+        "start_frame": 114,
+        "end_frame": 162,
+        "duration_seconds": 1.6
+    }
+]

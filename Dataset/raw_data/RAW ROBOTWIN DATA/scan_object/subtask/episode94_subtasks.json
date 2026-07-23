@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach scanner",
+        "start_frame": 0,
+        "end_frame": 31,
+        "duration_seconds": 1.06
+    },
+    {
+        "subtask": "Pick up scanner",
+        "start_frame": 31,
+        "end_frame": 39,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Approach cardboard box",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up cardboard box",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position scanner to cardboard box",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Touch cardboard box with scanner",
+        "start_frame": 84,
+        "end_frame": 94,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position cardboard box to initial position",
+        "start_frame": 94,
+        "end_frame": 120,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Place cardboard box",
+        "start_frame": 120,
+        "end_frame": 124,
+        "duration_seconds": 0.16
+    },
+    {
+        "subtask": "Move/Position scanner to initial position",
+        "start_frame": 124,
+        "end_frame": 150,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Place scanner",
+        "start_frame": 150,
+        "end_frame": 176,
+        "duration_seconds": 0.16
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Robot arm approaches the square bread.",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Grasp: Robot grasps the square bread.",
+        "start_frame": 87,
+        "end_frame": 117,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot lifts the square bread.",
+        "start_frame": 117,
+        "end_frame": 144,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position: Robot moves the square bread towards the white/orange tray.",
+        "start_frame": 144,
+        "end_frame": 180,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the square bread into the white/orange tray, next to the round bread.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Robot adjusts its gripper position to grasp the square bread again, which is now inside the tray.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the square bread from inside the white/orange tray.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot lifts the square bread from the white/orange tray.",
+        "start_frame": 270,
+        "end_frame": 317,
+        "duration_seconds": 1.57
+    }
+]

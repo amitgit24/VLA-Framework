@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Black Bottle",
+        "start_frame": 0,
+        "end_frame": 150,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Grasp Black Bottle",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Black Bottle",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Black Bottle",
+        "start_frame": 270,
+        "end_frame": 345,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Black Bottle",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Patterned Bottle",
+        "start_frame": 360,
+        "end_frame": 450,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Patterned Bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Patterned Bottle",
+        "start_frame": 480,
+        "end_frame": 525,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Patterned Bottle",
+        "start_frame": 525,
+        "end_frame": 600,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Patterned Bottle",
+        "start_frame": 600,
+        "end_frame": 659,
+        "duration_seconds": 1.97
+    }
+]

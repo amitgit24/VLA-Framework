@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small cyan block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the small cyan block",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the small cyan block to the bottom right corner",
+        "start_frame": 63,
+        "end_frame": 162,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Place the small cyan block",
+        "start_frame": 162,
+        "end_frame": 195,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the medium orange block",
+        "start_frame": 195,
+        "end_frame": 252,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Pick up the medium orange block",
+        "start_frame": 252,
+        "end_frame": 279,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the medium orange block to be to the left of the cyan block",
+        "start_frame": 279,
+        "end_frame": 309,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the medium orange block",
+        "start_frame": 309,
+        "end_frame": 342,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the large pink block",
+        "start_frame": 342,
+        "end_frame": 369,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the large pink block",
+        "start_frame": 369,
+        "end_frame": 405,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the large pink block to the leftmost position",
+        "start_frame": 405,
+        "end_frame": 438,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the large pink block",
+        "start_frame": 438,
+        "end_frame": 472,
+        "duration_seconds": 1.13
+    }
+]

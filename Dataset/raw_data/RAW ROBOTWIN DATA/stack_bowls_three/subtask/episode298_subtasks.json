@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach right bowl.",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Grasp right bowl.",
+        "start_frame": 84,
+        "end_frame": 103,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position right bowl to a temporary off-screen location.",
+        "start_frame": 103,
+        "end_frame": 153,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Approach top left bowl.",
+        "start_frame": 153,
+        "end_frame": 225,
+        "duration_seconds": 2.37
+    },
+    {
+        "subtask": "Grasp top left bowl.",
+        "start_frame": 225,
+        "end_frame": 241,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position top left bowl towards the bottom center bowl (stacking base).",
+        "start_frame": 241,
+        "end_frame": 315,
+        "duration_seconds": 2.43
+    },
+    {
+        "subtask": "Place top left bowl onto the bottom center bowl.",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach the previously moved bowl (right bowl) at the temporary location.",
+        "start_frame": 330,
+        "end_frame": 361,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp the previously moved bowl.",
+        "start_frame": 361,
+        "end_frame": 397,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the grasped bowl towards the existing stack.",
+        "start_frame": 397,
+        "end_frame": 430,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the grasped bowl onto the stack of two bowls.",
+        "start_frame": 430,
+        "end_frame": 450,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach (retreat from the stacked bowls).",
+        "start_frame": 450,
+        "end_frame": 484,
+        "duration_seconds": 1.13
+    }
+]

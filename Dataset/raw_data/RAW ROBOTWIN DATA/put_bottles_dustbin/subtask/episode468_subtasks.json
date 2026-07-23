@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the Clear water bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Clear water bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Clear water bottle towards the dustbin",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the Clear water bottle in the dustbin",
+        "start_frame": 150,
+        "end_frame": 225,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the Yellow bottle",
+        "start_frame": 225,
+        "end_frame": 345,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the Yellow bottle",
+        "start_frame": 345,
+        "end_frame": 405,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the dustbin",
+        "start_frame": 405,
+        "end_frame": 526,
+        "duration_seconds": 4.03
+    }
+]

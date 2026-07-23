@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer of the light wood cabinet with the left arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer with the left arm.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the position of the drawer by pulling it open with the left arm.",
+        "start_frame": 105,
+        "end_frame": 174,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move the Rubik's Cube with the right arm towards the open drawer.",
+        "start_frame": 174,
+        "end_frame": 225,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the Rubik's Cube into the open drawer with the right arm.",
+        "start_frame": 225,
+        "end_frame": 266,
+        "duration_seconds": 1.36
+    }
+]

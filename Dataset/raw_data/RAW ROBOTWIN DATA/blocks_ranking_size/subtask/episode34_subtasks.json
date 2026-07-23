@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach smallest green block",
+        "start_frame": 0,
+        "end_frame": 135,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Grasp smallest green block",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up smallest green block",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position smallest green block",
+        "start_frame": 180,
+        "end_frame": 255,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place smallest green block",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach largest green block",
+        "start_frame": 300,
+        "end_frame": 375,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp largest green block",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up largest green block",
+        "start_frame": 405,
+        "end_frame": 465,
+        "duration_seconds": 2.0
+    }
+]

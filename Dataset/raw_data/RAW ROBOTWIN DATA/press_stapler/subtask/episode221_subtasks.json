@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach (Stapler)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Arm above Stapler)",
+        "start_frame": 45,
+        "end_frame": 66,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch (Stapler)",
+        "start_frame": 66,
+        "end_frame": 84,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "change (Stapler state via pressing)",
+        "start_frame": 84,
+        "end_frame": 117,
+        "duration_seconds": 1.1
+    }
+]

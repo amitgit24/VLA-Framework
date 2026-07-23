@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (rightmost bowl)",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 3 towards Bowl 2 (center bowl)",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place Bowl 3 onto Bowl 2",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Bowl 1 (leftmost bowl)",
+        "start_frame": 126,
+        "end_frame": 234,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Bowl 1 towards the stack",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl 1 (resulting in misalignment next to the stack)",
+        "start_frame": 285,
+        "end_frame": 333,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the stacked bowls (Bowl 2 and Bowl 3) for correction/movement",
+        "start_frame": 333,
+        "end_frame": 375,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the stacked bowls (Bowl 2 and Bowl 3)",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped stacked bowls",
+        "start_frame": 405,
+        "end_frame": 462,
+        "duration_seconds": 1.9
+    }
+]

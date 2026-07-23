@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach and pick up the red object from the bin",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Move the red object away from the bin",
+        "start_frame": 84,
+        "end_frame": 192,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Approach and pick up the small trash bin",
+        "start_frame": 192,
+        "end_frame": 279,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Move the small trash bin to the left to dump its contents",
+        "start_frame": 279,
+        "end_frame": 355,
+        "duration_seconds": 2.53
+    }
+]

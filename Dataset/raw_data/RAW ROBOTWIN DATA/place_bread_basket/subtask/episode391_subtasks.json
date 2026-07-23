@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach bread roll",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp bread roll",
+        "start_frame": 60,
+        "end_frame": 66,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up bread roll",
+        "start_frame": 66,
+        "end_frame": 75,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position bread roll",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 84,
+        "end_frame": 90,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position sandwich",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place bread roll",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place sandwich",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach",
+        "start_frame": 150,
+        "end_frame": 229,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,116 @@
+[
+    {
+        "subtask": "Approach clear/blue water bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp clear/blue water bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up clear/blue water bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position clear/blue water bottle towards dustbin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place clear/blue water bottle into dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change Dustbin lid",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change Dustbin lid",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Yellow/Gold bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Yellow/Gold bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up Yellow/Gold bottle",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Yellow/Gold bottle towards dustbin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change Dustbin lid",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Yellow/Gold bottle into dustbin",
+        "start_frame": 6,
+        "end_frame": 7,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change Dustbin lid",
+        "start_frame": 6,
+        "end_frame": 666,
+        "duration_seconds": 0.01
+    }
+]

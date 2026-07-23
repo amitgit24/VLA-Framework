@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach (beige box)",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up (beige box)",
+        "start_frame": 39,
+        "end_frame": 64,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach (black scanner with blue scanning area)",
+        "start_frame": 64,
+        "end_frame": 90,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Pick up (black scanner with blue scanning area)",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position (black scanner with blue scanning area to beige box)",
+        "start_frame": 109,
+        "end_frame": 124,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch (beige box with black scanner with blue scanning area)",
+        "start_frame": 124,
+        "end_frame": 132,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position (black scanner with blue scanning area back to original position)",
+        "start_frame": 132,
+        "end_frame": 153,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place (black scanner with blue scanning area)",
+        "start_frame": 153,
+        "end_frame": 159,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position (beige box to original position)",
+        "start_frame": 159,
+        "end_frame": 162,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Place (beige box)",
+        "start_frame": 162,
+        "end_frame": 163,
+        "duration_seconds": 0.03
+    }
+]

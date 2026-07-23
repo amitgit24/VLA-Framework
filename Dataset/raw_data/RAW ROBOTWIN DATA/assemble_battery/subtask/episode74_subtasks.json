@@ -1,0 +1,410 @@
+[
+    {
+        "subtask": "Left arm approaches first yellow cylindrical cell.",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Right arm approaches second yellow cylindrical cell.",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Left arm grasps first yellow cylindrical cell.",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps second yellow cylindrical cell.",
+        "start_frame": 54,
+        "end_frame": 66,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Left arm picks up first yellow cylindrical cell.",
+        "start_frame": 66,
+        "end_frame": 84,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Right arm picks up second yellow cylindrical cell.",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions first yellow cylindrical cell to black case.",
+        "start_frame": 99,
+        "end_frame": 117,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Right arm moves/positions second yellow cylindrical cell to black case.",
+        "start_frame": 117,
+        "end_frame": 135,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Left arm places first yellow cylindrical cell into black case.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm places second yellow cylindrical cell into black case.",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Both arms move away from black case.",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches third yellow cylindrical cell.",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm approaches fourth yellow cylindrical cell.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps third yellow cylindrical cell.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps fourth yellow cylindrical cell.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up third yellow cylindrical cell.",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm picks up fourth yellow cylindrical cell.",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions third yellow cylindrical cell to black case.",
+        "start_frame": 270,
+        "end_frame": 285,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves/positions fourth yellow cylindrical cell to black case.",
+        "start_frame": 285,
+        "end_frame": 300,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm places third yellow cylindrical cell into black case.",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm places fourth yellow cylindrical cell into black case.",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Both arms move away from black case.",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches fifth yellow cylindrical cell.",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm approaches sixth yellow cylindrical cell.",
+        "start_frame": 360,
+        "end_frame": 375,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps fifth yellow cylindrical cell.",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps sixth yellow cylindrical cell.",
+        "start_frame": 390,
+        "end_frame": 405,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up fifth yellow cylindrical cell.",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm picks up sixth yellow cylindrical cell.",
+        "start_frame": 420,
+        "end_frame": 435,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions fifth yellow cylindrical cell to black case.",
+        "start_frame": 435,
+        "end_frame": 450,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves/positions sixth yellow cylindrical cell to black case.",
+        "start_frame": 450,
+        "end_frame": 465,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm places fifth yellow cylindrical cell into black case.",
+        "start_frame": 465,
+        "end_frame": 480,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm places sixth yellow cylindrical cell into black case.",
+        "start_frame": 480,
+        "end_frame": 495,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Both arms move away from black case.",
+        "start_frame": 495,
+        "end_frame": 510,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches black case-top.",
+        "start_frame": 510,
+        "end_frame": 525,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps black case-top.",
+        "start_frame": 525,
+        "end_frame": 540,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up black case-top.",
+        "start_frame": 540,
+        "end_frame": 555,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions black case-top to black case.",
+        "start_frame": 555,
+        "end_frame": 585,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places black case-top on black case.",
+        "start_frame": 585,
+        "end_frame": 600,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves away from black case.",
+        "start_frame": 600,
+        "end_frame": 615,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches black case-top for adjustment.",
+        "start_frame": 615,
+        "end_frame": 630,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps black case-top for adjustment.",
+        "start_frame": 630,
+        "end_frame": 645,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up black case-top slightly for adjustment.",
+        "start_frame": 645,
+        "end_frame": 660,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions black case-top for adjustment.",
+        "start_frame": 660,
+        "end_frame": 675,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm places black case-top on black case (re-adjustment).",
+        "start_frame": 675,
+        "end_frame": 690,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves away from black case-top.",
+        "start_frame": 690,
+        "end_frame": 705,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm approaches a black block on the right.",
+        "start_frame": 705,
+        "end_frame": 720,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps the black block.",
+        "start_frame": 720,
+        "end_frame": 735,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm picks up the black block.",
+        "start_frame": 735,
+        "end_frame": 750,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves/positions the black block.",
+        "start_frame": 750,
+        "end_frame": 765,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm places the black block.",
+        "start_frame": 765,
+        "end_frame": 780,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves away from the black block.",
+        "start_frame": 780,
+        "end_frame": 795,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches a black block at the bottom center.",
+        "start_frame": 795,
+        "end_frame": 810,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps the black block.",
+        "start_frame": 810,
+        "end_frame": 825,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up the black block.",
+        "start_frame": 825,
+        "end_frame": 840,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions the black block.",
+        "start_frame": 840,
+        "end_frame": 855,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm places the black block.",
+        "start_frame": 855,
+        "end_frame": 870,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves away from the black block.",
+        "start_frame": 870,
+        "end_frame": 885,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm approaches another black block on the right.",
+        "start_frame": 885,
+        "end_frame": 900,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps the black block.",
+        "start_frame": 900,
+        "end_frame": 915,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm picks up the black block.",
+        "start_frame": 915,
+        "end_frame": 930,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves/positions the black block.",
+        "start_frame": 930,
+        "end_frame": 945,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm places the black block.",
+        "start_frame": 945,
+        "end_frame": 960,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm moves away from the black block.",
+        "start_frame": 960,
+        "end_frame": 975,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm approaches another black block on the left.",
+        "start_frame": 975,
+        "end_frame": 990,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm grasps the black block.",
+        "start_frame": 990,
+        "end_frame": 1005,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up the black block.",
+        "start_frame": 1005,
+        "end_frame": 1020,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves/positions the black block.",
+        "start_frame": 1020,
+        "end_frame": 1035,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm places the black block.",
+        "start_frame": 1035,
+        "end_frame": 1049,
+        "duration_seconds": 0.46
+    }
+]

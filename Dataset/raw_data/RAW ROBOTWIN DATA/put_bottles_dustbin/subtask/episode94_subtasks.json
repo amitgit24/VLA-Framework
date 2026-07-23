@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the crumpled bottle on the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up the crumpled bottle from the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the crumbled bottle towards the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the crumpled bottle in the dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle on the table",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle from the table",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the dustbin",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle in the dustbin",
+        "start_frame": 5,
+        "end_frame": 588,
+        "duration_seconds": 0.01
+    }
+]

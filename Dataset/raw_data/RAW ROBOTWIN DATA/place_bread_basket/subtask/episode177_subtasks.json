@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach sandwich in tray",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up sandwich from tray",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position sandwich",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place sandwich into tray",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach long bread on table",
+        "start_frame": 180,
+        "end_frame": 228,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up long bread from table",
+        "start_frame": 228,
+        "end_frame": 270,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position long bread over tray",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place long bread onto sandwich in tray",
+        "start_frame": 300,
+        "end_frame": 313,
+        "duration_seconds": 0.43
+    }
+]

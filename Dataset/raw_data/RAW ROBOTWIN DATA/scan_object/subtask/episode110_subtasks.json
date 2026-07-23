@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the black scanner with blue scanning area and the object from their initial positions on the table",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the object from its initial position on the table",
+        "start_frame": 21,
+        "end_frame": 54,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the object",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp the black scanner with blue scanning area from its initial position on the table",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black scanner with blue scanning area",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area towards the object held by the other arm, preparing for scan",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the object with the black scanner with blue scanning area to perform the scan",
+        "start_frame": 135,
+        "end_frame": 169,
+        "duration_seconds": 1.13
+    }
+]

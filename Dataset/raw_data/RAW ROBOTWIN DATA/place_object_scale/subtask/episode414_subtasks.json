@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the stapler",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Pick up the stapler",
+        "start_frame": 33,
+        "end_frame": 60,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the stapler to the electronic scale",
+        "start_frame": 60,
+        "end_frame": 102,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the stapler on the electronic scale",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move away from the electronic scale",
+        "start_frame": 126,
+        "end_frame": 141,
+        "duration_seconds": 0.5
+    }
+]

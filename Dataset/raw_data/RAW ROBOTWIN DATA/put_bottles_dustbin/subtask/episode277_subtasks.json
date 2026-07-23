@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 23,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 23,
+        "end_frame": 47,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 47,
+        "end_frame": 84,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to dustbin",
+        "start_frame": 84,
+        "end_frame": 122,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place Yellow bottle into dustbin",
+        "start_frame": 122,
+        "end_frame": 141,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Red bottle",
+        "start_frame": 141,
+        "end_frame": 165,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Red bottle",
+        "start_frame": 165,
+        "end_frame": 189,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up Red bottle",
+        "start_frame": 189,
+        "end_frame": 225,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position Red bottle to dustbin",
+        "start_frame": 225,
+        "end_frame": 270,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Red bottle into dustbin",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Speckled bottle",
+        "start_frame": 330,
+        "end_frame": 420,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Speckled bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Speckled bottle",
+        "start_frame": 450,
+        "end_frame": 495,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Speckled bottle to dustbin",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Speckled bottle into dustbin",
+        "start_frame": 525,
+        "end_frame": 652,
+        "duration_seconds": 4.23
+    }
+]

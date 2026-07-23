@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "approach stapler",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "pick_up stapler",
+        "start_frame": 33,
+        "end_frame": 63,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "move_position stapler",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "place stapler on scale",
+        "start_frame": 96,
+        "end_frame": 144,
+        "duration_seconds": 1.6
+    }
+]

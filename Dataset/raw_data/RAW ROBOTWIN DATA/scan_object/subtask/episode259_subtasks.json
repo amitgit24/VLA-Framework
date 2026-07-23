@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Robot approaches the wooden box with the left arm and the black scanner with blue scanning area with the right arm.",
+        "start_frame": 0,
+        "end_frame": 50,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Left arm grasps the wooden box.",
+        "start_frame": 50,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left arm picks up the wooden box.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right arm grasps the black scanner with blue scanning area.",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm picks up the black scanner with blue scanning area.",
+        "start_frame": 84,
+        "end_frame": 95,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm moves the black scanner with blue scanning area towards the wooden box, which is held by the left arm.",
+        "start_frame": 95,
+        "end_frame": 120,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Right arm touches the black scanner with blue scanning area to the wooden box held by the left arm to scan it.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves the black scanner with blue scanning area away from the wooden box.",
+        "start_frame": 150,
+        "end_frame": 160,
+        "duration_seconds": 0.33
+    }
+]

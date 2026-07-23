@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Robot's right arm approaches the handle of the light wood cabinet's drawer.",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Robot's right arm grasps the handle of the light wood cabinet's drawer.",
+        "start_frame": 72,
+        "end_frame": 84,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot's right arm pulls and opens the light wood cabinet's drawer.",
+        "start_frame": 84,
+        "end_frame": 177,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Robot's left arm, carrying the black object, moves the object towards the opening of the light wood cabinet's drawer.",
+        "start_frame": 177,
+        "end_frame": 210,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Robot's left arm places the black object into the light wood cabinet's drawer.",
+        "start_frame": 210,
+        "end_frame": 277,
+        "duration_seconds": 1.0
+    }
+]

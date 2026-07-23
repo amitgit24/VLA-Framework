@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up black scanner",
+        "start_frame": 30,
+        "end_frame": 36,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach blue box",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp blue box",
+        "start_frame": 51,
+        "end_frame": 60,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up blue box",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position blue box for scanning",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner for scanning",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch blue box with black scanner",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner away from blue box",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner to placement area",
+        "start_frame": 135,
+        "end_frame": 144,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 144,
+        "end_frame": 156,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position blue box to placement area",
+        "start_frame": 156,
+        "end_frame": 168,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place blue box",
+        "start_frame": 168,
+        "end_frame": 181,
+        "duration_seconds": 0.43
+    }
+]

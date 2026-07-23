@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the seal",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the seal",
+        "start_frame": 63,
+        "end_frame": 99,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the seal over the plate",
+        "start_frame": 99,
+        "end_frame": 126,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Touch the plate with the seal",
+        "start_frame": 126,
+        "end_frame": 145,
+        "duration_seconds": 0.63
+    }
+]

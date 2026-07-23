@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow bottle on the table",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards dustbin",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow bottle in the dustbin",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach White/blue patterned bottle on the table",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp White/blue patterned bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up White/blue patterned bottle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position White/blue patterned bottle towards dustbin",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place White/blue patterned bottle in the dustbin",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red/black Soda bottle on the table",
+        "start_frame": 390,
+        "end_frame": 480,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Red/black Soda bottle",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Red/black Soda bottle",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red/black Soda bottle towards dustbin",
+        "start_frame": 570,
+        "end_frame": 630,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Red/black Soda bottle in the dustbin",
+        "start_frame": 630,
+        "end_frame": 665,
+        "duration_seconds": 1.17
+    }
+]

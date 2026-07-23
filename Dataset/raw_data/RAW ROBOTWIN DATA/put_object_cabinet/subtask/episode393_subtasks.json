@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the gray puck",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change drawer position by opening it",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the gray puck",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the gray puck into the drawer",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the gray puck inside the drawer",
+        "start_frame": 225,
+        "end_frame": 270,
+        "duration_seconds": 1.5
+    }
+]

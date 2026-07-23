@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the left blue bowl with brown trim",
+        "start_frame": 0,
+        "end_frame": 102,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Move/Position the left blue bowl with brown trim to a new location on the table",
+        "start_frame": 102,
+        "end_frame": 159,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Pick up the right blue bowl with brown trim",
+        "start_frame": 159,
+        "end_frame": 249,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the right blue bowl with brown trim on top of the left bowl",
+        "start_frame": 249,
+        "end_frame": 307,
+        "duration_seconds": 1.93
+    }
+]

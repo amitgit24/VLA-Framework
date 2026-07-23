@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Red Block",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Red Block",
+        "start_frame": 27,
+        "end_frame": 60,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Red Block",
+        "start_frame": 60,
+        "end_frame": 135,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Red Block",
+        "start_frame": 135,
+        "end_frame": 186,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position Red Block",
+        "start_frame": 186,
+        "end_frame": 240,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Red Block",
+        "start_frame": 240,
+        "end_frame": 282,
+        "duration_seconds": 1.4
+    }
+]

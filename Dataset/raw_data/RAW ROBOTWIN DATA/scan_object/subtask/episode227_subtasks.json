@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach scanner and object (milk carton)",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp scanner and object (milk carton)",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up scanner and object (milk carton)",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position scanner and object (milk carton) for scanning",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch object (milk carton) with scanner",
+        "start_frame": 60,
+        "end_frame": 81,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position scanner and object (milk carton) after scanning",
+        "start_frame": 81,
+        "end_frame": 105,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place scanner and object (milk carton)",
+        "start_frame": 105,
+        "end_frame": 177,
+        "duration_seconds": 0.5
+    }
+]

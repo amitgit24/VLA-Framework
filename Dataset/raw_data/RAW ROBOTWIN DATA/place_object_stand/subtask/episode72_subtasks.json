@@ -1,0 +1,14 @@
+[
+    {
+        "subtask": "Approach the small cube, positioning the gripper above it. The initial position of the small cube is important as it's the target for the approach.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the small cube. The small cube's position under the gripper is critical for successful grasping.",
+        "start_frame": 90,
+        "end_frame": 139,
+        "duration_seconds": 1.63
+    }
+]

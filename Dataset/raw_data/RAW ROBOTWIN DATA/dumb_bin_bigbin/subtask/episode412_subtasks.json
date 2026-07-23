@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the cup",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the cup",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move the cup to the bin",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Dump the contents of the cup into the bin",
+        "start_frame": 90,
+        "end_frame": 165,
+        "duration_seconds": 2.5
+    }
+]

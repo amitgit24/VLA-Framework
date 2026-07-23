@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach yellow cube and black scanner",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp yellow cube",
+        "start_frame": 39,
+        "end_frame": 48,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 48,
+        "end_frame": 63,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cube and black scanner for scanning",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch yellow cube with black scanner",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner away from yellow cube",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cube and black scanner to original positions",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place yellow cube",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arms to idle position",
+        "start_frame": 150,
+        "end_frame": 192,
+        "duration_seconds": 1.4
+    }
+]

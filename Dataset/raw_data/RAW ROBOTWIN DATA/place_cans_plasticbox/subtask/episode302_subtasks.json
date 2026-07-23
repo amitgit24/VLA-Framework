@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red can on the left",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the red can on the left",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the red can to the blue box",
+        "start_frame": 93,
+        "end_frame": 138,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the red can in the blue box",
+        "start_frame": 138,
+        "end_frame": 168,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the can on the right",
+        "start_frame": 168,
+        "end_frame": 192,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the can on the right",
+        "start_frame": 192,
+        "end_frame": 219,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the can to the blue box",
+        "start_frame": 219,
+        "end_frame": 245,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the can in the blue box",
+        "start_frame": 245,
+        "end_frame": 289,
+        "duration_seconds": 1.43
+    }
+]

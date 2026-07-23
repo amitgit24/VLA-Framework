@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small pink block",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the small pink block",
+        "start_frame": 63,
+        "end_frame": 111,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position the small pink block to the right end",
+        "start_frame": 111,
+        "end_frame": 150,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the small pink block on the right end",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the medium green block",
+        "start_frame": 180,
+        "end_frame": 228,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the medium green block",
+        "start_frame": 228,
+        "end_frame": 273,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the medium green block to the middle",
+        "start_frame": 273,
+        "end_frame": 303,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the medium green block in the middle",
+        "start_frame": 303,
+        "end_frame": 333,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the large magenta block",
+        "start_frame": 333,
+        "end_frame": 381,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the large magenta block",
+        "start_frame": 381,
+        "end_frame": 426,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the large magenta block to the left end",
+        "start_frame": 426,
+        "end_frame": 447,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the large magenta block on the left end",
+        "start_frame": 447,
+        "end_frame": 466,
+        "duration_seconds": 0.63
+    }
+]

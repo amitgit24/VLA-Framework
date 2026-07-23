@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach left and right toasts",
+        "start_frame": 15,
+        "end_frame": 60,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp left and right toasts",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left and right toasts to the basket",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left and right toasts in the basket",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach toast in the basket",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp toast in the basket",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.63
+    }
+]

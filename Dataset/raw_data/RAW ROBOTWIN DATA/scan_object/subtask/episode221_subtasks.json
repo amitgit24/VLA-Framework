@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the black scanner with the left arm and the light blue box with the right arm.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm and the light blue box with the right arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped black scanner and light blue box closer for the scanning operation. The position is important as the objects need to be in close proximity for scanning.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the light blue box with the black scanner to perform the scan. The position is important for the scanner to interact with the object.",
+        "start_frame": 120,
+        "end_frame": 170,
+        "duration_seconds": 1.67
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch drawer handle",
+        "start_frame": 60,
+        "end_frame": 64,
+        "duration_seconds": 0.16
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 64,
+        "end_frame": 75,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Change drawer position (open)",
+        "start_frame": 75,
+        "end_frame": 165,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position object",
+        "start_frame": 0,
+        "end_frame": 207,
+        "duration_seconds": 6.9
+    },
+    {
+        "subtask": "Place object",
+        "start_frame": 207,
+        "end_frame": 240,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position (retract arms)",
+        "start_frame": 240,
+        "end_frame": 280,
+        "duration_seconds": 1.33
+    }
+]

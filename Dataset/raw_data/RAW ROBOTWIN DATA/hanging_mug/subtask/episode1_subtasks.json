@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the smooth ceramic mug with the left arm",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the smooth ceramic mug with the left arm",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the smooth ceramic mug with the left arm",
+        "start_frame": 51,
+        "end_frame": 66,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change the orientation of the smooth ceramic mug with the left arm",
+        "start_frame": 66,
+        "end_frame": 120,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position the smooth ceramic mug with the left arm for transfer",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the smooth ceramic mug with the right arm",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the smooth ceramic mug with the right arm",
+        "start_frame": 204,
+        "end_frame": 231,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the smooth ceramic mug into the right arm's grasp from the left arm",
+        "start_frame": 231,
+        "end_frame": 245,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the smooth ceramic mug to the metallic rack with the right arm",
+        "start_frame": 245,
+        "end_frame": 300,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the smooth ceramic mug on the metallic rack with smooth finish with the right arm",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    }
+]

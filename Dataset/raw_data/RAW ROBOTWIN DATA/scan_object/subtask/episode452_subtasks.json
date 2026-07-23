@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach square_lid with left arm and black_scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp square_lid with left arm and black_scanner with right arm",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up square_lid with left arm and black_scanner with right arm",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black_scanner to square_lid",
+        "start_frame": 96,
+        "end_frame": 135,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Touch square_lid with black_scanner",
+        "start_frame": 135,
+        "end_frame": 162,
+        "duration_seconds": 0.9
+    }
+]

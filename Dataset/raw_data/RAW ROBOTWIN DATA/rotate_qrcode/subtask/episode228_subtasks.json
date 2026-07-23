@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the rectangular plastic payment-sign, which is lying flat on the table.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the rectangular plastic payment-sign to raise it and rotate it so the qr-code faces the viewer. The new orientation (qr-code facing the viewer) and the raised height are the critical final position.",
+        "start_frame": 75,
+        "end_frame": 151,
+        "duration_seconds": 2.53
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the hamburg on the table using the left arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp and Pick up the hamburg using the left arm",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the hamburg over the tray using the left arm",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the hamburg onto the tray using the left arm",
+        "start_frame": 126,
+        "end_frame": 135,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach the Golden fries using the right arm",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp and Pick up the Golden fries using the right arm",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Golden fries over the tray using the right arm",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Golden fries onto the tray using the right arm",
+        "start_frame": 210,
+        "end_frame": 241,
+        "duration_seconds": 1.03
+    }
+]

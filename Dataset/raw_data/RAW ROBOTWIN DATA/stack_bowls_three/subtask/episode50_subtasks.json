@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the bowl located on the bottom right.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the bowl on the bottom right.",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the grasped bowl towards the center stacking location.",
+        "start_frame": 75,
+        "end_frame": 126,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the bowl at the center, forming the base of the stack.",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the bowl located on the top right.",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the bowl on the top right.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped bowl towards the center stack.",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the bowl onto the existing stack at the center.",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the bowl located on the left.",
+        "start_frame": 300,
+        "end_frame": 336,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the bowl on the left.",
+        "start_frame": 336,
+        "end_frame": 363,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the grasped bowl towards the center stack.",
+        "start_frame": 363,
+        "end_frame": 405,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the bowl on top of the stack.",
+        "start_frame": 405,
+        "end_frame": 448,
+        "duration_seconds": 1.43
+    }
+]

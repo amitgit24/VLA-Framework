@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the orange bottle",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the orange bottle",
+        "start_frame": 27,
+        "end_frame": 63,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the orange bottle",
+        "start_frame": 63,
+        "end_frame": 111,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "change the position of the pink alarm clock",
+        "start_frame": 111,
+        "end_frame": 177,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "change the position of the yellow bottle",
+        "start_frame": 177,
+        "end_frame": 247,
+        "duration_seconds": 2.33
+    }
+]

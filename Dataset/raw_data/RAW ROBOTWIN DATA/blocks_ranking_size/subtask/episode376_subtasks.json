@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach small_block",
+        "start_frame": 0,
+        "end_frame": 114,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Pick up small_block",
+        "start_frame": 114,
+        "end_frame": 159,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position small_block",
+        "start_frame": 159,
+        "end_frame": 204,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place small_block",
+        "start_frame": 204,
+        "end_frame": 261,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach large_block",
+        "start_frame": 261,
+        "end_frame": 300,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up large_block",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position large_block",
+        "start_frame": 330,
+        "end_frame": 369,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place large_block",
+        "start_frame": 369,
+        "end_frame": 462,
+        "duration_seconds": 3.1
+    }
+]

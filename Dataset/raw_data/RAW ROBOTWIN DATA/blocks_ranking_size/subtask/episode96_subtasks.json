@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach medium green block (initially middle-right)",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp medium green block (at middle-right position)",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up medium green block (from middle-right position)",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position medium green block to the far right end (next to small white block)",
+        "start_frame": 138,
+        "end_frame": 174,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place medium green block (at the far right end)",
+        "start_frame": 174,
+        "end_frame": 228,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach large purple block (initially middle-left)",
+        "start_frame": 228,
+        "end_frame": 324,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Grasp large purple block (at middle-left position)",
+        "start_frame": 324,
+        "end_frame": 348,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up large purple block (from middle-left position)",
+        "start_frame": 348,
+        "end_frame": 378,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position large purple block to the far left end",
+        "start_frame": 378,
+        "end_frame": 420,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place large purple block (at the far left end)",
+        "start_frame": 420,
+        "end_frame": 457,
+        "duration_seconds": 1.23
+    }
+]

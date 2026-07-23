@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach wrapped hamburger (light brown top) on the left side",
+        "start_frame": 0,
+        "end_frame": 4,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Grasp wrapped hamburger (light brown top)",
+        "start_frame": 4,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position wrapped hamburger (light brown top) over the tray",
+        "start_frame": 6,
+        "end_frame": 15,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place wrapped hamburger (light brown top) on the tray",
+        "start_frame": 15,
+        "end_frame": 16,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Approach Golden fries in red carton box on the right side",
+        "start_frame": 16,
+        "end_frame": 19,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp Golden fries in red carton box",
+        "start_frame": 19,
+        "end_frame": 21,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box over the tray",
+        "start_frame": 21,
+        "end_frame": 25,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Place Golden fries in red carton box on the tray",
+        "start_frame": 25,
+        "end_frame": 27,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position robot arms away from the tray",
+        "start_frame": 27,
+        "end_frame": 245,
+        "duration_seconds": 7.23
+    }
+]

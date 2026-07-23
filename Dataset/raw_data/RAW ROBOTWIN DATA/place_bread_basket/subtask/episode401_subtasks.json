@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach orange-colored bun: Robot arm approaches the 'orange-colored bun' located on the table. Its position on the table is important for accurate grasping.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp orange-colored bun: Robot gripper grasps the 'orange-colored bun' from its position on the table.",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up orange-colored bun: Robot lifts the 'orange-colored bun' from the table.",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position orange-colored bun: Robot carries the 'orange-colored bun' to position it over the 'white cup'. The cup's location is the target area.",
+        "start_frame": 60,
+        "end_frame": 93,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place orange-colored bun: Robot lowers and releases the 'orange-colored bun' into the 'white cup'. The object is placed inside the cup.",
+        "start_frame": 93,
+        "end_frame": 150,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach square layered cake: Robot arm moves towards the 'square layered cake' located on the table. Its position on the table is important for accurate grasping.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp square layered cake: Robot gripper grasps the 'square layered cake' from its position on the table.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up square layered cake: Robot lifts the 'square layered cake' from the table.",
+        "start_frame": 225,
+        "end_frame": 245,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position square layered cake: Robot carries the 'square layered cake' to position it over the 'white cup'. The cup's location is the target area, which already contains the 'orange-colored bun'.",
+        "start_frame": 245,
+        "end_frame": 285,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place square layered cake: Robot lowers and releases the 'square layered cake' into the 'white cup'. The object is placed inside the cup, next to the 'orange-colored bun'.",
+        "start_frame": 285,
+        "end_frame": 317,
+        "duration_seconds": 1.07
+    }
+]

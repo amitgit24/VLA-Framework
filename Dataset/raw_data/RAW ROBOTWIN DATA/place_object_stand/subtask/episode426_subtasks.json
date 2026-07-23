@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Stapler",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Stapler",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Stapler",
+        "start_frame": 69,
+        "end_frame": 81,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position Stapler to black box",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Stapler on black box",
+        "start_frame": 90,
+        "end_frame": 138,
+        "duration_seconds": 1.57
+    }
+]

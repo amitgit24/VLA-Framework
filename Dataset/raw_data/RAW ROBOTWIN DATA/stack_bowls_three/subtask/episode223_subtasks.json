@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the top right bowl (R1)",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp bowl R1",
+        "start_frame": 69,
+        "end_frame": 93,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up bowl R1",
+        "start_frame": 93,
+        "end_frame": 122,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position bowl R1 over the bottom right bowl (R2)",
+        "start_frame": 122,
+        "end_frame": 235,
+        "duration_seconds": 3.77
+    },
+    {
+        "subtask": "Place bowl R1 onto bowl R2, forming a stack (R2/R1)",
+        "start_frame": 235,
+        "end_frame": 324,
+        "duration_seconds": 2.97
+    },
+    {
+        "subtask": "Approach the stacked bowls (R2/R1)",
+        "start_frame": 324,
+        "end_frame": 402,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Grasp the stacked bowls (R2/R1)",
+        "start_frame": 402,
+        "end_frame": 426,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the stacked bowls (R2/R1)",
+        "start_frame": 426,
+        "end_frame": 453,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the stacked bowls (R2/R1) towards the remaining left bowl (L) for final stacking at the center",
+        "start_frame": 453,
+        "end_frame": 485,
+        "duration_seconds": 1.07
+    }
+]

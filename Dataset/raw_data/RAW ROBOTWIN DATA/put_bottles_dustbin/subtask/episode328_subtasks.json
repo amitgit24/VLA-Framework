@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach (Red and black bottle)",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp (Red and black bottle)",
+        "start_frame": 15,
+        "end_frame": 45,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Red and black bottle)",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Red and black bottle towards dustbin)",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Red and black bottle into dustbin)",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach (Yellow bottle)",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp (Yellow bottle)",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Yellow bottle)",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place (Yellow bottle into dustbin)",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach (Speckled bottle)",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp (Speckled bottle)",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Speckled bottle)",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place (Speckled bottle into dustbin)",
+        "start_frame": 330,
+        "end_frame": 369,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach (Dustbin Lid)",
+        "start_frame": 369,
+        "end_frame": 390,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp (Dustbin Lid)",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Dustbin Lid)",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Dustbin Lid onto dustbin)",
+        "start_frame": 450,
+        "end_frame": 528,
+        "duration_seconds": 2.6
+    }
+]

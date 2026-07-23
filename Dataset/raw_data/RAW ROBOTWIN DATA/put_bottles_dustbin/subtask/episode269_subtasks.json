@@ -1,0 +1,134 @@
+[
+    {
+        "subtask": "Approach Yellow bottle on the table",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 42,
+        "end_frame": 62,
+        "duration_seconds": 0.64
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards dustbin",
+        "start_frame": 62,
+        "end_frame": 110,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place Yellow bottle in dustbin",
+        "start_frame": 110,
+        "end_frame": 123,
+        "duration_seconds": 0.46
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle on the table",
+        "start_frame": 123,
+        "end_frame": 180,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle (initial lift)",
+        "start_frame": 210,
+        "end_frame": 260,
+        "duration_seconds": 1.64
+    },
+    {
+        "subtask": "Approach secondary object (grey rectangle) near bottle area",
+        "start_frame": 260,
+        "end_frame": 275,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp secondary object (grey rectangle)",
+        "start_frame": 275,
+        "end_frame": 293,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position secondary object away from table center",
+        "start_frame": 293,
+        "end_frame": 336,
+        "duration_seconds": 1.46
+    },
+    {
+        "subtask": "Place secondary object",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards dustbin",
+        "start_frame": 360,
+        "end_frame": 392,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin",
+        "start_frame": 392,
+        "end_frame": 425,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach Patterned bottle on the table",
+        "start_frame": 425,
+        "end_frame": 480,
+        "duration_seconds": 1.86
+    },
+    {
+        "subtask": "Grasp Patterned bottle",
+        "start_frame": 480,
+        "end_frame": 512,
+        "duration_seconds": 1.04
+    },
+    {
+        "subtask": "Move/Position Patterned bottle (initial lift)",
+        "start_frame": 512,
+        "end_frame": 527,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach surrounding padding near bottle location",
+        "start_frame": 527,
+        "end_frame": 542,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp surrounding padding",
+        "start_frame": 542,
+        "end_frame": 563,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position surrounding padding",
+        "start_frame": 563,
+        "end_frame": 584,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place surrounding padding",
+        "start_frame": 584,
+        "end_frame": 600,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Patterned bottle towards dustbin",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Patterned bottle in dustbin",
+        "start_frame": 630,
+        "end_frame": 660,
+        "duration_seconds": 1.0
+    }
+]

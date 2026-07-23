@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Green Box (hamburg substitute)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Golden Fries in red carton box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Green Box (hamburg substitute)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Golden Fries in red carton box",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Green Box (hamburg substitute) towards the tray",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Green Box (hamburg substitute) onto the tray",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Golden Fries in red carton box towards the tray",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Golden Fries in red carton box onto the tray, next to the Green Box",
+        "start_frame": 180,
+        "end_frame": 241,
+        "duration_seconds": 1.0
+    }
+]

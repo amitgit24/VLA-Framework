@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach bottle",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Grasp bottle",
+        "start_frame": 42,
+        "end_frame": 66,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up bottle",
+        "start_frame": 66,
+        "end_frame": 105,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Shake bottle",
+        "start_frame": 105,
+        "end_frame": 255,
+        "duration_seconds": 4.97
+    }
+]

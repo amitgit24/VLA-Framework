@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach lower drawer handle of the light wood cabinet with the white arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp lower drawer handle of the light wood cabinet with the white arm. The drawer handle's position on the cabinet is important for securing a grasp.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the lower drawer of the light wood cabinet by pulling it open with the white arm. The drawer must be in an open state to allow the object to be placed inside.",
+        "start_frame": 120,
+        "end_frame": 195,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the white object on the table with the black arm. The white object's initial position on the table is important for the robot to approach it.",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the white object with the black arm.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the white object towards the open lower drawer of the light wood cabinet with the black arm. The open state and position of the drawer are important.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the white object into the lower drawer of the light wood cabinet with the black arm. The drawer's opened position is important for placing the object.",
+        "start_frame": 240,
+        "end_frame": 286,
+        "duration_seconds": 1.53
+    }
+]

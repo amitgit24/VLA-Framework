@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach (Stapler)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Above Stapler)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch (Stapler)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change (Pressing Stapler)",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Retreat)",
+        "start_frame": 105,
+        "end_frame": 123,
+        "duration_seconds": 0.6
+    }
+]

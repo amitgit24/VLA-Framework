@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the top-left bowl (B_L1)",
+        "start_frame": 0,
+        "end_frame": 26,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp the top-left bowl (B_L1)",
+        "start_frame": 26,
+        "end_frame": 90,
+        "duration_seconds": 2.17
+    },
+    {
+        "subtask": "Move/Position the top-left bowl (B_L1) over the lower-left bowl (B_L2)",
+        "start_frame": 90,
+        "end_frame": 141,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place the top-left bowl (B_L1) onto the lower-left bowl (B_L2) to form a stack (S1)",
+        "start_frame": 141,
+        "end_frame": 179,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Approach the right bowl (B_R)",
+        "start_frame": 179,
+        "end_frame": 206,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the right bowl (B_R)",
+        "start_frame": 206,
+        "end_frame": 267,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Move/Position the right bowl (B_R) towards the center target location",
+        "start_frame": 267,
+        "end_frame": 315,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place the right bowl (B_R) at the center target location",
+        "start_frame": 315,
+        "end_frame": 336,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the temporary stack (S1, containing B_L2 and B_L1)",
+        "start_frame": 336,
+        "end_frame": 390,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Grasp the temporary stack (S1) by securing the bottom bowl (B_L2)",
+        "start_frame": 390,
+        "end_frame": 419,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the temporary stack (S1) over the center bowl (B_R)",
+        "start_frame": 419,
+        "end_frame": 473,
+        "duration_seconds": 1.8
+    }
+]

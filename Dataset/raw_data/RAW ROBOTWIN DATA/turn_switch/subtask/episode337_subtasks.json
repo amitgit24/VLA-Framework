@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the switch with the right hand",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Touch the switch with the right hand",
+        "start_frame": 57,
+        "end_frame": 60,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Change the state of the switch by pushing it up with the right hand",
+        "start_frame": 60,
+        "end_frame": 78,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move the right hand away from the switch",
+        "start_frame": 78,
+        "end_frame": 101,
+        "duration_seconds": 0.77
+    }
+]

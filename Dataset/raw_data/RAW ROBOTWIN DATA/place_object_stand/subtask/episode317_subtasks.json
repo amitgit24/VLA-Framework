@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach bell on the floor",
+        "start_frame": 27,
+        "end_frame": 42,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp bell",
+        "start_frame": 42,
+        "end_frame": 63,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up bell from the floor",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position bell to black stand",
+        "start_frame": 75,
+        "end_frame": 108,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place bell on black stand",
+        "start_frame": 108,
+        "end_frame": 142,
+        "duration_seconds": 1.13
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red can with the left gripper",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the red can",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the red can to the plastic box",
+        "start_frame": 102,
+        "end_frame": 129,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the red can in the plastic box",
+        "start_frame": 129,
+        "end_frame": 162,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the brown can with the right gripper",
+        "start_frame": 162,
+        "end_frame": 186,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the brown can",
+        "start_frame": 186,
+        "end_frame": 210,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the brown can to the plastic box",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the brown can in the plastic box",
+        "start_frame": 234,
+        "end_frame": 287,
+        "duration_seconds": 1.77
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach (white cylindrical object and yellow box)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp (white cylindrical object and yellow box)",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (yellow box)",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position (yellow box towards white cylindrical object)",
+        "start_frame": 90,
+        "end_frame": 126,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch (yellow box with white cylindrical object for scanning)",
+        "start_frame": 126,
+        "end_frame": 172,
+        "duration_seconds": 1.53
+    }
+]

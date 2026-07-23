@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Robot enters scene and prepares for task",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach Hot dog and Orange",
+        "start_frame": 24,
+        "end_frame": 45,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Hot dog and Orange",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Hot dog and Orange",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Hot dog and Orange to cup",
+        "start_frame": 69,
+        "end_frame": 105,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Hot dog and Orange into cup",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Arms away from cup",
+        "start_frame": 135,
+        "end_frame": 162,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Orange in cup",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Orange in cup",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Orange from cup",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Orange to original position",
+        "start_frame": 210,
+        "end_frame": 226,
+        "duration_seconds": 0.53
+    }
+]

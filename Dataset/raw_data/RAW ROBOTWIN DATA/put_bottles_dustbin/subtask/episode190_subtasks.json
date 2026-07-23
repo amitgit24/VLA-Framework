@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the blue/white bottle on the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the blue/white bottle from the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the blue/white bottle towards the dustbin with lid",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the blue/white bottle into the dustbin with lid",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the red/black bottle on the table",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up the red/black bottle from the table",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the red/black bottle towards the dustbin with lid",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the red/black bottle into the dustbin with lid",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the yellow can on the table",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up the yellow can from the table",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the yellow can towards the dustbin with lid",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the yellow can into the dustbin with lid",
+        "start_frame": 6,
+        "end_frame": 665,
+        "duration_seconds": 0.02
+    }
+]

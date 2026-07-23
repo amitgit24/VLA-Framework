@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Blue/White Bottle",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up Blue/White Bottle",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Blue/White Bottle",
+        "start_frame": 120,
+        "end_frame": 195,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Blue/White Bottle",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red/Black Bottle",
+        "start_frame": 225,
+        "end_frame": 315,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up Red/Black Bottle",
+        "start_frame": 315,
+        "end_frame": 360,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Red/Black Bottle",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Red/Black Bottle",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 465,
+        "end_frame": 594,
+        "duration_seconds": 4.3
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 594,
+        "end_frame": 630,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle",
+        "start_frame": 630,
+        "end_frame": 690,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow Bottle",
+        "start_frame": 690,
+        "end_frame": 720,
+        "duration_seconds": 1.0
+    }
+]

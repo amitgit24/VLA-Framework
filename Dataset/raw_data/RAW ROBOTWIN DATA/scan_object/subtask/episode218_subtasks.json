@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the black scanner with blue scanning area with the left arm",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the object (rectangular box with blueish pattern) with the right arm",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the black scanner with blue scanning area with the left arm",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the object (rectangular box with blueish pattern) with the right arm",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move and position the black scanner with blue scanning area held by the left arm towards the object (rectangular box with blueish pattern) held by the right arm for scanning. The position of the object is important.",
+        "start_frame": 69,
+        "end_frame": 105,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch the object (rectangular box with blueish pattern) with the black scanner with blue scanning area to scan it.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the black scanner with blue scanning area away from the object (rectangular box with blueish pattern)",
+        "start_frame": 135,
+        "end_frame": 164,
+        "duration_seconds": 0.97
+    }
+]

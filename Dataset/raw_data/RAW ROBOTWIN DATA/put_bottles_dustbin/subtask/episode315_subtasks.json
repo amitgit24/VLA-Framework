@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the leftmost patterned bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the leftmost patterned bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the leftmost patterned bottle to the dustbin",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the leftmost patterned bottle in the dustbin",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the yellow bottle",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the yellow bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow bottle to the dustbin",
+        "start_frame": 255,
+        "end_frame": 345,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the yellow bottle in the dustbin",
+        "start_frame": 345,
+        "end_frame": 375,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 375,
+        "end_frame": 420,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle to the dustbin",
+        "start_frame": 450,
+        "end_frame": 540,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle in the dustbin",
+        "start_frame": 540,
+        "end_frame": 585,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position robot retracting hand",
+        "start_frame": 585,
+        "end_frame": 663,
+        "duration_seconds": 2.6
+    }
+]

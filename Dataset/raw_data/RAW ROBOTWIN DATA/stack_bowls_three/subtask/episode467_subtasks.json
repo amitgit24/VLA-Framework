@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Bowl 1 (Left)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 63,
+        "end_frame": 135,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position Bowl 1 to the center stacking location",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl 1 at the center",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Bowl 2 (Top right)",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Bowl 2",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Bowl 2",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl 2 over Bowl 3 (Bottom right)",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Bowl 2 onto Bowl 3",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the stacked bowls (Bowl 3 + Bowl 2)",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the stacked bowls",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the stacked bowls",
+        "start_frame": 375,
+        "end_frame": 420,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the stacked bowls over Bowl 1 (Center)",
+        "start_frame": 420,
+        "end_frame": 435,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the stacked bowls onto Bowl 1 to complete the stack",
+        "start_frame": 435,
+        "end_frame": 476,
+        "duration_seconds": 1.37
+    }
+]

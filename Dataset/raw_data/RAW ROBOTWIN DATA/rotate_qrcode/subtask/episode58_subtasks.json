@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the payment-sign",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the payment-sign",
+        "start_frame": 18,
+        "end_frame": 29,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the payment-sign",
+        "start_frame": 29,
+        "end_frame": 53,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the payment-sign (raise and rotate it)",
+        "start_frame": 53,
+        "end_frame": 160,
+        "duration_seconds": 3.57
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the frozen water bottle",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.43
+    },
+    {
+        "subtask": "Pick up the frozen water bottle",
+        "start_frame": 72,
+        "end_frame": 103,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position the frozen water bottle to the dustbin",
+        "start_frame": 103,
+        "end_frame": 148,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the frozen water bottle into the dustbin",
+        "start_frame": 148,
+        "end_frame": 178,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 178,
+        "end_frame": 192,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle",
+        "start_frame": 192,
+        "end_frame": 210,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the dustbin",
+        "start_frame": 210,
+        "end_frame": 256,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Change the dustbin lid (open) while positioning the Coca-Cola bottle",
+        "start_frame": 256,
+        "end_frame": 286,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin",
+        "start_frame": 286,
+        "end_frame": 300,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Change the dustbin lid (close)",
+        "start_frame": 300,
+        "end_frame": 351,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach the yellow bottle",
+        "start_frame": 351,
+        "end_frame": 450,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Pick up the yellow bottle",
+        "start_frame": 450,
+        "end_frame": 484,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position the yellow bottle to the dustbin",
+        "start_frame": 484,
+        "end_frame": 540,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Change the dustbin lid (open) while positioning the yellow bottle",
+        "start_frame": 540,
+        "end_frame": 568,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place the yellow bottle into the dustbin",
+        "start_frame": 568,
+        "end_frame": 583,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the dustbin lid (close)",
+        "start_frame": 583,
+        "end_frame": 659,
+        "duration_seconds": 2.5
+    }
+]

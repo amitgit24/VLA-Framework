@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the leftmost bowl (Bowl 1)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the leftmost bowl (Bowl 1)",
+        "start_frame": 30,
+        "end_frame": 69,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the leftmost bowl (Bowl 1) to the center stack location",
+        "start_frame": 69,
+        "end_frame": 122,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the leftmost bowl (Bowl 1) as the base of the stack",
+        "start_frame": 122,
+        "end_frame": 150,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the right-center bowl (Bowl 2)",
+        "start_frame": 150,
+        "end_frame": 234,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up the right-center bowl (Bowl 2)",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the right-center bowl (Bowl 2) over the center stack (Bowl 1)",
+        "start_frame": 255,
+        "end_frame": 294,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the right-center bowl (Bowl 2) onto Bowl 1",
+        "start_frame": 294,
+        "end_frame": 315,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the far right bowl (Bowl 3)",
+        "start_frame": 315,
+        "end_frame": 375,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the far right bowl (Bowl 3)",
+        "start_frame": 375,
+        "end_frame": 396,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the far right bowl (Bowl 3) over the center stack (Bowl 1 and Bowl 2)",
+        "start_frame": 396,
+        "end_frame": 426,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the far right bowl (Bowl 3) onto the stack",
+        "start_frame": 426,
+        "end_frame": 474,
+        "duration_seconds": 1.6
+    }
+]

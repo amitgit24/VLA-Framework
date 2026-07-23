@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach orange object",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp orange object",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up orange object",
+        "start_frame": 63,
+        "end_frame": 84,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position orange object",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place orange object",
+        "start_frame": 126,
+        "end_frame": 150,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach Rubik's cube",
+        "start_frame": 150,
+        "end_frame": 174,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Rubik's cube",
+        "start_frame": 174,
+        "end_frame": 189,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Rubik's cube",
+        "start_frame": 189,
+        "end_frame": 198,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Rubik's cube",
+        "start_frame": 198,
+        "end_frame": 210,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place Rubik's cube",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach orange rectangular object",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp orange rectangular object",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up orange rectangular object",
+        "start_frame": 49,
+        "end_frame": 69,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position orange rectangular object into brown container",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place orange rectangular object into brown container",
+        "start_frame": 90,
+        "end_frame": 159,
+        "duration_seconds": 0.66
+    }
+]

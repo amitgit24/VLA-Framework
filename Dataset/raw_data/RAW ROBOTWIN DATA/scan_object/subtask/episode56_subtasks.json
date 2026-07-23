@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red object",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the red object",
+        "start_frame": 30,
+        "end_frame": 36,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up and Move/Position the red object",
+        "start_frame": 36,
+        "end_frame": 90,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach the scanner with blue scanning area",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the scanner with blue scanning area",
+        "start_frame": 114,
+        "end_frame": 120,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up, Move/Position, and Touch the red object with the scanner with blue scanning area (Scan)",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position and Place the scanner with blue scanning area",
+        "start_frame": 147,
+        "end_frame": 160,
+        "duration_seconds": 0.45
+    },
+    {
+        "subtask": "Move/Position and Place the red object",
+        "start_frame": 160,
+        "end_frame": 171,
+        "duration_seconds": 0.35
+    }
+]

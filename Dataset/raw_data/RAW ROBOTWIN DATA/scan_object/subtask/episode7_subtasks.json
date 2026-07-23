@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the green rectangular object with the left arm and the black scanner with the right arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the green rectangular object with the left arm and the black scanner with the right arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the green rectangular object and the black scanner into a scanning position",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the green rectangular object with the black scanner for scanning",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the green rectangular object after scanning",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the green rectangular object and the black scanner away from the interaction area",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    }
+]

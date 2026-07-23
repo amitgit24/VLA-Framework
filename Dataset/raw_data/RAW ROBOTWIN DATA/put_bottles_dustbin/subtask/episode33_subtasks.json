@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow striped bottle",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Yellow striped bottle",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow striped bottle to the dustbin",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow striped bottle in the dustbin",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Speckled blue/white bottle",
+        "start_frame": 150,
+        "end_frame": 225,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up Speckled blue/white bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Speckled blue/white bottle to the dustbin",
+        "start_frame": 255,
+        "end_frame": 315,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Speckled blue/white bottle in the dustbin",
+        "start_frame": 315,
+        "end_frame": 360,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Black/Red Coca-Cola bottle",
+        "start_frame": 360,
+        "end_frame": 510,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Pick up Black/Red Coca-Cola bottle",
+        "start_frame": 510,
+        "end_frame": 570,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Black/Red Coca-Cola bottle to the dustbin",
+        "start_frame": 570,
+        "end_frame": 630,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Black/Red Coca-Cola bottle in the dustbin",
+        "start_frame": 630,
+        "end_frame": 675,
+        "duration_seconds": 1.5
+    }
+]

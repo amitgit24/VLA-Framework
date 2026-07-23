@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the bread in the white container",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the gripper over the bread in the white container",
+        "start_frame": 45,
+        "end_frame": 81,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch the bread in the white container",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp the bread in the white container",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Change the position of the bread within the white container",
+        "start_frame": 111,
+        "end_frame": 230,
+        "duration_seconds": 3.97
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach red block",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red block",
+        "start_frame": 29,
+        "end_frame": 59,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up red block",
+        "start_frame": 59,
+        "end_frame": 89,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red block",
+        "start_frame": 89,
+        "end_frame": 125,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place red block",
+        "start_frame": 125,
+        "end_frame": 161,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach green block",
+        "start_frame": 161,
+        "end_frame": 212,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 212,
+        "end_frame": 230,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 230,
+        "end_frame": 248,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position green block next to red block",
+        "start_frame": 248,
+        "end_frame": 275,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place green block next to red block",
+        "start_frame": 275,
+        "end_frame": 311,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 311,
+        "end_frame": 362,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 362,
+        "end_frame": 383,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up blue block",
+        "start_frame": 383,
+        "end_frame": 395,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position blue block next to green block",
+        "start_frame": 395,
+        "end_frame": 428,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place blue block next to green block",
+        "start_frame": 428,
+        "end_frame": 446,
+        "duration_seconds": 0.58
+    }
+]

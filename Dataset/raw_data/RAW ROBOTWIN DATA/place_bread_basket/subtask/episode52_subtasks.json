@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the bowl with the yellow square cake",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow square cake over the bowl",
+        "start_frame": 60,
+        "end_frame": 87,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the yellow square cake into the bowl on the round orange cake",
+        "start_frame": 87,
+        "end_frame": 102,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position away from the bowl",
+        "start_frame": 102,
+        "end_frame": 207,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach the bowl with the second yellow square cake",
+        "start_frame": 207,
+        "end_frame": 237,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the second yellow square cake over the stack in the bowl",
+        "start_frame": 237,
+        "end_frame": 270,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the second yellow square cake into the bowl on the first yellow square cake",
+        "start_frame": 270,
+        "end_frame": 297,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position away from the bowl",
+        "start_frame": 297,
+        "end_frame": 316,
+        "duration_seconds": 0.63
+    }
+]

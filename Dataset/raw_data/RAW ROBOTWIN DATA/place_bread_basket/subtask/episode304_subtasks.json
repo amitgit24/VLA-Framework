@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach bread. The robot arm moves from off-screen towards the bread, which is located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp bread. The robot's gripper closes around the bread, which is still in its initial position.",
+        "start_frame": 81,
+        "end_frame": 102,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position bread towards bowl. The robot lifts the grasped bread and carries it from its initial position towards the empty bowl, positioning it directly above the bowl located in the center of the table.",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place bread into bowl. The robot lowers the bread into the bowl. The bowl is the target area, and the bread is placed inside it.",
+        "start_frame": 126,
+        "end_frame": 162,
+        "duration_seconds": 1.2
+    }
+]

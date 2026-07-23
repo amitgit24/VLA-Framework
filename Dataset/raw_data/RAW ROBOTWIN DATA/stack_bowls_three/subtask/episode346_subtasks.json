@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the bottom right bowl",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Pick up the bottom right bowl",
+        "start_frame": 93,
+        "end_frame": 120,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the bowl towards the center left bowl location",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the bottom right bowl onto the center left bowl, forming a two-bowl stack",
+        "start_frame": 159,
+        "end_frame": 183,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the two-bowl stack",
+        "start_frame": 183,
+        "end_frame": 225,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the two-bowl stack",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the two-bowl stack to the final central stacking location",
+        "start_frame": 255,
+        "end_frame": 290,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place the two-bowl stack at the center",
+        "start_frame": 290,
+        "end_frame": 330,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach the top right bowl",
+        "start_frame": 330,
+        "end_frame": 387,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Pick up the top right bowl",
+        "start_frame": 387,
+        "end_frame": 422,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Move/Position the top right bowl towards the central stack",
+        "start_frame": 422,
+        "end_frame": 453,
+        "duration_seconds": 1.06
+    },
+    {
+        "subtask": "Place the top right bowl onto the central stack",
+        "start_frame": 453,
+        "end_frame": 504,
+        "duration_seconds": 1.67
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the top right bowl (Bowl 1)",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.13
+    },
+    {
+        "subtask": "Pick up the top right bowl (Bowl 1)",
+        "start_frame": 93,
+        "end_frame": 105,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Bowl 1 towards the center of the table",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place Bowl 1 at the center location to form the stack base",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the left bowl (Bowl 2)",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the left bowl (Bowl 2)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 2 onto the center stack (Bowl 1)",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl 2 onto the center stack",
+        "start_frame": 285,
+        "end_frame": 330,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the bottom right bowl (Bowl 3)",
+        "start_frame": 330,
+        "end_frame": 420,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the bottom right bowl (Bowl 3)",
+        "start_frame": 420,
+        "end_frame": 429,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl 3 towards the center stack",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place Bowl 3 onto the center stack (stacking complete)",
+        "start_frame": 450,
+        "end_frame": 479,
+        "duration_seconds": 0.97
+    }
+]

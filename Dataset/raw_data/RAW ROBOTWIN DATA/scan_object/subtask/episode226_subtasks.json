@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the small box with the right arm",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.08
+    },
+    {
+        "subtask": "Grasp the small box with the right arm",
+        "start_frame": 2,
+        "end_frame": 6,
+        "duration_seconds": 0.12
+    },
+    {
+        "subtask": "Approach the black scanner with the left arm",
+        "start_frame": 6,
+        "end_frame": 21,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm",
+        "start_frame": 21,
+        "end_frame": 27,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the small box and the black scanner for scanning",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Touch the small box with the black scanner (scan)",
+        "start_frame": 45,
+        "end_frame": 51,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the small box",
+        "start_frame": 51,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the black scanner to its original position",
+        "start_frame": 60,
+        "end_frame": 78,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Place the black scanner",
+        "start_frame": 78,
+        "end_frame": 84,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the small box to its original position",
+        "start_frame": 84,
+        "end_frame": 92,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Place the small box",
+        "start_frame": 92,
+        "end_frame": 168,
+        "duration_seconds": 0.2
+    }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach object",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp object",
+        "start_frame": 21,
+        "end_frame": 33,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up object",
+        "start_frame": 33,
+        "end_frame": 51,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach black scanner with blue scanning area",
+        "start_frame": 51,
+        "end_frame": 69,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area towards object",
+        "start_frame": 102,
+        "end_frame": 120,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Touch object with black scanner with blue scanning area",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area away from object",
+        "start_frame": 135,
+        "end_frame": 171,
+        "duration_seconds": 1.2
+    }
+]

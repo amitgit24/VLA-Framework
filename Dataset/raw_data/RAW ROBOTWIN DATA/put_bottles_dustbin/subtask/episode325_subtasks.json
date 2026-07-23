@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Dark Bottle (right side)",
+        "start_frame": 0,
+        "end_frame": 210,
+        "duration_seconds": 7.0
+    },
+    {
+        "subtask": "Pick up Dark Bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Dark Bottle to dustbin",
+        "start_frame": 240,
+        "end_frame": 390,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place Dark Bottle in dustbin",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Patterned Bottle (right side)",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Patterned Bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Patterned Bottle to dustbin",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Patterned Bottle in dustbin",
+        "start_frame": 600,
+        "end_frame": 664,
+        "duration_seconds": 2.13
+    }
+]

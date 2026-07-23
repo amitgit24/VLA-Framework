@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the soda can",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the soda can",
+        "start_frame": 72,
+        "end_frame": 105,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the soda can over the basket",
+        "start_frame": 105,
+        "end_frame": 147,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the soda can in the basket",
+        "start_frame": 147,
+        "end_frame": 165,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the basket",
+        "start_frame": 165,
+        "end_frame": 228,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the basket",
+        "start_frame": 228,
+        "end_frame": 266,
+        "duration_seconds": 1.26
+    }
+]

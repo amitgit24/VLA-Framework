@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach (pink car)",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp (pink car)",
+        "start_frame": 63,
+        "end_frame": 81,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up (pink car)",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (pink car to black platform)",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place (pink car on black platform)",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach (move away from black platform)",
+        "start_frame": 135,
+        "end_frame": 141,
+        "duration_seconds": 0.2
+    }
+]

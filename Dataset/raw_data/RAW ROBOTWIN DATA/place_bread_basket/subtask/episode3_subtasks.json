@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach orange object",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp orange object",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move orange object to the cup",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place orange object into the cup",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach yellow object",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp yellow object",
+        "start_frame": 189,
+        "end_frame": 201,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move yellow object to the cup",
+        "start_frame": 201,
+        "end_frame": 213,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place yellow object into the cup",
+        "start_frame": 213,
+        "end_frame": 229,
+        "duration_seconds": 0.53
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the computer mouse",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the computer mouse",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the computer mouse towards the target mat",
+        "start_frame": 66,
+        "end_frame": 120,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the computer mouse on the mat",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    }
+]

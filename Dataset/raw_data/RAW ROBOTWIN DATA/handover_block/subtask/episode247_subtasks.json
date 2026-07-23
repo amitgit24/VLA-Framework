@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the block",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the block",
+        "start_frame": 18,
+        "end_frame": 60,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the block (preparing for handoff)",
+        "start_frame": 60,
+        "end_frame": 128,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Grasp the block (with the right arm)",
+        "start_frame": 128,
+        "end_frame": 155,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the block (Left arm releases)",
+        "start_frame": 155,
+        "end_frame": 180,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the block (towards the blue pad)",
+        "start_frame": 180,
+        "end_frame": 222,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the block (onto the blue pad)",
+        "start_frame": 222,
+        "end_frame": 257,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position (retracting the arm)",
+        "start_frame": 257,
+        "end_frame": 280,
+        "duration_seconds": 0.77
+    }
+]

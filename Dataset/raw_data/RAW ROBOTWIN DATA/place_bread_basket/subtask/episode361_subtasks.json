@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach square food item on the left and square food item on the right",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp square food item on the left and square food item on the right",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up square food item on the left and square food item on the right",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position square food item on the left to the center of the plate",
+        "start_frame": 49,
+        "end_frame": 99,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place square food item on the left onto the plate. Its position is important as it forms the base for stacking.",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position square food item on the right to stack on top of the first item on the plate",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place square food item on the right on top of the first item on the plate. Its position on top is important for creating the stack.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Retract both robot arms from the scene",
+        "start_frame": 210,
+        "end_frame": 226,
+        "duration_seconds": 0.53
+    }
+]

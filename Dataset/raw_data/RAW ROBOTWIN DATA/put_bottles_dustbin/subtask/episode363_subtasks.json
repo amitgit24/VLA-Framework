@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Coca-cola bottle on the table",
+        "start_frame": 0,
+        "end_frame": 41,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Pick up Coca-cola bottle",
+        "start_frame": 41,
+        "end_frame": 65,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Coca-cola bottle towards the dustbin",
+        "start_frame": 65,
+        "end_frame": 90,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place Coca-cola bottle in the dustbin",
+        "start_frame": 90,
+        "end_frame": 122,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach Blue/Silver bottle on the table",
+        "start_frame": 122,
+        "end_frame": 222,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Grasp Blue/Silver bottle",
+        "start_frame": 222,
+        "end_frame": 245,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Blue/Silver bottle towards the dustbin",
+        "start_frame": 245,
+        "end_frame": 282,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place Blue/Silver bottle in the dustbin",
+        "start_frame": 282,
+        "end_frame": 360,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Approach Yellow bottle on the table",
+        "start_frame": 360,
+        "end_frame": 429,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 429,
+        "end_frame": 459,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards the dustbin",
+        "start_frame": 459,
+        "end_frame": 542,
+        "duration_seconds": 2.77
+    },
+    {
+        "subtask": "Place Yellow bottle in the dustbin",
+        "start_frame": 542,
+        "end_frame": 609,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Change the position of the dustbin lid (Close)",
+        "start_frame": 609,
+        "end_frame": 676,
+        "duration_seconds": 2.23
+    }
+]

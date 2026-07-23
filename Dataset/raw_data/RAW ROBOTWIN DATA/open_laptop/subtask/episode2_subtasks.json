@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change",
+        "start_frame": 90,
+        "end_frame": 222,
+        "duration_seconds": 4.4
+    }
+]

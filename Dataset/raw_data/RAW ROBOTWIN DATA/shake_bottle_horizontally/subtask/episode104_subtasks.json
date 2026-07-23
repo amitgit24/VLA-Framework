@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the white bottle",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the white bottle",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move the white bottle to the left (shaking motion)",
+        "start_frame": 45,
+        "end_frame": 84,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the white bottle to the right (shaking motion)",
+        "start_frame": 84,
+        "end_frame": 122,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the white bottle to the left (shaking motion)",
+        "start_frame": 122,
+        "end_frame": 165,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move the white bottle to the right (shaking motion)",
+        "start_frame": 165,
+        "end_frame": 204,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the white bottle to the left (shaking motion)",
+        "start_frame": 204,
+        "end_frame": 273,
+        "duration_seconds": 2.3
+    }
+]

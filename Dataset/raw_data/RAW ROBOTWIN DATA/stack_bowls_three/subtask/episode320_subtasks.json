@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Bowl 1 located at the lower left position.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp Bowl 1.",
+        "start_frame": 36,
+        "end_frame": 81,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Bowl 1 towards Bowl 2 located at the lower right position.",
+        "start_frame": 81,
+        "end_frame": 189,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Approach Bowl 2 to initiate stacking of Bowl 1.",
+        "start_frame": 189,
+        "end_frame": 222,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place Bowl 1 onto Bowl 2.",
+        "start_frame": 222,
+        "end_frame": 258,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach the combined Stack (Bowl 1 and Bowl 2).",
+        "start_frame": 258,
+        "end_frame": 318,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the Stack (Bowl 1 and Bowl 2).",
+        "start_frame": 318,
+        "end_frame": 351,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position the Stack towards Bowl 3 located at the upper right position.",
+        "start_frame": 351,
+        "end_frame": 393,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach Bowl 3 to finalize stacking.",
+        "start_frame": 393,
+        "end_frame": 429,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place the Stack (Bowl 1 and Bowl 2) onto Bowl 3.",
+        "start_frame": 429,
+        "end_frame": 473,
+        "duration_seconds": 1.43
+    }
+]

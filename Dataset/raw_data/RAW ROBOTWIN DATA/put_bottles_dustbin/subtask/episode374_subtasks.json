@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards dustbin",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle towards dustbin",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach camouflage/blue bottle",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp camouflage/blue bottle",
+        "start_frame": 450,
+        "end_frame": 525,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up camouflage/blue bottle",
+        "start_frame": 525,
+        "end_frame": 570,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position camouflage/blue bottle towards dustbin",
+        "start_frame": 570,
+        "end_frame": 630,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place camouflage/blue bottle in dustbin",
+        "start_frame": 630,
+        "end_frame": 667,
+        "duration_seconds": 1.23
+    }
+]

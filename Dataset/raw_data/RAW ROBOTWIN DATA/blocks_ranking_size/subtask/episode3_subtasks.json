@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach yellow block on the right end",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp yellow block",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow block from the right end to a temporary spot in the middle-right",
+        "start_frame": 105,
+        "end_frame": 153,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place yellow block in the middle-right temporary spot, to the right of the green block",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach pink block on the left-middle",
+        "start_frame": 180,
+        "end_frame": 216,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 216,
+        "end_frame": 234,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 234,
+        "end_frame": 245,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position pink block from the left-middle to the far right end",
+        "start_frame": 245,
+        "end_frame": 300,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place pink block on the far right end, next to the yellow block",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach green block in the middle-right",
+        "start_frame": 315,
+        "end_frame": 369,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 369,
+        "end_frame": 384,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 384,
+        "end_frame": 396,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position green block from the middle-right to the far left end",
+        "start_frame": 396,
+        "end_frame": 447,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place green block on the far left end, to the left of the yellow and pink blocks",
+        "start_frame": 447,
+        "end_frame": 459,
+        "duration_seconds": 0.4
+    }
+]

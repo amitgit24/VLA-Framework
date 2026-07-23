@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position sandwich",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place sandwich",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach cracker",
+        "start_frame": 153,
+        "end_frame": 207,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up cracker",
+        "start_frame": 207,
+        "end_frame": 249,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position cracker",
+        "start_frame": 249,
+        "end_frame": 285,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place cracker",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    }
+]

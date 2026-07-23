@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach orange",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp orange",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up orange",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position orange",
+        "start_frame": 69,
+        "end_frame": 81,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place orange into basket",
+        "start_frame": 81,
+        "end_frame": 99,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach bread",
+        "start_frame": 99,
+        "end_frame": 222,
+        "duration_seconds": 4.1
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 240,
+        "end_frame": 249,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position bread",
+        "start_frame": 249,
+        "end_frame": 270,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place bread into basket next to orange",
+        "start_frame": 270,
+        "end_frame": 315,
+        "duration_seconds": 1.5
+    }
+]

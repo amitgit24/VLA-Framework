@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach",
+        "start_frame": 120,
+        "end_frame": 170,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp",
+        "start_frame": 170,
+        "end_frame": 189,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place",
+        "start_frame": 210,
+        "end_frame": 244,
+        "duration_seconds": 1.13
+    }
+]

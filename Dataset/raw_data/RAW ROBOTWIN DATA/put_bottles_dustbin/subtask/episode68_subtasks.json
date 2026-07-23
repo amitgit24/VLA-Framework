@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach (Coke bottle)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Coke bottle)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Coke bottle to dustbin)",
+        "start_frame": 90,
+        "end_frame": 300,
+        "duration_seconds": 7.0
+    },
+    {
+        "subtask": "Place (Coke bottle in dustbin)",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach (Water bottle)",
+        "start_frame": 360,
+        "end_frame": 435,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp (Water bottle)",
+        "start_frame": 435,
+        "end_frame": 480,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Water bottle to dustbin)",
+        "start_frame": 480,
+        "end_frame": 600,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place (Water bottle in dustbin)",
+        "start_frame": 600,
+        "end_frame": 663,
+        "duration_seconds": 2.1
+    }
+]

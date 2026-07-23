@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the green bottle with the left arm and the orange bottle with the right arm",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the green bottle with the left arm and the orange bottle with the right arm",
+        "start_frame": 63,
+        "end_frame": 99,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up both the green bottle and the orange bottle",
+        "start_frame": 99,
+        "end_frame": 123,
+        "duration_seconds": 0.8
+    }
+]

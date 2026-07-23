@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach crackers",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp crackers",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up crackers",
+        "start_frame": 45,
+        "end_frame": 63,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position left cracker to bowl",
+        "start_frame": 63,
+        "end_frame": 111,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place left cracker into bowl",
+        "start_frame": 111,
+        "end_frame": 147,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position right cracker to bowl",
+        "start_frame": 147,
+        "end_frame": 177,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right cracker into bowl",
+        "start_frame": 177,
+        "end_frame": 210,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position arms away from bowl",
+        "start_frame": 210,
+        "end_frame": 235,
+        "duration_seconds": 0.83
+    }
+]

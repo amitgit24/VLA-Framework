@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red canister",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the red canister",
+        "start_frame": 48,
+        "end_frame": 84,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the white glass",
+        "start_frame": 84,
+        "end_frame": 147,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the white glass on the table",
+        "start_frame": 147,
+        "end_frame": 247,
+        "duration_seconds": 3.33
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Burrito/Hamburg (Left Arm)",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Burrito/Hamburg (Left Arm)",
+        "start_frame": 15,
+        "end_frame": 30,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Golden fries in red carton box (Right Arm)",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Golden fries in red carton box (Right Arm)",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Burrito/Hamburg (Left Arm)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Burrito/Hamburg (Left Arm)",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Burrito/Hamburg (Left Arm) on the tray",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Golden fries in red carton box (Right Arm)",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box (Right Arm)",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Golden fries in red carton box (Right Arm) on the tray",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arms away from the tray",
+        "start_frame": 210,
+        "end_frame": 242,
+        "duration_seconds": 1.07
+    }
+]

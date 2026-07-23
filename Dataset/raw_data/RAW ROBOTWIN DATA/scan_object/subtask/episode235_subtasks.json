@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the box with the left arm and the black scanner with blue scanning area with the right arm.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp and pick up the box with the left arm and the black scanner with blue scanning area with the right arm.",
+        "start_frame": 19,
+        "end_frame": 60,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position the box with the left arm and the black scanner with blue scanning area with the right arm for scanning, placing them in proximity for the scanning operation.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the box with the black scanner with blue scanning area to perform a scan.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the box with the left arm and the black scanner with blue scanning area with the right arm away from each other.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the box with the left arm and the black scanner with blue scanning area with the right arm onto the table.",
+        "start_frame": 150,
+        "end_frame": 172,
+        "duration_seconds": 0.73
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red object in the bin with the right gripper",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the red object with the right gripper",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the red object back into the bin",
+        "start_frame": 96,
+        "end_frame": 150,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach the small bin with the left gripper",
+        "start_frame": 150,
+        "end_frame": 231,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Pick up the small bin",
+        "start_frame": 231,
+        "end_frame": 270,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the small bin to the left to empty it",
+        "start_frame": 270,
+        "end_frame": 339,
+        "duration_seconds": 2.3
+    }
+]

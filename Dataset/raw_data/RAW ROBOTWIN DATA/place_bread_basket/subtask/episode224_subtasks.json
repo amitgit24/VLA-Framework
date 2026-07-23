@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach (left bread slice in container and right bread slice on table)",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Grasp (left bread slice and right bread slice)",
+        "start_frame": 54,
+        "end_frame": 64,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (left bread slice from container and right bread slice from table)",
+        "start_frame": 64,
+        "end_frame": 120,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Move/Position (left bread slice over container and right bread slice above left bread slice for stacking)",
+        "start_frame": 120,
+        "end_frame": 229,
+        "duration_seconds": 3.63
+    }
+]

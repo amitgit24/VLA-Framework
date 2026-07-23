@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the Red/Black bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Red/Black bottle",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the Red/Black bottle",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Red/Black bottle towards the dustbin",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the Red/Black bottle into the dustbin",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Yellow/Brown patterned bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Yellow/Brown patterned bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Yellow/Brown patterned bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Yellow/Brown patterned bottle towards the dustbin",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the Yellow/Brown patterned bottle into the dustbin",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Grey/White patterned bottle",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the Grey/White patterned bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Grey/White patterned bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Grey/White patterned bottle towards the dustbin",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the Grey/White patterned bottle into the dustbin",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the robot arm retreating",
+        "start_frame": 630,
+        "end_frame": 666,
+        "duration_seconds": 1.2
+    }
+]

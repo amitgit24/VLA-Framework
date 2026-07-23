@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach blue scanner",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp blue scanner",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up blue scanner",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach small blue phone",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp small blue phone",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up small blue phone",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position small blue phone",
+        "start_frame": 126,
+        "end_frame": 144,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position blue scanner",
+        "start_frame": 144,
+        "end_frame": 159,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch small blue phone with blue scanner",
+        "start_frame": 159,
+        "end_frame": 173,
+        "duration_seconds": 0.47
+    }
+]

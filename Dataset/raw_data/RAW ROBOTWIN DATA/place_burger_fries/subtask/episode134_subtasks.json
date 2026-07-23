@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Hamburger (L) and Fries (R)",
+        "start_frame": 0,
+        "end_frame": 53,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Grasp Hamburger (L) and Fries (R)",
+        "start_frame": 53,
+        "end_frame": 72,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Hamburger (L) over the tray",
+        "start_frame": 72,
+        "end_frame": 104,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place Hamburger (L) on the tray",
+        "start_frame": 104,
+        "end_frame": 122,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Fries (R) over the tray",
+        "start_frame": 122,
+        "end_frame": 176,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Fries (R) on the tray",
+        "start_frame": 176,
+        "end_frame": 206,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Arms away from the tray",
+        "start_frame": 206,
+        "end_frame": 244,
+        "duration_seconds": 1.27
+    }
+]

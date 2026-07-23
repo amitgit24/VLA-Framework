@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the drawer's position by pulling it open with the right arm. The open position of the drawer is important for placing the object inside.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the open drawer with the left arm, carrying the object. The open state of the drawer is important.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the object into the drawer with the left arm.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the object into the drawer with the left arm.",
+        "start_frame": 225,
+        "end_frame": 267,
+        "duration_seconds": 1.4
+    }
+]

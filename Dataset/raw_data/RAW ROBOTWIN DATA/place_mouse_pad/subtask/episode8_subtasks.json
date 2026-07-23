@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the computer mouse",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the computer mouse",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the computer mouse",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the computer mouse towards the Cyan mat",
+        "start_frame": 42,
+        "end_frame": 84,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the computer mouse on the Cyan mat",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the placement area",
+        "start_frame": 102,
+        "end_frame": 162,
+        "duration_seconds": 2.0
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small green block",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the small green block",
+        "start_frame": 39,
+        "end_frame": 84,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the small green block to the right side of the medium pink block",
+        "start_frame": 84,
+        "end_frame": 135,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the small green block",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the large lime-green block",
+        "start_frame": 165,
+        "end_frame": 324,
+        "duration_seconds": 5.3
+    },
+    {
+        "subtask": "Pick up the large lime-green block",
+        "start_frame": 324,
+        "end_frame": 351,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the large lime-green block to the left side of the medium pink block",
+        "start_frame": 351,
+        "end_frame": 396,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the large lime-green block",
+        "start_frame": 396,
+        "end_frame": 449,
+        "duration_seconds": 1.77
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 33,
+        "end_frame": 69,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 69,
+        "end_frame": 87,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position sandwich to wooden bowl",
+        "start_frame": 87,
+        "end_frame": 102,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place sandwich into wooden bowl",
+        "start_frame": 102,
+        "end_frame": 120,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach idle position",
+        "start_frame": 120,
+        "end_frame": 161,
+        "duration_seconds": 1.37
+    }
+]

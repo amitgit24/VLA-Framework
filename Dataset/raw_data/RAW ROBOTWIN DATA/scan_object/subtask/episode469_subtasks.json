@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Tissue box from initial position",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Black scanner with blue scanning area from initial position",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Tissue box",
+        "start_frame": 21,
+        "end_frame": 27,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp Black scanner with blue scanning area",
+        "start_frame": 21,
+        "end_frame": 27,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up Tissue box",
+        "start_frame": 27,
+        "end_frame": 60,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up Black scanner with blue scanning area",
+        "start_frame": 27,
+        "end_frame": 60,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Black scanner with blue scanning area to Tissue box (held by other arm)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch Tissue box with Black scanner with blue scanning area to scan",
+        "start_frame": 90,
+        "end_frame": 148,
+        "duration_seconds": 1.93
+    }
+]

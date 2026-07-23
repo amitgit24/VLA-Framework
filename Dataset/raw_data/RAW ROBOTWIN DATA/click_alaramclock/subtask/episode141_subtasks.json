@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the alarm clock.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the end effector above the top center of the alarm clock.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the top center of the alarm clock.",
+        "start_frame": 60,
+        "end_frame": 82,
+        "duration_seconds": 0.73
+    }
+]

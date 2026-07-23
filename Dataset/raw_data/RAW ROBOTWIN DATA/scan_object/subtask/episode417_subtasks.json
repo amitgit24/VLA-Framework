@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach flashlight and beige box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp flashlight and beige box",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up flashlight and beige box",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position flashlight towards beige box",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch beige box with flashlight",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position flashlight away from beige box",
+        "start_frame": 150,
+        "end_frame": 174,
+        "duration_seconds": 0.8
+    }
+]

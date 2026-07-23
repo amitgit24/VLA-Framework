@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the left blue bowl",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Pick up the left blue bowl",
+        "start_frame": 93,
+        "end_frame": 156,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move the picked-up bowl towards the right blue bowl",
+        "start_frame": 156,
+        "end_frame": 255,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Place the bowl on top of the right blue bowl",
+        "start_frame": 255,
+        "end_frame": 315,
+        "duration_seconds": 2.0
+    }
+]

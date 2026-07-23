@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the leftmost bowl",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp the leftmost bowl",
+        "start_frame": 18,
+        "end_frame": 63,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Pick up the leftmost bowl",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the leftmost bowl above the middle-right bowl",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place the leftmost bowl onto the middle-right bowl",
+        "start_frame": 111,
+        "end_frame": 130,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach the stack of two bowls (left and middle-right)",
+        "start_frame": 130,
+        "end_frame": 213,
+        "duration_seconds": 2.77
+    },
+    {
+        "subtask": "Grasp the stack of two bowls",
+        "start_frame": 213,
+        "end_frame": 245,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Pick up the stack of two bowls",
+        "start_frame": 245,
+        "end_frame": 274,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the stack above the rightmost bowl",
+        "start_frame": 274,
+        "end_frame": 297,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place the two-bowl stack onto the rightmost bowl",
+        "start_frame": 297,
+        "end_frame": 315,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the three-bowl stack",
+        "start_frame": 315,
+        "end_frame": 384,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp the three-bowl stack",
+        "start_frame": 384,
+        "end_frame": 408,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the three-bowl stack",
+        "start_frame": 408,
+        "end_frame": 429,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the stack to the center of the table",
+        "start_frame": 429,
+        "end_frame": 449,
+        "duration_seconds": 0.63
+    }
+]

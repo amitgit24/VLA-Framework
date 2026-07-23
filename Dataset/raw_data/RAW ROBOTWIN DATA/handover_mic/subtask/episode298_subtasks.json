@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 90,
+        "end_frame": 110,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place Yellow Bottle",
+        "start_frame": 110,
+        "end_frame": 129,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach Microphone",
+        "start_frame": 129,
+        "end_frame": 150,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Microphone",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Microphone",
+        "start_frame": 159,
+        "end_frame": 189,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Microphone",
+        "start_frame": 189,
+        "end_frame": 225,
+        "duration_seconds": 1.17
+    }
+]

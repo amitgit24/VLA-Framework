@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach blue bell at its initial position on the table",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up blue bell from the table",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position blue bell to the black stand",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place blue bell on the black stand",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 0.4
+    }
+]

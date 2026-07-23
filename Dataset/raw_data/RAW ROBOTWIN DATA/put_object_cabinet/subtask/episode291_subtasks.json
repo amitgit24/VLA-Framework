@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the cabinet drawer handle with the left arm.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the cabinet drawer handle with the left arm.",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Change the cabinet drawer position to open with the left arm.",
+        "start_frame": 96,
+        "end_frame": 165,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach the open cabinet drawer with the bread held by the right arm.",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bread into the cabinet drawer with the right arm.",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the bread into the cabinet drawer with the right arm.",
+        "start_frame": 225,
+        "end_frame": 269,
+        "duration_seconds": 1.47
+    }
+]

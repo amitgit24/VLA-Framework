@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach phone at the right",
+        "start_frame": 24,
+        "end_frame": 54,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up phone",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach drawer handle of the light wood cabinet",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle of the light wood cabinet",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "change light wood cabinet's drawer to open position",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position phone into the drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place phone into the light wood cabinet's drawer",
+        "start_frame": 210,
+        "end_frame": 274,
+        "duration_seconds": 2.13
+    }
+]

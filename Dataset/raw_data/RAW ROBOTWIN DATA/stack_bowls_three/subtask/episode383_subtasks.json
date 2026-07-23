@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the top-left bowl (Bowl_L_T) to prepare for grasping.",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp the top-left bowl (Bowl_L_T).",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the top-left bowl (Bowl_L_T).",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the top-left bowl (Bowl_L_T) towards the bottom-left bowl (Bowl_L_B).",
+        "start_frame": 45,
+        "end_frame": 100,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Place the top-left bowl (Bowl_L_T) onto the bottom-left bowl (Bowl_L_B), creating a stack of two bowls.",
+        "start_frame": 100,
+        "end_frame": 135,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach the right bowl (Bowl_R) to prepare for grasping.",
+        "start_frame": 135,
+        "end_frame": 189,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp the right bowl (Bowl_R).",
+        "start_frame": 189,
+        "end_frame": 204,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up the right bowl (Bowl_R).",
+        "start_frame": 204,
+        "end_frame": 219,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the right bowl (Bowl_R) towards the existing stack (2 bowls).",
+        "start_frame": 219,
+        "end_frame": 289,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Place the right bowl (Bowl_R) onto the stack, completing the stack of three bowls.",
+        "start_frame": 289,
+        "end_frame": 330,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach the Stacked Bowls (3 bowls) to adjust their final position at the center of the table.",
+        "start_frame": 330,
+        "end_frame": 369,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the Stacked Bowls (3 bowls).",
+        "start_frame": 369,
+        "end_frame": 381,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the Stacked Bowls (3 bowls).",
+        "start_frame": 381,
+        "end_frame": 390,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the Stacked Bowls (3 bowls) slightly to center them.",
+        "start_frame": 390,
+        "end_frame": 429,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the Stacked Bowls (3 bowls) at the final center location.",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the robotic arm to retract from the task space.",
+        "start_frame": 450,
+        "end_frame": 473,
+        "duration_seconds": 0.77
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the seal",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the seal",
+        "start_frame": 54,
+        "end_frame": 78,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the seal to the yellow paper",
+        "start_frame": 78,
+        "end_frame": 117,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Touch the yellow paper with the seal",
+        "start_frame": 117,
+        "end_frame": 138,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the seal away from the yellow paper",
+        "start_frame": 138,
+        "end_frame": 150,
+        "duration_seconds": 0.4
+    }
+]

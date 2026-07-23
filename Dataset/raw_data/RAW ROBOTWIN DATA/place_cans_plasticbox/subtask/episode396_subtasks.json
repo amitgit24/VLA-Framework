@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red cylindrical can with the left robot arm",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the other can with the right robot arm",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place the red can into the plastic box",
+        "start_frame": 75,
+        "end_frame": 150,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the other can into the plastic box",
+        "start_frame": 150,
+        "end_frame": 288,
+        "duration_seconds": 4.6
+    }
+]

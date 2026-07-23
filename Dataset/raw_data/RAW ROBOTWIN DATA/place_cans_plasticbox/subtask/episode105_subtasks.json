@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach left cylindrical can. The initial position of the brown cylindrical can to the left of the plastic box is important.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up left cylindrical can. The robot grasps and lifts the brown cylindrical can.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left cylindrical can. The robot carries the brown cylindrical can towards the blue plastic box. The position of the blue plastic box is important as the target area.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left cylindrical can. The robot lowers and releases the brown cylindrical can into the blue plastic box. The position inside the blue plastic box is important.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach right cylindrical can. The initial position of the red cylindrical can to the right of the plastic box is important.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up right cylindrical can. The robot grasps and lifts the red cylindrical can.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position right cylindrical can. The robot carries the red cylindrical can towards the blue plastic box. The position of the blue plastic box is important as the target area.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right cylindrical can. The robot lowers and releases the red cylindrical can into the blue plastic box. The position inside the blue plastic box is important.",
+        "start_frame": 210,
+        "end_frame": 282,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black scanner with blue scanning area",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the yellow cube",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the yellow cube",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area towards the yellow cube to touch and scan it",
+        "start_frame": 120,
+        "end_frame": 163,
+        "duration_seconds": 1.43
+    }
+]

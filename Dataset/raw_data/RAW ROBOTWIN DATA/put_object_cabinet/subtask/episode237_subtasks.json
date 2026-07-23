@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer",
+        "start_frame": 63,
+        "end_frame": 84,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 84,
+        "end_frame": 171,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Approach brown spherical object",
+        "start_frame": 171,
+        "end_frame": 189,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up brown spherical object",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position brown spherical object to light wood cabinet's drawer",
+        "start_frame": 210,
+        "end_frame": 231,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place brown spherical object into light wood cabinet's drawer",
+        "start_frame": 231,
+        "end_frame": 263,
+        "duration_seconds": 1.07
+    }
+]

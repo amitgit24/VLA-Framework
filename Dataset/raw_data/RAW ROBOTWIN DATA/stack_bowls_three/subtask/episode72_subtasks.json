@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bowl (right)",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up Bowl (right)",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl (right)",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl (right)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl (left)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl (left)",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl (left)",
+        "start_frame": 300,
+        "end_frame": 420,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place Bowl (left)",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Retraction)",
+        "start_frame": 450,
+        "end_frame": 486,
+        "duration_seconds": 1.2
+    }
+]

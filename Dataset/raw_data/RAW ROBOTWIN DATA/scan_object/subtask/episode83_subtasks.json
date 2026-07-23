@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach red box and black scanner with blue scanning area",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red box and black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up and Move/Position red box and black scanner with blue scanning area for interaction",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Position black scanner with blue scanning area to scan the red box",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch red box with black scanner with blue scanning area",
+        "start_frame": 72,
+        "end_frame": 81,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move black scanner with blue scanning area away from red box",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position red box and black scanner with blue scanning area to original table locations",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red box and black scanner with blue scanning area",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move arms away from task area",
+        "start_frame": 129,
+        "end_frame": 179,
+        "duration_seconds": 1.67
+    }
+]

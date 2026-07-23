@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Left robot arm approaches the cube and right robot arm approaches the black scanner with blue scanning area.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Right robot arm grasps the black scanner with blue scanning area.",
+        "start_frame": 36,
+        "end_frame": 45,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right robot arm picks up the black scanner with blue scanning area.",
+        "start_frame": 45,
+        "end_frame": 58,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Left robot arm grasps the cube.",
+        "start_frame": 58,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left robot arm picks up the cube.",
+        "start_frame": 69,
+        "end_frame": 81,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Right robot arm moves the black scanner with blue scanning area towards the cube, and left robot arm moves the cube to align for scanning.",
+        "start_frame": 81,
+        "end_frame": 103,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Right robot arm uses the black scanner with blue scanning area to touch (scan) the cube.",
+        "start_frame": 103,
+        "end_frame": 126,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Right robot arm moves the black scanner with blue scanning area away from the cube, and left robot arm moves the cube away from the scanner.",
+        "start_frame": 126,
+        "end_frame": 167,
+        "duration_seconds": 1.37
+    }
+]

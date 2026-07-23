@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the black scanner. The initial position of the scanner on the table is important for the robot to approach it.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Another robot arm moves towards the red box. The initial position of the red box on the table is important for the robot to approach it.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot arm picks up (grasps and lifts) the black scanner.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Another robot arm picks up (grasps and lifts) the red box.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot arm carrying the black scanner moves and positions it towards the red box. The position of the red box, which is held by the other arm, is important as it is the target area for the scanner.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch: Robot uses the black scanner to touch the red box, simulating a scanning action. The relative positions of the scanner and the red box are critical for this touch action.",
+        "start_frame": 120,
+        "end_frame": 166,
+        "duration_seconds": 1.53
+    }
+]

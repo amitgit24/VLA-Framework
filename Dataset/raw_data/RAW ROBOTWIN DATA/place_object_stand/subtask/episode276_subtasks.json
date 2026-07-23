@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the phone stand (black object)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the phone stand",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the phone stand",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the phone stand to the mouse",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the phone stand onto the mouse",
+        "start_frame": 90,
+        "end_frame": 140,
+        "duration_seconds": 1.67
+    }
+]

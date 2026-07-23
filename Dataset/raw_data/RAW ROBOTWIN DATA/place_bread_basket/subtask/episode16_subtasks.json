@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the bread with the right arm.",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the bread with the right arm.",
+        "start_frame": 18,
+        "end_frame": 27,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the bread with the right arm.",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the bread with the right arm over the basket.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the bread into the basket with the right arm.",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach the bottle with the right arm.",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the bottle with the right arm.",
+        "start_frame": 84,
+        "end_frame": 93,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the bottle with the right arm.",
+        "start_frame": 93,
+        "end_frame": 102,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the bottle with the right arm over the bread in the basket.",
+        "start_frame": 102,
+        "end_frame": 122,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Touch the bread with the bottle using the right arm.",
+        "start_frame": 122,
+        "end_frame": 132,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Change the bread's shape by pressing it with the bottle using the right arm.",
+        "start_frame": 132,
+        "end_frame": 153,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the bottle with the right arm away from the bread.",
+        "start_frame": 153,
+        "end_frame": 165,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the bottle with the right arm towards its initial position on the table.",
+        "start_frame": 165,
+        "end_frame": 183,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the bottle with the right arm on the table.",
+        "start_frame": 183,
+        "end_frame": 195,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the right arm to a neutral position.",
+        "start_frame": 195,
+        "end_frame": 235,
+        "duration_seconds": 1.33
+    }
+]

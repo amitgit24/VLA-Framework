@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach bread with left gripper and skillet with right gripper",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up bread with left gripper while right gripper continues to approach skillet",
+        "start_frame": 54,
+        "end_frame": 105,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up skillet with right gripper while holding bread with left gripper",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place bread into skillet",
+        "start_frame": 135,
+        "end_frame": 173,
+        "duration_seconds": 1.26
+    }
+]

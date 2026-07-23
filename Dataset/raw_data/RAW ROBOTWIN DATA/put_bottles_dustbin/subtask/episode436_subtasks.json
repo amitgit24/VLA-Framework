@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up the Yellow bottle",
+        "start_frame": 21,
+        "end_frame": 75,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the dustbin",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the Yellow bottle in the dustbin",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the Coke bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Coke bottle",
+        "start_frame": 255,
+        "end_frame": 327,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position the Coke bottle towards the dustbin",
+        "start_frame": 327,
+        "end_frame": 405,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the Coke bottle in the dustbin",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the White/Blue patterned bottle",
+        "start_frame": 435,
+        "end_frame": 495,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the White/Blue patterned bottle",
+        "start_frame": 495,
+        "end_frame": 600,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move/Position the White/Blue patterned bottle towards the dustbin",
+        "start_frame": 600,
+        "end_frame": 671,
+        "duration_seconds": 2.37
+    }
+]

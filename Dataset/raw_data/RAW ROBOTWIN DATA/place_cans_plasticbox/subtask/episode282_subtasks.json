@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red can with the left arm and the gold can with the right arm",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the red can with the left arm and the gold can with the right arm",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the red can to the blue box",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the red can inside the blue box",
+        "start_frame": 96,
+        "end_frame": 147,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move the gold can to the blue box",
+        "start_frame": 147,
+        "end_frame": 195,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the gold can inside the blue box",
+        "start_frame": 195,
+        "end_frame": 283,
+        "duration_seconds": 2.93
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Left Bowl",
+        "start_frame": 0,
+        "end_frame": 41,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp Left Bowl",
+        "start_frame": 41,
+        "end_frame": 56,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Left Bowl",
+        "start_frame": 56,
+        "end_frame": 63,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Move/Position Left Bowl towards Center Bowl (C position is important)",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place Left Bowl onto Center Bowl",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Right Bowl",
+        "start_frame": 114,
+        "end_frame": 210,
+        "duration_seconds": 3.23
+    },
+    {
+        "subtask": "Grasp Right Bowl",
+        "start_frame": 210,
+        "end_frame": 222,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Right Bowl",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Right Bowl towards the existing stack (stack position is important)",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place Right Bowl onto the existing stack",
+        "start_frame": 273,
+        "end_frame": 291,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the stacked bowls (R on L on C) for final placement adjustment",
+        "start_frame": 291,
+        "end_frame": 383,
+        "duration_seconds": 3.04
+    },
+    {
+        "subtask": "Grasp the stacked bowls",
+        "start_frame": 383,
+        "end_frame": 390,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position the stacked bowls to the center of the table (center position is important)",
+        "start_frame": 390,
+        "end_frame": 422,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place the stacked bowls",
+        "start_frame": 422,
+        "end_frame": 460,
+        "duration_seconds": 1.26
+    }
+]

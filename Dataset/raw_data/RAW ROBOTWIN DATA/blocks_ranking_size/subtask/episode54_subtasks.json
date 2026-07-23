@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach yellow block to prepare for grasping. Its initial position is important for the subsequent grasp.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp yellow block by closing the gripper around it.",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up yellow block, lifting it from the surface.",
+        "start_frame": 90,
+        "end_frame": 108,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow block, carrying it to the right-end target area. The target area is defined relative to the other blocks for the size arrangement (smallest to the right).",
+        "start_frame": 108,
+        "end_frame": 153,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place yellow block, lowering and releasing it on the right-end position as the smallest block in the arrangement.",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach red block to prepare for grasping. Its initial position is important for the subsequent grasp.",
+        "start_frame": 180,
+        "end_frame": 237,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp red block by closing the gripper around it.",
+        "start_frame": 237,
+        "end_frame": 267,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up red block, lifting it from the surface.",
+        "start_frame": 267,
+        "end_frame": 279,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position red block, carrying it to the middle target area. The target area is defined relative to the yellow block (to its left) for the size arrangement (medium in the middle).",
+        "start_frame": 279,
+        "end_frame": 294,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place red block, lowering and releasing it in the middle position as the medium-sized block.",
+        "start_frame": 294,
+        "end_frame": 330,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach purple block to prepare for grasping. Its initial position is important for the subsequent grasp.",
+        "start_frame": 330,
+        "end_frame": 381,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp purple block by closing the gripper around it.",
+        "start_frame": 381,
+        "end_frame": 408,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up purple block, lifting it from the surface to move it to the left-end position as the biggest block. The video ends during this action.",
+        "start_frame": 408,
+        "end_frame": 464,
+        "duration_seconds": 1.87
+    }
+]

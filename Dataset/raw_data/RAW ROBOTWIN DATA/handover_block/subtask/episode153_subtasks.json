@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red block with the left arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Pick up the red block with the left arm",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position the red block for handover and Approach with the right arm",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp the red block with the right arm during handover",
+        "start_frame": 2,
+        "end_frame": 290,
+        "duration_seconds": 0.02
+    }
+]

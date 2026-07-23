@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach: Robot's left arm approaches the yellow box and the right arm approaches the black scanner with blue scanning area.",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp: Robot's left arm grasps the yellow box and the right arm grasps the black scanner with blue scanning area.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot's left arm lifts the yellow box from the table and the right arm lifts the black scanner with blue scanning area from the table.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot holds the yellow box and the black scanner with blue scanning area in position, preparing for the scanning action. The objects are held in mid-air for optimal positioning.",
+        "start_frame": 135,
+        "end_frame": 164,
+        "duration_seconds": 0.97
+    }
+]

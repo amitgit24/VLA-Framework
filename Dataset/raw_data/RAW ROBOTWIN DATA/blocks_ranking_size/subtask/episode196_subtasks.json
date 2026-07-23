@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the small yellow block",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place the small yellow block on the right",
+        "start_frame": 69,
+        "end_frame": 153,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up the medium light blue block",
+        "start_frame": 153,
+        "end_frame": 210,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place the medium light blue block in the middle",
+        "start_frame": 210,
+        "end_frame": 282,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the large green block",
+        "start_frame": 282,
+        "end_frame": 357,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the large green block on the left",
+        "start_frame": 357,
+        "end_frame": 445,
+        "duration_seconds": 2.93
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach red box",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach scanner",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp red box",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Grasp scanner",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up red box",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up scanner",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position red box for scanning",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position scanner towards red box",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch red box with scanner (scan)",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position red box away from scanning position",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner away from red box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red box",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place scanner",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position left arm to home position",
+        "start_frame": 129,
+        "end_frame": 165,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position right arm to home position",
+        "start_frame": 129,
+        "end_frame": 165,
+        "duration_seconds": 1.17
+    }
+]

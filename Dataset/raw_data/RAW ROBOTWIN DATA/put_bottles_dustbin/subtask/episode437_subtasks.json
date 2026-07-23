@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach (White/Blue patterned bottle)",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp (White/Blue patterned bottle)",
+        "start_frame": 24,
+        "end_frame": 54,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (White/Blue patterned bottle) towards the dustbin",
+        "start_frame": 54,
+        "end_frame": 105,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place (White/Blue patterned bottle) into the dustbin",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Black/Red label bottle)",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp (Black/Red label bottle)",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Black/Red label bottle) towards the dustbin",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Black/Red label bottle) into the dustbin",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Arms to intermediate position)",
+        "start_frame": 285,
+        "end_frame": 390,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach (Yellow straw-wrapped bottle)",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Yellow straw-wrapped bottle)",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Yellow straw-wrapped bottle) towards the dustbin",
+        "start_frame": 465,
+        "end_frame": 540,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place (Yellow straw-wrapped bottle) into the dustbin",
+        "start_frame": 540,
+        "end_frame": 585,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach (Lid component/Gray cylinder)",
+        "start_frame": 585,
+        "end_frame": 615,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Lid component/Gray cylinder)",
+        "start_frame": 615,
+        "end_frame": 630,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Lid component/Gray cylinder) towards the dustbin",
+        "start_frame": 630,
+        "end_frame": 650,
+        "duration_seconds": 0.67
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer handle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change light wood cabinet's drawer position to open",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move blue stapler towards the open drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place blue stapler into the open drawer",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release blue stapler and retract arm",
+        "start_frame": 240,
+        "end_frame": 272,
+        "duration_seconds": 1.07
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl TR (Top Right)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl TR",
+        "start_frame": 60,
+        "end_frame": 80,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up and Move Bowl TR towards Bowl MR",
+        "start_frame": 80,
+        "end_frame": 122,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Place Bowl TR onto Bowl MR",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl BL (Bottom Left)",
+        "start_frame": 153,
+        "end_frame": 210,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp Bowl BL",
+        "start_frame": 210,
+        "end_frame": 222,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up and Move Bowl BL towards the center of the table",
+        "start_frame": 222,
+        "end_frame": 261,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Place Bowl BL at the center of the table",
+        "start_frame": 261,
+        "end_frame": 338,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Approach the stacked bowls (TR/MR)",
+        "start_frame": 338,
+        "end_frame": 384,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Grasp the stacked bowls (TR/MR)",
+        "start_frame": 384,
+        "end_frame": 396,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up and Move the stacked bowls (TR/MR) towards Bowl BL",
+        "start_frame": 396,
+        "end_frame": 438,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Place the stacked bowls (TR/MR) onto Bowl BL",
+        "start_frame": 438,
+        "end_frame": 476,
+        "duration_seconds": 1.23
+    }
+]

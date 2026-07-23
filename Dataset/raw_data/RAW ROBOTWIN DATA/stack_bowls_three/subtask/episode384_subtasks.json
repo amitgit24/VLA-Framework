@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Bowl (Bottom Left)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Bowl (Bottom Left)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.32
+    },
+    {
+        "subtask": "Grasp Bowl (Bottom Left)",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position Bowl (Bottom Left) to the left side",
+        "start_frame": 90,
+        "end_frame": 155,
+        "duration_seconds": 2.17
+    },
+    {
+        "subtask": "Place Bowl (Bottom Left) at the left side",
+        "start_frame": 155,
+        "end_frame": 210,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Approach Bowl (Right)",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Bowl (Right)",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Bowl (Right) towards the Center Bowl",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl (Right) on top of the Center Bowl",
+        "start_frame": 300,
+        "end_frame": 336,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Approach Bowl (Top Left)",
+        "start_frame": 336,
+        "end_frame": 384,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Grasp Bowl (Top Left)",
+        "start_frame": 384,
+        "end_frame": 420,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position Bowl (Top Left) towards the stack of bowls",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl (Top Left) on top of the stack",
+        "start_frame": 450,
+        "end_frame": 479,
+        "duration_seconds": 0.97
+    }
+]

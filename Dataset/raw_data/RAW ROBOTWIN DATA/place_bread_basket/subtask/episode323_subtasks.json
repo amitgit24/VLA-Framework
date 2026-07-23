@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach banana bread",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp banana bread",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up banana bread",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position banana bread to red tray",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place banana bread into red tray",
+        "start_frame": 225,
+        "end_frame": 322,
+        "duration_seconds": 3.23
+    }
+]

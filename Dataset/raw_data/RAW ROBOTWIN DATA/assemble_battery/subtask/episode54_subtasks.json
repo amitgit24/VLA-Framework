@@ -1,0 +1,170 @@
+[
+    {
+        "subtask": "Right arm approaches yellow cell 1 from right side",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Right arm picks up yellow cell 1",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Right arm moves/positions yellow cell 1 to a slot in the black case",
+        "start_frame": 60,
+        "end_frame": 93,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Right arm places yellow cell 1 into a slot in the black case",
+        "start_frame": 93,
+        "end_frame": 120,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Right arm approaches yellow cell 2 from right side",
+        "start_frame": 120,
+        "end_frame": 171,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Right arm picks up yellow cell 2",
+        "start_frame": 171,
+        "end_frame": 198,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Right arm moves/positions yellow cell 2 to a slot in the black case",
+        "start_frame": 198,
+        "end_frame": 228,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places yellow cell 2 into a slot in the black case",
+        "start_frame": 228,
+        "end_frame": 258,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches yellow cell 1 from left side",
+        "start_frame": 258,
+        "end_frame": 357,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Left arm picks up yellow cell 1",
+        "start_frame": 357,
+        "end_frame": 384,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Left arm moves/positions yellow cell 1 to a slot in the black case",
+        "start_frame": 384,
+        "end_frame": 417,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Left arm places yellow cell 1 into a slot in the black case",
+        "start_frame": 417,
+        "end_frame": 447,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches yellow cell 2 from left side",
+        "start_frame": 447,
+        "end_frame": 501,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Left arm picks up yellow cell 2",
+        "start_frame": 501,
+        "end_frame": 528,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Left arm moves/positions yellow cell 2 to a slot in the black case",
+        "start_frame": 528,
+        "end_frame": 561,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Left arm places yellow cell 2 into a slot in the black case",
+        "start_frame": 561,
+        "end_frame": 597,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Right arm approaches yellow cell 3 from right side",
+        "start_frame": 597,
+        "end_frame": 684,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Right arm picks up yellow cell 3",
+        "start_frame": 684,
+        "end_frame": 708,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Right arm moves/positions yellow cell 3 to a slot in the black case",
+        "start_frame": 708,
+        "end_frame": 744,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Right arm places yellow cell 3 into a slot in the black case",
+        "start_frame": 744,
+        "end_frame": 771,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Left arm approaches yellow cell 3 from left side",
+        "start_frame": 771,
+        "end_frame": 816,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm picks up yellow cell 3",
+        "start_frame": 816,
+        "end_frame": 840,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Left arm moves/positions yellow cell 3 to a slot in the black case",
+        "start_frame": 840,
+        "end_frame": 873,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Left arm places yellow cell 3 into a slot in the black case",
+        "start_frame": 873,
+        "end_frame": 897,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Left arm approaches the black case-top from the table",
+        "start_frame": 897,
+        "end_frame": 930,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Left arm picks up the black case-top",
+        "start_frame": 930,
+        "end_frame": 954,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Left arm moves/positions the black case-top to the black case",
+        "start_frame": 954,
+        "end_frame": 990,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Left arm places the black case-top on the black case",
+        "start_frame": 990,
+        "end_frame": 1059,
+        "duration_seconds": 1.0
+    }
+]

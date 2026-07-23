@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the red object (stapler)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the arm above the red object (stapler)",
+        "start_frame": 30,
+        "end_frame": 105,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Touch the red object (stapler) to press down slowly",
+        "start_frame": 105,
+        "end_frame": 125,
+        "duration_seconds": 0.67
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach long bread and square bread",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp long bread and square bread",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up long bread and square bread",
+        "start_frame": 54,
+        "end_frame": 64,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position long bread and square bread towards the basket",
+        "start_frame": 64,
+        "end_frame": 90,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place long bread into the basket",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position square bread into the basket",
+        "start_frame": 105,
+        "end_frame": 141,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place square bread into the basket",
+        "start_frame": 141,
+        "end_frame": 154,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position robot arm away from the basket",
+        "start_frame": 154,
+        "end_frame": 165,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach square bread in the basket",
+        "start_frame": 165,
+        "end_frame": 189,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp square bread from the basket",
+        "start_frame": 189,
+        "end_frame": 204,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up square bread from the basket",
+        "start_frame": 204,
+        "end_frame": 226,
+        "duration_seconds": 0.7
+    }
+]

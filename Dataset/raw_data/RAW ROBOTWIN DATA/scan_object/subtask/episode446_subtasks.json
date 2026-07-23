@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the green box with the right arm. The position of the green box on the table is important.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the green box with the right arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the black scanner with the left arm. The position of the black scanner is important.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black scanner with the left arm.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the green box held by the right arm for scanning. Its position is important for the subsequent scanning action.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner held by the left arm to Touch the green box for scanning. The relative position of the black scanner to the green box is critical for successful scanning.",
+        "start_frame": 150,
+        "end_frame": 171,
+        "duration_seconds": 0.7
+    }
+]

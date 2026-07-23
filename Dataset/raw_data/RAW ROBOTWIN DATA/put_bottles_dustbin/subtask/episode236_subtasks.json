@@ -1,0 +1,116 @@
+[
+    {
+        "subtask": "Approach Red/Black bottle",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 0.99
+    },
+    {
+        "subtask": "Grasp Red/Black bottle",
+        "start_frame": 29,
+        "end_frame": 39,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up Red/Black bottle",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Red/Black bottle",
+        "start_frame": 63,
+        "end_frame": 149,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Place Red/Black bottle",
+        "start_frame": 149,
+        "end_frame": 155,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach Clear/White bottle",
+        "start_frame": 155,
+        "end_frame": 170,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Clear/White bottle",
+        "start_frame": 170,
+        "end_frame": 183,
+        "duration_seconds": 0.46
+    },
+    {
+        "subtask": "Pick up Clear/White bottle",
+        "start_frame": 183,
+        "end_frame": 203,
+        "duration_seconds": 0.64
+    },
+    {
+        "subtask": "Move/Position Clear/White bottle",
+        "start_frame": 203,
+        "end_frame": 263,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Clear/White bottle",
+        "start_frame": 263,
+        "end_frame": 273,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Yellow object",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Grasp Yellow object",
+        "start_frame": 300,
+        "end_frame": 321,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Yellow object",
+        "start_frame": 321,
+        "end_frame": 336,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Yellow object",
+        "start_frame": 336,
+        "end_frame": 392,
+        "duration_seconds": 1.84
+    },
+    {
+        "subtask": "Approach Yellow object",
+        "start_frame": 392,
+        "end_frame": 422,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Yellow object",
+        "start_frame": 422,
+        "end_frame": 449,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "change Yellow object",
+        "start_frame": 449,
+        "end_frame": 468,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Yellow object",
+        "start_frame": 468,
+        "end_frame": 494,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place Yellow object",
+        "start_frame": 494,
+        "end_frame": 522,
+        "duration_seconds": 0.93
+    }
+]

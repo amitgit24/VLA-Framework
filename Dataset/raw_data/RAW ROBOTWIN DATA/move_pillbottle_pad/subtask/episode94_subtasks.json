@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach cylindrical bottle",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp cylindrical bottle",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.64
+    },
+    {
+        "subtask": "Pick up cylindrical bottle",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.36
+    },
+    {
+        "subtask": "Move/Position cylindrical bottle to blue pad",
+        "start_frame": 49,
+        "end_frame": 85,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place cylindrical bottle on blue pad",
+        "start_frame": 85,
+        "end_frame": 141,
+        "duration_seconds": 1.84
+    }
+]

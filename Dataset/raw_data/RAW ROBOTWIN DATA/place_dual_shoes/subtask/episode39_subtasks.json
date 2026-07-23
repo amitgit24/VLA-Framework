@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach left shoe",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp left shoe",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up left shoe",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position left shoe",
+        "start_frame": 60,
+        "end_frame": 87,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place left shoe",
+        "start_frame": 87,
+        "end_frame": 97,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach right shoe",
+        "start_frame": 97,
+        "end_frame": 126,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Grasp right shoe",
+        "start_frame": 126,
+        "end_frame": 138,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up right shoe",
+        "start_frame": 138,
+        "end_frame": 147,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position right shoe",
+        "start_frame": 147,
+        "end_frame": 171,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place right shoe",
+        "start_frame": 171,
+        "end_frame": 180,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Change robot arm position",
+        "start_frame": 180,
+        "end_frame": 294,
+        "duration_seconds": 3.8
+    }
+]

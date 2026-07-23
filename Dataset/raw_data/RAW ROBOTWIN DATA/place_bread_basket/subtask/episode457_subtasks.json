@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the left and right pastry on the table",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp the left pastry and the right pastry",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the left pastry towards the container",
+        "start_frame": 54,
+        "end_frame": 105,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place the left pastry into the container",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the right pastry towards the container",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place the right pastry into the container next to the first pastry",
+        "start_frame": 153,
+        "end_frame": 175,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move away from the container",
+        "start_frame": 175,
+        "end_frame": 227,
+        "duration_seconds": 1.7
+    }
+]

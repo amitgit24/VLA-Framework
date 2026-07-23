@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the small blue block",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the small blue block",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the small blue block to the grey container block",
+        "start_frame": 102,
+        "end_frame": 135,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the small blue block inside the grey container block",
+        "start_frame": 135,
+        "end_frame": 174,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach the medium teal block",
+        "start_frame": 174,
+        "end_frame": 252,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Pick up the medium teal block",
+        "start_frame": 252,
+        "end_frame": 273,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the medium teal block to the left",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the medium teal block on the table",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the large light green block",
+        "start_frame": 330,
+        "end_frame": 414,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up the large light green block",
+        "start_frame": 414,
+        "end_frame": 438,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the large light green block",
+        "start_frame": 438,
+        "end_frame": 461,
+        "duration_seconds": 0.77
+    }
+]

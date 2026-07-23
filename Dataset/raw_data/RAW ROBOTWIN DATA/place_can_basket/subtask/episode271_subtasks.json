@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red can",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up the red can",
+        "start_frame": 84,
+        "end_frame": 104,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move the red can to the basket",
+        "start_frame": 104,
+        "end_frame": 162,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Place the red can in the basket",
+        "start_frame": 162,
+        "end_frame": 186,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the basket handle",
+        "start_frame": 186,
+        "end_frame": 228,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the basket",
+        "start_frame": 228,
+        "end_frame": 271,
+        "duration_seconds": 1.43
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the bread (first) where the bread's position on the table is important.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the bread (first) where the bread's position is important.",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the bread (first).",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the bread (first) to the cup, where the cup's position is important as the target.",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the bread (first) into the cup, where the cup's position is important.",
+        "start_frame": 144,
+        "end_frame": 165,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the bread (second) where the bread's position on the table is important.",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the bread (second) where the bread's position is important.",
+        "start_frame": 225,
+        "end_frame": 249,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the bread (second).",
+        "start_frame": 249,
+        "end_frame": 270,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the bread (second) to the cup, where the cup's position is important as the target.",
+        "start_frame": 270,
+        "end_frame": 294,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the bread (second) into the cup, where the cup's position is important.",
+        "start_frame": 294,
+        "end_frame": 313,
+        "duration_seconds": 0.63
+    }
+]

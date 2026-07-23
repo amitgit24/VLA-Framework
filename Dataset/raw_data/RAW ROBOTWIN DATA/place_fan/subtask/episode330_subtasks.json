@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach fan",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up fan",
+        "start_frame": 27,
+        "end_frame": 75,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position fan to the pink square",
+        "start_frame": 75,
+        "end_frame": 122,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place fan on the pink square",
+        "start_frame": 122,
+        "end_frame": 155,
+        "duration_seconds": 1.06
+    }
+]

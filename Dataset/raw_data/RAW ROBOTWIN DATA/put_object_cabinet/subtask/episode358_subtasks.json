@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 0,
+        "end_frame": 111,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 111,
+        "end_frame": 122,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "change drawer position to open",
+        "start_frame": 122,
+        "end_frame": 168,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position green bottle to over the open drawer",
+        "start_frame": 168,
+        "end_frame": 210,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place green bottle into the open drawer",
+        "start_frame": 210,
+        "end_frame": 271,
+        "duration_seconds": 2.03
+    }
+]

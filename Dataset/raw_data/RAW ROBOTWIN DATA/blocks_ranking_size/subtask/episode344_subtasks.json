@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach and pick up the smallest block",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Move and place the smallest block on the right side",
+        "start_frame": 93,
+        "end_frame": 204,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Approach and pick up the medium block",
+        "start_frame": 204,
+        "end_frame": 267,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move and place the medium block in the middle",
+        "start_frame": 267,
+        "end_frame": 333,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Approach and pick up the largest block",
+        "start_frame": 333,
+        "end_frame": 387,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move and place the largest block on the left side",
+        "start_frame": 387,
+        "end_frame": 468,
+        "duration_seconds": 2.7
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up teabag from mug",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place teabag back into mug",
+        "start_frame": 75,
+        "end_frame": 204,
+        "duration_seconds": 4.3
+    },
+    {
+        "subtask": "Pick up mug",
+        "start_frame": 204,
+        "end_frame": 261,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Hang mug on rack",
+        "start_frame": 261,
+        "end_frame": 345,
+        "duration_seconds": 2.8
+    }
+]

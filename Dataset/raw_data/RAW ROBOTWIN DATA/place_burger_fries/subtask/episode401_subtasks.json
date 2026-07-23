@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Hamburg (with light brown top) and Approach Golden fries in red carton box",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp Hamburg (with light brown top)",
+        "start_frame": 69,
+        "end_frame": 75,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp Golden fries in red carton box",
+        "start_frame": 75,
+        "end_frame": 78,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position Hamburg (with light brown top) and Move/Position Golden fries in red carton box towards the tray",
+        "start_frame": 78,
+        "end_frame": 114,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place Hamburg (with light brown top) on the tray (center-left position)",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box to the final location on the tray",
+        "start_frame": 135,
+        "end_frame": 189,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Golden fries in red carton box on the tray (center-right position)",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position arms away from the items",
+        "start_frame": 210,
+        "end_frame": 245,
+        "duration_seconds": 1.16
+    }
+]

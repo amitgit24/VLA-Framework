@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up black scanner",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Approach blue object",
+        "start_frame": 30,
+        "end_frame": 49,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp blue object",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position blue object for scanning",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner towards blue object",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Touch blue object with scanner",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position black scanner away from blue object",
+        "start_frame": 109,
+        "end_frame": 120,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position blue object away from scanner",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position blue object to original position",
+        "start_frame": 129,
+        "end_frame": 150,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place blue object",
+        "start_frame": 150,
+        "end_frame": 168,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position black scanner to neutral position",
+        "start_frame": 168,
+        "end_frame": 174,
+        "duration_seconds": 0.2
+    }
+]

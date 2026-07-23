@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach (small green block)",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp (small green block)",
+        "start_frame": 81,
+        "end_frame": 105,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up (small green block)",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (small green block to the far left position, left of the magenta block)",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (small green block)",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (magenta block)",
+        "start_frame": 195,
+        "end_frame": 240,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp (magenta block)",
+        "start_frame": 240,
+        "end_frame": 264,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up (magenta block)",
+        "start_frame": 264,
+        "end_frame": 285,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position (magenta block to the far right position, right of the medium green block)",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (magenta block)",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (medium green block)",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp (medium green block)",
+        "start_frame": 375,
+        "end_frame": 396,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up (medium green block)",
+        "start_frame": 396,
+        "end_frame": 420,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position (medium green block to the middle-left position, where the magenta block was initially)",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (medium green block)",
+        "start_frame": 450,
+        "end_frame": 465,
+        "duration_seconds": 0.5
+    }
+]

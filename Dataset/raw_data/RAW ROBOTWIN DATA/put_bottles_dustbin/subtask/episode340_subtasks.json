@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bottle 1 (clear/blue patterned)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Bottle 1 (clear/blue patterned)",
+        "start_frame": 21,
+        "end_frame": 84,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move/Position Bottle 1 (to the dustbin)",
+        "start_frame": 84,
+        "end_frame": 225,
+        "duration_seconds": 4.73
+    },
+    {
+        "subtask": "Approach Bottle 2 (red/black Coca-Cola)",
+        "start_frame": 225,
+        "end_frame": 266,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Bottle 2 (red/black Coca-Cola)",
+        "start_frame": 266,
+        "end_frame": 344,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Move/Position Bottle 2 (to the dustbin)",
+        "start_frame": 344,
+        "end_frame": 444,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Approach Bottle 3 (yellow structured)",
+        "start_frame": 444,
+        "end_frame": 495,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp Bottle 3 (yellow structured)",
+        "start_frame": 495,
+        "end_frame": 585,
+        "duration_seconds": 3.03
+    },
+    {
+        "subtask": "Move/Position Bottle 3 (to the dustbin)",
+        "start_frame": 585,
+        "end_frame": 677,
+        "duration_seconds": 3.03
+    }
+]

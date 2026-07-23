@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer handle",
+        "start_frame": 90,
+        "end_frame": 117,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle",
+        "start_frame": 117,
+        "end_frame": 135,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Change light wood cabinet's drawer to open position",
+        "start_frame": 135,
+        "end_frame": 171,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the gray object to the open drawer",
+        "start_frame": 171,
+        "end_frame": 204,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the gray object into the open drawer",
+        "start_frame": 204,
+        "end_frame": 225,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the gray object inside the drawer",
+        "start_frame": 225,
+        "end_frame": 272,
+        "duration_seconds": 1.57
+    }
+]

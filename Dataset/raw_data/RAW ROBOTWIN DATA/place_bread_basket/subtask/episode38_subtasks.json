@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the square object",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the square object",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the square object",
+        "start_frame": 39,
+        "end_frame": 51,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the square object to the wooden plate",
+        "start_frame": 51,
+        "end_frame": 126,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the square object on the wooden plate",
+        "start_frame": 126,
+        "end_frame": 141,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the square object on the wooden plate",
+        "start_frame": 141,
+        "end_frame": 156,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the square object from the wooden plate",
+        "start_frame": 156,
+        "end_frame": 180,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the square object on the wooden plate (repositioning)",
+        "start_frame": 180,
+        "end_frame": 242,
+        "duration_seconds": 1.5
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the cup with round base",
+        "start_frame": 0,
+        "end_frame": 50,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up the cup with round base",
+        "start_frame": 50,
+        "end_frame": 75,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the cup towards the round plate",
+        "start_frame": 75,
+        "end_frame": 129,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Place the cup onto the round plate",
+        "start_frame": 129,
+        "end_frame": 162,
+        "duration_seconds": 1.07
+    }
+]

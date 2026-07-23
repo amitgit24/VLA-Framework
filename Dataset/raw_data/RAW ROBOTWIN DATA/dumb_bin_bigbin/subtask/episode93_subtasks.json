@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red items from the bin with the right arm",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move the red items away with the right arm",
+        "start_frame": 105,
+        "end_frame": 156,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up the white bin with the left arm",
+        "start_frame": 156,
+        "end_frame": 255,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Move the white bin to the left",
+        "start_frame": 255,
+        "end_frame": 327,
+        "duration_seconds": 2.4
+    }
+]

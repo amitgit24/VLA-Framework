@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach brown object and light wood cabinet drawer handle",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp brown object",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch light wood cabinet drawer handle",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change light wood cabinet drawer state to open",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position brown object into the open drawer",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place brown object into the drawer",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot arms away from the task area",
+        "start_frame": 240,
+        "end_frame": 276,
+        "duration_seconds": 1.2
+    }
+]

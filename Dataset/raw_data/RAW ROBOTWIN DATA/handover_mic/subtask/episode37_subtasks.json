@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Stand/Base",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp Stand/Base",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position Stand/Base",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach Microphone",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp Microphone",
+        "start_frame": 2,
+        "end_frame": 225,
+        "duration_seconds": 0.0
+    }
+]

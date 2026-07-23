@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach (Red/Black bottle left of the table)",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Grasp (Red/Black bottle)",
+        "start_frame": 27,
+        "end_frame": 51,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position (Red/Black bottle to dustbin)",
+        "start_frame": 51,
+        "end_frame": 120,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place (Red/Black bottle into dustbin)",
+        "start_frame": 120,
+        "end_frame": 132,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach (Blue/White speckled bottle right of the table)",
+        "start_frame": 132,
+        "end_frame": 171,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp (Blue/White speckled bottle)",
+        "start_frame": 171,
+        "end_frame": 200,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position (Blue/White speckled bottle to dustbin)",
+        "start_frame": 200,
+        "end_frame": 239,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place (Blue/White speckled bottle into dustbin and retract arm)",
+        "start_frame": 239,
+        "end_frame": 360,
+        "duration_seconds": 4.03
+    },
+    {
+        "subtask": "Approach (Yellow/Striped bottle middle of the table)",
+        "start_frame": 360,
+        "end_frame": 453,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Grasp (Yellow/Striped bottle)",
+        "start_frame": 453,
+        "end_frame": 495,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position (Yellow/Striped bottle to dustbin)",
+        "start_frame": 495,
+        "end_frame": 534,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place (Yellow/Striped bottle into dustbin and retract arm)",
+        "start_frame": 534,
+        "end_frame": 662,
+        "duration_seconds": 4.27
+    }
+]

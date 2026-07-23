@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot arm approaches the small handheld stapler.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the small handheld stapler.",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Robot picks up the small handheld stapler from the table.",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position: Robot moves the small handheld stapler to the mat, which is the target area.",
+        "start_frame": 90,
+        "end_frame": 125,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place: Robot places the small handheld stapler onto the mat.",
+        "start_frame": 125,
+        "end_frame": 161,
+        "duration_seconds": 0.33
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach: Moving the left arm towards the smooth ceramic mug.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp: Grasping the smooth ceramic mug with the left arm.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up: Lifting the smooth ceramic mug from its initial position using the left arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Changing the orientation of the smooth ceramic mug while held by the left arm.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Lowering and releasing the smooth ceramic mug onto the table.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Moving the right arm towards the smooth ceramic mug on the table.",
+        "start_frame": 150,
+        "end_frame": 189,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp: Grasping the smooth ceramic mug with the right arm.",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up: Lifting the smooth ceramic mug from the table using the right arm.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Carrying the smooth ceramic mug towards the metallic rack with smooth finish.",
+        "start_frame": 240,
+        "end_frame": 279,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place: Hanging the smooth ceramic mug onto the metallic rack with smooth finish.",
+        "start_frame": 279,
+        "end_frame": 309,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Moving the right arm away from the metallic rack with smooth finish.",
+        "start_frame": 309,
+        "end_frame": 332,
+        "duration_seconds": 0.74
+    }
+]

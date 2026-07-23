@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach small_cube_yellow_small: The robot arm approaches the small_cube_yellow_small. The initial position of the small_cube_yellow_small is important for the approach.",
+        "start_frame": 0,
+        "end_frame": 49,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Grasp small_cube_yellow_small: The robot grasps the small_cube_yellow_small.",
+        "start_frame": 49,
+        "end_frame": 69,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up small_cube_yellow_small: The robot lifts the grasped small_cube_yellow_small.",
+        "start_frame": 69,
+        "end_frame": 99,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position small_cube_yellow_small: The robot carries the small_cube_yellow_small to the right end of the table. The target position (right end) is important for arranging the blocks by size.",
+        "start_frame": 99,
+        "end_frame": 139,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place small_cube_yellow_small: The robot lowers and releases the small_cube_yellow_small at the right end of the table. The final position (right end) is important for arranging the blocks by size.",
+        "start_frame": 139,
+        "end_frame": 159,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach white_cube_medium: The robot arm approaches the white_cube_medium. The initial position of the white_cube_medium is important for the approach.",
+        "start_frame": 159,
+        "end_frame": 240,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Grasp white_cube_medium: The robot grasps the white_cube_medium.",
+        "start_frame": 240,
+        "end_frame": 259,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up white_cube_medium: The robot lifts the grasped white_cube_medium.",
+        "start_frame": 259,
+        "end_frame": 279,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position white_cube_medium: The robot carries the white_cube_medium to the middle of the table. The target position (middle) is important for arranging the blocks by size.",
+        "start_frame": 279,
+        "end_frame": 300,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place white_cube_medium: The robot lowers and releases the white_cube_medium at the middle of the table. The final position (middle) is important for arranging the blocks by size.",
+        "start_frame": 300,
+        "end_frame": 319,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach big_cube_yellow_large: The robot arm approaches the big_cube_yellow_large. The initial position of the big_cube_yellow_large is important for the approach.",
+        "start_frame": 319,
+        "end_frame": 379,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp big_cube_yellow_large: The robot grasps the big_cube_yellow_large.",
+        "start_frame": 379,
+        "end_frame": 399,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up big_cube_yellow_large: The robot lifts the grasped big_cube_yellow_large.",
+        "start_frame": 399,
+        "end_frame": 420,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position big_cube_yellow_large: The robot carries the big_cube_yellow_large to the left end of the table. The target position (left end) is important for arranging the blocks by size.",
+        "start_frame": 420,
+        "end_frame": 439,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Place big_cube_yellow_large: The robot lowers and releases the big_cube_yellow_large at the left end of the table. The final position (left end) is important for arranging the blocks by size.",
+        "start_frame": 439,
+        "end_frame": 450,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position: The robot arm moves away from the work area after completing the task.",
+        "start_frame": 450,
+        "end_frame": 463,
+        "duration_seconds": 0.43
+    }
+]

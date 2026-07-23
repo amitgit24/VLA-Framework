@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Hot Dog",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Hot Dog",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Hot Dog to Bowl",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Hot Dog in Bowl",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Hot Dog in Bowl",
+        "start_frame": 195,
+        "end_frame": 255,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Change Hot Dog position in Bowl",
+        "start_frame": 255,
+        "end_frame": 319,
+        "duration_seconds": 2.13
+    }
+]

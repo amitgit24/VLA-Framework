@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up the left ceramic bowl",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Move the left ceramic bowl to the right ceramic bowl",
+        "start_frame": 120,
+        "end_frame": 234,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Place the left ceramic bowl on top of the right ceramic bowl",
+        "start_frame": 234,
+        "end_frame": 312,
+        "duration_seconds": 2.6
+    }
+]

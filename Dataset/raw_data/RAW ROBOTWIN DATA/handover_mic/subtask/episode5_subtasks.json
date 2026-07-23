@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the microphone",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the microphone with the first arm",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the microphone",
+        "start_frame": 99,
+        "end_frame": 129,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the microphone for transfer",
+        "start_frame": 129,
+        "end_frame": 159,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the microphone with the second arm",
+        "start_frame": 159,
+        "end_frame": 189,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the microphone into the grasp of the second arm",
+        "start_frame": 189,
+        "end_frame": 222,
+        "duration_seconds": 1.07
+    }
+]

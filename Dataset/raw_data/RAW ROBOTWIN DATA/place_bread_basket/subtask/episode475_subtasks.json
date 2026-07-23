@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Left robot Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Right robot Approach croissant",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Left robot Grasp sandwich",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Right robot Grasp croissant",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Left robot Pick up sandwich",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right robot Pick up croissant",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left robot Move/Position sandwich to transparent bowl",
+        "start_frame": 69,
+        "end_frame": 99,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left robot Place sandwich into the transparent bowl",
+        "start_frame": 99,
+        "end_frame": 139,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Right robot Move/Position croissant towards the transparent bowl",
+        "start_frame": 139,
+        "end_frame": 159,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Right robot Place croissant on top of the sandwich in the transparent bowl",
+        "start_frame": 159,
+        "end_frame": 230,
+        "duration_seconds": 1.33
+    }
+]

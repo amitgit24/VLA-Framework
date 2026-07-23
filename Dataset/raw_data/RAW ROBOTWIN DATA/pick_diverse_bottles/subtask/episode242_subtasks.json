@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "[left_arm] Approach the brown bottle and [right_arm] Approach the black bottle",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "[left_arm] Grasp the brown bottle and [right_arm] Grasp the black bottle",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "[left_arm] Pick up the brown bottle and [right_arm] Pick up the black bottle",
+        "start_frame": 63,
+        "end_frame": 128,
+        "duration_seconds": 2.17
+    }
+]

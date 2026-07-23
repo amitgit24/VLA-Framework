@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 93,
+        "end_frame": 122,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Green block to temporary holding area on the right",
+        "start_frame": 122,
+        "end_frame": 203,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Place Green block",
+        "start_frame": 203,
+        "end_frame": 210,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 210,
+        "end_frame": 246,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 246,
+        "end_frame": 270,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Blue block to the final rightmost position",
+        "start_frame": 270,
+        "end_frame": 356,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Place Blue block, completing the row arrangement (Red on left, Green in middle, Blue on right)",
+        "start_frame": 356,
+        "end_frame": 360,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position arm away from the blocks",
+        "start_frame": 360,
+        "end_frame": 453,
+        "duration_seconds": 3.1
+    }
+]

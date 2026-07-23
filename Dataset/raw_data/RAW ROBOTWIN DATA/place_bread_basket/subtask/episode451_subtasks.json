@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach left sandwich on the table",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach right sandwich on the table",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp left sandwich",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp right sandwich",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up left sandwich from the table",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up right sandwich from the table",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position left sandwich to the basket",
+        "start_frame": 69,
+        "end_frame": 109,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position right sandwich to the basket",
+        "start_frame": 69,
+        "end_frame": 139,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Place left sandwich into the basket",
+        "start_frame": 109,
+        "end_frame": 120,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place right sandwich into the basket, on top of the first sandwich",
+        "start_frame": 139,
+        "end_frame": 229,
+        "duration_seconds": 0.33
+    }
+]

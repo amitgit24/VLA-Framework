@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Bread Slice 1 and Bread Slice 2",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Bread Slice 1 and Bread Slice 2",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Bread Slice 1 and Bread Slice 2",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position Bread Slice 2 to the basket",
+        "start_frame": 60,
+        "end_frame": 102,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place Bread Slice 2 into the basket",
+        "start_frame": 102,
+        "end_frame": 132,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bread Slice 1 to the basket",
+        "start_frame": 132,
+        "end_frame": 180,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place Bread Slice 1 into the basket",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.63
+    }
+]

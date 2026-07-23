@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue book",
+        "start_frame": 45,
+        "end_frame": 69,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the blue book",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the blue book",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the blue book to the basket",
+        "start_frame": 105,
+        "end_frame": 144,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the blue book into the basket",
+        "start_frame": 144,
+        "end_frame": 229,
+        "duration_seconds": 1.0
+    }
+]

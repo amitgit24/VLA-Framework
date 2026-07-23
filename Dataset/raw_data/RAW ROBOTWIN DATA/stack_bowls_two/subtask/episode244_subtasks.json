@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "pick up the left ceramic bowl with earthy brown trim",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "place the left ceramic bowl with earthy brown trim to the right of its original position",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "pick up the right ceramic bowl with earthy brown trim",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "place the right ceramic bowl with earthy brown trim over the left bowl",
+        "start_frame": 240,
+        "end_frame": 305,
+        "duration_seconds": 2.16
+    }
+]

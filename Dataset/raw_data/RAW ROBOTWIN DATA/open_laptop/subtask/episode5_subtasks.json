@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the closed laptop on the table with the right arm.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch the screen of the closed laptop on the table to prepare for opening.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the position of the laptop by opening its screen from closed to an open state.",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move the right arm away from the now open laptop on the table.",
+        "start_frame": 150,
+        "end_frame": 222,
+        "duration_seconds": 2.4
+    }
+]

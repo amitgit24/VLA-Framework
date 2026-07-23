@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach scanner with left arm. The initial position of the scanner on the table is important.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp scanner with left arm. The exact location of the scanner is important for a successful grasp.",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up scanner with left arm. The scanner's lifted position from the table is important.",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach cream-colored cube with right arm. The initial position of the cream-colored cube on the table is important.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp cream-colored cube with right arm. The exact location of the cream-colored cube is important for a successful grasp.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner over the cream-colored cube for scanning. The relative position of the scanner to the cube (which is held by the right arm) is important for the scanning action.",
+        "start_frame": 135,
+        "end_frame": 174,
+        "duration_seconds": 1.3
+    }
+]

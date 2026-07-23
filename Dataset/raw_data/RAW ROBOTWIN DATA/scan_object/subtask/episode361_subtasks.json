@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the yellow cube and the scanner on the table",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the yellow cube and the scanner from their initial positions",
+        "start_frame": 21,
+        "end_frame": 48,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the scanner to the side of the yellow cube for scanning",
+        "start_frame": 48,
+        "end_frame": 66,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Touch the yellow cube with the scanner to perform the scan",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the scanner away from the yellow cube",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the yellow cube and the scanner back to their original spots on the table",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the robot arms back to their home position",
+        "start_frame": 126,
+        "end_frame": 169,
+        "duration_seconds": 1.43
+    }
+]

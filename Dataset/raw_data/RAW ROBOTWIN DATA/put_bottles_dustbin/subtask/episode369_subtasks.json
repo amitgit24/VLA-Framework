@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Yellow bottle (leftmost)",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 20,
+        "end_frame": 63,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards dustbin",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place Yellow bottle in dustbin",
+        "start_frame": 96,
+        "end_frame": 126,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Blue/White patterned bottle (rightmost)",
+        "start_frame": 126,
+        "end_frame": 162,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp Blue/White patterned bottle",
+        "start_frame": 162,
+        "end_frame": 210,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position Blue/White patterned bottle towards dustbin",
+        "start_frame": 210,
+        "end_frame": 257,
+        "duration_seconds": 1.54
+    },
+    {
+        "subtask": "Place Blue/White patterned bottle in dustbin",
+        "start_frame": 257,
+        "end_frame": 300,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "change the position of the dustbin lid (closing the lid)",
+        "start_frame": 300,
+        "end_frame": 347,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Move/Position hand away from the dustbin area",
+        "start_frame": 347,
+        "end_frame": 396,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Approach Red/Black cola bottle (middle)",
+        "start_frame": 396,
+        "end_frame": 521,
+        "duration_seconds": 4.14
+    },
+    {
+        "subtask": "Grasp Red/Black cola bottle",
+        "start_frame": 521,
+        "end_frame": 552,
+        "duration_seconds": 1.06
+    },
+    {
+        "subtask": "Move/Position Red/Black cola bottle towards dustbin",
+        "start_frame": 552,
+        "end_frame": 603,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Red/Black cola bottle in dustbin",
+        "start_frame": 603,
+        "end_frame": 666,
+        "duration_seconds": 2.1
+    }
+]

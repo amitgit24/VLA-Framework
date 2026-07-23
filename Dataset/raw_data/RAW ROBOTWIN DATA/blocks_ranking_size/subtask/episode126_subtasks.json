@@ -1,0 +1,146 @@
+[
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up blue block",
+        "start_frame": 69,
+        "end_frame": 81,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position blue block over green block",
+        "start_frame": 81,
+        "end_frame": 111,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place blue block on green block",
+        "start_frame": 111,
+        "end_frame": 120,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position away from blocks",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach light yellow block",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light yellow block",
+        "start_frame": 180,
+        "end_frame": 198,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up light yellow block",
+        "start_frame": 198,
+        "end_frame": 213,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position light yellow block to the left",
+        "start_frame": 213,
+        "end_frame": 225,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place light yellow block",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position away from light yellow block",
+        "start_frame": 240,
+        "end_frame": 261,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach green block and blue block",
+        "start_frame": 261,
+        "end_frame": 279,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp green block and blue block",
+        "start_frame": 279,
+        "end_frame": 294,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up green block and blue block",
+        "start_frame": 294,
+        "end_frame": 306,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position green block and blue block to the far left",
+        "start_frame": 306,
+        "end_frame": 318,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place green block and blue block on the far left",
+        "start_frame": 318,
+        "end_frame": 333,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position away from blocks",
+        "start_frame": 333,
+        "end_frame": 375,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach light yellow block",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp light yellow block",
+        "start_frame": 390,
+        "end_frame": 402,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up light yellow block",
+        "start_frame": 402,
+        "end_frame": 411,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position light yellow block to the middle",
+        "start_frame": 411,
+        "end_frame": 426,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place light yellow block in the middle",
+        "start_frame": 426,
+        "end_frame": 438,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position away from light yellow block",
+        "start_frame": 438,
+        "end_frame": 462,
+        "duration_seconds": 0.8
+    }
+]

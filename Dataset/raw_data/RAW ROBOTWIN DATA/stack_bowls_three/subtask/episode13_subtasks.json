@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the first bowl from the right",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.03
+    },
+    {
+        "subtask": "Place the first bowl in the center to create the stack base",
+        "start_frame": 120,
+        "end_frame": 234,
+        "duration_seconds": 3.77
+    },
+    {
+        "subtask": "Pick up the second bowl from the middle",
+        "start_frame": 234,
+        "end_frame": 279,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the second bowl on top of the first one",
+        "start_frame": 279,
+        "end_frame": 357,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Pick up the third bowl from the left",
+        "start_frame": 357,
+        "end_frame": 402,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the third bowl on top of the stack",
+        "start_frame": 402,
+        "end_frame": 473,
+        "duration_seconds": 2.34
+    }
+]

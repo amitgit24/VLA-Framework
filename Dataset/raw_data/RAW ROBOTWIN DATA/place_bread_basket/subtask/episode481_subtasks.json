@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach: Both robot grippers approach the left bread and the right bread on the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up: Both robot grippers grasp and lift the left bread and the right bread from the table.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: The left gripper carries the left bread to position it over the wooden bowl, while the right gripper holds the right bread in a lifted position.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place: The left gripper lowers and releases the left bread into the wooden bowl.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: The left gripper retracts from the bowl area, and concurrently, the right gripper carries the right bread to position it over the wooden bowl.",
+        "start_frame": 135,
+        "end_frame": 195,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place: The right gripper lowers and releases the right bread into the wooden bowl.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: The right gripper retracts from the wooden bowl area.",
+        "start_frame": 210,
+        "end_frame": 227,
+        "duration_seconds": 0.57
+    }
+]

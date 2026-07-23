@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach light blue box, positioned at the center-front, with the left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light blue box with the left arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up light blue box with the left arm",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light blue box with the left arm to the left, holding it",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach yellow box, positioned at the right, with the right arm, while the left arm continues to hold the light blue box",
+        "start_frame": 120,
+        "end_frame": 167,
+        "duration_seconds": 1.57
+    }
+]

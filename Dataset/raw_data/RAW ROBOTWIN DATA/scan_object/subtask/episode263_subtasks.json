@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner with left arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach cheese block with right arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner with left arm",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cheese block with right arm",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner (held by left arm) towards cheese block (held by right arm)",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch cheese block with black scanner",
+        "start_frame": 150,
+        "end_frame": 172,
+        "duration_seconds": 0.73
+    }
+]

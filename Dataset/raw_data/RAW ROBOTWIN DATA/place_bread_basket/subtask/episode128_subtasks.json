@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the orange biscuit on the left and the orange bread on the right with the respective robot arms",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the orange biscuit with the left robot arm and the orange bread with the right robot arm",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the orange biscuit with the left robot arm and the orange bread with the right robot arm",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the orange biscuit towards the tray with the left robot arm and the orange bread towards the tray with the right robot arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the orange biscuit into the left side of the tray with the left robot arm and the orange bread into the right side of the tray with the right robot arm",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the orange bread with the left robot arm (which is now on the right side of the tray) and the orange biscuit with the right robot arm (which is now on the left side of the tray)",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the orange bread from the tray with the left robot arm and the orange biscuit from the tray with the right robot arm",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the position of the orange bread and orange biscuit in the tray by picking up, moving, and placing them to their swapped positions (orange bread on left, orange biscuit on right)",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Leftmost Bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Leftmost Bowl",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Leftmost Bowl",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Leftmost Bowl over adjacent bowl",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Leftmost Bowl onto adjacent bowl",
+        "start_frame": 120,
+        "end_frame": 270,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Move/Position end effector towards Rightmost Bowl",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Rightmost Bowl",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Rightmost Bowl",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Rightmost Bowl",
+        "start_frame": 390,
+        "end_frame": 451,
+        "duration_seconds": 2.03
+    }
+]

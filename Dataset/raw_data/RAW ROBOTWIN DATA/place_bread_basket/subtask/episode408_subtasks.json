@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach bread slices",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp bread slices",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Pick up bread slices",
+        "start_frame": 45,
+        "end_frame": 63,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position bread slices to the basket",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place bread slices into the basket",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robots away from the basket",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the basket",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp a bread slice from the basket",
+        "start_frame": 169,
+        "end_frame": 180,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up a bread slice from the basket",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position a bread slice",
+        "start_frame": 192,
+        "end_frame": 227,
+        "duration_seconds": 1.17
+    }
+]

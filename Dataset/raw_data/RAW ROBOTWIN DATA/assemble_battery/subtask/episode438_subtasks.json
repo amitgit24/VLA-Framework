@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Right arm places the first yellow cylindrical cell into the black case",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Left arm places the first yellow cylindrical cell into the black case",
+        "start_frame": 105,
+        "end_frame": 231,
+        "duration_seconds": 4.2
+    },
+    {
+        "subtask": "Right arm places the second yellow cylindrical cell into the black case",
+        "start_frame": 231,
+        "end_frame": 336,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Left arm places the second yellow cylindrical cell into the black case",
+        "start_frame": 336,
+        "end_frame": 459,
+        "duration_seconds": 4.1
+    },
+    {
+        "subtask": "Right arm places the third yellow cylindrical cell into the black case",
+        "start_frame": 459,
+        "end_frame": 570,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Left arm places the third yellow cylindrical cell into the black case",
+        "start_frame": 570,
+        "end_frame": 690,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Left arm places the black case-top on the container",
+        "start_frame": 690,
+        "end_frame": 855,
+        "duration_seconds": 5.5
+    },
+    {
+        "subtask": "Robot arms return to initial parked positions",
+        "start_frame": 855,
+        "end_frame": 1052,
+        "duration_seconds": 6.57
+    }
+]

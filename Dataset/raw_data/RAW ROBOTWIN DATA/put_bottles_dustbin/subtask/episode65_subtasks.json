@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle (leftmost)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 21,
+        "end_frame": 36,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle towards the dustbin",
+        "start_frame": 36,
+        "end_frame": 116,
+        "duration_seconds": 2.63
+    },
+    {
+        "subtask": "Place Yellow Bottle (dropping it into the dustbin)",
+        "start_frame": 116,
+        "end_frame": 122,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach Speckled Bottle (middle)",
+        "start_frame": 122,
+        "end_frame": 173,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up Speckled Bottle",
+        "start_frame": 173,
+        "end_frame": 210,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position Speckled Bottle towards the dustbin",
+        "start_frame": 210,
+        "end_frame": 329,
+        "duration_seconds": 3.97
+    },
+    {
+        "subtask": "Place Speckled Bottle (dropping it into the dustbin)",
+        "start_frame": 329,
+        "end_frame": 362,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach Black/Red Bottle (rightmost)",
+        "start_frame": 362,
+        "end_frame": 450,
+        "duration_seconds": 2.93
+    },
+    {
+        "subtask": "Pick up Black/Red Bottle",
+        "start_frame": 450,
+        "end_frame": 486,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position Black/Red Bottle towards the dustbin",
+        "start_frame": 486,
+        "end_frame": 602,
+        "duration_seconds": 3.83
+    },
+    {
+        "subtask": "Place Black/Red Bottle (dropping it into the dustbin)",
+        "start_frame": 602,
+        "end_frame": 655,
+        "duration_seconds": 1.77
+    }
+]

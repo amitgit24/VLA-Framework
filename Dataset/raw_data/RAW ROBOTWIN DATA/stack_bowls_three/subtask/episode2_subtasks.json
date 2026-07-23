@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (Right)",
+        "start_frame": 0,
+        "end_frame": 5,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Grasp Bowl 3 (Right)",
+        "start_frame": 5,
+        "end_frame": 9,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up Bowl 3 (Right)",
+        "start_frame": 9,
+        "end_frame": 14,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Bowl 3 (Right) to temporary location",
+        "start_frame": 14,
+        "end_frame": 17,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Place Bowl 3 (Right)",
+        "start_frame": 17,
+        "end_frame": 21,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Bowl 1 (Left)",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Bowl 1 (Left)",
+        "start_frame": 30,
+        "end_frame": 33,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Bowl 1 (Left)",
+        "start_frame": 33,
+        "end_frame": 38,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Bowl 1 (Left) over Bowl 2 (Middle)",
+        "start_frame": 38,
+        "end_frame": 44,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place Bowl 1 (Left) onto Bowl 2 (Middle)",
+        "start_frame": 44,
+        "end_frame": 50,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach Bowl 3 (Right) at temporary location",
+        "start_frame": 50,
+        "end_frame": 59,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Bowl 3 (Right)",
+        "start_frame": 59,
+        "end_frame": 63,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Bowl 3 (Right)",
+        "start_frame": 63,
+        "end_frame": 68,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position Bowl 3 (Right) over the stack",
+        "start_frame": 68,
+        "end_frame": 74,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place Bowl 3 (Right) onto the stack",
+        "start_frame": 74,
+        "end_frame": 463,
+        "duration_seconds": 0.17
+    }
+]

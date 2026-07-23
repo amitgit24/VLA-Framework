@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the hamburg package (yellow) on the left side",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up the hamburg package (yellow)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the hamburg package (yellow) on the tray",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the Golden fries (red box) on the right side",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the Golden fries (red box)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the Golden fries (red box) on the tray",
+        "start_frame": 2,
+        "end_frame": 243,
+        "duration_seconds": 0.01
+    }
+]

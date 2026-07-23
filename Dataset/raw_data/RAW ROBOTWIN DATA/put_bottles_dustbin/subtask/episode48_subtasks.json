@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach spotted water bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp spotted water bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up spotted water bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position spotted water bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place spotted water bottle",
+        "start_frame": 120,
+        "end_frame": 126,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach yellow striped bottle",
+        "start_frame": 126,
+        "end_frame": 180,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp yellow striped bottle",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up yellow striped bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow striped bottle",
+        "start_frame": 255,
+        "end_frame": 345,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place yellow striped bottle",
+        "start_frame": 345,
+        "end_frame": 390,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach black Coca-Cola bottle",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp black Coca-Cola bottle",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up black Coca-Cola bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black Coca-Cola bottle",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place black Coca-Cola bottle",
+        "start_frame": 600,
+        "end_frame": 657,
+        "duration_seconds": 1.9
+    }
+]

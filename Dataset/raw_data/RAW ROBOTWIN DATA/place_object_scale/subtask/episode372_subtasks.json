@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the bell",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the bell",
+        "start_frame": 33,
+        "end_frame": 63,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bell to the electronic scale",
+        "start_frame": 63,
+        "end_frame": 108,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the bell on the electronic scale",
+        "start_frame": 108,
+        "end_frame": 156,
+        "duration_seconds": 1.6
+    }
+]

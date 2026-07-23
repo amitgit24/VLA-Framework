@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "change drawer position (open)",
+        "start_frame": 99,
+        "end_frame": 165,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Approach orange box",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp orange box",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up orange box",
+        "start_frame": 189,
+        "end_frame": 204,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position orange box to drawer",
+        "start_frame": 204,
+        "end_frame": 219,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place orange box into drawer",
+        "start_frame": 219,
+        "end_frame": 272,
+        "duration_seconds": 0.4
+    }
+]

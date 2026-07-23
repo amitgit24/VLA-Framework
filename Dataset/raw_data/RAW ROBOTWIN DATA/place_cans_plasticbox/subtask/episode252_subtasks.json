@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the brown can",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place the brown can in the blue box",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the red can",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the red can in the blue box",
+        "start_frame": 210,
+        "end_frame": 285,
+        "duration_seconds": 2.5
+    }
+]

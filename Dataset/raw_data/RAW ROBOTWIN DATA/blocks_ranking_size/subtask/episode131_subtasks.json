@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach green block (leftmost)",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up green block (from its initial leftmost position)",
+        "start_frame": 24,
+        "end_frame": 60,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position green block (to the right, where the medium block would typically be)",
+        "start_frame": 60,
+        "end_frame": 93,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place green block (on the table)",
+        "start_frame": 93,
+        "end_frame": 114,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach pink block (from its initial middle position)",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up pink block (from its initial middle position)",
+        "start_frame": 138,
+        "end_frame": 171,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position pink block (on top of the green block)",
+        "start_frame": 171,
+        "end_frame": 207,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place pink block (on top of the green block)",
+        "start_frame": 207,
+        "end_frame": 228,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach pink block (from on top of the green block)",
+        "start_frame": 228,
+        "end_frame": 243,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp pink block (while it is on top of the green block)",
+        "start_frame": 243,
+        "end_frame": 258,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up pink block (from on top of the green block)",
+        "start_frame": 258,
+        "end_frame": 279,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position pink block (off the green block, back to its initial middle-right area)",
+        "start_frame": 279,
+        "end_frame": 303,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place pink block (on the table, near its original middle position)",
+        "start_frame": 303,
+        "end_frame": 324,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach yellow block (from its initial rightmost position)",
+        "start_frame": 324,
+        "end_frame": 354,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow block (from its initial rightmost position)",
+        "start_frame": 354,
+        "end_frame": 384,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow block (to the far left end)",
+        "start_frame": 384,
+        "end_frame": 414,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow block (on the far left end)",
+        "start_frame": 414,
+        "end_frame": 457,
+        "duration_seconds": 0.8
+    }
+]

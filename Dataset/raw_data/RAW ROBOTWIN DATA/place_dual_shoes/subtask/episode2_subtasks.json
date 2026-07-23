@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach both shoes, left shoe on the left and right shoe on the right of the table.",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up both shoes by grasping them from their respective positions on the table and lifting them.",
+        "start_frame": 21,
+        "end_frame": 60,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position both shoes over the cardboard shoe box and change their orientation so their tips point leftward.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place both shoes inside the cardboard shoe box, ensuring their tips point leftward.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot arms away from the cardboard shoe box to a neutral position.",
+        "start_frame": 150,
+        "end_frame": 219,
+        "duration_seconds": 2.3
+    }
+]

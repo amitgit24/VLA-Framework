@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the eraser (left arm)",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the eraser (left arm)",
+        "start_frame": 75,
+        "end_frame": 93,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the eraser onto the green tray (left arm)",
+        "start_frame": 93,
+        "end_frame": 135,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the eraser onto the green tray (left arm)",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach the fries box (right arm)",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up the fries box (right arm)",
+        "start_frame": 165,
+        "end_frame": 183,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the fries box onto the green tray (right arm)",
+        "start_frame": 183,
+        "end_frame": 219,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the fries box onto the green tray (right arm)",
+        "start_frame": 219,
+        "end_frame": 244,
+        "duration_seconds": 0.83
+    }
+]

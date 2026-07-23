@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach tall red block with left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up tall red block with left arm",
+        "start_frame": 30,
+        "end_frame": 69,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Approach tall red block held by left arm with right arm",
+        "start_frame": 69,
+        "end_frame": 117,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "change possession of tall red block from left arm to right arm",
+        "start_frame": 117,
+        "end_frame": 174,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Move/Position tall red block towards the blue pad",
+        "start_frame": 174,
+        "end_frame": 210,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place tall red block onto the blue pad",
+        "start_frame": 210,
+        "end_frame": 277,
+        "duration_seconds": 2.23
+    }
+]

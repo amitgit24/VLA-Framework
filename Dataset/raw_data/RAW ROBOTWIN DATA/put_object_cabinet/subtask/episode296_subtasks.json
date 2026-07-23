@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm. The position of the drawer handle on the light wood cabinet is important for the robot to interact with it.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm.",
+        "start_frame": 63,
+        "end_frame": 78,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the position of the drawer by pulling it open with the right arm. The open state of the drawer is important to allow an object to be placed inside.",
+        "start_frame": 78,
+        "end_frame": 150,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position the Rubik's cube with the left arm towards the inside of the open drawer. The target area for the Rubik's cube is the interior space of the open drawer.",
+        "start_frame": 150,
+        "end_frame": 216,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place the Rubik's cube into the open drawer by lowering and releasing it. The final placement inside the drawer is important.",
+        "start_frame": 216,
+        "end_frame": 268,
+        "duration_seconds": 1.73
+    }
+]

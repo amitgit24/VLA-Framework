@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Left arm approaches the light wood cabinet's drawer handle.",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Left arm grasps the light wood cabinet's drawer handle.",
+        "start_frame": 93,
+        "end_frame": 102,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left arm changes the position of the light wood cabinet's drawer by opening it.",
+        "start_frame": 102,
+        "end_frame": 168,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Right arm approaches the brown block.",
+        "start_frame": 168,
+        "end_frame": 210,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Right arm grasps the brown block.",
+        "start_frame": 210,
+        "end_frame": 222,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Right arm moves the brown block to position it over the open light wood cabinet's drawer.",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Right arm places the brown block into the open light wood cabinet's drawer.",
+        "start_frame": 240,
+        "end_frame": 252,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Right arm releases the brown block.",
+        "start_frame": 252,
+        "end_frame": 280,
+        "duration_seconds": 0.93
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red can on the left and the red can on the right simultaneously",
+        "start_frame": 15,
+        "end_frame": 63,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Place the left red can into the plastic box",
+        "start_frame": 63,
+        "end_frame": 153,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place the right red can into the plastic box",
+        "start_frame": 153,
+        "end_frame": 246,
+        "duration_seconds": 3.13
+    },
+    {
+        "subtask": "Move arms away from the plastic box",
+        "start_frame": 246,
+        "end_frame": 285,
+        "duration_seconds": 1.07
+    }
+]

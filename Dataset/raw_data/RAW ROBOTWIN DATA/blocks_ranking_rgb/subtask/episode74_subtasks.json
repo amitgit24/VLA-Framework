@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach (Robot moving towards the blocks)",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "change (Robot adjusts the position of the Red block, setting the left boundary)",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (Robot moves gripper towards the Green block)",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Robot grasps the Green block)",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Robot moves the Green block to the target middle position, adjacent to the Red block)",
+        "start_frame": 210,
+        "end_frame": 285,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place (Robot places the Green block next to the Red block)",
+        "start_frame": 285,
+        "end_frame": 300,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (Robot moves gripper towards the Blue block)",
+        "start_frame": 300,
+        "end_frame": 345,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp (Robot grasps the Blue block)",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Robot moves the Blue block to the target right position, adjacent to the Green block)",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Robot places the Blue block next to the Green block)",
+        "start_frame": 405,
+        "end_frame": 442,
+        "duration_seconds": 1.23
+    }
+]

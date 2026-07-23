@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the small handheld stapler, its initial position on the table is important for the approach path.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the small handheld stapler, its position relative to the gripper is critical for a secure grasp.",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the small handheld stapler, lifting it from its initial position on the table.",
+        "start_frame": 48,
+        "end_frame": 69,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the small handheld stapler, carrying it to the mat which is the target area.",
+        "start_frame": 69,
+        "end_frame": 105,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the small handheld stapler, lowering and releasing it onto the mat, where the final position is important for task completion.",
+        "start_frame": 105,
+        "end_frame": 162,
+        "duration_seconds": 0.8
+    }
+]

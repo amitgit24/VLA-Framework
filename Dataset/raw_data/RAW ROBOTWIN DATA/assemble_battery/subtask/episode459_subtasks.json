@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach yellow cylindrical cell with right arm",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell with right arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move yellow cylindrical cell with right arm to black case slot",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case slot with right arm",
+        "start_frame": 150,
+        "end_frame": 270,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell with left arm",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell with left arm",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move yellow cylindrical cell with left arm to black case slot",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case slot with left arm",
+        "start_frame": 450,
+        "end_frame": 600,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell with right arm",
+        "start_frame": 600,
+        "end_frame": 690,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell with right arm",
+        "start_frame": 690,
+        "end_frame": 720,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move yellow cylindrical cell with right arm to black case slot",
+        "start_frame": 720,
+        "end_frame": 780,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case slot with right arm",
+        "start_frame": 780,
+        "end_frame": 900,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach black case with left arm for securing",
+        "start_frame": 900,
+        "end_frame": 1044,
+        "duration_seconds": 4.8
+    }
+]

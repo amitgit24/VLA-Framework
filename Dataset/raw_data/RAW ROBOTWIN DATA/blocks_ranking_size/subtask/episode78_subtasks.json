@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach small white block",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp small white block",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up small white block",
+        "start_frame": 39,
+        "end_frame": 51,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position small white block to the right end",
+        "start_frame": 51,
+        "end_frame": 120,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place small white block",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach large light blue block",
+        "start_frame": 144,
+        "end_frame": 171,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp large light blue block",
+        "start_frame": 171,
+        "end_frame": 189,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up large light blue block",
+        "start_frame": 189,
+        "end_frame": 204,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position large light blue block to the left end",
+        "start_frame": 204,
+        "end_frame": 270,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place large light blue block",
+        "start_frame": 270,
+        "end_frame": 297,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach medium yellow block",
+        "start_frame": 297,
+        "end_frame": 324,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp medium yellow block",
+        "start_frame": 324,
+        "end_frame": 342,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up medium yellow block",
+        "start_frame": 342,
+        "end_frame": 354,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position medium yellow block to the middle, between the large light blue block and the small white block",
+        "start_frame": 354,
+        "end_frame": 390,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place medium yellow block",
+        "start_frame": 390,
+        "end_frame": 463,
+        "duration_seconds": 2.43
+    }
+]

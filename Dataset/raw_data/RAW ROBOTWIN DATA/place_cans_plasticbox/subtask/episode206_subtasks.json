@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the brown can with the left hand and the red can with the right hand",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the brown can with the left hand and the red can with the right hand",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the brown can over the blue bin",
+        "start_frame": 54,
+        "end_frame": 120,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place the brown can inside the blue bin",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the red can over the blue bin",
+        "start_frame": 153,
+        "end_frame": 201,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the red can inside the blue bin",
+        "start_frame": 201,
+        "end_frame": 285,
+        "duration_seconds": 2.8
+    }
+]

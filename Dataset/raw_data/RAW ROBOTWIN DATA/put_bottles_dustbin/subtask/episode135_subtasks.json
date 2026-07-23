@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach patterned bottle (left)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp patterned bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up patterned bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position patterned bottle towards dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place patterned bottle into dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach soda bottle (center)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp soda bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up soda bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position soda bottle towards dustbin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place soda bottle into dustbin",
+        "start_frame": 6,
+        "end_frame": 660,
+        "duration_seconds": 0.02
+    }
+]

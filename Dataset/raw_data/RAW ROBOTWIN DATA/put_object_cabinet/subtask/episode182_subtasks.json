@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle",
+        "start_frame": 90,
+        "end_frame": 117,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Change the drawer position by pulling it open",
+        "start_frame": 117,
+        "end_frame": 165,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the open drawer with the red box",
+        "start_frame": 165,
+        "end_frame": 207,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the red box into the drawer",
+        "start_frame": 207,
+        "end_frame": 267,
+        "duration_seconds": 2.0
+    }
+]

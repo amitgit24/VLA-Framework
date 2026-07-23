@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the cup",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the red objects from the cup",
+        "start_frame": 27,
+        "end_frame": 75,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Touch the contents in the cup",
+        "start_frame": 75,
+        "end_frame": 255,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Move away from the cup",
+        "start_frame": 255,
+        "end_frame": 338,
+        "duration_seconds": 2.76
+    }
+]

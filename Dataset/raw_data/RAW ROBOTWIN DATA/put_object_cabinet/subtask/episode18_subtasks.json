@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle",
+        "start_frame": 87,
+        "end_frame": 105,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the drawer handle",
+        "start_frame": 105,
+        "end_frame": 111,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Change the drawer state to open",
+        "start_frame": 111,
+        "end_frame": 180,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move/Position the deck of cards into the drawer",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the deck of cards into the drawer",
+        "start_frame": 225,
+        "end_frame": 266,
+        "duration_seconds": 1.37
+    }
+]

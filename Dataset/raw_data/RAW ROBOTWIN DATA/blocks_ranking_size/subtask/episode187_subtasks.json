@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small yellow block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the small yellow block",
+        "start_frame": 90,
+        "end_frame": 122,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the small yellow block to the right side",
+        "start_frame": 122,
+        "end_frame": 171,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the small yellow block on the table",
+        "start_frame": 171,
+        "end_frame": 219,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the medium red block",
+        "start_frame": 219,
+        "end_frame": 255,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the medium red block",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the medium red block to the middle position",
+        "start_frame": 285,
+        "end_frame": 321,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the medium red block between the green and yellow blocks",
+        "start_frame": 321,
+        "end_frame": 458,
+        "duration_seconds": 4.57
+    }
+]

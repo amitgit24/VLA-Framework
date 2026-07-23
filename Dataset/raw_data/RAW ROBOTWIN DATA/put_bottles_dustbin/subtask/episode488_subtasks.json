@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Spotted/Blue Bottle",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Spotted/Blue Bottle",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Spotted/Blue Bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Spotted/Blue Bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red/Black Bottle",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Red/Black Bottle",
+        "start_frame": 180,
+        "end_frame": 207,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up Red/Black Bottle",
+        "start_frame": 207,
+        "end_frame": 231,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Red/Black Bottle",
+        "start_frame": 231,
+        "end_frame": 270,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "change Dustbin Lid position",
+        "start_frame": 270,
+        "end_frame": 315,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Red/Black Bottle",
+        "start_frame": 315,
+        "end_frame": 345,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow/Banana Bottle",
+        "start_frame": 345,
+        "end_frame": 471,
+        "duration_seconds": 4.2
+    },
+    {
+        "subtask": "Grasp Yellow/Banana Bottle",
+        "start_frame": 471,
+        "end_frame": 495,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Yellow/Banana Bottle",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow/Banana Bottle",
+        "start_frame": 525,
+        "end_frame": 540,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change Dustbin Lid position",
+        "start_frame": 540,
+        "end_frame": 585,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow/Banana Bottle",
+        "start_frame": 585,
+        "end_frame": 646,
+        "duration_seconds": 2.03
+    }
+]

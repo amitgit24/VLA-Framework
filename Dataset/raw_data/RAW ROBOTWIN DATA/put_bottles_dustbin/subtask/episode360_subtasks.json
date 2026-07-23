@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach yellow bottle on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp yellow bottle.",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up and Move/Position yellow bottle towards the dustbin.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach clear bottle on the right side of the table.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp clear bottle.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up and Move/Position clear bottle towards the dustbin.",
+        "start_frame": 240,
+        "end_frame": 360,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Move/Position robot hands back to the central working area.",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle located in the center.",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle.",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle.",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards the dustbin.",
+        "start_frame": 540,
+        "end_frame": 671,
+        "duration_seconds": 4.37
+    }
+]

@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (bottom right bowl)",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.08
+    },
+    {
+        "subtask": "Approach Bowl 3 (bottom right bowl)",
+        "start_frame": 2,
+        "end_frame": 54,
+        "duration_seconds": 1.75
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 54,
+        "end_frame": 86,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position Bowl 3 above Bowl 2 (top right bowl)",
+        "start_frame": 86,
+        "end_frame": 128,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place Bowl 3 onto Bowl 2",
+        "start_frame": 128,
+        "end_frame": 153,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the stacked bowls (Bowl 3/2)",
+        "start_frame": 153,
+        "end_frame": 210,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Grasp the stack (Bowl 3/2)",
+        "start_frame": 210,
+        "end_frame": 242,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position the stack (Bowl 3/2) to the center of the table",
+        "start_frame": 242,
+        "end_frame": 300,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Place the stack (Bowl 3/2) at the center location",
+        "start_frame": 300,
+        "end_frame": 342,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach Bowl 1 (left bowl)",
+        "start_frame": 342,
+        "end_frame": 383,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 383,
+        "end_frame": 399,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Bowl 1 onto the center stack",
+        "start_frame": 399,
+        "end_frame": 428,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place Bowl 1 onto the center stack (completing the stack of 3)",
+        "start_frame": 428,
+        "end_frame": 462,
+        "duration_seconds": 1.13
+    }
+]

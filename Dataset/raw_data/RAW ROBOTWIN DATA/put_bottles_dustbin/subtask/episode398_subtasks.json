@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Red bottle using left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Red bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red bottle to dustbin and return arm",
+        "start_frame": 60,
+        "end_frame": 210,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Approach Yellow bottle using right arm",
+        "start_frame": 210,
+        "end_frame": 330,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 330,
+        "end_frame": 420,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to dustbin",
+        "start_frame": 420,
+        "end_frame": 527,
+        "duration_seconds": 3.57
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach red object with left arm and scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp red object with left arm and scanner with right arm",
+        "start_frame": 60,
+        "end_frame": 81,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up red object with left arm and scanner with right arm",
+        "start_frame": 81,
+        "end_frame": 102,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position scanner towards the red object to scan it",
+        "start_frame": 102,
+        "end_frame": 163,
+        "duration_seconds": 2.03
+    }
+]

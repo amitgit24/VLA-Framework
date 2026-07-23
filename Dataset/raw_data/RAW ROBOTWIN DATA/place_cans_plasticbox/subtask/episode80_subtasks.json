@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach red cylindrical can on left from its initial position",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp red cylindrical can on left",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up red cylindrical can on left",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red cylindrical can over the blue plastic box, with the plastic box's location as the target being important",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red cylindrical can into the blue plastic box, with its final position inside the box being important",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach red cylindrical can on right from its initial position",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp red cylindrical can on right",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up red cylindrical can on right",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red cylindrical can over the blue plastic box, with the plastic box's location as the target being important",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place red cylindrical can into the blue plastic box, with its final position inside the box next to the first can being important",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arms to a neutral home position",
+        "start_frame": 255,
+        "end_frame": 287,
+        "duration_seconds": 1.07
+    }
+]

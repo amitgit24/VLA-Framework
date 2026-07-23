@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the left arm. The drawer handle is on the front of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle with the left arm. The drawer handle is in its initial position on the cabinet.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the drawer position by pulling it open with the left arm. The drawer is pulled from its closed position to an open position, which is important for placing an object inside.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the open drawer with the Small Black Box held in the right arm. The drawer is now in an open position, ready to receive the object.",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position the Small Black Box into the open drawer with the right arm. The Small Black Box is moved from above the drawer into its opening.",
+        "start_frame": 169,
+        "end_frame": 210,
+        "duration_seconds": 1.34
+    },
+    {
+        "subtask": "Place the Small Black Box inside the drawer with the right arm. The Small Black Box is released and rests inside the open drawer, which is the final target position for the object.",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    }
+]

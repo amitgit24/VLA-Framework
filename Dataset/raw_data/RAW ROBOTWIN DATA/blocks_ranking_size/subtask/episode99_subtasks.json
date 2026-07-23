@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the pink block at its initial right-end position.",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp the pink block at its initial right-end position.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the pink block from its initial right-end position.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the pink block from its initial position over the teal block.",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the pink block on top of the teal block, stacking them.",
+        "start_frame": 225,
+        "end_frame": 285,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the yellow block at its initial left-end position.",
+        "start_frame": 285,
+        "end_frame": 345,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the yellow block at its initial left-end position.",
+        "start_frame": 345,
+        "end_frame": 375,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the yellow block from its initial left-end position.",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the yellow block from its initial position to the left of the stacked pink and teal blocks.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow block on the table to the left of the stacked pink and teal blocks.",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    }
+]

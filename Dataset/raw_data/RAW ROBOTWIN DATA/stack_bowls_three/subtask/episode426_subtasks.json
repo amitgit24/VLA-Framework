@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the bowl positioned lower right side.",
+        "start_frame": 0,
+        "end_frame": 28,
+        "duration_seconds": 0.96
+    },
+    {
+        "subtask": "Grasp the bowl positioned lower right side.",
+        "start_frame": 28,
+        "end_frame": 59,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up the bowl positioned lower right side.",
+        "start_frame": 59,
+        "end_frame": 89,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bowl onto the bowl positioned mid-right side.",
+        "start_frame": 89,
+        "end_frame": 123,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Place the bowl onto the bowl positioned mid-right side.",
+        "start_frame": 123,
+        "end_frame": 150,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Approach the stack of two bowls on the right side.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the stack of two bowls.",
+        "start_frame": 180,
+        "end_frame": 209,
+        "duration_seconds": 0.99
+    },
+    {
+        "subtask": "Pick up the stack of two bowls.",
+        "start_frame": 209,
+        "end_frame": 240,
+        "duration_seconds": 1.01
+    },
+    {
+        "subtask": "Move/Position the stack of two bowls onto the single bowl on the left side.",
+        "start_frame": 240,
+        "end_frame": 275,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place the stack of two bowls onto the single bowl on the left side.",
+        "start_frame": 275,
+        "end_frame": 330,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Approach the stack of three bowls (left center).",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the stack of three bowls.",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the stack of three bowls.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the stack of three bowls to the center of the table.",
+        "start_frame": 420,
+        "end_frame": 460,
+        "duration_seconds": 1.33
+    }
+]

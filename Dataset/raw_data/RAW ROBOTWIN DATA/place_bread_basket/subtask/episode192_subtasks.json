@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach left toast and right toast",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp left toast and right toast",
+        "start_frame": 24,
+        "end_frame": 45,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up left toast",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move left toast to container",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left toast in container",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up right toast",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move right toast to container",
+        "start_frame": 150,
+        "end_frame": 171,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place right toast in container",
+        "start_frame": 171,
+        "end_frame": 230,
+        "duration_seconds": 1.3
+    }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Burrito (left) and Fries (right)",
+        "start_frame": 0,
+        "end_frame": 58,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp Burrito",
+        "start_frame": 58,
+        "end_frame": 76,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Burrito to the tray",
+        "start_frame": 76,
+        "end_frame": 105,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Burrito onto the tray",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Fries (Right arm adjustment)",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp Fries",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Fries to the tray",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place Fries onto the tray",
+        "start_frame": 204,
+        "end_frame": 225,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position right arm away from the placed objects",
+        "start_frame": 225,
+        "end_frame": 242,
+        "duration_seconds": 0.57
+    }
+]

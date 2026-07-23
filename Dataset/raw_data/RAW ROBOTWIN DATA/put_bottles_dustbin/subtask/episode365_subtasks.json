@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Dark Soda Bottle (leftmost)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Dark Soda Bottle",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Dark Soda Bottle",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Dark Soda Bottle (towards dustbin)",
+        "start_frame": 90,
+        "end_frame": 141,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place Dark Soda Bottle (in dustbin)",
+        "start_frame": 141,
+        "end_frame": 174,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach Speckled Bottle (rightmost)",
+        "start_frame": 174,
+        "end_frame": 339,
+        "duration_seconds": 5.53
+    },
+    {
+        "subtask": "Grasp Speckled Bottle",
+        "start_frame": 339,
+        "end_frame": 363,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up Speckled Bottle",
+        "start_frame": 363,
+        "end_frame": 390,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Speckled Bottle (towards dustbin)",
+        "start_frame": 390,
+        "end_frame": 480,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Speckled Bottle (in dustbin)",
+        "start_frame": 480,
+        "end_frame": 532,
+        "duration_seconds": 1.73
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the roller with the left hand",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the roller with the right hand",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the roller with both hands",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    }
+]

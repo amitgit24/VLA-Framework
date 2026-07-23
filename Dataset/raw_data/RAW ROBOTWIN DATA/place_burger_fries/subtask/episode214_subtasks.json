@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach small teal/white box and French Fries box with left and right arm respectively",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the small teal/white box with the left arm",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the small teal/white box over the tray",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place the small teal/white box onto the tray",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach the French Fries box with the right arm",
+        "start_frame": 159,
+        "end_frame": 170,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp the French Fries box with the right arm",
+        "start_frame": 170,
+        "end_frame": 180,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the French Fries box over the tray",
+        "start_frame": 180,
+        "end_frame": 200,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the French Fries box onto the tray",
+        "start_frame": 200,
+        "end_frame": 241,
+        "duration_seconds": 1.37
+    }
+]

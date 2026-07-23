@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach yellow cylindrical cells (1st pair)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cells (1st pair)",
+        "start_frame": 45,
+        "end_frame": 120,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cells (1st pair) to black case",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cells (1st pair) into black case slots",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach yellow cylindrical cells (2nd pair)",
+        "start_frame": 210,
+        "end_frame": 315,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cells (2nd pair)",
+        "start_frame": 315,
+        "end_frame": 375,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cells (2nd pair) to black case",
+        "start_frame": 375,
+        "end_frame": 420,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place yellow cylindrical cells (2nd pair) into black case slots",
+        "start_frame": 420,
+        "end_frame": 495,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach yellow cylindrical cells (3rd pair)",
+        "start_frame": 495,
+        "end_frame": 615,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cells (3rd pair)",
+        "start_frame": 615,
+        "end_frame": 675,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cells (3rd pair) to black case",
+        "start_frame": 675,
+        "end_frame": 735,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cells (3rd pair) into black case slots",
+        "start_frame": 735,
+        "end_frame": 855,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach black case-top with left arm",
+        "start_frame": 855,
+        "end_frame": 885,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black case-top with left arm",
+        "start_frame": 885,
+        "end_frame": 930,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position black case-top over black case with left arm",
+        "start_frame": 930,
+        "end_frame": 960,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place black case-top onto black case with left arm",
+        "start_frame": 960,
+        "end_frame": 990,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left arm away from assembled case",
+        "start_frame": 990,
+        "end_frame": 1048,
+        "duration_seconds": 1.93
+    }
+]

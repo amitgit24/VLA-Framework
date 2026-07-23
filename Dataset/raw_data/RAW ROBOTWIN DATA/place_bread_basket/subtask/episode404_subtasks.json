@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach bread",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 51,
+        "end_frame": 84,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position bread to tray",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place bread into tray",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach toast",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp toast",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up toast",
+        "start_frame": 228,
+        "end_frame": 258,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position toast to tray",
+        "start_frame": 258,
+        "end_frame": 294,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place toast into tray",
+        "start_frame": 294,
+        "end_frame": 325,
+        "duration_seconds": 1.03
+    }
+]

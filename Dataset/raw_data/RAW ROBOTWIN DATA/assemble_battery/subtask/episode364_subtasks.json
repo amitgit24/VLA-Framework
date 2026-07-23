@@ -1,0 +1,170 @@
+[
+    {
+        "subtask": "Approach: Right arm moves towards the first yellow cylindrical cell on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Right arm grasps and lifts the first yellow cylindrical cell from the right side of the table.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Right arm carries the first yellow cylindrical cell to the black case in the center.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Right arm lowers and releases the first yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Left arm moves towards the second yellow cylindrical cell on the left side of the table.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Left arm grasps and lifts the second yellow cylindrical cell from the left side of the table.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm carries the second yellow cylindrical cell to the black case in the center.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Left arm lowers and releases the second yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Right arm moves towards the third yellow cylindrical cell on the right side of the table.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Right arm grasps and lifts the third yellow cylindrical cell from the right side of the table.",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Right arm carries the third yellow cylindrical cell to the black case in the center.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Right arm lowers and releases the third yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Left arm moves towards the fourth yellow cylindrical cell on the left side of the table.",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Left arm grasps and lifts the fourth yellow cylindrical cell from the left side of the table.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm carries the fourth yellow cylindrical cell to the black case in the center.",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Left arm lowers and releases the fourth yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Right arm moves towards the fifth yellow cylindrical cell on the right side of the table.",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Right arm grasps and lifts the fifth yellow cylindrical cell from the right side of the table.",
+        "start_frame": 510,
+        "end_frame": 525,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: Right arm carries the fifth yellow cylindrical cell to the black case in the center.",
+        "start_frame": 525,
+        "end_frame": 555,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Right arm lowers and releases the fifth yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 555,
+        "end_frame": 585,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Left arm moves towards the sixth yellow cylindrical cell on the left side of the table.",
+        "start_frame": 585,
+        "end_frame": 615,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Left arm grasps and lifts the sixth yellow cylindrical cell from the left side of the table.",
+        "start_frame": 615,
+        "end_frame": 645,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm carries the sixth yellow cylindrical cell to the black case in the center.",
+        "start_frame": 645,
+        "end_frame": 675,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Left arm lowers and releases the sixth yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 675,
+        "end_frame": 705,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Left arm moves towards the black case-top below the black case.",
+        "start_frame": 705,
+        "end_frame": 735,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Left arm grasps and lifts the black case-top from below the black case.",
+        "start_frame": 735,
+        "end_frame": 765,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm carries the black case-top to the black case container.",
+        "start_frame": 765,
+        "end_frame": 795,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Left arm lowers and releases the black case-top onto the black case container.",
+        "start_frame": 795,
+        "end_frame": 1045,
+        "duration_seconds": 1.0
+    }
+]

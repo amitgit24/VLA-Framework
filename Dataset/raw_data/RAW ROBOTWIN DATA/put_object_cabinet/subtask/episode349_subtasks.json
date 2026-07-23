@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach drawer handle and light wood block; the positions of the drawer handle and the light wood block are important for the robot to interact with them.",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Grasp drawer handle; the position of the drawer handle is important for a firm grasp.",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "change drawer position; the relative position of the drawer to the cabinet is changed from closed to open.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach light wood block; the position of the light wood block is important for the robot to grasp it.",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up light wood block; the block's initial position on the surface is important for picking it up.",
+        "start_frame": 195,
+        "end_frame": 216,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position light wood block; the target position above the open drawer is important for placing the object inside.",
+        "start_frame": 216,
+        "end_frame": 240,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place light wood block; the final position of the block inside the drawer is important for completing the transfer.",
+        "start_frame": 240,
+        "end_frame": 264,
+        "duration_seconds": 0.8
+    }
+]

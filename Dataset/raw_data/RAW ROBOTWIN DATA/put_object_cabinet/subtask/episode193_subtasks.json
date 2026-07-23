@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the handle of the light wood cabinet's drawer with the left arm.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer with the left arm.",
+        "start_frame": 36,
+        "end_frame": 90,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Change the position of the light wood cabinet's drawer by pulling it open with the left arm.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the red object (stapler) with the right arm.",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the red object (stapler) with the right arm.",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped red object towards the open drawer with the right arm.",
+        "start_frame": 225,
+        "end_frame": 245,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the red object into the open drawer of the light wood cabinet with the right arm.",
+        "start_frame": 245,
+        "end_frame": 269,
+        "duration_seconds": 0.77
+    }
+]

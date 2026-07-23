@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Red/Black bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Red/Black bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red/Black bottle",
+        "start_frame": 60,
+        "end_frame": 135,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Red/Black bottle",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow striped bottle",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Yellow striped bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow striped bottle",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow striped bottle",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Speckled/Blue bottle",
+        "start_frame": 315,
+        "end_frame": 390,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Speckled/Blue bottle",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Speckled/Blue bottle",
+        "start_frame": 420,
+        "end_frame": 495,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Speckled/Blue bottle",
+        "start_frame": 495,
+        "end_frame": 519,
+        "duration_seconds": 0.8
+    }
+]

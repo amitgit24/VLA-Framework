@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the wooden block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Pick up the wooden block",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Move/Position the wooden block over the white paper",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place the wooden block on the white paper",
+        "start_frame": 102,
+        "end_frame": 147,
+        "duration_seconds": 1.47
+    }
+]

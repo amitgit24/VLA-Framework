@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Black Scanner and Beige Block",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Black Scanner and Beige Block",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Black Scanner and Beige Block for scanning",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Touch Beige Block with Black Scanner (Scan)",
+        "start_frame": 51,
+        "end_frame": 63,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Black Scanner and Beige Block apart",
+        "start_frame": 63,
+        "end_frame": 87,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Black Scanner and Beige Block to original positions",
+        "start_frame": 87,
+        "end_frame": 96,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Black Scanner and Beige Block",
+        "start_frame": 96,
+        "end_frame": 108,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach (Retract Arms)",
+        "start_frame": 108,
+        "end_frame": 170,
+        "duration_seconds": 2.06
+    }
+]

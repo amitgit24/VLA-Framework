@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the crystalline bottle",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the crystalline bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the crystalline bottle",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the crystalline bottle towards the bin",
+        "start_frame": 180,
+        "end_frame": 330,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place the crystalline bottle in the bin",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 360,
+        "end_frame": 450,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the Coca-Cola bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the bin",
+        "start_frame": 510,
+        "end_frame": 570,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle in the bin",
+        "start_frame": 570,
+        "end_frame": 630,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the arm away from the table",
+        "start_frame": 630,
+        "end_frame": 656,
+        "duration_seconds": 0.87
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach remote control",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp remote control",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position remote control to black stand",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place remote control on black stand",
+        "start_frame": 105,
+        "end_frame": 147,
+        "duration_seconds": 1.4
+    }
+]

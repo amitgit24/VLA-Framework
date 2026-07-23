@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the first hotdog bun",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the first hotdog bun",
+        "start_frame": 36,
+        "end_frame": 45,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the first hotdog bun",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the first hotdog bun to the tray",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place the first hotdog bun into the tray",
+        "start_frame": 99,
+        "end_frame": 124,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the second hotdog bun",
+        "start_frame": 124,
+        "end_frame": 210,
+        "duration_seconds": 2.84
+    },
+    {
+        "subtask": "Grasp the second hotdog bun",
+        "start_frame": 210,
+        "end_frame": 229,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up the second hotdog bun",
+        "start_frame": 229,
+        "end_frame": 249,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the second hotdog bun to the tray",
+        "start_frame": 249,
+        "end_frame": 279,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the second hotdog bun into the tray",
+        "start_frame": 279,
+        "end_frame": 318,
+        "duration_seconds": 1.27
+    }
+]

@@ -1,0 +1,248 @@
+[
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 18,
+        "end_frame": 22,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 22,
+        "end_frame": 30,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position Green block",
+        "start_frame": 30,
+        "end_frame": 40,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Green block (next to Red block)",
+        "start_frame": 40,
+        "end_frame": 43,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 43,
+        "end_frame": 51,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 51,
+        "end_frame": 55,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 55,
+        "end_frame": 63,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Blue block",
+        "start_frame": 63,
+        "end_frame": 69,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Place Blue block (forming R-G-B line)",
+        "start_frame": 69,
+        "end_frame": 78,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Approach Red block (for adjustment)",
+        "start_frame": 78,
+        "end_frame": 99,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 99,
+        "end_frame": 103,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 103,
+        "end_frame": 111,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Red block (adjusting alignment)",
+        "start_frame": 111,
+        "end_frame": 124,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Place Red block",
+        "start_frame": 124,
+        "end_frame": 129,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Green block (for adjustment)",
+        "start_frame": 129,
+        "end_frame": 150,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 150,
+        "end_frame": 153,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 153,
+        "end_frame": 162,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position Green block (adjusting alignment)",
+        "start_frame": 162,
+        "end_frame": 177,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Green block",
+        "start_frame": 177,
+        "end_frame": 180,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Blue block (for adjustment)",
+        "start_frame": 180,
+        "end_frame": 199,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 199,
+        "end_frame": 204,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 204,
+        "end_frame": 213,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position Blue block (adjusting alignment)",
+        "start_frame": 213,
+        "end_frame": 225,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place Blue block",
+        "start_frame": 225,
+        "end_frame": 228,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Red block (fine adjustment)",
+        "start_frame": 228,
+        "end_frame": 249,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 249,
+        "end_frame": 253,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 253,
+        "end_frame": 261,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Red block",
+        "start_frame": 261,
+        "end_frame": 276,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place Red block",
+        "start_frame": 276,
+        "end_frame": 282,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach Green block (fine adjustment)",
+        "start_frame": 282,
+        "end_frame": 300,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 300,
+        "end_frame": 303,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 303,
+        "end_frame": 310,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Green block",
+        "start_frame": 310,
+        "end_frame": 327,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place Green block",
+        "start_frame": 327,
+        "end_frame": 331,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach Blue block (fine adjustment)",
+        "start_frame": 331,
+        "end_frame": 349,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 349,
+        "end_frame": 354,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 354,
+        "end_frame": 360,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Blue block",
+        "start_frame": 360,
+        "end_frame": 376,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place Blue block",
+        "start_frame": 376,
+        "end_frame": 381,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position (Retreat)",
+        "start_frame": 381,
+        "end_frame": 461,
+        "duration_seconds": 2.63
+    }
+]

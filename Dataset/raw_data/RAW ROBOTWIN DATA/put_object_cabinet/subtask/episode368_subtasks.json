@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle on the light wood cabinet and the stapler on the table, targeting their specific locations.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm and the stapler with the left arm, requiring precise positioning for interaction.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the state of the drawer by pulling it open using the grasped handle, as its open position is crucial for the next step.",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the grasped stapler from its original location to over the open drawer, with the open drawer's position being the target area.",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the stapler into the open drawer, ensuring it is lowered and released inside the drawer's receptacle.",
+        "start_frame": 225,
+        "end_frame": 271,
+        "duration_seconds": 1.53
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach light brown square block with left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light brown square block with left arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up light brown square block with left arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position light brown square block with left arm",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach black scanner with blue scanning area with right arm",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area with right arm",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    }
+]

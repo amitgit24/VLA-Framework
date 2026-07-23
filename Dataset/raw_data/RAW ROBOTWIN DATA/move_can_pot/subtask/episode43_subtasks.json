@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the cylindrical container",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the cylindrical container",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the cylindrical container next to the kitchen-pot",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the cylindrical container next to the kitchen-pot",
+        "start_frame": 105,
+        "end_frame": 149,
+        "duration_seconds": 1.47
+    }
+]

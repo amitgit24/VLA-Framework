@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach stapler",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp stapler",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up stapler",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position stapler",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place stapler",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (retract) from stapler",
+        "start_frame": 114,
+        "end_frame": 170,
+        "duration_seconds": 1.87
+    }
+]

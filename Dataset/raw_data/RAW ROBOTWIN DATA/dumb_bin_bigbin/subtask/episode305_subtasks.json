@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up the red ball from the trash bin",
+        "start_frame": 0,
+        "end_frame": 102,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Pick up the white trash bin",
+        "start_frame": 102,
+        "end_frame": 252,
+        "duration_seconds": 5.03
+    },
+    {
+        "subtask": "Move the white trash bin to the left",
+        "start_frame": 252,
+        "end_frame": 344,
+        "duration_seconds": 3.03
+    }
+]

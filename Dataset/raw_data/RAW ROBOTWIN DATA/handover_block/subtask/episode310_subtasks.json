@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the Red Block with the left arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Pick up the Red Block with the left arm",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Change grip of the Red Block from the left arm to the right arm",
+        "start_frame": 2,
+        "end_frame": 291,
+        "duration_seconds": 0.02
+    }
+]

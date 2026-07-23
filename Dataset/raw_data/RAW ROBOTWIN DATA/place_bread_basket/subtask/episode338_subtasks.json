@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach sandwich",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach orange bread",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp sandwich",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp orange bread",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up sandwich",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up orange bread",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position sandwich to the basket",
+        "start_frame": 69,
+        "end_frame": 129,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place sandwich in the basket",
+        "start_frame": 129,
+        "end_frame": 150,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position orange bread to the basket on top of the sandwich",
+        "start_frame": 150,
+        "end_frame": 189,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place orange bread in the basket on top of the sandwich",
+        "start_frame": 189,
+        "end_frame": 231,
+        "duration_seconds": 1.37
+    }
+]

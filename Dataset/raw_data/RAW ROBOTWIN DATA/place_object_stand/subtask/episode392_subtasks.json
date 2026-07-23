@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the mouse",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the mouse",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the mouse",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the mouse over the rectangular object",
+        "start_frame": 102,
+        "end_frame": 143,
+        "duration_seconds": 1.37
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the yellow block object. Its initial position on the table is important for the robot to prepare for grasping.",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the yellow block object from its initial position.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the yellow block object and position it over the pink rectangular container. The target position over the container is crucial for placing the object inside.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow block object into the pink rectangular container. Precise placement inside the container is important for the task.",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    }
+]

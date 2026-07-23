@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach yellow tea box",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp yellow tea box",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position yellow tea box for scanning",
+        "start_frame": 49,
+        "end_frame": 79,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner for scanning",
+        "start_frame": 49,
+        "end_frame": 79,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner to touch yellow tea box",
+        "start_frame": 79,
+        "end_frame": 90,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Touch yellow tea box with black scanner",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner away from yellow tea box",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position yellow tea box to original location",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner to original location",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place yellow tea box",
+        "start_frame": 129,
+        "end_frame": 163,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 129,
+        "end_frame": 164,
+        "duration_seconds": 1.14
+    }
+]

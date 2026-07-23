@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the bell",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Touch the bell",
+        "start_frame": 54,
+        "end_frame": 60,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change the bell's state by pressing it",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the arm away from the bell",
+        "start_frame": 90,
+        "end_frame": 138,
+        "duration_seconds": 1.6
+    }
+]

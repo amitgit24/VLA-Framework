@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach orange and cracker",
+        "start_frame": 24,
+        "end_frame": 60,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp orange and cracker",
+        "start_frame": 60,
+        "end_frame": 87,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position orange to the tray",
+        "start_frame": 87,
+        "end_frame": 120,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place orange into the tray",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position cracker to the tray",
+        "start_frame": 147,
+        "end_frame": 180,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place cracker into the tray",
+        "start_frame": 180,
+        "end_frame": 234,
+        "duration_seconds": 0.9
+    }
+]

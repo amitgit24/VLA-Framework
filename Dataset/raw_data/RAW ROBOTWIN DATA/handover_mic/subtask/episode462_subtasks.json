@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Microphone (Arm 1)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Microphone (Arm 1)",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Microphone (Arm 1 lifts and carries towards Arm 2)",
+        "start_frame": 49,
+        "end_frame": 90,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Microphone (Arm 2 moves to receiving position)",
+        "start_frame": 90,
+        "end_frame": 103,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Grasp Microphone (Arm 2 secures the object for transfer)",
+        "start_frame": 103,
+        "end_frame": 120,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place Microphone (Arm 1 releases the object to Arm 2)",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Microphone (Arm 2 moves the transferred object)",
+        "start_frame": 153,
+        "end_frame": 223,
+        "duration_seconds": 2.33
+    }
+]

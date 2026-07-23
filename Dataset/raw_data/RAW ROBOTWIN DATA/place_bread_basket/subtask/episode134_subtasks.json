@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Sandwich: Robot moves towards the sandwich in the orange tray.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Sandwich: Robot grasps the sandwich in the orange tray.",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Sandwich: Robot lifts the sandwich from the orange tray.",
+        "start_frame": 102,
+        "end_frame": 114,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Sandwich: Robot moves the sandwich to a different position within the orange tray.",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Sandwich: Robot lowers and releases the sandwich into the orange tray.",
+        "start_frame": 144,
+        "end_frame": 162,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Bread: Robot moves towards the bread (long roll) in the orange tray.",
+        "start_frame": 162,
+        "end_frame": 198,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Bread: Robot grasps the bread (long roll) in the orange tray.",
+        "start_frame": 198,
+        "end_frame": 231,
+        "duration_seconds": 1.1
+    }
+]

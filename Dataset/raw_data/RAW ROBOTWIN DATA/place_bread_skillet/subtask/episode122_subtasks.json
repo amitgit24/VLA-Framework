@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "left_arm_approach_bread_and_right_arm_approach_skillet",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "left_arm_pick_up_bread_and_right_arm_pick_up_skillet",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "left_arm_move_bread_over_skillet",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "left_arm_place_bread_in_skillet",
+        "start_frame": 138,
+        "end_frame": 166,
+        "duration_seconds": 0.93
+    }
+]

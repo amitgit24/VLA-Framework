@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach black case (right arm), on the table",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp black case (right arm), from its initial position on the table",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up black case (right arm), lifting it from the table",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black case (right arm), to an adjusted spot on the table",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place black case (right arm), down onto the adjusted spot on the table",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (right arm), located among other scattered cells on the table",
+        "start_frame": 270,
+        "end_frame": 480,
+        "duration_seconds": 7.0
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right arm), from its scattered position on the table",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right arm), lifting it from the table",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell (right arm), carrying it towards the black case",
+        "start_frame": 600,
+        "end_frame": 690,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place yellow cylindrical cell (right arm), into an empty slot of the black case",
+        "start_frame": 690,
+        "end_frame": 750,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach second yellow cylindrical cell (right arm), located among other scattered cells on the table",
+        "start_frame": 750,
+        "end_frame": 870,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp second yellow cylindrical cell (right arm), from its scattered position on the table",
+        "start_frame": 870,
+        "end_frame": 960,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up second yellow cylindrical cell (right arm), lifting it from the table",
+        "start_frame": 960,
+        "end_frame": 1057,
+        "duration_seconds": 3.23
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the box and the black scanner",
+        "start_frame": 0,
+        "end_frame": 25,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp the box",
+        "start_frame": 25,
+        "end_frame": 30,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Grasp the black scanner",
+        "start_frame": 30,
+        "end_frame": 36,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up the box and the black scanner",
+        "start_frame": 36,
+        "end_frame": 40,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position the box and the black scanner for scanning",
+        "start_frame": 40,
+        "end_frame": 48,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Touch the box with the black scanner to scan it",
+        "start_frame": 48,
+        "end_frame": 64,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the scanned box",
+        "start_frame": 64,
+        "end_frame": 72,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position the box and the black scanner to their placement areas",
+        "start_frame": 72,
+        "end_frame": 81,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place the box on the table",
+        "start_frame": 81,
+        "end_frame": 100,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place the black scanner on the table",
+        "start_frame": 100,
+        "end_frame": 103,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Approach home position (retract arms)",
+        "start_frame": 103,
+        "end_frame": 161,
+        "duration_seconds": 1.9
+    }
+]

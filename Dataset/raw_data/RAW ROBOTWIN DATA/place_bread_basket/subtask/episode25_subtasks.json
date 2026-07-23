@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the toast in the tray",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the toast",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the toast from the tray",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change the position of the toast by rotating it in the tray",
+        "start_frame": 60,
+        "end_frame": 204,
+        "duration_seconds": 4.8
+    },
+    {
+        "subtask": "Place the toast back in the tray",
+        "start_frame": 204,
+        "end_frame": 228,
+        "duration_seconds": 0.8
+    }
+]

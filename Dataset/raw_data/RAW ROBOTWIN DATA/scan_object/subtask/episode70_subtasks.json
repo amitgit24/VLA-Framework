@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach 'beige box' with left arm and 'black scanner with blue scanning area' with right arm. The initial positions of both objects are important for the robot to approach them correctly.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp 'beige box' with left arm and 'black scanner with blue scanning area' with right arm. The current positions of both objects are important for successful grasping.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up 'beige box' with left arm and 'black scanner with blue scanning area' with right arm. The act of lifting them from their current positions is key.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move 'black scanner with blue scanning area' with right arm to position it over 'beige box' held by left arm. The position of the 'beige box' held by the left arm is important as it is the target for the scan.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch 'beige box' with 'black scanner with blue scanning area' to scan it. The precise contact point on the 'beige box' is important for the scanning process.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move 'black scanner with blue scanning area' with right arm and 'beige box' with left arm back to their original positions. The designated original placement areas for both objects are important for returning them.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place 'beige box' with left arm and 'black scanner with blue scanning area' with right arm. The designated original placement areas for both objects are important for accurate placement.",
+        "start_frame": 150,
+        "end_frame": 169,
+        "duration_seconds": 0.63
+    }
+]

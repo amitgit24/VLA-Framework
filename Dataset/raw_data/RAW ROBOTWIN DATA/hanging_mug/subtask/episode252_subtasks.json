@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "approach the silver mug",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "pick up the silver mug from the inside",
+        "start_frame": 36,
+        "end_frame": 78,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "move the silver mug to the right",
+        "start_frame": 78,
+        "end_frame": 159,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "place the silver mug back on the table",
+        "start_frame": 159,
+        "end_frame": 213,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "approach the silver mug's handle",
+        "start_frame": 213,
+        "end_frame": 270,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "pick up the silver mug by the handle",
+        "start_frame": 270,
+        "end_frame": 338,
+        "duration_seconds": 2.27
+    }
+]

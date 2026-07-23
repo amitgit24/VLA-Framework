@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach round bread",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp round bread",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up round bread",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position round bread to basket",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place round bread into basket",
+        "start_frame": 144,
+        "end_frame": 174,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position end-effector away from basket",
+        "start_frame": 174,
+        "end_frame": 227,
+        "duration_seconds": 1.77
+    }
+]

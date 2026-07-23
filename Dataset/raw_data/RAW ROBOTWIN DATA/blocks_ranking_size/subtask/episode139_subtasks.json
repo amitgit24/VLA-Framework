@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach light blue cube",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp light blue cube",
+        "start_frame": 18,
+        "end_frame": 36,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up light blue cube",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position light blue cube to the right end of the arrangement area",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place light blue cube at the right end",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach purple cube",
+        "start_frame": 195,
+        "end_frame": 216,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp purple cube",
+        "start_frame": 216,
+        "end_frame": 234,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up purple cube",
+        "start_frame": 234,
+        "end_frame": 267,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position purple cube to the left end of the arrangement area",
+        "start_frame": 267,
+        "end_frame": 312,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place purple cube at the left end",
+        "start_frame": 312,
+        "end_frame": 360,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach turquoise cube",
+        "start_frame": 360,
+        "end_frame": 381,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp turquoise cube",
+        "start_frame": 381,
+        "end_frame": 396,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up turquoise cube",
+        "start_frame": 396,
+        "end_frame": 414,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position turquoise cube to the middle of the arrangement area, between the purple and light blue cubes",
+        "start_frame": 414,
+        "end_frame": 444,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place turquoise cube in the middle",
+        "start_frame": 444,
+        "end_frame": 467,
+        "duration_seconds": 0.77
+    }
+]

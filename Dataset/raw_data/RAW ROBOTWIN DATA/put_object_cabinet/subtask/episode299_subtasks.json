@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle on the light wood cabinet",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the drawer handle",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the drawer position to open",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move the green toy car towards the open drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the green toy car inside the drawer",
+        "start_frame": 210,
+        "end_frame": 259,
+        "duration_seconds": 1.63
+    }
+]

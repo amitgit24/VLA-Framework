@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach green block (smallest)",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Grasp green block (smallest)",
+        "start_frame": 51,
+        "end_frame": 63,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up green block (smallest)",
+        "start_frame": 63,
+        "end_frame": 73,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position green block (smallest) to the right end, next to the dark purple block",
+        "start_frame": 73,
+        "end_frame": 183,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Place green block (smallest) on the right end",
+        "start_frame": 183,
+        "end_frame": 232,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Approach dark purple block (medium)",
+        "start_frame": 232,
+        "end_frame": 270,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp dark purple block (medium)",
+        "start_frame": 270,
+        "end_frame": 282,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up dark purple block (medium)",
+        "start_frame": 282,
+        "end_frame": 300,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position dark purple block (medium) to the middle, next to the light purple block",
+        "start_frame": 300,
+        "end_frame": 394,
+        "duration_seconds": 3.17
+    },
+    {
+        "subtask": "Place dark purple block (medium) in the middle",
+        "start_frame": 394,
+        "end_frame": 471,
+        "duration_seconds": 2.53
+    }
+]

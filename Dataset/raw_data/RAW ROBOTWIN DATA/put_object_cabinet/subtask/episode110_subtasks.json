@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle on the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp the drawer handle.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Pull open the drawer of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move the jar towards the open drawer.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the jar inside the drawer.",
+        "start_frame": 2,
+        "end_frame": 270,
+        "duration_seconds": 0.01
+    }
+]

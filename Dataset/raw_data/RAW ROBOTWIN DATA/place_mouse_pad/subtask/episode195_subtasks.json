@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the computer mouse.",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position the gripper over the computer mouse.",
+        "start_frame": 54,
+        "end_frame": 111,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp the computer mouse.",
+        "start_frame": 111,
+        "end_frame": 122,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the computer mouse.",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    }
+]

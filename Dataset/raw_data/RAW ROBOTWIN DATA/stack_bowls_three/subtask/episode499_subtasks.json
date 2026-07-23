@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the top left bowl",
+        "start_frame": 0,
+        "end_frame": 68,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Grasp the top left bowl",
+        "start_frame": 68,
+        "end_frame": 84,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up the grasped bowl",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the bowl over the bottom left bowl",
+        "start_frame": 105,
+        "end_frame": 152,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the bowl onto the bottom left bowl",
+        "start_frame": 152,
+        "end_frame": 186,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 186,
+        "end_frame": 210,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the right bowl",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the grasped bowl",
+        "start_frame": 228,
+        "end_frame": 261,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the bowl to the center of the table",
+        "start_frame": 261,
+        "end_frame": 336,
+        "duration_seconds": 2.53
+    },
+    {
+        "subtask": "Place the bowl at the center of the table",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach the stacked bowls (left side)",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the stacked bowls",
+        "start_frame": 390,
+        "end_frame": 414,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up the stacked bowls",
+        "start_frame": 414,
+        "end_frame": 447,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the stacked bowls over the center bowl",
+        "start_frame": 447,
+        "end_frame": 476,
+        "duration_seconds": 0.93
+    }
+]

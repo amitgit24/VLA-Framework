@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer handle; precise position is important for grasping.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle; firm grasp on the handle is important.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change position of the light wood cabinet's drawer by pulling it open; opening the drawer fully is important.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the open light wood cabinet's drawer with the toy car; target position over the drawer is important.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the toy car inside the light wood cabinet's open drawer; placement within the drawer's confines is important.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the toy car into the light wood cabinet's open drawer; releasing the car inside the drawer is important.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot's left arm away from the light wood cabinet's drawer; clearing the drawer area is important.",
+        "start_frame": 240,
+        "end_frame": 263,
+        "duration_seconds": 0.77
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Orange",
+        "start_frame": 0,
+        "end_frame": 34,
+        "duration_seconds": 1.15
+    },
+    {
+        "subtask": "Grasp Orange",
+        "start_frame": 34,
+        "end_frame": 49,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Orange",
+        "start_frame": 49,
+        "end_frame": 64,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Orange",
+        "start_frame": 64,
+        "end_frame": 99,
+        "duration_seconds": 1.15
+    },
+    {
+        "subtask": "Place Orange",
+        "start_frame": 99,
+        "end_frame": 163,
+        "duration_seconds": 2.13
+    }
+]

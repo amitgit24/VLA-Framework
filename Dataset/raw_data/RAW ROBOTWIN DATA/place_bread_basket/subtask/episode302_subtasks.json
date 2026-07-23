@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the first toast",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the first toast",
+        "start_frame": 63,
+        "end_frame": 69,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up the first toast",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the first toast to the pink plate",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the first toast on the pink plate",
+        "start_frame": 105,
+        "end_frame": 122,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the second toast",
+        "start_frame": 122,
+        "end_frame": 204,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp the second toast",
+        "start_frame": 204,
+        "end_frame": 213,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the second toast",
+        "start_frame": 213,
+        "end_frame": 228,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the second toast on top of the first toast on the pink plate",
+        "start_frame": 228,
+        "end_frame": 255,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the second toast on top of the first toast on the pink plate",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the placed toasts",
+        "start_frame": 273,
+        "end_frame": 315,
+        "duration_seconds": 1.4
+    }
+]

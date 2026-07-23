@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Water Bottle (on table)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Water Bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Water Bottle (to dustbin)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Water Bottle (into dustbin)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position hand away (from dustbin)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach Soda Bottle (on table)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Grasp Soda Bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Soda Bottle (to dustbin)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Soda Bottle (into dustbin)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position hand away (from dustbin)",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Yellow Bottle (on table)",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle (to dustbin)",
+        "start_frame": 6,
+        "end_frame": 7,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place Yellow Bottle (into dustbin)",
+        "start_frame": 6,
+        "end_frame": 7,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position hand away (final retraction)",
+        "start_frame": 6,
+        "end_frame": 711,
+        "duration_seconds": 0.01
+    }
+]

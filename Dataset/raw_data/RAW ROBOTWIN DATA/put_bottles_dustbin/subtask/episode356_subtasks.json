@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Mottled Blue/White Bottle",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp Mottled Blue/White Bottle",
+        "start_frame": 51,
+        "end_frame": 66,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Mottled Blue/White Bottle",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Mottled Blue/White Bottle to dustbin",
+        "start_frame": 90,
+        "end_frame": 234,
+        "duration_seconds": 4.8
+    },
+    {
+        "subtask": "Place Mottled Blue/White Bottle in dustbin",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Yellow Striped Bottle",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Yellow Striped Bottle",
+        "start_frame": 285,
+        "end_frame": 303,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Yellow Striped Bottle",
+        "start_frame": 303,
+        "end_frame": 324,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Yellow Striped Bottle to dustbin",
+        "start_frame": 324,
+        "end_frame": 468,
+        "duration_seconds": 4.8
+    },
+    {
+        "subtask": "Place Yellow Striped Bottle in dustbin",
+        "start_frame": 468,
+        "end_frame": 489,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Black/Red Soda Bottle",
+        "start_frame": 489,
+        "end_frame": 528,
+        "duration_seconds": 1.3
+    }
+]

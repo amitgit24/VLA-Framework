@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area and beige box. The robot moves towards the initial positions of both objects on the surface.",
+        "start_frame": 19,
+        "end_frame": 54,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area with one arm and beige box with the other arm. The action focuses on securing the objects, and their specific final position immediately after grasping is not critical beyond being held.",
+        "start_frame": 54,
+        "end_frame": 70,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area and beige box. The robot positions the black scanner with blue scanning area close to the beige box, preparing for the scanning operation. Their relative positions are critical for successful scanning.",
+        "start_frame": 70,
+        "end_frame": 120,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Touch beige box with black scanner with blue scanning area. The blue scanning area of the black scanner is brought into contact or very close proximity with the beige box to perform the scan. The precise contact or near-contact is essential.",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area and beige box. The robot moves both objects away from their scanning configuration after the scan is complete. Their relative positions change to separate them.",
+        "start_frame": 138,
+        "end_frame": 176,
+        "duration_seconds": 1.27
+    }
+]

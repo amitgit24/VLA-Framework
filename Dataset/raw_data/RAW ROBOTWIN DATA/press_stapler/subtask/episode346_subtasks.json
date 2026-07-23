@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the stapler",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Position the gripper above the stapler",
+        "start_frame": 18,
+        "end_frame": 42,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Touch and change the state of the stapler by pressing down slowly",
+        "start_frame": 42,
+        "end_frame": 90,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Move the gripper away from the stapler",
+        "start_frame": 90,
+        "end_frame": 121,
+        "duration_seconds": 1.03
+    }
+]

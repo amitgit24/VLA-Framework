@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the top-left bowl",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the top-left bowl",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the top-left bowl to the center of the table",
+        "start_frame": 75,
+        "end_frame": 144,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place the top-left bowl at the center",
+        "start_frame": 144,
+        "end_frame": 183,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach the bottom-left bowl",
+        "start_frame": 183,
+        "end_frame": 219,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the bottom-left bowl",
+        "start_frame": 219,
+        "end_frame": 258,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the bottom-left bowl over the center stack",
+        "start_frame": 258,
+        "end_frame": 336,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the bottom-left bowl onto the first bowl (stacking)",
+        "start_frame": 336,
+        "end_frame": 370,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 370,
+        "end_frame": 390,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 390,
+        "end_frame": 423,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position and Place the right bowl onto the stack",
+        "start_frame": 423,
+        "end_frame": 491,
+        "duration_seconds": 1.43
+    }
+]

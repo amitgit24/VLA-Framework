@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach (black/red bottle)",
+        "start_frame": 0,
+        "end_frame": 41,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp (black/red bottle)",
+        "start_frame": 41,
+        "end_frame": 75,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position (black/red bottle)",
+        "start_frame": 75,
+        "end_frame": 138,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place (black/red bottle in dustbin)",
+        "start_frame": 138,
+        "end_frame": 155,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach (yellow striped bottle)",
+        "start_frame": 155,
+        "end_frame": 189,
+        "duration_seconds": 1.16
+    },
+    {
+        "subtask": "Grasp (yellow striped bottle)",
+        "start_frame": 189,
+        "end_frame": 215,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Move/Position (yellow striped bottle)",
+        "start_frame": 215,
+        "end_frame": 255,
+        "duration_seconds": 1.36
+    },
+    {
+        "subtask": "Place (yellow striped bottle in dustbin)",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach (white/blue speckled bottle)",
+        "start_frame": 273,
+        "end_frame": 317,
+        "duration_seconds": 1.44
+    },
+    {
+        "subtask": "Grasp (white/blue speckled bottle)",
+        "start_frame": 317,
+        "end_frame": 363,
+        "duration_seconds": 1.56
+    },
+    {
+        "subtask": "Move/Position (white/blue speckled bottle)",
+        "start_frame": 363,
+        "end_frame": 440,
+        "duration_seconds": 2.54
+    },
+    {
+        "subtask": "Place (white/blue speckled bottle in dustbin)",
+        "start_frame": 440,
+        "end_frame": 465,
+        "duration_seconds": 0.86
+    },
+    {
+        "subtask": "Move/Position (gripper retraction)",
+        "start_frame": 465,
+        "end_frame": 522,
+        "duration_seconds": 1.87
+    }
+]

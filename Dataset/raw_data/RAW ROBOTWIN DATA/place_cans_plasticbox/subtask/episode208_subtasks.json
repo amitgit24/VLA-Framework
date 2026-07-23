@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the red can",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the red can",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the red can to the plastic box",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the red can in the plastic box",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the multi-colored can",
+        "start_frame": 153,
+        "end_frame": 186,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the multi-colored can to the plastic box",
+        "start_frame": 186,
+        "end_frame": 219,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the multi-colored can in the plastic box",
+        "start_frame": 219,
+        "end_frame": 287,
+        "duration_seconds": 2.27
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red block with the left hand",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the red block with the left hand",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position the grasped red block toward the center area",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the grasped red block with the right hand for transfer",
+        "start_frame": 255,
+        "end_frame": 307,
+        "duration_seconds": 1.73
+    }
+]

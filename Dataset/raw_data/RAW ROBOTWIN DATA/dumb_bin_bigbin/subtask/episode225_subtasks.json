@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red items inside the white cup",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the red items from the white cup",
+        "start_frame": 66,
+        "end_frame": 135,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move the red items to the large bin on the left",
+        "start_frame": 135,
+        "end_frame": 213,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the red items into the large bin",
+        "start_frame": 213,
+        "end_frame": 255,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move away from the large bin",
+        "start_frame": 255,
+        "end_frame": 324,
+        "duration_seconds": 2.3
+    }
+]

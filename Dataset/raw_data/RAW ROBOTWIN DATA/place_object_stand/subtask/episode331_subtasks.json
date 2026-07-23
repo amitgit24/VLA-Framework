@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the computer mouse.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up: Robot grasps and lifts the computer mouse from the table.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position: Robot carries the computer mouse towards the black stand.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the computer mouse onto the black stand.",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    }
+]

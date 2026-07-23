@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the drawer position (open)",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the blue soap",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the blue soap",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the blue soap",
+        "start_frame": 195,
+        "end_frame": 234,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the blue soap",
+        "start_frame": 234,
+        "end_frame": 275,
+        "duration_seconds": 0.67
+    }
+]

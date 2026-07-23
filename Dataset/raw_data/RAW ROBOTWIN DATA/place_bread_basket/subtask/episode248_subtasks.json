@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach two slices of bread",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp two slices of bread",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up two slices of bread",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position two slices of bread towards the bowl",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the first slice of bread into the bowl",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position the second slice of bread above the first slice in the bowl",
+        "start_frame": 109,
+        "end_frame": 129,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place the second slice of bread on top of the first slice in the bowl",
+        "start_frame": 129,
+        "end_frame": 159,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position both arms away from the bowl",
+        "start_frame": 159,
+        "end_frame": 231,
+        "duration_seconds": 2.37
+    }
+]

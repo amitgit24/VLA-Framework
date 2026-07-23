@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Left arm approaches the hamburg, and right arm approaches the Golden fries.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Left arm picks up the hamburg, and right arm picks up the Golden fries.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves the hamburg and places it on the left side of the tray.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Right arm moves the Golden fries and places it on the right side of the tray.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Robot arms retract from the tray.",
+        "start_frame": 210,
+        "end_frame": 241,
+        "duration_seconds": 1.03
+    }
+]

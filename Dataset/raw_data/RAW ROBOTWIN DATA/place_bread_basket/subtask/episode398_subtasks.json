@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach: robot arms approach the yellow cube and the orange object.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: robot arm (left) grasps the yellow cube.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: robot arm (left) lifts the yellow cube.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: robot arm (left) moves the yellow cube towards the round plate.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: robot arm (left) lowers and releases the yellow cube onto the round plate.",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach: robot arm (right) moves towards the orange object to refine grasping position.",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp: robot arm (right) grasps the orange object.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: robot arm (right) lifts the orange object.",
+        "start_frame": 210,
+        "end_frame": 219,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position: robot arm (right) moves the orange object over the placed yellow cube.",
+        "start_frame": 219,
+        "end_frame": 229,
+        "duration_seconds": 0.33
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the left bowl",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the left bowl",
+        "start_frame": 27,
+        "end_frame": 48,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the left bowl over the middle bowl",
+        "start_frame": 48,
+        "end_frame": 63,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the left bowl on top of the middle bowl",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 93,
+        "end_frame": 135,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 135,
+        "end_frame": 162,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the right bowl over the stack",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the right bowl on top of the stack",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the stack of bowls",
+        "start_frame": 225,
+        "end_frame": 273,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the stack of bowls",
+        "start_frame": 273,
+        "end_frame": 299,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move the stack of bowls",
+        "start_frame": 299,
+        "end_frame": 324,
+        "duration_seconds": 0.86
+    },
+    {
+        "subtask": "Place the stack of bowls",
+        "start_frame": 324,
+        "end_frame": 354,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the stack of bowls again",
+        "start_frame": 354,
+        "end_frame": 417,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "Pick up the top bowl from the stack",
+        "start_frame": 417,
+        "end_frame": 475,
+        "duration_seconds": 1.93
+    }
+]

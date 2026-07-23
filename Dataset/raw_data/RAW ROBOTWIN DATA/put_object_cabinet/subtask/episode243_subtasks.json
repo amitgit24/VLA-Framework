@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's bottom drawer handle",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's bottom drawer handle",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change: pull open the light wood cabinet's bottom drawer",
+        "start_frame": 90,
+        "end_frame": 165,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position the metal cube towards the light wood cabinet's bottom drawer",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the metal cube into the light wood cabinet's bottom drawer",
+        "start_frame": 195,
+        "end_frame": 268,
+        "duration_seconds": 2.43
+    }
+]

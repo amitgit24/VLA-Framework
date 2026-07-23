@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (Right)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.03
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 90,
+        "end_frame": 101,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl 3 (towards Bowl 2)",
+        "start_frame": 101,
+        "end_frame": 153,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Place Bowl 3 (on Bowl 2)",
+        "start_frame": 153,
+        "end_frame": 164,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Bowl 1 (Left)",
+        "start_frame": 164,
+        "end_frame": 222,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 222,
+        "end_frame": 233,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl 1 (onto stack)",
+        "start_frame": 233,
+        "end_frame": 299,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place Bowl 1 (on stack)",
+        "start_frame": 299,
+        "end_frame": 309,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Stack (for centering)",
+        "start_frame": 309,
+        "end_frame": 410,
+        "duration_seconds": 3.37
+    },
+    {
+        "subtask": "Grasp Stack (Bowl 2 base)",
+        "start_frame": 410,
+        "end_frame": 420,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Stack (center slightly)",
+        "start_frame": 420,
+        "end_frame": 459,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place Stack (final center position)",
+        "start_frame": 459,
+        "end_frame": 477,
+        "duration_seconds": 0.53
+    }
+]

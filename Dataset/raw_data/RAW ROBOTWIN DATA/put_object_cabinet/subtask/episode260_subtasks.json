@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Rubix cube",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp Rubix cube",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Drawer handle",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch Drawer handle",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change Drawer position",
+        "start_frame": 96,
+        "end_frame": 180,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Move/Position Rubix cube",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Rubix cube",
+        "start_frame": 210,
+        "end_frame": 262,
+        "duration_seconds": 1.73
+    }
+]

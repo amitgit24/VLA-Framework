@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the green block",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 63,
+        "end_frame": 120,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Move the green block to the left side",
+        "start_frame": 120,
+        "end_frame": 267,
+        "duration_seconds": 4.9
+    },
+    {
+        "subtask": "Place the green block near the teapot",
+        "start_frame": 267,
+        "end_frame": 315,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the light-brown block",
+        "start_frame": 315,
+        "end_frame": 411,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the light-brown block",
+        "start_frame": 411,
+        "end_frame": 467,
+        "duration_seconds": 1.87
+    }
+]

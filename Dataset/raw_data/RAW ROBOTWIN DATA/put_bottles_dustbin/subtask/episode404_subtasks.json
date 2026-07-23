@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach water bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp water bottle",
+        "start_frame": 30,
+        "end_frame": 38,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up water bottle",
+        "start_frame": 38,
+        "end_frame": 74,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position water bottle to dustbin",
+        "start_frame": 74,
+        "end_frame": 102,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place water bottle into dustbin",
+        "start_frame": 102,
+        "end_frame": 122,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 122,
+        "end_frame": 156,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 156,
+        "end_frame": 180,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to dustbin",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into dustbin",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach yellow patterned bottle",
+        "start_frame": 225,
+        "end_frame": 294,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp yellow patterned bottle",
+        "start_frame": 294,
+        "end_frame": 327,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position yellow patterned bottle to dustbin",
+        "start_frame": 327,
+        "end_frame": 420,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Place yellow patterned bottle into dustbin",
+        "start_frame": 420,
+        "end_frame": 486,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Move/Position arm back",
+        "start_frame": 486,
+        "end_frame": 527,
+        "duration_seconds": 1.37
+    }
+]

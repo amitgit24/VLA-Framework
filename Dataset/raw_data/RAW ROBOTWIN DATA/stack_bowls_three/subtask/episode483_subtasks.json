@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bowl 2 (Left-front bowl)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl 2",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl 2",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Bowl 2 onto Bowl 1 (Left-back bowl)",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl 2",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach stacked bowls (Bowl 1 and Bowl 2)",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp stacked bowls (Bowl 1 and Bowl 2)",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up stacked bowls (Bowl 1 and Bowl 2)",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position stacked bowls towards the center table",
+        "start_frame": 390,
+        "end_frame": 446,
+        "duration_seconds": 1.87
+    }
+]

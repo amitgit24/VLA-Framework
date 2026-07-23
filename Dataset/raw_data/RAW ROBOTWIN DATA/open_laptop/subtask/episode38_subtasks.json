@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach laptop",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp laptop screen",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the laptop screen position (open it)",
+        "start_frame": 60,
+        "end_frame": 150,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position the robot hand away from the laptop",
+        "start_frame": 150,
+        "end_frame": 228,
+        "duration_seconds": 2.6
+    }
+]

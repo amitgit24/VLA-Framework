@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach: Robot arm approaches the red cylindrical can located to the left of the plastic box.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the red cylindrical can. The object's initial position to the left of the plastic box is important for this action.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up: Robot picks up the red cylindrical can from its initial position. The object's initial position to the left of the plastic box is important.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot moves and positions the grasped red cylindrical can over the plastic box. The plastic box's location is important as the target.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot places the red cylindrical can into the plastic box. The plastic box's interior is the important target position.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Robot arm approaches the red cylindrical can located to the right of the plastic box.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the red cylindrical can. The object's initial position to the right of the plastic box is important for this action.",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up: Robot picks up the red cylindrical can from its initial position. The object's initial position to the right of the plastic box is important.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot moves and positions the grasped red cylindrical can over the plastic box, next to the first can. The plastic box's location and the position of the first can inside are important for placement.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot places the red cylindrical can into the plastic box. The plastic box's interior, specifically a free spot next to the first can, is the important target position.",
+        "start_frame": 240,
+        "end_frame": 288,
+        "duration_seconds": 1.6
+    }
+]

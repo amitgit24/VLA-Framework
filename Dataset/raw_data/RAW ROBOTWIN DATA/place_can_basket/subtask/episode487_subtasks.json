@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the cylindrical metal can",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the cylindrical metal can",
+        "start_frame": 36,
+        "end_frame": 96,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move the cylindrical metal can to the basket",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the cylindrical metal can inside the yellow rectangular basket",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the handle of the yellow rectangular basket",
+        "start_frame": 153,
+        "end_frame": 201,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the yellow rectangular basket",
+        "start_frame": 201,
+        "end_frame": 244,
+        "duration_seconds": 1.43
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up the top-right ceramic bowl",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Change the bottom-left ceramic bowl to an upside-down position using the held bowl",
+        "start_frame": 57,
+        "end_frame": 122,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place the held ceramic bowl on the table",
+        "start_frame": 122,
+        "end_frame": 180,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Pick up the same ceramic bowl again",
+        "start_frame": 180,
+        "end_frame": 234,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the held ceramic bowl on top of the other upside-down bowl",
+        "start_frame": 234,
+        "end_frame": 290,
+        "duration_seconds": 1.86
+    }
+]

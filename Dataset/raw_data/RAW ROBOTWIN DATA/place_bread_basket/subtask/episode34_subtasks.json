@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach orange",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp orange",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up orange",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position orange to container",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place orange into container",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach toast",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp toast",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up toast",
+        "start_frame": 228,
+        "end_frame": 252,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position toast to container",
+        "start_frame": 252,
+        "end_frame": 288,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place toast into container",
+        "start_frame": 288,
+        "end_frame": 320,
+        "duration_seconds": 1.07
+    }
+]

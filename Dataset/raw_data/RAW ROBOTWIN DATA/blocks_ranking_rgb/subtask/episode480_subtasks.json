@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Red block (to move it to the leftmost position)",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Red block to the target leftmost area",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red block at the leftmost required position",
+        "start_frame": 144,
+        "end_frame": 180,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach Green block (to move it to the middle position)",
+        "start_frame": 180,
+        "end_frame": 234,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Green block to the middle position, adjacent to the Red block",
+        "start_frame": 255,
+        "end_frame": 279,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Green block in the middle position, adjacent to the Red block on the left",
+        "start_frame": 279,
+        "end_frame": 336,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach Blue block (to move it to the rightmost position)",
+        "start_frame": 336,
+        "end_frame": 369,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 369,
+        "end_frame": 390,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Blue block to the right position, adjacent to the Green block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Blue block at the rightmost required position, adjacent to the Green block on the left",
+        "start_frame": 420,
+        "end_frame": 456,
+        "duration_seconds": 1.2
+    }
+]

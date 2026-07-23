@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach: Left robot approaches the toast.",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach: Right robot approaches the long bread.",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp: Left robot grasps the toast.",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp: Right robot grasps the long bread.",
+        "start_frame": 69,
+        "end_frame": 78,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up: Left robot picks up the toast.",
+        "start_frame": 78,
+        "end_frame": 90,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up: Right robot picks up the long bread.",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position: Left robot moves the toast to the basket.",
+        "start_frame": 102,
+        "end_frame": 122,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place: Left robot places the toast in the basket.",
+        "start_frame": 122,
+        "end_frame": 135,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position: Right robot moves the long bread to the basket.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Right robot places the long bread in the basket.",
+        "start_frame": 165,
+        "end_frame": 229,
+        "duration_seconds": 2.13
+    }
+]

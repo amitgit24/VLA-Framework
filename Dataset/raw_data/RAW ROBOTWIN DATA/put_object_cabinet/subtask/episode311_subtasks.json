@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Moving robot arms towards the blue object on the surface and the light wood cabinet drawer handle, with their initial positions being important.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Robot's right arm touches the handle of the light wood cabinet's drawer, where the specific location of the handle is important.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot's right arm pulls and opens the light wood cabinet's drawer, changing its state from closed to open, which is important for subsequent actions.",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Robot's left arm grasps and lifts the blue object from its initial position on the surface, which is important for successful grasping.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot's left arm carries the grasped blue object towards the target area inside the open light wood cabinet drawer, where the target area is important.",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Robot's left arm lowers and releases the blue object into its final position within the open light wood cabinet drawer, where the final placement is important.",
+        "start_frame": 234,
+        "end_frame": 278,
+        "duration_seconds": 1.47
+    }
+]

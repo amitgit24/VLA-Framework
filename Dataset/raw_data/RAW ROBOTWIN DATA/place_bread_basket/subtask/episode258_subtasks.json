@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Baguette and Bread Cube",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Baguette and Bread Cube",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Baguette and Bread Cube",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Baguette and Bread Cube to Bowl",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place Baguette and Bread Cube in Bowl",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach Baguette and Bread Cube in Bowl",
+        "start_frame": 109,
+        "end_frame": 129,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp Baguette and Bread Cube from Bowl",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Baguette and Bread Cube from Bowl",
+        "start_frame": 139,
+        "end_frame": 150,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "change (Swap) Position of Baguette and Bread Cube within Bowl",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Baguette and Bread Cube in Bowl",
+        "start_frame": 180,
+        "end_frame": 199,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position to Home",
+        "start_frame": 199,
+        "end_frame": 226,
+        "duration_seconds": 0.87
+    }
+]

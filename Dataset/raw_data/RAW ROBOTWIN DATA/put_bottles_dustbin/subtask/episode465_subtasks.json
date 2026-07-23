@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow bottle on the table",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place Yellow bottle into the dustbin",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Black/Red bottle (Coca-Cola) on the table",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp Black/Red bottle (Coca-Cola)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Black/Red bottle towards the dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place Black/Red bottle into the dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Clear/Blue bottle (Water bottle) on the table",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Grasp Clear/Blue bottle (Water bottle)",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Clear/Blue bottle towards the dustbin",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place Clear/Blue bottle into the dustbin",
+        "start_frame": 6,
+        "end_frame": 712,
+        "duration_seconds": 0.02
+    }
+]

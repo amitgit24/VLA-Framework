@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach yellowish cube and white tube",
+        "start_frame": 0,
+        "end_frame": 16,
+        "duration_seconds": 0.56
+    },
+    {
+        "subtask": "Grasp yellowish cube and white tube",
+        "start_frame": 16,
+        "end_frame": 24,
+        "duration_seconds": 0.24
+    },
+    {
+        "subtask": "Pick up yellowish cube and white tube",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position yellowish cube and white tube",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellowish cube",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left robot arm",
+        "start_frame": 90,
+        "end_frame": 164,
+        "duration_seconds": 2.47
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red block",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the red block",
+        "start_frame": 27,
+        "end_frame": 62,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "change the red block position by passing it from the left arm to the right arm",
+        "start_frame": 62,
+        "end_frame": 126,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Move/Position the red block towards the blue pad",
+        "start_frame": 126,
+        "end_frame": 207,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Place the red block onto the blue pad",
+        "start_frame": 207,
+        "end_frame": 240,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach (retracting the right arm)",
+        "start_frame": 240,
+        "end_frame": 277,
+        "duration_seconds": 1.23
+    }
+]

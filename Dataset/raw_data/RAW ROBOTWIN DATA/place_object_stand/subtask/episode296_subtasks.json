@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the Rubik's cube on the dark grey tray.",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the Rubik's cube.",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the Rubik's cube from the dark grey tray.",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    }
+]

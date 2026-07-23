@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach square bread: Robot moves towards the square bread located on the table to the right.",
+        "start_frame": 0,
+        "end_frame": 58,
+        "duration_seconds": 1.95
+    },
+    {
+        "subtask": "Pick up square bread: Robot grasps and lifts the square bread from the table.",
+        "start_frame": 58,
+        "end_frame": 85,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position square bread: Robot carries the grasped square bread towards the basket. The basket's location is the target area for placement.",
+        "start_frame": 85,
+        "end_frame": 118,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place square bread: Robot lowers and releases the square bread into the basket. The final position within the basket is important.",
+        "start_frame": 118,
+        "end_frame": 151,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach rectangular bread: Robot moves towards the rectangular bread located on the table to the right.",
+        "start_frame": 151,
+        "end_frame": 211,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up rectangular bread: Robot grasps and lifts the rectangular bread from the table.",
+        "start_frame": 211,
+        "end_frame": 240,
+        "duration_seconds": 0.95
+    },
+    {
+        "subtask": "Move/Position rectangular bread: Robot carries the grasped rectangular bread towards the basket, where the square bread was previously placed. The basket's location is the target area for placement.",
+        "start_frame": 240,
+        "end_frame": 271,
+        "duration_seconds": 1.05
+    },
+    {
+        "subtask": "Place rectangular bread: Robot lowers and releases the rectangular bread into the basket, on top of the square bread. The final stacked position within the basket is important.",
+        "start_frame": 271,
+        "end_frame": 308,
+        "duration_seconds": 1.22
+    }
+]

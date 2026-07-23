@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red cylindrical can (left): The robot's left arm approaches the red cylindrical can located on the left side of the plastic box.",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the red cylindrical can (left): The robot grasps and lifts the red cylindrical can from the left side of the plastic box.",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the red cylindrical can (left) to the plastic box: The robot carries the red cylindrical can and positions it above the plastic box, which is the target area for placement.",
+        "start_frame": 90,
+        "end_frame": 129,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the red cylindrical can (left) in the plastic box: The robot lowers and releases the red cylindrical can into the plastic box.",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach the red cylindrical can (right): The robot's right arm approaches the red cylindrical can located on the right side of the plastic box.",
+        "start_frame": 139,
+        "end_frame": 180,
+        "duration_seconds": 1.34
+    },
+    {
+        "subtask": "Pick up the red cylindrical can (right): The robot grasps and lifts the red cylindrical can from the right side of the plastic box.",
+        "start_frame": 180,
+        "end_frame": 199,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move/Position the red cylindrical can (right) to the plastic box: The robot carries the red cylindrical can and positions it above the first can, inside the plastic box, preparing for stacking.",
+        "start_frame": 199,
+        "end_frame": 249,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place the red cylindrical can (right) in the plastic box: The robot lowers and releases the red cylindrical can on top of the first can within the plastic box.",
+        "start_frame": 249,
+        "end_frame": 286,
+        "duration_seconds": 0.33
+    }
+]

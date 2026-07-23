@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the square-shaped alarm clock",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the gripper over the top center of the square-shaped alarm clock",
+        "start_frame": 21,
+        "end_frame": 54,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Touch the top center of the square-shaped alarm clock (Click action)",
+        "start_frame": 54,
+        "end_frame": 88,
+        "duration_seconds": 1.13
+    }
+]

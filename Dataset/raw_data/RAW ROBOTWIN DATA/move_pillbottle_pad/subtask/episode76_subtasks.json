@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cylindrical bottle",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp cylindrical bottle",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up cylindrical bottle",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position cylindrical bottle",
+        "start_frame": 39,
+        "end_frame": 105,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Place cylindrical bottle",
+        "start_frame": 105,
+        "end_frame": 129,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position robot arm",
+        "start_frame": 129,
+        "end_frame": 154,
+        "duration_seconds": 0.83
+    }
+]

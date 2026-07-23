@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach snacks",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp snacks",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up snacks",
+        "start_frame": 75,
+        "end_frame": 114,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach drawer",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change drawer position",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position snacks",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place snacks",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position robot arm",
+        "start_frame": 234,
+        "end_frame": 280,
+        "duration_seconds": 1.53
+    }
+]

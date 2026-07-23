@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue cylindrical cup",
+        "start_frame": 0,
+        "end_frame": 68,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Pick up the blue cylindrical cup",
+        "start_frame": 68,
+        "end_frame": 90,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the blue cylindrical cup over the round coaster",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the blue cylindrical cup on the round coaster",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move robot hand away from the blue cylindrical cup",
+        "start_frame": 135,
+        "end_frame": 172,
+        "duration_seconds": 1.23
+    }
+]

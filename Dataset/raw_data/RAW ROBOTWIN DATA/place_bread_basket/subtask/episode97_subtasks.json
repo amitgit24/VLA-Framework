@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the first toast on the left.",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp the first toast.",
+        "start_frame": 57,
+        "end_frame": 84,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the first toast.",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the first toast to the central plate, which is the target area.",
+        "start_frame": 102,
+        "end_frame": 132,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the first toast on the central plate, which is the target location.",
+        "start_frame": 132,
+        "end_frame": 165,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the second toast on the left.",
+        "start_frame": 165,
+        "end_frame": 234,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp the second toast.",
+        "start_frame": 234,
+        "end_frame": 264,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the second toast.",
+        "start_frame": 264,
+        "end_frame": 323,
+        "duration_seconds": 1.97
+    }
+]

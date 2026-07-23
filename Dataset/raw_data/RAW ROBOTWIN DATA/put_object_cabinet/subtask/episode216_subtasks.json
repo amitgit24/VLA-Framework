@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm",
+        "start_frame": 18,
+        "end_frame": 63,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change the drawer from closed to open by pulling with the right arm",
+        "start_frame": 63,
+        "end_frame": 156,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Approach the opened drawer with the blue car using the left arm",
+        "start_frame": 156,
+        "end_frame": 183,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the blue car into the drawer with the left arm",
+        "start_frame": 183,
+        "end_frame": 213,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the blue car into the drawer with the left arm",
+        "start_frame": 213,
+        "end_frame": 261,
+        "duration_seconds": 1.6
+    }
+]

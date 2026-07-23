@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Robot arms approach the black scanner and the light blue box for grasping.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Right arm picks up the light blue box from its initial position.",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm picks up the black scanner from its initial position.",
+        "start_frame": 39,
+        "end_frame": 50,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Robot moves and positions the light blue box and black scanner, orienting them for the scanning operation.",
+        "start_frame": 50,
+        "end_frame": 65,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves the black scanner to approach the light blue box for scanning contact.",
+        "start_frame": 65,
+        "end_frame": 81,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Black scanner's blue area touches the light blue box to perform the scanning action.",
+        "start_frame": 81,
+        "end_frame": 102,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Left arm moves the black scanner away from the light blue box after scanning.",
+        "start_frame": 102,
+        "end_frame": 120,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot moves and repositions the light blue box and black scanner after completing the scan.",
+        "start_frame": 120,
+        "end_frame": 174,
+        "duration_seconds": 1.8
+    }
+]

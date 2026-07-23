@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot arms move into the work area towards the objects on the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach: Right robot arm approaches the orange on the right side of the table.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Right robot arm grasps the orange.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up: Right robot arm picks up the orange.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach: Left robot arm approaches the basket in the center.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Left robot arm grasps an item inside the basket.",
+        "start_frame": 180,
+        "end_frame": 230,
+        "duration_seconds": 1.67
+    }
+]

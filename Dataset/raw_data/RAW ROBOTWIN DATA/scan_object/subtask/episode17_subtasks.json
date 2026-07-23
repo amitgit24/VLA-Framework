@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the black and green object at its initial position with the left arm.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach the black scanner at its initial position with the right arm.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up the black and green object from its initial position with the left arm.",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the black scanner from its initial position with the right arm.",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the black and green object with the left arm to the scanning area.",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the black scanner with the right arm to the scanning area near the black and green object.",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Touch the black and green object with the black scanner to perform scanning.",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the black and green object with the right arm after scanning.",
+        "start_frame": 84,
+        "end_frame": 90,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the black and green object with the left arm back to its initial position.",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the black scanner with the right arm back to its initial position.",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place the black and green object at its initial position with the left arm.",
+        "start_frame": 111,
+        "end_frame": 120,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place the black scanner at its initial position with the right arm.",
+        "start_frame": 111,
+        "end_frame": 120,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the left arm to a neutral resting position.",
+        "start_frame": 120,
+        "end_frame": 175,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Move/Position the right arm to a neutral resting position.",
+        "start_frame": 120,
+        "end_frame": 176,
+        "duration_seconds": 1.83
+    }
+]

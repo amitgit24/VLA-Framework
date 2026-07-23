@@ -1,0 +1,122 @@
+[
+    {
+        "subtask": "Approach the top-right yellow cylindrical cell with the right arm",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the top-right yellow cylindrical cell with the right arm (includes grasping and lifting)",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the top-right yellow cylindrical cell to the black case with the right arm",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the top-right yellow cylindrical cell into the black case with the right arm",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach the bottom-right yellow cylindrical cell with the right arm",
+        "start_frame": 84,
+        "end_frame": 117,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the bottom-right yellow cylindrical cell with the right arm (includes grasping and lifting)",
+        "start_frame": 117,
+        "end_frame": 132,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the bottom-right yellow cylindrical cell to the black case with the right arm",
+        "start_frame": 132,
+        "end_frame": 156,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the bottom-right yellow cylindrical cell into the black case with the right arm",
+        "start_frame": 156,
+        "end_frame": 165,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach the top-left yellow cylindrical cell with the left arm",
+        "start_frame": 165,
+        "end_frame": 198,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the top-left yellow cylindrical cell with the left arm (includes grasping and lifting)",
+        "start_frame": 198,
+        "end_frame": 213,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the top-left yellow cylindrical cell to the black case with the left arm",
+        "start_frame": 213,
+        "end_frame": 240,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the top-left yellow cylindrical cell into the black case with the left arm",
+        "start_frame": 240,
+        "end_frame": 249,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach the bottom-left yellow cylindrical cell with the left arm",
+        "start_frame": 249,
+        "end_frame": 282,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the bottom-left yellow cylindrical cell with the left arm (includes grasping and lifting)",
+        "start_frame": 282,
+        "end_frame": 297,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the bottom-left yellow cylindrical cell to the black case with the left arm",
+        "start_frame": 297,
+        "end_frame": 321,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the bottom-left yellow cylindrical cell into the black case with the left arm",
+        "start_frame": 321,
+        "end_frame": 333,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach the black case-top with the left arm",
+        "start_frame": 333,
+        "end_frame": 366,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the black case-top with the left arm (includes grasping and lifting)",
+        "start_frame": 366,
+        "end_frame": 387,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the black case-top to the black case with the left arm",
+        "start_frame": 387,
+        "end_frame": 411,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the black case-top onto the black case with the left arm to secure the assembly",
+        "start_frame": 411,
+        "end_frame": 1053,
+        "duration_seconds": 0.4
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "change the drawer state by pulling it open with the right arm",
+        "start_frame": 102,
+        "end_frame": 162,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the red magazine with the left arm",
+        "start_frame": 162,
+        "end_frame": 195,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the red magazine with the left arm",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the red magazine into the open drawer",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the red magazine inside the open drawer",
+        "start_frame": 255,
+        "end_frame": 283,
+        "duration_seconds": 0.93
+    }
+]

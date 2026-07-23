@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Robot's left arm approaches the smooth ceramic mug",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Robot's left arm grasps the smooth ceramic mug",
+        "start_frame": 19,
+        "end_frame": 37,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot's left arm picks up the smooth ceramic mug",
+        "start_frame": 37,
+        "end_frame": 60,
+        "duration_seconds": 0.74
+    },
+    {
+        "subtask": "Robot's left arm changes the orientation of the smooth ceramic mug",
+        "start_frame": 60,
+        "end_frame": 102,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Robot's left arm moves the smooth ceramic mug towards the table",
+        "start_frame": 102,
+        "end_frame": 147,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Robot's left arm places the smooth ceramic mug on the table",
+        "start_frame": 147,
+        "end_frame": 154,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Robot's right arm approaches the smooth ceramic mug on the table",
+        "start_frame": 154,
+        "end_frame": 180,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Robot's right arm grasps the smooth ceramic mug",
+        "start_frame": 180,
+        "end_frame": 193,
+        "duration_seconds": 0.46
+    },
+    {
+        "subtask": "Robot's right arm picks up the smooth ceramic mug",
+        "start_frame": 193,
+        "end_frame": 211,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot's right arm moves the smooth ceramic mug towards the metallic rack with smooth finish",
+        "start_frame": 211,
+        "end_frame": 237,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Robot's right arm places the smooth ceramic mug on the metallic rack with smooth finish",
+        "start_frame": 237,
+        "end_frame": 261,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Robot's right arm releases the smooth ceramic mug and retracts",
+        "start_frame": 261,
+        "end_frame": 330,
+        "duration_seconds": 2.27
+    }
+]

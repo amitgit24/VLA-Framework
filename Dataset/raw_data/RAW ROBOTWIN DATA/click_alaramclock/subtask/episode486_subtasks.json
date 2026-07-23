@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the top center of the alarm clock",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.05
+    },
+    {
+        "subtask": "Touch the alarm clock (clicking the button)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position away from the alarm clock",
+        "start_frame": 2,
+        "end_frame": 94,
+        "duration_seconds": 3.05
+    }
+]

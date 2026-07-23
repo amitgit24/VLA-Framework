@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach left red cylindrical can: The robot arm moves towards the red cylindrical can located on the left side of the plastic box.",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp left red cylindrical can: The robot arm grasps the left red cylindrical can.",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up left red cylindrical can: The robot arm picks up the left red cylindrical can from its initial position on the table.",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left red cylindrical can to plastic box: The robot arm moves the left red cylindrical can towards the plastic box.",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place left red cylindrical can in plastic box: The robot arm places the left red cylindrical can inside the plastic box. The position inside the plastic box is important.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach right red cylindrical can: The robot arm moves towards the red cylindrical can located on the right side of the plastic box.",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp right red cylindrical can: The robot arm grasps the right red cylindrical can.",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up right red cylindrical can: The robot arm picks up the right red cylindrical can from its initial position on the table.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right red cylindrical can to plastic box: The robot arm moves the right red cylindrical can towards the plastic box.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right red cylindrical can in plastic box: The robot arm places the right red cylindrical can inside the plastic box, next to the first can. The relative position to the first can within the plastic box is important.",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arms to initial state: The robot arms retract to their initial state, away from the manipulated objects.",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    }
+]

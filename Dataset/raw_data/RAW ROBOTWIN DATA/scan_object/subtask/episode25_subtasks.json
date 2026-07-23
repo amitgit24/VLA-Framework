@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach black scanner and green tea box from their initial positions",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner and green tea box",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner and green tea box",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position green tea box closer to the black scanner for interaction",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch green tea box with the black scanner to perform scanning",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green tea box back to its original placement",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place green tea box and black scanner back to their original spots",
+        "start_frame": 135,
+        "end_frame": 168,
+        "duration_seconds": 1.1
+    }
+]

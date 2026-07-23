@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 0,
+        "end_frame": 111,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Place yellow block",
+        "start_frame": 111,
+        "end_frame": 213,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "change bubble tea cup",
+        "start_frame": 213,
+        "end_frame": 303,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 303,
+        "end_frame": 408,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move green block",
+        "start_frame": 408,
+        "end_frame": 467,
+        "duration_seconds": 1.97
+    }
+]

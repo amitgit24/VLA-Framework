@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the rectangular plastic payment-sign located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the rectangular plastic payment-sign by raising and rotating it so that the qr-code faces forward.",
+        "start_frame": 90,
+        "end_frame": 152,
+        "duration_seconds": 2.07
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Green block (Mouse)",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Pick up Green block (Mouse)",
+        "start_frame": 2,
+        "end_frame": 6,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Green block (Mouse) to Cyan mat",
+        "start_frame": 6,
+        "end_frame": 135,
+        "duration_seconds": 4.3
+    },
+    {
+        "subtask": "Place Green block (Mouse) onto Cyan mat",
+        "start_frame": 135,
+        "end_frame": 145,
+        "duration_seconds": 0.33
+    }
+]

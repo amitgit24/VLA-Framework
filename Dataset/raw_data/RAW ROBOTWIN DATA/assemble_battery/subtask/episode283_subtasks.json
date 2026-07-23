@@ -1,0 +1,212 @@
+[
+    {
+        "subtask": "Approach yellow cylindrical cell (right robot)",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right robot)",
+        "start_frame": 15,
+        "end_frame": 30,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right robot)",
+        "start_frame": 30,
+        "end_frame": 44,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (right robot)",
+        "start_frame": 44,
+        "end_frame": 84,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (right robot)",
+        "start_frame": 84,
+        "end_frame": 102,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (left robot)",
+        "start_frame": 102,
+        "end_frame": 126,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (left robot)",
+        "start_frame": 126,
+        "end_frame": 141,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (left robot)",
+        "start_frame": 141,
+        "end_frame": 155,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (left robot)",
+        "start_frame": 155,
+        "end_frame": 200,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (left robot)",
+        "start_frame": 200,
+        "end_frame": 225,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (right robot)",
+        "start_frame": 225,
+        "end_frame": 249,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right robot)",
+        "start_frame": 249,
+        "end_frame": 267,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right robot)",
+        "start_frame": 267,
+        "end_frame": 284,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (right robot)",
+        "start_frame": 284,
+        "end_frame": 329,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (right robot)",
+        "start_frame": 329,
+        "end_frame": 360,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (left robot)",
+        "start_frame": 360,
+        "end_frame": 384,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (left robot)",
+        "start_frame": 384,
+        "end_frame": 399,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (left robot)",
+        "start_frame": 399,
+        "end_frame": 417,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (left robot)",
+        "start_frame": 417,
+        "end_frame": 459,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (left robot)",
+        "start_frame": 459,
+        "end_frame": 488,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (right robot)",
+        "start_frame": 488,
+        "end_frame": 512,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (right robot)",
+        "start_frame": 512,
+        "end_frame": 530,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (right robot)",
+        "start_frame": 530,
+        "end_frame": 546,
+        "duration_seconds": 0.56
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (right robot)",
+        "start_frame": 546,
+        "end_frame": 594,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (right robot)",
+        "start_frame": 594,
+        "end_frame": 627,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach yellow cylindrical cell (left robot)",
+        "start_frame": 627,
+        "end_frame": 651,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp yellow cylindrical cell (left robot)",
+        "start_frame": 651,
+        "end_frame": 671,
+        "duration_seconds": 0.64
+    },
+    {
+        "subtask": "Pick up yellow cylindrical cell (left robot)",
+        "start_frame": 671,
+        "end_frame": 689,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow cylindrical cell to black case with slots (left robot)",
+        "start_frame": 689,
+        "end_frame": 731,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place yellow cylindrical cell into black case with slots (left robot)",
+        "start_frame": 731,
+        "end_frame": 759,
+        "duration_seconds": 0.96
+    },
+    {
+        "subtask": "Approach black case-top (left robot)",
+        "start_frame": 759,
+        "end_frame": 789,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black case-top (left robot)",
+        "start_frame": 789,
+        "end_frame": 816,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Pick up black case-top (left robot)",
+        "start_frame": 816,
+        "end_frame": 840,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position black case-top onto black case with slots (left robot)",
+        "start_frame": 840,
+        "end_frame": 906,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place black case-top on black case with slots (left robot)",
+        "start_frame": 906,
+        "end_frame": 1050,
+        "duration_seconds": 3.3
+    }
+]

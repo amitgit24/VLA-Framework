@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the light colored bottle on the left.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the light colored bottle.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the light colored bottle towards the dustbin.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the light colored bottle in the dustbin.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the dark soda bottle on the right.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp the dark soda bottle.",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up and Move/Position the dark soda bottle towards the dustbin.",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the dark soda bottle in the dustbin.",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach the yellow object.",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp the yellow object with the right hand.",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the yellow object.",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach and Grasp the yellow object with the left hand for stabilization.",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the yellow object towards the dustbin.",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the yellow object in the dustbin.",
+        "start_frame": 6,
+        "end_frame": 649,
+        "duration_seconds": 0.02
+    }
+]

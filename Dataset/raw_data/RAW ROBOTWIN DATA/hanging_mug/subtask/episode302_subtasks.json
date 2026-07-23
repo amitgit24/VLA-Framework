@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the smooth ceramic mug with the left arm",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Turn the mug and set it on the table",
+        "start_frame": 84,
+        "end_frame": 180,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the mug with the right arm",
+        "start_frame": 180,
+        "end_frame": 270,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Hang the mug on the metallic rack",
+        "start_frame": 270,
+        "end_frame": 336,
+        "duration_seconds": 2.2
+    }
+]

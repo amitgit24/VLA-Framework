@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the medium size block",
+        "start_frame": 0,
+        "end_frame": 147,
+        "duration_seconds": 4.93
+    },
+    {
+        "subtask": "Place the medium size block next to the small size block",
+        "start_frame": 147,
+        "end_frame": 261,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Pick up the large size block",
+        "start_frame": 261,
+        "end_frame": 336,
+        "duration_seconds": 2.47
+    },
+    {
+        "subtask": "Place the large size block to the left of the medium size block",
+        "start_frame": 336,
+        "end_frame": 441,
+        "duration_seconds": 3.5
+    }
+]

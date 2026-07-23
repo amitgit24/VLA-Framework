@@ -1,0 +1,116 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 36,
+        "end_frame": 59,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 59,
+        "end_frame": 96,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position green block towards the right end of the arrangement",
+        "start_frame": 96,
+        "end_frame": 137,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Position green block at the right end, next to the pink block",
+        "start_frame": 137,
+        "end_frame": 167,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place green block at the right end",
+        "start_frame": 167,
+        "end_frame": 180,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach magenta block",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp magenta block",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up magenta block",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position magenta block to the middle of the arrangement",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Position magenta block in the middle, between the pink and green blocks",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place magenta block in the middle",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 390,
+        "end_frame": 405,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position pink block to the left end of the arrangement",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Position pink block at the left end",
+        "start_frame": 435,
+        "end_frame": 450,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place pink block at the left end",
+        "start_frame": 450,
+        "end_frame": 465,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move away from the arranged blocks",
+        "start_frame": 465,
+        "end_frame": 475,
+        "duration_seconds": 0.33
+    }
+]

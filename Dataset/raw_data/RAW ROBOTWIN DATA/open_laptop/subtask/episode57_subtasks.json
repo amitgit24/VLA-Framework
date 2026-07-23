@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the laptop",
+        "start_frame": 0,
+        "end_frame": 150,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Touch the laptop screen",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the laptop's state from closed to open by rotating its screen",
+        "start_frame": 180,
+        "end_frame": 350,
+        "duration_seconds": 5.66
+    }
+]

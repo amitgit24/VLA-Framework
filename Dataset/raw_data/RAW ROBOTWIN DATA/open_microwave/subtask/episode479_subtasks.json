@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the microwave handle",
+        "start_frame": 0,
+        "end_frame": 345,
+        "duration_seconds": 11.5
+    },
+    {
+        "subtask": "Grasp the microwave handle",
+        "start_frame": 345,
+        "end_frame": 690,
+        "duration_seconds": 11.5
+    },
+    {
+        "subtask": "Change the state of the microwave door from closed to open",
+        "start_frame": 690,
+        "end_frame": 840,
+        "duration_seconds": 5.0
+    }
+]

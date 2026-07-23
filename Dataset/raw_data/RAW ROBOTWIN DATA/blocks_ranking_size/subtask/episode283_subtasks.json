@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small red block",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the small red block",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the small red block to the rightmost position",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the small red block",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the medium yellow block",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the medium yellow block",
+        "start_frame": 180,
+        "end_frame": 216,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the medium yellow block to the middle position",
+        "start_frame": 216,
+        "end_frame": 270,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the medium yellow block next to the small block",
+        "start_frame": 270,
+        "end_frame": 306,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the large light blue block",
+        "start_frame": 306,
+        "end_frame": 354,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the large light blue block",
+        "start_frame": 354,
+        "end_frame": 390,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the large light blue block to the leftmost position",
+        "start_frame": 390,
+        "end_frame": 426,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the large light blue block next to the medium block",
+        "start_frame": 426,
+        "end_frame": 463,
+        "duration_seconds": 1.23
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach bread loaves on the table",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp bread loaves",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up bread loaves from the table",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the first bread loaf to above the basket",
+        "start_frame": 69,
+        "end_frame": 124,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Place the first bread loaf into the basket",
+        "start_frame": 124,
+        "end_frame": 153,
+        "duration_seconds": 0.94
+    },
+    {
+        "subtask": "Move/Position the second bread loaf to above the basket",
+        "start_frame": 153,
+        "end_frame": 183,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the second bread loaf into the basket",
+        "start_frame": 183,
+        "end_frame": 230,
+        "duration_seconds": 1.56
+    }
+]

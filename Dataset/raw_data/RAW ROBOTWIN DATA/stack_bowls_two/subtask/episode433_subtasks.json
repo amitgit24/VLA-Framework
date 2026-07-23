@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the ceramic bowl on the left",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Pick up the ceramic bowl on the left",
+        "start_frame": 87,
+        "end_frame": 126,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the held ceramic bowl towards the other ceramic bowl",
+        "start_frame": 126,
+        "end_frame": 228,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Place the held ceramic bowl on top of the other ceramic bowl",
+        "start_frame": 228,
+        "end_frame": 276,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move away from the stacked bowls",
+        "start_frame": 276,
+        "end_frame": 310,
+        "duration_seconds": 1.13
+    }
+]

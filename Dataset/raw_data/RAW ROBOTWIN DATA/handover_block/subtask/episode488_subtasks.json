@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Red block with left gripper",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Red block with left gripper",
+        "start_frame": 33,
+        "end_frame": 63,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Red block for handover to right gripper",
+        "start_frame": 96,
+        "end_frame": 159,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp Red block with right gripper",
+        "start_frame": 159,
+        "end_frame": 186,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "change ownership of Red block by left gripper releasing it",
+        "start_frame": 186,
+        "end_frame": 213,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Red block toward the Blue pad",
+        "start_frame": 213,
+        "end_frame": 249,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Red block onto the Blue pad",
+        "start_frame": 249,
+        "end_frame": 281,
+        "duration_seconds": 1.07
+    }
+]

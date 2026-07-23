@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Robot arms approach the square bread and the round bread.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot arms grasp the square bread and the round bread.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Robot arms pick up the grasped square bread and round bread.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot arms carry the square bread and the round bread towards the central plate.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot arms lower and release the square bread and the round bread onto the plate.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot arms retract from the plate area.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Right robot arm touches and changes the position of the round bread on the plate.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Right robot arm retracts fully after adjusting the round bread.",
+        "start_frame": 210,
+        "end_frame": 237,
+        "duration_seconds": 0.9
+    }
+]

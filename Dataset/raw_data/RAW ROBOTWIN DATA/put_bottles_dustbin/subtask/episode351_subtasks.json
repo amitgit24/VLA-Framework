@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach (Yellow bottle)",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 0.99
+    },
+    {
+        "subtask": "Grasp (Yellow bottle)",
+        "start_frame": 29,
+        "end_frame": 89,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up (Yellow bottle)",
+        "start_frame": 89,
+        "end_frame": 126,
+        "duration_seconds": 1.21
+    },
+    {
+        "subtask": "Move/Position (Yellow bottle)",
+        "start_frame": 126,
+        "end_frame": 165,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place (Yellow bottle)",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Coca-Cola bottle)",
+        "start_frame": 195,
+        "end_frame": 216,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp (Coca-Cola bottle)",
+        "start_frame": 216,
+        "end_frame": 245,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Coca-Cola bottle)",
+        "start_frame": 245,
+        "end_frame": 270,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position (Coca-Cola bottle)",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place (Coca-Cola bottle)",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach (Patterned bottle)",
+        "start_frame": 405,
+        "end_frame": 465,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Patterned bottle)",
+        "start_frame": 465,
+        "end_frame": 495,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Patterned bottle)",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Patterned bottle)",
+        "start_frame": 525,
+        "end_frame": 600,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place (Patterned bottle)",
+        "start_frame": 600,
+        "end_frame": 662,
+        "duration_seconds": 2.07
+    }
+]

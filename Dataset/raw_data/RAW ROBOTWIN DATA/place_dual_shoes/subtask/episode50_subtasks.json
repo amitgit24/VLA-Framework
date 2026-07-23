@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach both shoes",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp both shoes",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up both shoes",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move both shoes towards the cardboard shoe box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Position the left shoe inside the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the left shoe inside the cardboard shoe box",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Position the right shoe inside the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the right shoe inside the cardboard shoe box",
+        "start_frame": 210,
+        "end_frame": 248,
+        "duration_seconds": 1.27
+    }
+]

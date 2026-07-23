@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the pan/cup",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the pan/cup",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the pan/cup to the round plate",
+        "start_frame": 90,
+        "end_frame": 138,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the pan/cup onto the round plate",
+        "start_frame": 138,
+        "end_frame": 154,
+        "duration_seconds": 0.53
+    }
+]

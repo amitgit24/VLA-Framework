@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the lower drawer of the light wood cabinet with the right arm.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the handle of the lower drawer with the right arm.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pull the lower drawer of the light wood cabinet open with the right arm.",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the light blue object with the left arm towards the open lower drawer.",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the light blue object into the open lower drawer of the light wood cabinet.",
+        "start_frame": 225,
+        "end_frame": 282,
+        "duration_seconds": 1.0
+    }
+]

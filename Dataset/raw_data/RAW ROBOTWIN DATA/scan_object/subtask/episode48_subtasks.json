@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Robot's left arm approaches the red box.",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Robot's left arm grasps the red box.",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Robot's left arm picks up the red box.",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Robot's left arm moves and holds the red box.",
+        "start_frame": 90,
+        "end_frame": 132,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Robot's right arm approaches the black scanner with blue scanning area.",
+        "start_frame": 132,
+        "end_frame": 153,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Robot's right arm grasps the black scanner with blue scanning area.",
+        "start_frame": 153,
+        "end_frame": 176,
+        "duration_seconds": 0.77
+    }
+]

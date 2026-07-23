@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the bowl located on the front left of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the bowl located on the front left of the table.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the bowl located on the front left of the table.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the picked up bowl towards the center bowl.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the bowl onto the center bowl, creating a stack of two bowls at the center position.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the bowl located on the top right side of the table.",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the bowl located on the top right side of the table.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the bowl located on the top right side of the table.",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the picked up bowl towards the existing stack of two bowls at the center.",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the bowl onto the stack of two bowls, creating a stack of three bowls at the center position.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the bowl located on the bottom right side of the table.",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    }
+]

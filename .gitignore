@@ -8,6 +8,11 @@ Dataset/**
 !Dataset/**/
 !Dataset/**/.gitkeep
 !Dataset/**/README.md
+# Raw RoboTwin data: also track the lightweight per-task subtask + instruction
+# files (not the heavy data/scene_info/video/_traj_data) — see
+# Dataset/raw_data/README.md
+!Dataset/raw_data/RAW ROBOTWIN DATA/*/subtask/**
+!Dataset/raw_data/RAW ROBOTWIN DATA/*/instruction.json
 # data-collection env spec (referenced by Dataset/README.md) — keep it tracked
 !Dataset/requirements-data-collection.txt
 **/checkpoints/
@@ -65,3 +70,8 @@ Policy/HRDT/datasets/
 # Training / smoke-test runtime logs
 *.log
 heartbeat.txt
+
+# Local docs / notes (not tracked)
+NORM_STATS_MATH_EXPLAINED.txt
+RoboTwin_Evaluation/docs/data_generation_pipeline.html
+RoboTwin_Evaluation/docs/policy_inference_workflow.html

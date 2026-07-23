@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Hamburger",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Hamburger",
+        "start_frame": 90,
+        "end_frame": 93,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Pick up Hamburger",
+        "start_frame": 93,
+        "end_frame": 96,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position Hamburger",
+        "start_frame": 96,
+        "end_frame": 141,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Hamburger",
+        "start_frame": 141,
+        "end_frame": 150,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach Golden Fries",
+        "start_frame": 150,
+        "end_frame": 171,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Golden Fries",
+        "start_frame": 171,
+        "end_frame": 180,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Golden Fries",
+        "start_frame": 180,
+        "end_frame": 183,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position Golden Fries",
+        "start_frame": 183,
+        "end_frame": 225,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place Golden Fries",
+        "start_frame": 225,
+        "end_frame": 242,
+        "duration_seconds": 0.57
+    }
+]

@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach bread",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 42,
+        "end_frame": 54,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position bread to bowl",
+        "start_frame": 54,
+        "end_frame": 72,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place bread in bowl",
+        "start_frame": 72,
+        "end_frame": 90,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Release bread",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position left arm away from bowl",
+        "start_frame": 102,
+        "end_frame": 120,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach biscuit",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp biscuit",
+        "start_frame": 138,
+        "end_frame": 150,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up biscuit",
+        "start_frame": 150,
+        "end_frame": 162,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position biscuit to bowl",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place biscuit in bowl",
+        "start_frame": 180,
+        "end_frame": 198,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Release biscuit",
+        "start_frame": 198,
+        "end_frame": 210,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position right arm away from bowl",
+        "start_frame": 210,
+        "end_frame": 227,
+        "duration_seconds": 0.57
+    }
+]

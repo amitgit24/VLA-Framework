@@ -1,0 +1,230 @@
+[
+    {
+        "subtask": "Both arms approach the first pair of yellow cells",
+        "start_frame": 30,
+        "end_frame": 89,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Both arms pick up the first pair of yellow cells",
+        "start_frame": 89,
+        "end_frame": 119,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms move the first pair of yellow cells towards the black case",
+        "start_frame": 119,
+        "end_frame": 147,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Both arms place the first pair of yellow cells into the top slots of the black case",
+        "start_frame": 147,
+        "end_frame": 159,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Both arms retract after placing the first pair of yellow cells",
+        "start_frame": 159,
+        "end_frame": 179,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Both arms approach the second pair of yellow cells",
+        "start_frame": 179,
+        "end_frame": 209,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms pick up the second pair of yellow cells",
+        "start_frame": 209,
+        "end_frame": 239,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms move the second pair of yellow cells towards the black case",
+        "start_frame": 239,
+        "end_frame": 267,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Both arms place the second pair of yellow cells into the middle slots of the black case",
+        "start_frame": 267,
+        "end_frame": 279,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Both arms retract after placing the second pair of yellow cells",
+        "start_frame": 279,
+        "end_frame": 299,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Both arms approach the third pair of yellow cells",
+        "start_frame": 299,
+        "end_frame": 359,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Both arms pick up the third pair of yellow cells",
+        "start_frame": 359,
+        "end_frame": 389,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms move the third pair of yellow cells towards the black case",
+        "start_frame": 389,
+        "end_frame": 417,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Both arms place the third pair of yellow cells into the bottom slots of the black case",
+        "start_frame": 417,
+        "end_frame": 429,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Both arms retract after placing the third pair of yellow cells",
+        "start_frame": 429,
+        "end_frame": 449,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Left arm approaches yellow cells in the black case (erroneous pick attempt)",
+        "start_frame": 449,
+        "end_frame": 479,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm approaches a standalone yellow cell on the table (erroneous pick attempt)",
+        "start_frame": 449,
+        "end_frame": 479,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up three yellow cells from the black case (erroneous pick attempt)",
+        "start_frame": 479,
+        "end_frame": 509,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm picks up a standalone yellow cell (erroneous pick attempt)",
+        "start_frame": 479,
+        "end_frame": 509,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves three yellow cells upwards (erroneous movement)",
+        "start_frame": 509,
+        "end_frame": 539,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves a standalone yellow cell upwards (erroneous movement)",
+        "start_frame": 509,
+        "end_frame": 539,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves three yellow cells to re-place them into the black case (erroneous placement)",
+        "start_frame": 539,
+        "end_frame": 599,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Right arm moves a standalone yellow cell to re-place it on the table (erroneous placement)",
+        "start_frame": 539,
+        "end_frame": 599,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Left arm places three yellow cells back into the black case (erroneous placement)",
+        "start_frame": 599,
+        "end_frame": 629,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places a standalone yellow cell back on the table (erroneous placement)",
+        "start_frame": 599,
+        "end_frame": 629,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms retract after erroneous placements",
+        "start_frame": 629,
+        "end_frame": 659,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches yellow cells in the black case (second erroneous pick attempt)",
+        "start_frame": 659,
+        "end_frame": 689,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm approaches a standalone yellow cell (second erroneous pick attempt)",
+        "start_frame": 659,
+        "end_frame": 689,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up three yellow cells from the black case (second erroneous pick attempt)",
+        "start_frame": 689,
+        "end_frame": 719,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm picks up a standalone yellow cell (second erroneous pick attempt)",
+        "start_frame": 689,
+        "end_frame": 719,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves three yellow cells upwards (second erroneous movement)",
+        "start_frame": 719,
+        "end_frame": 749,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves a standalone yellow cell upwards and drops it (unintended release)",
+        "start_frame": 719,
+        "end_frame": 749,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches the black case-top",
+        "start_frame": 749,
+        "end_frame": 779,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up the black case-top",
+        "start_frame": 779,
+        "end_frame": 809,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves the black case-top towards the black case",
+        "start_frame": 809,
+        "end_frame": 839,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places the black case-top onto the black case",
+        "start_frame": 839,
+        "end_frame": 869,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm retracts after placing the black case-top",
+        "start_frame": 869,
+        "end_frame": 899,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Both arms move to home position",
+        "start_frame": 899,
+        "end_frame": 1045,
+        "duration_seconds": 4.87
+    }
+]

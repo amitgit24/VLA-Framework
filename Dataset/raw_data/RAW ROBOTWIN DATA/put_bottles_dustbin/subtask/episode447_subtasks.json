@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach water bottle on the table",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp water bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position water bottle towards the dustbin",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach yellow patterned bottle on the table",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp yellow patterned bottle",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow patterned bottle towards the dustbin",
+        "start_frame": 270,
+        "end_frame": 390,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach soda bottle on the table",
+        "start_frame": 390,
+        "end_frame": 540,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Grasp soda bottle",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position soda bottle towards the dustbin",
+        "start_frame": 600,
+        "end_frame": 699,
+        "duration_seconds": 3.3
+    }
+]

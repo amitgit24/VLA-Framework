@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach light pink block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp light pink block",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up light pink block",
+        "start_frame": 99,
+        "end_frame": 122,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position light pink block next to pink block",
+        "start_frame": 122,
+        "end_frame": 154,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place light pink block",
+        "start_frame": 154,
+        "end_frame": 165,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 165,
+        "end_frame": 199,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 199,
+        "end_frame": 210,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position pink block next to light pink block",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place pink block",
+        "start_frame": 255,
+        "end_frame": 274,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 274,
+        "end_frame": 378,
+        "duration_seconds": 3.43
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 378,
+        "end_frame": 390,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 390,
+        "end_frame": 405,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position purple block next to pink block",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place purple block",
+        "start_frame": 420,
+        "end_frame": 444,
+        "duration_seconds": 0.8
+    }
+]

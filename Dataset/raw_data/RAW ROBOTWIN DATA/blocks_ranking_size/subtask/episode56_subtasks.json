@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the Big Block on the left end",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the Big Block",
+        "start_frame": 36,
+        "end_frame": 57,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the Big Block",
+        "start_frame": 57,
+        "end_frame": 87,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Big Block to a temporary position to the right of its original position",
+        "start_frame": 87,
+        "end_frame": 156,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place the Big Block at a temporary position on the table, to the right of the Small Block",
+        "start_frame": 156,
+        "end_frame": 180,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the Small Block which is now on the leftmost available slot",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Small Block",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the Small Block",
+        "start_frame": 234,
+        "end_frame": 245,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the Small Block to the right end",
+        "start_frame": 245,
+        "end_frame": 276,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Small Block at the right end position",
+        "start_frame": 276,
+        "end_frame": 300,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the Medium Block which is in the middle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the Medium Block",
+        "start_frame": 330,
+        "end_frame": 354,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the Medium Block",
+        "start_frame": 354,
+        "end_frame": 384,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Medium Block to the middle position, between the Big Block and the Small Block",
+        "start_frame": 384,
+        "end_frame": 420,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the Medium Block in the middle position",
+        "start_frame": 420,
+        "end_frame": 467,
+        "duration_seconds": 1.57
+    }
+]

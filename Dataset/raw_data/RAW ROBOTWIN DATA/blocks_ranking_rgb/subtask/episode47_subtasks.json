@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Green block: Robot moves towards the green block located on the right side of the workspace.",
+        "start_frame": 0,
+        "end_frame": 180,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Grasp Green block: Robot grips the green block.",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Green block: Robot lifts and moves the green block to the designated middle position for the final arrangement.",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Green block: Robot places the green block down in the middle arrangement spot.",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Red block: Robot moves towards the red block, which is now near the placed green block.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Red block: Robot grips the red block.",
+        "start_frame": 330,
+        "end_frame": 354,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Red block: Robot moves the red block to the left side of the green block to form the R-G arrangement.",
+        "start_frame": 354,
+        "end_frame": 390,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Red block: Robot places the red block down, forming the left block of the R-G-B row.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Blue block: Robot moves towards the blue block located on the far left side of the workspace.",
+        "start_frame": 420,
+        "end_frame": 452,
+        "duration_seconds": 1.07
+    }
+]

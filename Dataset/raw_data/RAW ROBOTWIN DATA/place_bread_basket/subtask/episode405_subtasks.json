@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Robot's left arm approaches the brown bread-like object.",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Robot's left arm grasps the brown bread-like object.",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Robot's left arm picks up the brown bread-like object.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Robot's left arm moves the brown bread-like object to the large round plate.",
+        "start_frame": 39,
+        "end_frame": 84,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Robot's left arm places the brown bread-like object into the large round plate.",
+        "start_frame": 84,
+        "end_frame": 117,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Robot's right arm approaches the square bread-like object.",
+        "start_frame": 117,
+        "end_frame": 140,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Robot's right arm grasps the square bread-like object.",
+        "start_frame": 140,
+        "end_frame": 155,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot's right arm picks up the square bread-like object.",
+        "start_frame": 155,
+        "end_frame": 173,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot's right arm moves the square bread-like object to the large round plate, positioning it next to the brown bread-like object.",
+        "start_frame": 173,
+        "end_frame": 206,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Robot's right arm places the square bread-like object into the large round plate, next to the brown bread-like object.",
+        "start_frame": 206,
+        "end_frame": 233,
+        "duration_seconds": 0.9
+    }
+]

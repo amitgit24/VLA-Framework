@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 51,
+        "end_frame": 111,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle",
+        "start_frame": 111,
+        "end_frame": 159,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place yellow bottle",
+        "start_frame": 159,
+        "end_frame": 228,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach Coke bottle",
+        "start_frame": 228,
+        "end_frame": 249,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Coke bottle",
+        "start_frame": 249,
+        "end_frame": 258,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Coke bottle",
+        "start_frame": 258,
+        "end_frame": 399,
+        "duration_seconds": 4.7
+    },
+    {
+        "subtask": "Move/Position Coke bottle",
+        "start_frame": 399,
+        "end_frame": 420,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach patterned bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp patterned bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch patterned bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up patterned bottle",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position patterned bottle",
+        "start_frame": 600,
+        "end_frame": 674,
+        "duration_seconds": 1.0
+    }
+]

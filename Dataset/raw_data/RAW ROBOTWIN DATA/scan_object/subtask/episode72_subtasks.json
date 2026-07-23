@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach tissue box and black scanner",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up tissue box and black scanner",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position black scanner to scan tissue box",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Touch tissue box with black scanner",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position black scanner away and tissue box for placement",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place tissue box",
+        "start_frame": 120,
+        "end_frame": 132,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position black scanner to original spot",
+        "start_frame": 132,
+        "end_frame": 150,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place black scanner",
+        "start_frame": 150,
+        "end_frame": 156,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position arms to rest position",
+        "start_frame": 156,
+        "end_frame": 172,
+        "duration_seconds": 0.53
+    }
+]

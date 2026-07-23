@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "both_arms_Approach_and_Pick_up_the_red_cans",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "left_arm_Move/Position_the_red_can_and_Place_it_in_the_blue_box",
+        "start_frame": 90,
+        "end_frame": 156,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "right_arm_Move/Position_the_red_can_and_Place_it_in_the_blue_box",
+        "start_frame": 156,
+        "end_frame": 284,
+        "duration_seconds": 4.26
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's drawer.",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer by opening it. The open position of the drawer is important for placing items inside.",
+        "start_frame": 96,
+        "end_frame": 168,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position the object (bread) towards the open light wood cabinet's drawer. The open state and location of the drawer are important.",
+        "start_frame": 168,
+        "end_frame": 210,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the object (bread) into the light wood cabinet's drawer. The internal space of the drawer is important for the object's placement.",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer by closing it.",
+        "start_frame": 234,
+        "end_frame": 274,
+        "duration_seconds": 1.33
+    }
+]

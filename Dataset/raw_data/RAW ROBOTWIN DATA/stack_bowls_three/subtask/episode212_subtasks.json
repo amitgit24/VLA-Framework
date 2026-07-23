@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the rightmost bowl (B3)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the rightmost bowl (B3)",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the rightmost bowl (B3) above the middle bowl (B2)",
+        "start_frame": 96,
+        "end_frame": 137,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place the rightmost bowl (B3) onto the middle bowl (B2)",
+        "start_frame": 137,
+        "end_frame": 156,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach the stacked bowls (B2+B3)",
+        "start_frame": 156,
+        "end_frame": 204,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp the stacked bowls (B2+B3)",
+        "start_frame": 204,
+        "end_frame": 228,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the stacked bowls (B2+B3) to the center of the table",
+        "start_frame": 228,
+        "end_frame": 275,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Place the stacked bowls (B2+B3) at the center of the table",
+        "start_frame": 275,
+        "end_frame": 300,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the leftmost bowl (B1)",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the leftmost bowl (B1)",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the leftmost bowl (B1) above the existing stack",
+        "start_frame": 390,
+        "end_frame": 423,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place the leftmost bowl (B1) onto the stack",
+        "start_frame": 423,
+        "end_frame": 442,
+        "duration_seconds": 0.6
+    }
+]

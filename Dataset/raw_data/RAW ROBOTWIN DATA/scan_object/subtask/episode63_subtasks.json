@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Scanner and Small Green Box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Small Green Box",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Small Green Box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Small Green Box",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place Small Green Box",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp Scanner",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Scanner",
+        "start_frame": 129,
+        "end_frame": 140,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position Scanner",
+        "start_frame": 140,
+        "end_frame": 150,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Change (Scan) Small Green Box",
+        "start_frame": 150,
+        "end_frame": 173,
+        "duration_seconds": 0.77
+    }
+]

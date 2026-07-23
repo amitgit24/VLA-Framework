@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the top-left bowl.",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Grasp the top-left bowl.",
+        "start_frame": 21,
+        "end_frame": 45,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the top-left bowl towards the center.",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the top-left bowl onto the center bowl.",
+        "start_frame": 90,
+        "end_frame": 108,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the arm away from the bowls for repositioning.",
+        "start_frame": 108,
+        "end_frame": 180,
+        "duration_seconds": 2.37
+    },
+    {
+        "subtask": "Approach the right bowl.",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the right bowl.",
+        "start_frame": 225,
+        "end_frame": 246,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position the right bowl towards the stacked bowls.",
+        "start_frame": 246,
+        "end_frame": 293,
+        "duration_seconds": 1.54
+    },
+    {
+        "subtask": "Place the right bowl onto the stack of two bowls.",
+        "start_frame": 293,
+        "end_frame": 336,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Touch the stack of three bowls for adjustment.",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change the position of the stacked bowls to finalize placement.",
+        "start_frame": 360,
+        "end_frame": 435,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position the arm away from the stack (retract).",
+        "start_frame": 435,
+        "end_frame": 470,
+        "duration_seconds": 1.17
+    }
+]

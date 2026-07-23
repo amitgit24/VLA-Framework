@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Trowel assembly",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Trowel assembly",
+        "start_frame": 24,
+        "end_frame": 54,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Trowel assembly away from the workspace",
+        "start_frame": 54,
+        "end_frame": 96,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach rectangular plastic payment-sign",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up rectangular plastic payment-sign",
+        "start_frame": 111,
+        "end_frame": 126,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change rectangular plastic payment-sign orientation to face the viewer",
+        "start_frame": 126,
+        "end_frame": 149,
+        "duration_seconds": 0.77
+    }
+]

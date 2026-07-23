@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach (robot hand towards blue patterned bottle)",
+        "start_frame": 0,
+        "end_frame": 40,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Grasp (blue patterned bottle)",
+        "start_frame": 40,
+        "end_frame": 49,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (blue patterned bottle)",
+        "start_frame": 49,
+        "end_frame": 72,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position (blue patterned bottle towards container)",
+        "start_frame": 72,
+        "end_frame": 102,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place (blue patterned bottle into container)",
+        "start_frame": 102,
+        "end_frame": 124,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach (robot hand towards Coca-Cola bottle)",
+        "start_frame": 124,
+        "end_frame": 175,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp (Coca-Cola bottle)",
+        "start_frame": 175,
+        "end_frame": 183,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up (Coca-Cola bottle)",
+        "start_frame": 183,
+        "end_frame": 210,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position (Coca-Cola bottle towards container)",
+        "start_frame": 210,
+        "end_frame": 231,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place (Coca-Cola bottle into container)",
+        "start_frame": 231,
+        "end_frame": 261,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach (robot hand towards yellow slatted bottle)",
+        "start_frame": 261,
+        "end_frame": 321,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Grasp (yellow slatted bottle)",
+        "start_frame": 321,
+        "end_frame": 336,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (yellow slatted bottle)",
+        "start_frame": 336,
+        "end_frame": 372,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position (yellow slatted bottle towards container)",
+        "start_frame": 372,
+        "end_frame": 417,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (yellow slatted bottle into container)",
+        "start_frame": 417,
+        "end_frame": 465,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Move/Position (robot arm retracts)",
+        "start_frame": 465,
+        "end_frame": 531,
+        "duration_seconds": 2.17
+    }
+]

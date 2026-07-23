@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach light blue block (smallest) from the left",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp light blue block (smallest) at its current position",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up light blue block (smallest) from its original leftmost position",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position light blue block (smallest) to the right end, past the other blocks",
+        "start_frame": 90,
+        "end_frame": 139,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Place light blue block (smallest) at the rightmost end of the arrangement",
+        "start_frame": 139,
+        "end_frame": 159,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach dark blue block (medium), which is now in the middle-right position",
+        "start_frame": 159,
+        "end_frame": 229,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp dark blue block (medium) at its current position",
+        "start_frame": 229,
+        "end_frame": 249,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up dark blue block (medium) from its middle-right position",
+        "start_frame": 249,
+        "end_frame": 270,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position dark blue block (medium) to the left end, where the smallest block was originally",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place dark blue block (medium) at the leftmost end of the arrangement",
+        "start_frame": 300,
+        "end_frame": 319,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach yellow block (biggest), which is now in the middle position",
+        "start_frame": 319,
+        "end_frame": 409,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp yellow block (biggest) at its current position",
+        "start_frame": 409,
+        "end_frame": 429,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up yellow block (biggest) from its middle position",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position yellow block (biggest) as it begins to move to a new position",
+        "start_frame": 450,
+        "end_frame": 470,
+        "duration_seconds": 0.66
+    }
+]

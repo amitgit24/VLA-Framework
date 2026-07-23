@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Both robot arms approach the left and right shoes.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Both robot arms pick up the left and right shoes from the table by grasping and lifting them.",
+        "start_frame": 19,
+        "end_frame": 60,
+        "duration_seconds": 1.34
+    },
+    {
+        "subtask": "Both robot arms move and position the left and right shoes towards the cardboard shoe box, rotating them to ensure their tips point leftward.",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Both robot arms place the left and right shoes into the cardboard shoe box, lowering and releasing them with their tips pointing leftward.",
+        "start_frame": 99,
+        "end_frame": 221,
+        "duration_seconds": 0.67
+    }
+]

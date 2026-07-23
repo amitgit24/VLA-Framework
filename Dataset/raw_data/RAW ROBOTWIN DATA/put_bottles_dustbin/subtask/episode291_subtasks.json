@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach yellow bottle on the left",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle to the dustbin",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place yellow bottle in the dustbin with lid",
+        "start_frame": 210,
+        "end_frame": 211,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach clear bottle on the right",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp clear bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up clear bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position clear bottle to the dustbin",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place clear bottle in the dustbin with lid",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach coke bottle in the center",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp coke bottle",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up coke bottle",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position coke bottle to the dustbin",
+        "start_frame": 480,
+        "end_frame": 600,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place coke bottle in the dustbin with lid",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm to resting state",
+        "start_frame": 630,
+        "end_frame": 656,
+        "duration_seconds": 0.87
+    }
+]

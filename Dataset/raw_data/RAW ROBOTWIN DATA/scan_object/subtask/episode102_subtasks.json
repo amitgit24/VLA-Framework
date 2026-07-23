@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area with left arm",
+        "start_frame": 19,
+        "end_frame": 25,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area with left arm",
+        "start_frame": 25,
+        "end_frame": 30,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area with left arm",
+        "start_frame": 30,
+        "end_frame": 36,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach yellow cube object with right arm",
+        "start_frame": 36,
+        "end_frame": 46,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Grasp yellow cube object with right arm",
+        "start_frame": 46,
+        "end_frame": 52,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up yellow cube object with right arm",
+        "start_frame": 52,
+        "end_frame": 61,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position yellow cube object (held by right arm) and black scanner with blue scanning area (held by left arm) to bring them into scanning proximity; the relative position of the scanner to the object is important for the scanning action",
+        "start_frame": 61,
+        "end_frame": 72,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Touch yellow cube object with black scanner with blue scanning area to perform the scan; the contact between the scanner and the object is the primary interaction",
+        "start_frame": 72,
+        "end_frame": 81,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area (held by left arm) away from yellow cube object (held by right arm) after scanning",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position yellow cube object (held by right arm) back towards its original resting position on the table",
+        "start_frame": 90,
+        "end_frame": 97,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Place yellow cube object (lowering and releasing it) at its original position on the table",
+        "start_frame": 97,
+        "end_frame": 111,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area (held by left arm) back towards its original resting position on the table",
+        "start_frame": 111,
+        "end_frame": 121,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place black scanner with blue scanning area (lowering and releasing it) at its original position on the table",
+        "start_frame": 121,
+        "end_frame": 161,
+        "duration_seconds": 0.4
+    }
+]

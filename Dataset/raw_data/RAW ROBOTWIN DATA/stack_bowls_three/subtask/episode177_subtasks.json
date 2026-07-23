@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the bowl located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the bowl on the right side, move/position it, and place it onto the adjacent bowl to form a stack of two.",
+        "start_frame": 42,
+        "end_frame": 126,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp the stack of two bowls, move/position it, and place it temporarily further to the right.",
+        "start_frame": 126,
+        "end_frame": 198,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Approach the plate at the center, grasp it, move/position it, and place it on the left side to clear the central area.",
+        "start_frame": 198,
+        "end_frame": 300,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Approach the remaining single bowl, grasp it, move/position it, and place it at the center of the table.",
+        "start_frame": 300,
+        "end_frame": 396,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Approach the stack of two bowls, grasp the stack, move/position it, and place it onto the single bowl at the center to complete the stack of three.",
+        "start_frame": 396,
+        "end_frame": 462,
+        "duration_seconds": 2.2
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm.",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm.",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Change the drawer position by pulling it open with the right arm.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the bread with the left arm.",
+        "start_frame": 150,
+        "end_frame": 189,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the bread with the left arm.",
+        "start_frame": 189,
+        "end_frame": 200,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position the grasped bread above the open drawer.",
+        "start_frame": 200,
+        "end_frame": 230,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the bread into the drawer.",
+        "start_frame": 230,
+        "end_frame": 267,
+        "duration_seconds": 0.33
+    }
+]

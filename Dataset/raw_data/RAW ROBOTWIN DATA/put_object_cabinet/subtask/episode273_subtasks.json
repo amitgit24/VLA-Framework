@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach blue stapler",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp blue stapler",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach light wood cabinet's drawer handle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position blue stapler into the drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place blue stapler into the drawer",
+        "start_frame": 210,
+        "end_frame": 269,
+        "duration_seconds": 1.97
+    }
+]

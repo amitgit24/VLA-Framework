@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 25,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 25,
+        "end_frame": 42,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 42,
+        "end_frame": 64,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to dustbin",
+        "start_frame": 64,
+        "end_frame": 93,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into dustbin",
+        "start_frame": 93,
+        "end_frame": 124,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach Water bottle",
+        "start_frame": 124,
+        "end_frame": 232,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Grasp Water bottle",
+        "start_frame": 232,
+        "end_frame": 255,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up Water bottle",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Water bottle to dustbin",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place Water bottle into dustbin",
+        "start_frame": 300,
+        "end_frame": 363,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Move/Position hand away from dustbin",
+        "start_frame": 363,
+        "end_frame": 393,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Approach Yellow patterned bottle",
+        "start_frame": 393,
+        "end_frame": 429,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp Yellow patterned bottle",
+        "start_frame": 429,
+        "end_frame": 460,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Pick up Yellow patterned bottle",
+        "start_frame": 460,
+        "end_frame": 505,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Yellow patterned bottle to dustbin",
+        "start_frame": 505,
+        "end_frame": 541,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Yellow patterned bottle into dustbin",
+        "start_frame": 541,
+        "end_frame": 598,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Move/Position hand away from dustbin",
+        "start_frame": 598,
+        "end_frame": 662,
+        "duration_seconds": 2.1
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach small trash bin",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up small trash bin",
+        "start_frame": 66,
+        "end_frame": 105,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the small trash-bin to the big bin and dump the content",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move the small trash bin back to the table",
+        "start_frame": 180,
+        "end_frame": 264,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place the small trash bin on the table",
+        "start_frame": 264,
+        "end_frame": 338,
+        "duration_seconds": 2.47
+    }
+]

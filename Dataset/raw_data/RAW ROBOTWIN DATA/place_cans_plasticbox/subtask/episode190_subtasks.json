@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up the red can with the left arm and the multicolor can with the right arm",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move and Place the red can into the blue box",
+        "start_frame": 105,
+        "end_frame": 153,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move and Place the multicolor can into the blue box",
+        "start_frame": 153,
+        "end_frame": 286,
+        "duration_seconds": 4.43
+    }
+]

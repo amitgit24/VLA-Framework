@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the green mouse",
+        "start_frame": 36,
+        "end_frame": 96,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the green mouse",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the green mouse",
+        "start_frame": 111,
+        "end_frame": 120,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the green mouse to the black stand",
+        "start_frame": 120,
+        "end_frame": 126,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place the green mouse on the black stand",
+        "start_frame": 126,
+        "end_frame": 140,
+        "duration_seconds": 0.47
+    }
+]

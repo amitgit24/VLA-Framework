@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach (Rubik's cube)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Rubik's cube)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (drawer handle)",
+        "start_frame": 60,
+        "end_frame": 109,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Touch (drawer handle)",
+        "start_frame": 109,
+        "end_frame": 120,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Grasp (drawer handle)",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change (drawer position)",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position (Rubik's cube into drawer)",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place (Rubik's cube)",
+        "start_frame": 240,
+        "end_frame": 269,
+        "duration_seconds": 0.97
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the small blue block",
+        "start_frame": 0,
+        "end_frame": 126,
+        "duration_seconds": 4.2
+    },
+    {
+        "subtask": "Place the small blue block to the right of the green block",
+        "start_frame": 126,
+        "end_frame": 294,
+        "duration_seconds": 5.6
+    },
+    {
+        "subtask": "Pick up the large red block",
+        "start_frame": 294,
+        "end_frame": 396,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Place the large red block to the left of the green block",
+        "start_frame": 396,
+        "end_frame": 454,
+        "duration_seconds": 1.93
+    }
+]

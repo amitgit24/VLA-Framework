@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the orange block",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up the orange block",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the orange block to the rightmost position",
+        "start_frame": 75,
+        "end_frame": 141,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place the orange block",
+        "start_frame": 141,
+        "end_frame": 171,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the lime block",
+        "start_frame": 171,
+        "end_frame": 231,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the lime block",
+        "start_frame": 231,
+        "end_frame": 252,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the lime block to the leftmost position",
+        "start_frame": 252,
+        "end_frame": 291,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the lime block",
+        "start_frame": 291,
+        "end_frame": 321,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the beige block",
+        "start_frame": 321,
+        "end_frame": 351,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the beige block",
+        "start_frame": 351,
+        "end_frame": 381,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the beige block to the middle position",
+        "start_frame": 381,
+        "end_frame": 411,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the beige block",
+        "start_frame": 411,
+        "end_frame": 444,
+        "duration_seconds": 1.1
+    }
+]

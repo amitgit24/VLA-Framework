@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up the yellow box with the left arm",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the yellow box inside the mug",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach the mug with the right arm",
+        "start_frame": 75,
+        "end_frame": 234,
+        "duration_seconds": 5.3
+    },
+    {
+        "subtask": "Pick up the mug with the right arm",
+        "start_frame": 234,
+        "end_frame": 276,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move the mug towards the white rack",
+        "start_frame": 276,
+        "end_frame": 331,
+        "duration_seconds": 1.83
+    }
+]

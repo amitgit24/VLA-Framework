@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach blue toy car",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp blue toy car",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach light wood cabinet drawer",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch light wood cabinet drawer",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "change light wood cabinet drawer to open",
+        "start_frame": 114,
+        "end_frame": 165,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position blue toy car over light wood cabinet drawer",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place blue toy car into light wood cabinet drawer",
+        "start_frame": 225,
+        "end_frame": 273,
+        "duration_seconds": 1.6
+    }
+]

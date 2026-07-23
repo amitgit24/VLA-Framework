@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the brown can with the left robot and the red can with the right robot",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the brown can with the left robot and the red can with the right robot",
+        "start_frame": 48,
+        "end_frame": 78,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the brown can to the plastic box",
+        "start_frame": 78,
+        "end_frame": 114,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the brown can inside the plastic box",
+        "start_frame": 114,
+        "end_frame": 162,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move the red can to the plastic box",
+        "start_frame": 162,
+        "end_frame": 210,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the red can inside the plastic box",
+        "start_frame": 210,
+        "end_frame": 285,
+        "duration_seconds": 2.5
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the stapler",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Touch the stapler",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change the stapler state by pressing it down",
+        "start_frame": 45,
+        "end_frame": 69,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position away from the stapler",
+        "start_frame": 69,
+        "end_frame": 122,
+        "duration_seconds": 1.77
+    }
+]

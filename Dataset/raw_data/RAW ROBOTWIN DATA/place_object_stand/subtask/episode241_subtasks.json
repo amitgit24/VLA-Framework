@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach tissue box",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp tissue box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up tissue box",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position tissue box to the black stand",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place tissue box on the black stand",
+        "start_frame": 90,
+        "end_frame": 140,
+        "duration_seconds": 1.66
+    }
+]

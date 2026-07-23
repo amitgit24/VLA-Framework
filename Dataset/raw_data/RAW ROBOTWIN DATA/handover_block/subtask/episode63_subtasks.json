@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach wooden block using left arm",
+        "start_frame": 0,
+        "end_frame": 5,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up wooden block using left arm",
+        "start_frame": 5,
+        "end_frame": 9,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach wooden block held by left arm using right arm",
+        "start_frame": 9,
+        "end_frame": 14,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Grasp wooden block using right arm",
+        "start_frame": 14,
+        "end_frame": 21,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "change possession of wooden block (left arm releases)",
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position wooden block towards blue pad using right arm",
+        "start_frame": 24,
+        "end_frame": 33,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Place wooden block onto blue pad",
+        "start_frame": 33,
+        "end_frame": 299,
+        "duration_seconds": 8.87
+    }
+]

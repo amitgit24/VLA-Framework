@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach (Yellow/Green bottle)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp (Yellow/Green bottle)",
+        "start_frame": 39,
+        "end_frame": 52,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up (Yellow/Green bottle)",
+        "start_frame": 52,
+        "end_frame": 64,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Yellow/Green bottle)",
+        "start_frame": 64,
+        "end_frame": 103,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place (Yellow/Green bottle)",
+        "start_frame": 103,
+        "end_frame": 138,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach (Cola bottle)",
+        "start_frame": 138,
+        "end_frame": 198,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp (Cola bottle)",
+        "start_frame": 198,
+        "end_frame": 220,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up (Cola bottle)",
+        "start_frame": 220,
+        "end_frame": 240,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position (Cola bottle)",
+        "start_frame": 240,
+        "end_frame": 315,
+        "duration_seconds": 2.53
+    },
+    {
+        "subtask": "Place (Cola bottle)",
+        "start_frame": 315,
+        "end_frame": 369,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach (Speckled bottle)",
+        "start_frame": 369,
+        "end_frame": 504,
+        "duration_seconds": 4.47
+    },
+    {
+        "subtask": "Grasp (Speckled bottle)",
+        "start_frame": 504,
+        "end_frame": 538,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Pick up (Speckled bottle)",
+        "start_frame": 538,
+        "end_frame": 555,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position (Speckled bottle)",
+        "start_frame": 555,
+        "end_frame": 603,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Place (Speckled bottle)",
+        "start_frame": 603,
+        "end_frame": 666,
+        "duration_seconds": 2.1
+    }
+]

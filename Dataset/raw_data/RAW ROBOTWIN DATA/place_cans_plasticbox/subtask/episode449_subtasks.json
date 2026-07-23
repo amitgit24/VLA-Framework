@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red can and the brown can",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the red can and the brown can",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the red can into the plastic box",
+        "start_frame": 96,
+        "end_frame": 156,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the brown can into the plastic box",
+        "start_frame": 156,
+        "end_frame": 285,
+        "duration_seconds": 4.3
+    }
+]

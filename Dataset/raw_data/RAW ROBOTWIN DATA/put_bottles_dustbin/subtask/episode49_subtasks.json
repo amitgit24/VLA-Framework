@@ -1,0 +1,110 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle to dustbin",
+        "start_frame": 135,
+        "end_frame": 195,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arm away from dustbin",
+        "start_frame": 210,
+        "end_frame": 285,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach red bottle",
+        "start_frame": 285,
+        "end_frame": 309,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp red bottle",
+        "start_frame": 309,
+        "end_frame": 330,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up red bottle",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red bottle to dustbin",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place red bottle in dustbin",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arm away from dustbin",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach snowy bottle",
+        "start_frame": 465,
+        "end_frame": 495,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp snowy bottle",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up snowy bottle",
+        "start_frame": 525,
+        "end_frame": 540,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position snowy bottle to dustbin",
+        "start_frame": 540,
+        "end_frame": 675,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Place snowy bottle in dustbin",
+        "start_frame": 675,
+        "end_frame": 690,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arm away from dustbin",
+        "start_frame": 690,
+        "end_frame": 722,
+        "duration_seconds": 1.07
+    }
+]

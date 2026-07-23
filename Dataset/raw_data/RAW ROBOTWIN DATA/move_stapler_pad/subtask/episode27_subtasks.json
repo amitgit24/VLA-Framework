@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the stapler, which is at its initial position on the table.",
+        "start_frame": 0,
+        "end_frame": 111,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Touch the stapler.",
+        "start_frame": 111,
+        "end_frame": 120,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp the stapler.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the stapler by lifting it from the table.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the stapler towards the mat, where the mat's position is the target area.",
+        "start_frame": 150,
+        "end_frame": 158,
+        "duration_seconds": 0.27
+    }
+]

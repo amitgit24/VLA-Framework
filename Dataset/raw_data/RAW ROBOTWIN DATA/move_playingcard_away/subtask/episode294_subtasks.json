@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the playing-cards box",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the playing-cards box",
+        "start_frame": 21,
+        "end_frame": 36,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the playing-cards box to the left",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place the playing-cards box on the left",
+        "start_frame": 66,
+        "end_frame": 116,
+        "duration_seconds": 1.64
+    }
+]

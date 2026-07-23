@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach car",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up car",
+        "start_frame": 18,
+        "end_frame": 60,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "change drawer position",
+        "start_frame": 99,
+        "end_frame": 159,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position car",
+        "start_frame": 159,
+        "end_frame": 219,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place car",
+        "start_frame": 219,
+        "end_frame": 237,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position arm",
+        "start_frame": 237,
+        "end_frame": 262,
+        "duration_seconds": 0.83
+    }
+]

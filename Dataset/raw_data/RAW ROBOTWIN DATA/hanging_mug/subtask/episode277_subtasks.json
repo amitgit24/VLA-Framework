@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the ceramic mug",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the ceramic mug from inside",
+        "start_frame": 33,
+        "end_frame": 96,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move and turn the ceramic mug",
+        "start_frame": 96,
+        "end_frame": 156,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the ceramic mug on the table",
+        "start_frame": 156,
+        "end_frame": 186,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the handle of the ceramic mug",
+        "start_frame": 186,
+        "end_frame": 249,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the ceramic mug by the handle",
+        "start_frame": 249,
+        "end_frame": 279,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the ceramic mug towards the rack",
+        "start_frame": 279,
+        "end_frame": 342,
+        "duration_seconds": 2.1
+    }
+]

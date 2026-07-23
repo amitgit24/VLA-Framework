@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the handle of the light wood cabinet's drawer with the left arm.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer with the left arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the position of the light wood cabinet's drawer by pulling it open with the left arm. The open position of the drawer is important for placing the object inside.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the yellow block object with the right arm.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the yellow block object with the right arm.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow block object with the right arm towards the open light wood cabinet's drawer.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow block object into the light wood cabinet's drawer with the right arm.",
+        "start_frame": 240,
+        "end_frame": 268,
+        "duration_seconds": 0.93
+    }
+]

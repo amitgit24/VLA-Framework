@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach round object",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp round object",
+        "start_frame": 30,
+        "end_frame": 50,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up round object",
+        "start_frame": 50,
+        "end_frame": 63,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position round object to rectangular container",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place round object into rectangular container",
+        "start_frame": 93,
+        "end_frame": 126,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach rectangular object",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp rectangular object",
+        "start_frame": 153,
+        "end_frame": 170,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Pick up rectangular object",
+        "start_frame": 170,
+        "end_frame": 183,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position rectangular object to rectangular container",
+        "start_frame": 183,
+        "end_frame": 204,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place rectangular object into rectangular container",
+        "start_frame": 204,
+        "end_frame": 232,
+        "duration_seconds": 0.93
+    }
+]

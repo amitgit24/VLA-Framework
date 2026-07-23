@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach black scanner and green box",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp black scanner and green box",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner and green box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green box and black scanner for scanning",
+        "start_frame": 120,
+        "end_frame": 163,
+        "duration_seconds": 1.43
+    }
+]

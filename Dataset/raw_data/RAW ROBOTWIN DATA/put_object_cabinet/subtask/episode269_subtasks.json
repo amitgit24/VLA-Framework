@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach car",
+        "start_frame": 0,
+        "end_frame": 25,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp car",
+        "start_frame": 25,
+        "end_frame": 31,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up car",
+        "start_frame": 31,
+        "end_frame": 63,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach light wood cabinet's drawer handle",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 99,
+        "end_frame": 162,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move/Position car to light wood cabinet's drawer",
+        "start_frame": 162,
+        "end_frame": 219,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place car into light wood cabinet's drawer",
+        "start_frame": 219,
+        "end_frame": 234,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arm away from light wood cabinet's drawer",
+        "start_frame": 234,
+        "end_frame": 266,
+        "duration_seconds": 1.07
+    }
+]

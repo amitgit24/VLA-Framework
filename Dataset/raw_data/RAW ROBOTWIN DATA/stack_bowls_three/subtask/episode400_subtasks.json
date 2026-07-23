@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the bowl on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the bowl on the right.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bowl towards the center bowl (target stack location).",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the bowl onto the stationary center bowl.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the bowl on the left side of the table.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the bowl on the left.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the bowl towards the two stacked bowls in the center.",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the bowl onto the existing stack of two bowls.",
+        "start_frame": 330,
+        "end_frame": 450,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Move/Position away from the final stacked bowls.",
+        "start_frame": 450,
+        "end_frame": 491,
+        "duration_seconds": 1.37
+    }
+]

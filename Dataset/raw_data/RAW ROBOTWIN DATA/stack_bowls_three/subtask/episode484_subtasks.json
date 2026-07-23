@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the upper left bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the upper left bowl",
+        "start_frame": 30,
+        "end_frame": 81,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Pick up the upper left bowl",
+        "start_frame": 81,
+        "end_frame": 113,
+        "duration_seconds": 1.04
+    },
+    {
+        "subtask": "Move/Position the upper left bowl to a temporary location on the far left",
+        "start_frame": 113,
+        "end_frame": 155,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the bowl at the temporary location",
+        "start_frame": 155,
+        "end_frame": 165,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 165,
+        "end_frame": 236,
+        "duration_seconds": 2.37
+    },
+    {
+        "subtask": "Grasp the right bowl",
+        "start_frame": 236,
+        "end_frame": 257,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 257,
+        "end_frame": 273,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the right bowl over the lower center bowl",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place the right bowl onto the lower center bowl to form a stack of two bowls",
+        "start_frame": 300,
+        "end_frame": 321,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the bowl at the temporary far left location",
+        "start_frame": 321,
+        "end_frame": 378,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Grasp the bowl",
+        "start_frame": 378,
+        "end_frame": 396,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the bowl",
+        "start_frame": 396,
+        "end_frame": 410,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position the bowl onto the existing stack",
+        "start_frame": 410,
+        "end_frame": 438,
+        "duration_seconds": 0.96
+    },
+    {
+        "subtask": "Place the bowl onto the stack to complete the stack of three bowls at the center",
+        "start_frame": 438,
+        "end_frame": 465,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the stacked bowls",
+        "start_frame": 465,
+        "end_frame": 495,
+        "duration_seconds": 1.0
+    }
+]

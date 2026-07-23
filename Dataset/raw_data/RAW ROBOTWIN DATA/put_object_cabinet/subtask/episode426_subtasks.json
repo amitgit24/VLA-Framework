@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Grasp blue car",
+        "start_frame": 33,
+        "end_frame": 66,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 66,
+        "end_frame": 102,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 102,
+        "end_frame": 122,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "change drawer position (open)",
+        "start_frame": 122,
+        "end_frame": 183,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position blue car",
+        "start_frame": 183,
+        "end_frame": 219,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place blue car",
+        "start_frame": 219,
+        "end_frame": 272,
+        "duration_seconds": 0.7
+    }
+]

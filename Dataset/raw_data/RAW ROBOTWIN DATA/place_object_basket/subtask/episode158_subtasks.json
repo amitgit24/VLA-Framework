@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue toy car",
+        "start_frame": 0,
+        "end_frame": 108,
+        "duration_seconds": 3.63
+    },
+    {
+        "subtask": "Pick up the blue toy car",
+        "start_frame": 108,
+        "end_frame": 138,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position the blue toy car over the yellow basket",
+        "start_frame": 138,
+        "end_frame": 155,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Place the blue toy car into the yellow basket",
+        "start_frame": 155,
+        "end_frame": 186,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the basket",
+        "start_frame": 186,
+        "end_frame": 251,
+        "duration_seconds": 2.17
+    }
+]

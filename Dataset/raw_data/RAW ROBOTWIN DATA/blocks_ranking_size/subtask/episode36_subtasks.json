@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 29,
+        "end_frame": 48,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 48,
+        "end_frame": 83,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position Red block to the right end",
+        "start_frame": 83,
+        "end_frame": 137,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Red block on the right end",
+        "start_frame": 137,
+        "end_frame": 159,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 159,
+        "end_frame": 192,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 192,
+        "end_frame": 212,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 212,
+        "end_frame": 239,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Green block to the left end",
+        "start_frame": 239,
+        "end_frame": 291,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Place Green block on the left end",
+        "start_frame": 291,
+        "end_frame": 311,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach Purple block",
+        "start_frame": 311,
+        "end_frame": 341,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Purple block",
+        "start_frame": 341,
+        "end_frame": 360,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Purple block",
+        "start_frame": 360,
+        "end_frame": 389,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position Purple block to the middle",
+        "start_frame": 389,
+        "end_frame": 428,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place Purple block in the middle",
+        "start_frame": 428,
+        "end_frame": 467,
+        "duration_seconds": 0.8
+    }
+]

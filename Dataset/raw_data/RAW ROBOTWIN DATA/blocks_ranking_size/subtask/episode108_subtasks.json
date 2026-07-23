@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach small blue block",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up small blue block",
+        "start_frame": 39,
+        "end_frame": 91,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Move/Position small blue block towards the right end",
+        "start_frame": 91,
+        "end_frame": 126,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place small blue block at the right end",
+        "start_frame": 126,
+        "end_frame": 151,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach medium blue block",
+        "start_frame": 151,
+        "end_frame": 238,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Pick up medium blue block",
+        "start_frame": 238,
+        "end_frame": 286,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position medium blue block towards the middle",
+        "start_frame": 286,
+        "end_frame": 313,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place medium blue block in the middle",
+        "start_frame": 313,
+        "end_frame": 336,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach yellow block",
+        "start_frame": 336,
+        "end_frame": 381,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 381,
+        "end_frame": 427,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Move/Position yellow block towards the left end",
+        "start_frame": 427,
+        "end_frame": 448,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place yellow block at the left end",
+        "start_frame": 448,
+        "end_frame": 467,
+        "duration_seconds": 0.6
+    }
+]

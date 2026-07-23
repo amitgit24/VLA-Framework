@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the Coca-Cola bottle located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp the Coca-Cola bottle.",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle.",
+        "start_frame": 30,
+        "end_frame": 80,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the dustbin.",
+        "start_frame": 80,
+        "end_frame": 126,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin.",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the yellow bottle located in the middle of the table.",
+        "start_frame": 153,
+        "end_frame": 174,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the yellow bottle.",
+        "start_frame": 174,
+        "end_frame": 200,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Pick up the yellow bottle.",
+        "start_frame": 200,
+        "end_frame": 224,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the yellow bottle towards the dustbin.",
+        "start_frame": 224,
+        "end_frame": 257,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the yellow bottle into the dustbin.",
+        "start_frame": 257,
+        "end_frame": 273,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach the water bottle located on the right side of the table.",
+        "start_frame": 273,
+        "end_frame": 315,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Grasp the water bottle.",
+        "start_frame": 315,
+        "end_frame": 342,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the water bottle.",
+        "start_frame": 342,
+        "end_frame": 365,
+        "duration_seconds": 0.74
+    },
+    {
+        "subtask": "Move/Position the water bottle towards the dustbin.",
+        "start_frame": 365,
+        "end_frame": 431,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place the water bottle into the dustbin.",
+        "start_frame": 431,
+        "end_frame": 521,
+        "duration_seconds": 3.0
+    }
+]

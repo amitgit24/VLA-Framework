@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red car",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the red car",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the red car",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the red car to the gray box",
+        "start_frame": 105,
+        "end_frame": 141,
+        "duration_seconds": 1.2
+    }
+]

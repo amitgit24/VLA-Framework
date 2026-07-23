@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 17,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 17,
+        "end_frame": 21,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Dustbin lid",
+        "start_frame": 24,
+        "end_frame": 27,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to Dustbin",
+        "start_frame": 27,
+        "end_frame": 29,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "change Dustbin lid state (Open)",
+        "start_frame": 29,
+        "end_frame": 32,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Place Coca-Cola bottle",
+        "start_frame": 32,
+        "end_frame": 36,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "change Dustbin lid state (Close)",
+        "start_frame": 36,
+        "end_frame": 39,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Patterned Water bottle",
+        "start_frame": 39,
+        "end_frame": 48,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Patterned Water bottle",
+        "start_frame": 48,
+        "end_frame": 51,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Pick up Patterned Water bottle",
+        "start_frame": 51,
+        "end_frame": 54,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Dustbin lid",
+        "start_frame": 54,
+        "end_frame": 57,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position Patterned Water bottle to Dustbin",
+        "start_frame": 57,
+        "end_frame": 60,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "change Dustbin lid state (Open)",
+        "start_frame": 60,
+        "end_frame": 62,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Place Patterned Water bottle",
+        "start_frame": 62,
+        "end_frame": 65,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "change Dustbin lid state (Close)",
+        "start_frame": 65,
+        "end_frame": 663,
+        "duration_seconds": 0.04
+    }
+]

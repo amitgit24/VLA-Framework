@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the baguette",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the baguette",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move the baguette to the basket",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the baguette into the basket",
+        "start_frame": 96,
+        "end_frame": 147,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach the cake",
+        "start_frame": 147,
+        "end_frame": 174,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the cake",
+        "start_frame": 174,
+        "end_frame": 229,
+        "duration_seconds": 1.83
+    }
+]

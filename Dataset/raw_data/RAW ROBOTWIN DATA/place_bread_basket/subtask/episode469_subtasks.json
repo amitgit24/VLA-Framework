@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach yellow box",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp yellow box",
+        "start_frame": 63,
+        "end_frame": 69,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up yellow box",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position yellow box to bucket",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow box in bucket",
+        "start_frame": 120,
+        "end_frame": 163,
+        "duration_seconds": 1.43
+    }
+]

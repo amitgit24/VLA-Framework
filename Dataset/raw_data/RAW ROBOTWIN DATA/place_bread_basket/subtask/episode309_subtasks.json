@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach bread",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp bread",
+        "start_frame": 75,
+        "end_frame": 93,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up bread",
+        "start_frame": 93,
+        "end_frame": 99,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position bread",
+        "start_frame": 99,
+        "end_frame": 122,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Place bread",
+        "start_frame": 122,
+        "end_frame": 158,
+        "duration_seconds": 1.17
+    }
+]

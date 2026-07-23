@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the smallest block (light green)",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the smallest block (light green)",
+        "start_frame": 33,
+        "end_frame": 66,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the smallest block (light green) to the right end",
+        "start_frame": 66,
+        "end_frame": 150,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place the smallest block (light green)",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the medium block (dark green)",
+        "start_frame": 180,
+        "end_frame": 243,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the medium block (dark green)",
+        "start_frame": 243,
+        "end_frame": 273,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the medium block (dark green) to the middle",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the medium block (dark green)",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the biggest block (purple)",
+        "start_frame": 330,
+        "end_frame": 363,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the biggest block (purple)",
+        "start_frame": 363,
+        "end_frame": 393,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the biggest block (purple) to the left end",
+        "start_frame": 393,
+        "end_frame": 426,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the biggest block (purple)",
+        "start_frame": 426,
+        "end_frame": 450,
+        "duration_seconds": 0.8
+    }
+]

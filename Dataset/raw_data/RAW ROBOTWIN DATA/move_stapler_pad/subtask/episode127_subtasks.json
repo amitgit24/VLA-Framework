@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach small handheld stapler",
+        "start_frame": 0,
+        "end_frame": 99,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Grasp small handheld stapler",
+        "start_frame": 99,
+        "end_frame": 105,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up small handheld stapler",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position small handheld stapler to mat",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place small handheld stapler onto mat",
+        "start_frame": 138,
+        "end_frame": 158,
+        "duration_seconds": 0.63
+    }
+]

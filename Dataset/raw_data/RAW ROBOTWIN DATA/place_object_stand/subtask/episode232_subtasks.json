@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue object",
+        "start_frame": 27,
+        "end_frame": 40,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Grasp the blue object",
+        "start_frame": 40,
+        "end_frame": 52,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the blue object",
+        "start_frame": 52,
+        "end_frame": 63,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the blue object to the black stand",
+        "start_frame": 63,
+        "end_frame": 81,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place the blue object on the black stand",
+        "start_frame": 81,
+        "end_frame": 140,
+        "duration_seconds": 0.73
+    }
+]

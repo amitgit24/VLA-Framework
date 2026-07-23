@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Robot's left arm approaches the toast on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Robot's left arm grasps the toast.",
+        "start_frame": 20,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Robot's left arm lifts the grasped toast from the table.",
+        "start_frame": 39,
+        "end_frame": 50,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Robot's left arm moves the toast towards the tray.",
+        "start_frame": 50,
+        "end_frame": 102,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Robot's left arm lowers and releases the toast into the tray.",
+        "start_frame": 102,
+        "end_frame": 147,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Robot's left arm moves away from the tray to a neutral position.",
+        "start_frame": 147,
+        "end_frame": 227,
+        "duration_seconds": 2.63
+    }
+]

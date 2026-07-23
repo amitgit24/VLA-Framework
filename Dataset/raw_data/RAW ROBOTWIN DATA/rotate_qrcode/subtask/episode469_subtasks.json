@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up and Move the rectangular plastic payment-sign",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change the orientation of the rectangular plastic payment-sign and Place it upright on the table",
+        "start_frame": 0,
+        "end_frame": 156,
+        "duration_seconds": 0.02
+    }
+]

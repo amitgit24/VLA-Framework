@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach bread rolls (left and right)",
+        "start_frame": 30,
+        "end_frame": 49,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp bread rolls (left and right)",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up bread rolls (left and right)",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move bread rolls (left and right) to bowl",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place left bread roll into bowl",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move right bread roll to bowl for placement",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place right bread roll into bowl",
+        "start_frame": 120,
+        "end_frame": 139,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Retract arms after placing bread rolls",
+        "start_frame": 139,
+        "end_frame": 150,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach left bread roll in bowl",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp left bread roll in bowl",
+        "start_frame": 159,
+        "end_frame": 169,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up left bread roll from bowl",
+        "start_frame": 169,
+        "end_frame": 180,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Change position of left bread roll in bowl",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place left bread roll into bowl",
+        "start_frame": 189,
+        "end_frame": 199,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Retract left arm from bowl",
+        "start_frame": 199,
+        "end_frame": 210,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach right bread roll in bowl",
+        "start_frame": 210,
+        "end_frame": 219,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp right bread roll in bowl",
+        "start_frame": 219,
+        "end_frame": 229,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up right bread roll from bowl",
+        "start_frame": 229,
+        "end_frame": 238,
+        "duration_seconds": 0.27
+    }
+]

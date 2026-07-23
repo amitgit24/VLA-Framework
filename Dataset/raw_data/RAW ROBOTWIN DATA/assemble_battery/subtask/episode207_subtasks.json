@@ -1,0 +1,152 @@
+[
+    {
+        "subtask": "Approach: Left arm approaches the yellow cylindrical cell at the front-left position.",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp: Left arm grasps the yellow cylindrical cell.",
+        "start_frame": 57,
+        "end_frame": 78,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Left arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 78,
+        "end_frame": 120,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place: Left arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach: Right arm approaches the yellow cylindrical cell at the front-right position.",
+        "start_frame": 159,
+        "end_frame": 210,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp: Right arm grasps the yellow cylindrical cell.",
+        "start_frame": 210,
+        "end_frame": 231,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Right arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 231,
+        "end_frame": 279,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place: Right arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 279,
+        "end_frame": 324,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach: Left arm approaches the yellow cylindrical cell at the middle-left position.",
+        "start_frame": 324,
+        "end_frame": 375,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp: Left arm grasps the yellow cylindrical cell.",
+        "start_frame": 375,
+        "end_frame": 396,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Left arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 396,
+        "end_frame": 444,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place: Left arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 444,
+        "end_frame": 491,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach: Right arm approaches the yellow cylindrical cell at the middle-right position.",
+        "start_frame": 491,
+        "end_frame": 540,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp: Right arm grasps the yellow cylindrical cell.",
+        "start_frame": 540,
+        "end_frame": 561,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Right arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 561,
+        "end_frame": 609,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place: Right arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 609,
+        "end_frame": 654,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach: Left arm approaches the yellow cylindrical cell at the back-left position.",
+        "start_frame": 654,
+        "end_frame": 705,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp: Left arm grasps the yellow cylindrical cell.",
+        "start_frame": 705,
+        "end_frame": 726,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Left arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 726,
+        "end_frame": 774,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place: Left arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 774,
+        "end_frame": 819,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach: Right arm approaches the yellow cylindrical cell at the back-right position.",
+        "start_frame": 819,
+        "end_frame": 870,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp: Right arm grasps the yellow cylindrical cell.",
+        "start_frame": 870,
+        "end_frame": 891,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Right arm moves the grasped yellow cylindrical cell to the black case.",
+        "start_frame": 891,
+        "end_frame": 939,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place: Right arm places the yellow cylindrical cell into the black case.",
+        "start_frame": 939,
+        "end_frame": 983,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position: Both arms retract to a neutral position.",
+        "start_frame": 983,
+        "end_frame": 1049,
+        "duration_seconds": 2.17
+    }
+]

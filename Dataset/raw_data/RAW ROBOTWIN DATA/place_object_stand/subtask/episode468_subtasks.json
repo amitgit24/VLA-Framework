@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the green car",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the white object over the green car",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the white object on the green car",
+        "start_frame": 54,
+        "end_frame": 81,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the green car",
+        "start_frame": 81,
+        "end_frame": 135,
+        "duration_seconds": 1.8
+    }
+]

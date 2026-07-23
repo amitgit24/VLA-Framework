@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the block with the left arm.",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the block with the left arm.",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the block with the left arm.",
+        "start_frame": 39,
+        "end_frame": 66,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the block to a holding position with the left arm. The position where the block is kept is important for the subsequent scanning action.",
+        "start_frame": 66,
+        "end_frame": 117,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Approach the black scanner with blue scanning area with the right arm. The position of the black scanner with blue scanning area is important for the approach.",
+        "start_frame": 117,
+        "end_frame": 159,
+        "duration_seconds": 1.4
+    }
+]

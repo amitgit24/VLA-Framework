@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach: Left robot arm moves towards the red cylindrical can placed on the left.",
+        "start_frame": 39,
+        "end_frame": 84,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp: Left robot arm grasps the red cylindrical can on the left.",
+        "start_frame": 84,
+        "end_frame": 93,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Left robot arm lifts the grasped red cylindrical can.",
+        "start_frame": 93,
+        "end_frame": 105,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position: Left robot arm moves the red cylindrical can to position it over the plastic box.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place: Left robot arm lowers and releases the red cylindrical can into the plastic box.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Right robot arm moves towards the red cylindrical can placed on the right.",
+        "start_frame": 150,
+        "end_frame": 189,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp: Right robot arm grasps the red cylindrical can on the right.",
+        "start_frame": 189,
+        "end_frame": 199,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up: Right robot arm lifts the grasped red cylindrical can.",
+        "start_frame": 199,
+        "end_frame": 225,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position: Right robot arm moves the red cylindrical can to position it over the plastic box.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place: Right robot arm lowers and releases the red cylindrical can into the plastic box.",
+        "start_frame": 240,
+        "end_frame": 284,
+        "duration_seconds": 1.47
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach both red cylindrical cans",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp both red cylindrical cans",
+        "start_frame": 29,
+        "end_frame": 59,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up both red cylindrical cans",
+        "start_frame": 59,
+        "end_frame": 89,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left red cylindrical can to the plastic box",
+        "start_frame": 89,
+        "end_frame": 122,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place left red cylindrical can into the plastic box",
+        "start_frame": 122,
+        "end_frame": 150,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position right red cylindrical can to the plastic box",
+        "start_frame": 150,
+        "end_frame": 209,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Place right red cylindrical can into the plastic box",
+        "start_frame": 209,
+        "end_frame": 288,
+        "duration_seconds": 1.03
+    }
+]

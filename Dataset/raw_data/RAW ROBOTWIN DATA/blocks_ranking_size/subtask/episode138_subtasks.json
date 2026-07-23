@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the smallest block (light green), moving towards its middle-left position.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the smallest block (light green) by closing the gripper around it at its middle-left position.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the smallest block (light green), lifting it from its original middle-left position.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the smallest block (light green), carrying it towards a temporary spot on the right.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the smallest block (light green) down at a temporary position, slightly to the right of its original location.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the medium block (light blue), moving towards its right-end position.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the medium block (light blue) by closing the gripper around it at its right-end position.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the medium block (light blue), lifting it from its right-end position.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the medium block (light blue), carrying it towards the left, above the temporarily placed smallest block.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the medium block (light blue) on top of the smallest block (light green), creating a temporary stack.",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the largest block (yellow), moving towards its left-end position.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the largest block (yellow) by closing the gripper around it at its left-end position.",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the largest block (yellow), lifting it from its left-end position.",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the largest block (yellow) after lifting it; the video ends before its final placement.",
+        "start_frame": 390,
+        "end_frame": 461,
+        "duration_seconds": 2.37
+    }
+]

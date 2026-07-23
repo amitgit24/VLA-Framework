@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the small light green block",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up the small light green block",
+        "start_frame": 69,
+        "end_frame": 126,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Move the small light green block to the medium dark green block",
+        "start_frame": 126,
+        "end_frame": 204,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the small light green block on the medium dark green block",
+        "start_frame": 204,
+        "end_frame": 245,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the stack of two green blocks",
+        "start_frame": 245,
+        "end_frame": 321,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move the stack of two green blocks to the large yellow block",
+        "start_frame": 321,
+        "end_frame": 384,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the stack of two green blocks on the large yellow block",
+        "start_frame": 384,
+        "end_frame": 444,
+        "duration_seconds": 2.0
+    }
+]

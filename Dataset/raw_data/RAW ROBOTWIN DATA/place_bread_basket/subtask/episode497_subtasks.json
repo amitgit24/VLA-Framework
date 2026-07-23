@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the bread slice on the left",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the bread slice",
+        "start_frame": 33,
+        "end_frame": 48,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the bread slice",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the bread slice to the basket",
+        "start_frame": 60,
+        "end_frame": 114,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the bread slice in the basket (position in the basket is important)",
+        "start_frame": 114,
+        "end_frame": 141,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the cracker on the right",
+        "start_frame": 141,
+        "end_frame": 201,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the cracker",
+        "start_frame": 201,
+        "end_frame": 231,
+        "duration_seconds": 1.0
+    }
+]

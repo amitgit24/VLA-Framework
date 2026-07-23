@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the laptop to prepare for opening its screen. The robot moves its arm towards the laptop, positioning the gripper above the screen.",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp the screen of the laptop with the gripper to prepare for opening it.",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Change the position of the laptop screen by rotating it upwards to open the laptop. The base of the laptop remains stationary.",
+        "start_frame": 165,
+        "end_frame": 262,
+        "duration_seconds": 3.23
+    }
+]

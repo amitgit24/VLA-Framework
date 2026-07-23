@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow bottle",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow bottle to dustbin",
+        "start_frame": 90,
+        "end_frame": 210,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach soda bottle",
+        "start_frame": 240,
+        "end_frame": 360,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up soda bottle",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position soda bottle to dustbin",
+        "start_frame": 420,
+        "end_frame": 510,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place soda bottle in dustbin",
+        "start_frame": 510,
+        "end_frame": 543,
+        "duration_seconds": 1.1
+    }
+]

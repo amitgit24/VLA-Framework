@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Red block (to temporary position adjacent to Green block)",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Red block (next to Green block)",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 159,
+        "end_frame": 210,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 210,
+        "end_frame": 230,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 230,
+        "end_frame": 249,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Green block (adjusting position relative to Red block)",
+        "start_frame": 249,
+        "end_frame": 290,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place Green block (establishing G-R line)",
+        "start_frame": 290,
+        "end_frame": 309,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 309,
+        "end_frame": 390,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 420,
+        "end_frame": 450,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Blue block (towards the arrangement line)",
+        "start_frame": 450,
+        "end_frame": 463,
+        "duration_seconds": 0.43
+    }
+]

@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach White/Blue bottle",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Grasp White/Blue bottle",
+        "start_frame": 24,
+        "end_frame": 50,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Move/Position White/Blue bottle to the ice container",
+        "start_frame": 50,
+        "end_frame": 84,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place White/Blue bottle in the ice container",
+        "start_frame": 84,
+        "end_frame": 114,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Red bottle",
+        "start_frame": 114,
+        "end_frame": 150,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Red bottle",
+        "start_frame": 150,
+        "end_frame": 189,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Red bottle towards the dustbin",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place Red bottle in the dustbin",
+        "start_frame": 210,
+        "end_frame": 249,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 249,
+        "end_frame": 294,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 294,
+        "end_frame": 330,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards the dustbin",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Yellow bottle in the dustbin",
+        "start_frame": 360,
+        "end_frame": 429,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Move/Position arm",
+        "start_frame": 429,
+        "end_frame": 521,
+        "duration_seconds": 3.04
+    }
+]

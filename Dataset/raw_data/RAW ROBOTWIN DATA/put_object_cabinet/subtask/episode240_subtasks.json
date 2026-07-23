@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach Rubik's Cube and drawer handle",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up Rubik's Cube",
+        "start_frame": 66,
+        "end_frame": 84,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Change position of drawer",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Rubik's Cube to drawer",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Rubik's Cube in drawer",
+        "start_frame": 225,
+        "end_frame": 271,
+        "duration_seconds": 1.53
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Robot approaches the left shoe.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Robot grasps the left shoe, which is located on the table to the left of the cardboard shoe box.",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot picks up the left shoe, lifting it from the table surface.",
+        "start_frame": 54,
+        "end_frame": 66,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot carries the left shoe towards the cardboard shoe box, which is the target area.",
+        "start_frame": 66,
+        "end_frame": 105,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Robot changes the position and orientation of the left shoe, rotating it so its tip points leftward while hovering over the cardboard shoe box.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot places the left shoe into the cardboard shoe box, lowering and releasing it with its tip pointing leftward.",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot approaches the right shoe.",
+        "start_frame": 153,
+        "end_frame": 162,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot grasps the right shoe, which is located on the table to the right of the cardboard shoe box.",
+        "start_frame": 162,
+        "end_frame": 174,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot picks up the right shoe, lifting it from the table surface.",
+        "start_frame": 174,
+        "end_frame": 186,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot carries the right shoe towards the cardboard shoe box, which is the target area.",
+        "start_frame": 186,
+        "end_frame": 201,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot changes the position and orientation of the right shoe, rotating it so its tip points leftward while hovering over the cardboard shoe box.",
+        "start_frame": 201,
+        "end_frame": 210,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot places the right shoe into the cardboard shoe box, lowering and releasing it with its tip pointing leftward.",
+        "start_frame": 210,
+        "end_frame": 217,
+        "duration_seconds": 0.23
+    }
+]

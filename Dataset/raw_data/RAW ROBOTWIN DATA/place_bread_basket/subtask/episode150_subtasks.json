@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach cracker: The robot arm moves towards the cracker located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp cracker: The robot grasps the cracker. The cracker's position on the table is important as the robot targets it specifically.",
+        "start_frame": 48,
+        "end_frame": 66,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up cracker: The robot lifts the grasped cracker from its original position on the table.",
+        "start_frame": 66,
+        "end_frame": 81,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position cracker: The robot moves the cracker over the bowl. The bowl's position is important as the target destination.",
+        "start_frame": 81,
+        "end_frame": 120,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place cracker: The robot lowers and releases the cracker into the bowl. The bowl's position is important as the final resting place.",
+        "start_frame": 120,
+        "end_frame": 141,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach bread roll: The robot arm moves towards the bread roll located on the right side of the table.",
+        "start_frame": 141,
+        "end_frame": 171,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp bread roll: The robot grasps the bread roll. The bread roll's position on the table is important as the robot targets it specifically.",
+        "start_frame": 171,
+        "end_frame": 189,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up bread roll: The robot lifts the grasped bread roll from its original position on the table.",
+        "start_frame": 189,
+        "end_frame": 207,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position bread roll: The robot moves the bread roll towards the bowl. The bowl's position is important as the intended target destination, though the action isn't completed in the video.",
+        "start_frame": 207,
+        "end_frame": 236,
+        "duration_seconds": 0.97
+    }
+]

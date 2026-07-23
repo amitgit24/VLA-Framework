@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 0,
+        "end_frame": 122,
+        "duration_seconds": 4.1
+    },
+    {
+        "subtask": "Place the right bowl on the left bowl",
+        "start_frame": 122,
+        "end_frame": 243,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up the middle bowl",
+        "start_frame": 243,
+        "end_frame": 393,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place the middle bowl on top of the stack",
+        "start_frame": 393,
+        "end_frame": 461,
+        "duration_seconds": 2.27
+    }
+]

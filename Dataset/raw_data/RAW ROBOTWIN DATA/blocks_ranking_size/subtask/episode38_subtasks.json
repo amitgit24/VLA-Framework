@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 255,
+        "duration_seconds": 8.5
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 270,
+        "end_frame": 285,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position green block",
+        "start_frame": 285,
+        "end_frame": 360,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 360,
+        "end_frame": 451,
+        "duration_seconds": 3.03
+    }
+]

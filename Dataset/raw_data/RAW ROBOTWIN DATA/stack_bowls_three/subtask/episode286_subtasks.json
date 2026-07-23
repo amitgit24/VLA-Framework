@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Bowl 1 (Top Left)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up Bowl 1 (Top Left)",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 1 (Top Left) temporarily",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl 1 (Top Left) at temporary location",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl 3 (Bottom Right) to start stacking on Bowl 2 (Center Base)",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Bowl 3 (Bottom Right)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 3 (Bottom Right) over Bowl 2 (Center Base)",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl 3 (Bottom Right) onto Bowl 2 (Center Base)",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl 1 (Top Left, retrieved from temporary location)",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl 1 (Top Left)",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 1 (Top Left) towards the existing stack",
+        "start_frame": 420,
+        "end_frame": 490,
+        "duration_seconds": 2.33
+    }
+]

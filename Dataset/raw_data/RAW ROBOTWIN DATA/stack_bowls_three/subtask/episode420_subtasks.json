@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the upper left bowl",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the upper left bowl",
+        "start_frame": 27,
+        "end_frame": 62,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Pick up the upper left bowl",
+        "start_frame": 62,
+        "end_frame": 104,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the upper left bowl over the lower left bowl",
+        "start_frame": 104,
+        "end_frame": 128,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the upper left bowl onto the lower left bowl, forming a stack of two bowls",
+        "start_frame": 128,
+        "end_frame": 153,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the stacked two bowls on the left for re-alignment",
+        "start_frame": 153,
+        "end_frame": 212,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp the top bowl of the stack on the left",
+        "start_frame": 212,
+        "end_frame": 254,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the top bowl to align it better within the stack of two bowls",
+        "start_frame": 254,
+        "end_frame": 300,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the top bowl, finalizing the aligned stack of two bowls on the left",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach the single bowl remaining on the right side",
+        "start_frame": 315,
+        "end_frame": 375,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the single bowl on the right side",
+        "start_frame": 375,
+        "end_frame": 390,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the single bowl on the right side",
+        "start_frame": 390,
+        "end_frame": 405,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the right side bowl over the stack of two bowls on the left",
+        "start_frame": 405,
+        "end_frame": 420,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the right side bowl onto the stack of two bowls on the left, forming the final stack of three bowls",
+        "start_frame": 420,
+        "end_frame": 454,
+        "duration_seconds": 1.13
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the small purple block with the left arm",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Move and place the small purple block to a temporary spot",
+        "start_frame": 84,
+        "end_frame": 165,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Pick up the medium purple block with the left arm",
+        "start_frame": 165,
+        "end_frame": 267,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Place the medium purple block in the final middle position",
+        "start_frame": 267,
+        "end_frame": 309,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the large green block with the right arm",
+        "start_frame": 309,
+        "end_frame": 387,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the large green block in the final left position",
+        "start_frame": 387,
+        "end_frame": 456,
+        "duration_seconds": 2.3
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach stapler",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp stapler",
+        "start_frame": 54,
+        "end_frame": 66,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up stapler",
+        "start_frame": 66,
+        "end_frame": 75,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "change drawer state to open",
+        "start_frame": 102,
+        "end_frame": 165,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move/Position stapler into drawer",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place stapler into drawer",
+        "start_frame": 225,
+        "end_frame": 261,
+        "duration_seconds": 1.2
+    }
+]

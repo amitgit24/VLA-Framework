@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Croissant: The robot arm moves towards the Croissant located inside the White Container.",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Grasp Croissant: The robot's gripper grasps the Croissant from the White Container.",
+        "start_frame": 87,
+        "end_frame": 105,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Croissant: The robot slightly lifts and moves the grasped Croissant to adjust its position within the White Container.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Croissant: The robot lowers and releases the Croissant back into the White Container.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Croissant: The robot arm moves away from the placed Croissant and then repositions itself to approach the Croissant again for another interaction, targeting the Croissant inside the White Container.",
+        "start_frame": 165,
+        "end_frame": 234,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp Croissant: The robot's gripper grasps the Croissant again from the White Container.",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Croissant: The robot slightly lifts and moves the grasped Croissant to adjust its position within the White Container.",
+        "start_frame": 255,
+        "end_frame": 313,
+        "duration_seconds": 1.93
+    }
+]

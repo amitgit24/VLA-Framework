@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Red/Black soda bottle",
+        "start_frame": 0,
+        "end_frame": 180,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Grasp Red/Black soda bottle",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Red/Black soda bottle",
+        "start_frame": 192,
+        "end_frame": 204,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position Red/Black soda bottle to dustbin",
+        "start_frame": 204,
+        "end_frame": 240,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Red/Black soda bottle in dustbin",
+        "start_frame": 240,
+        "end_frame": 281,
+        "duration_seconds": 1.34
+    },
+    {
+        "subtask": "Approach Grey/Blue water bottle",
+        "start_frame": 281,
+        "end_frame": 336,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp Grey/Blue water bottle",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Grey/Blue water bottle",
+        "start_frame": 360,
+        "end_frame": 375,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Grey/Blue water bottle to dustbin",
+        "start_frame": 375,
+        "end_frame": 450,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Grey/Blue water bottle in dustbin",
+        "start_frame": 450,
+        "end_frame": 531,
+        "duration_seconds": 2.67
+    }
+]

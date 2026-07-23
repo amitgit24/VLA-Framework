@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach left shoe: The robot moves its arm towards the left shoe. The initial position of the left shoe on the table is important.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp left shoe: The robot's gripper closes on the left shoe.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up left shoe: The robot lifts the grasped left shoe from the table.",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left shoe: The robot carries the left shoe towards the cardboard shoe box, positioning it above the box such that its tip points leftward. The target area (shoe box) and the orientation of the shoe are important.",
+        "start_frame": 54,
+        "end_frame": 120,
+        "duration_seconds": 2.17
+    },
+    {
+        "subtask": "Place left shoe: The robot lowers the left shoe into the cardboard shoe box. The final position inside the box is important.",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Release left shoe: The robot releases the left shoe by opening its gripper.",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach right shoe: The robot moves its arm towards the right shoe. The initial position of the right shoe on the table is important.",
+        "start_frame": 139,
+        "end_frame": 169,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp right shoe: The robot's gripper closes on the right shoe.",
+        "start_frame": 169,
+        "end_frame": 180,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up right shoe: The robot lifts the grasped right shoe from the table.",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position right shoe: The robot carries the right shoe towards the cardboard shoe box, positioning it above the box such that its tip points leftward. The target area (shoe box) and the orientation of the shoe are important.",
+        "start_frame": 189,
+        "end_frame": 210,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place right shoe: The robot lowers the right shoe into the cardboard shoe box. The final position inside the box is important.",
+        "start_frame": 210,
+        "end_frame": 219,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Release right shoe: The robot releases the right shoe by opening its gripper.",
+        "start_frame": 219,
+        "end_frame": 224,
+        "duration_seconds": 0.13
+    }
+]

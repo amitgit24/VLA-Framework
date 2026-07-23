@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Left arm approaches and picks up the hamburg with light brown top.",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Right arm approaches and picks up the Golden fries in red carton box.",
+        "start_frame": 42,
+        "end_frame": 84,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Left arm moves the hamburg with light brown top and places it on the tray.",
+        "start_frame": 84,
+        "end_frame": 127,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Right arm moves the Golden fries in red carton box and places it on the tray.",
+        "start_frame": 127,
+        "end_frame": 229,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Robot arms retract.",
+        "start_frame": 229,
+        "end_frame": 241,
+        "duration_seconds": 0.37
+    }
+]

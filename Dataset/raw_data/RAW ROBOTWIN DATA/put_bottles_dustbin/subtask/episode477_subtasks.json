@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 50,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 50,
+        "end_frame": 80,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle",
+        "start_frame": 80,
+        "end_frame": 135,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Approach Blue/White Patterned Bottle",
+        "start_frame": 135,
+        "end_frame": 249,
+        "duration_seconds": 3.83
+    },
+    {
+        "subtask": "Pick up Blue/White Patterned Bottle",
+        "start_frame": 249,
+        "end_frame": 300,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position Blue/White Patterned Bottle",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Coke Bottle",
+        "start_frame": 360,
+        "end_frame": 530,
+        "duration_seconds": 5.67
+    },
+    {
+        "subtask": "Pick up Coke Bottle",
+        "start_frame": 530,
+        "end_frame": 590,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Coke Bottle",
+        "start_frame": 590,
+        "end_frame": 650,
+        "duration_seconds": 2.0
+    }
+]

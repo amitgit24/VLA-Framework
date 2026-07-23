@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the lemon box with the left arm and the black scanner with the right arm, the initial position of both objects on the table is important for their retrieval.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the lemon box with the left arm and grasp the black scanner with the right arm.",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (lift) the lemon box with the left arm and pick up (lift) the black scanner with the right arm, lifting them from the table.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the lemon box with the left arm to a central holding position, and Move/Position the black scanner with the right arm towards the lemon box for scanning, the relative positions for successful scanning are important.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the lemon box with the blue scanning area of the black scanner using the right arm to perform the scanning action.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner away from the lemon box with the right arm, and Move/Position the lemon box back towards its original position on the table with the left arm.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the lemon box back on the table with the left arm and Place the black scanner back on the table with the right arm, lowering and releasing them into their original positions.",
+        "start_frame": 135,
+        "end_frame": 166,
+        "duration_seconds": 1.03
+    }
+]

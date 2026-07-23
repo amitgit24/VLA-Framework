@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Water Bottle, positioned on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Water Bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Water Bottle towards the dustbin",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Water Bottle into the dustbin",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow Bottle, positioned on the right side of the table",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle towards the dustbin",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Yellow Bottle into the dustbin",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Coke Bottle, positioned in the middle of the table",
+        "start_frame": 420,
+        "end_frame": 510,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Coke Bottle",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coke Bottle towards the dustbin",
+        "start_frame": 540,
+        "end_frame": 671,
+        "duration_seconds": 4.37
+    }
+]

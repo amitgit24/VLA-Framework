@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach bun (left)",
+        "start_frame": 30,
+        "end_frame": 87,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp bun (left)",
+        "start_frame": 87,
+        "end_frame": 93,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up bun (left)",
+        "start_frame": 93,
+        "end_frame": 105,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position bun to plate",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place bun on plate",
+        "start_frame": 165,
+        "end_frame": 232,
+        "duration_seconds": 1.5
+    }
+]

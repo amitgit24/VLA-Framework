@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the blue stapler",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the blue stapler",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the blue stapler",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the blue stapler to the brown box",
+        "start_frame": 99,
+        "end_frame": 129,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the blue stapler on the brown box",
+        "start_frame": 129,
+        "end_frame": 145,
+        "duration_seconds": 0.53
+    }
+]

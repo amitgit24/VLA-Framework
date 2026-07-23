@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach scanner and cheese block",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up scanner and cheese block",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position cheese block and scanner for scanning",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch cheese block with scanner",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner away from cheese block",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position cheese block and scanner to original positions",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place cheese block and scanner",
+        "start_frame": 138,
+        "end_frame": 165,
+        "duration_seconds": 0.4
+    }
+]

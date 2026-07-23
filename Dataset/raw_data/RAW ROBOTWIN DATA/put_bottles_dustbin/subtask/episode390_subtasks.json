@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 33,
+        "end_frame": 78,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 78,
+        "end_frame": 96,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle",
+        "start_frame": 96,
+        "end_frame": 228,
+        "duration_seconds": 4.4
+    },
+    {
+        "subtask": "Place Yellow Bottle",
+        "start_frame": 228,
+        "end_frame": 245,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Textured Bottle",
+        "start_frame": 245,
+        "end_frame": 285,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Textured Bottle",
+        "start_frame": 285,
+        "end_frame": 324,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up Textured Bottle",
+        "start_frame": 324,
+        "end_frame": 342,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Textured Bottle",
+        "start_frame": 342,
+        "end_frame": 444,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Place Textured Bottle",
+        "start_frame": 444,
+        "end_frame": 456,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 456,
+        "end_frame": 495,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 495,
+        "end_frame": 528,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up Coca-Cola Bottle",
+        "start_frame": 528,
+        "end_frame": 543,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle",
+        "start_frame": 543,
+        "end_frame": 654,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle",
+        "start_frame": 654,
+        "end_frame": 664,
+        "duration_seconds": 0.33
+    }
+]

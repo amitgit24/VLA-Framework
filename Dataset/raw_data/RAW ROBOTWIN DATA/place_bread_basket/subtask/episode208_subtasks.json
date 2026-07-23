@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the toast on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Grasp the toast on the left side of the table.",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the toast from the left side of the table.",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the toast from the left towards the tray in the center.",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place the toast into the tray in the center.",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the toast that was just placed inside the tray.",
+        "start_frame": 122,
+        "end_frame": 135,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Touch the toast inside the tray by pressing down on it.",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position the left arm away from the toast and the tray.",
+        "start_frame": 153,
+        "end_frame": 173,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the toast on the right side of the table.",
+        "start_frame": 173,
+        "end_frame": 180,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Grasp the toast on the right side of the table.",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the toast from the right side of the table.",
+        "start_frame": 192,
+        "end_frame": 207,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the toast from the right towards the tray in the center.",
+        "start_frame": 207,
+        "end_frame": 228,
+        "duration_seconds": 0.7
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Robot arms approach the black scanner with blue scanning area and the yellow cube.",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot left arm grasps the black scanner with blue scanning area, and robot right arm grasps the yellow cube.",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot left arm picks up the black scanner with blue scanning area, and robot right arm picks up the yellow cube from the table.",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot right arm moves and positions the yellow cube, while robot left arm moves and positions the black scanner with blue scanning area for scanning the yellow cube. The relative position of the scanner to the cube is important here.",
+        "start_frame": 42,
+        "end_frame": 84,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Robot left arm uses the black scanner with blue scanning area to touch and scan the yellow cube held by the right arm.",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Robot left arm moves the black scanner with blue scanning area away from the scanned yellow cube, and both arms begin to move to a neutral or next position.",
+        "start_frame": 120,
+        "end_frame": 168,
+        "duration_seconds": 1.6
+    }
+]

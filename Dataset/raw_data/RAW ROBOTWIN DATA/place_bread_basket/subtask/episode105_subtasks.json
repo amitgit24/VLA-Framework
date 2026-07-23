@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the biscuit on the table",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the biscuit from the table",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up the biscuit from the table",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the biscuit towards the basket",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the biscuit into the basket",
+        "start_frame": 150,
+        "end_frame": 162,
+        "duration_seconds": 0.4
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Moving towards the round pastry.",
+        "start_frame": 60,
+        "end_frame": 82,
+        "duration_seconds": 0.75
+    },
+    {
+        "subtask": "Grasp: Grasping the round pastry.",
+        "start_frame": 82,
+        "end_frame": 97,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position: Carrying the round pastry to the rectangular container.",
+        "start_frame": 97,
+        "end_frame": 120,
+        "duration_seconds": 0.75
+    },
+    {
+        "subtask": "Place: Lowering and releasing the round pastry into the rectangular container. The container's position is important.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Moving towards the oblong breadstick.",
+        "start_frame": 150,
+        "end_frame": 207,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp: Grasping the oblong breadstick.",
+        "start_frame": 207,
+        "end_frame": 228,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Carrying the oblong breadstick to the rectangular container.",
+        "start_frame": 228,
+        "end_frame": 252,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place: Lowering and releasing the oblong breadstick into the rectangular container. The container's position is important.",
+        "start_frame": 252,
+        "end_frame": 310,
+        "duration_seconds": 0.93
+    }
+]

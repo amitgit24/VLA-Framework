@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the black and turquoise box",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 74,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp the black and turquoise box",
+        "start_frame": 66,
+        "end_frame": 87,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the black scanner with blue scanning area",
+        "start_frame": 74,
+        "end_frame": 93,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the black and turquoise box to a scanning area",
+        "start_frame": 87,
+        "end_frame": 111,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area towards the black and turquoise box for scanning",
+        "start_frame": 93,
+        "end_frame": 126,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Touch the black and turquoise box with the black scanner with blue scanning area to perform a scan",
+        "start_frame": 126,
+        "end_frame": 166,
+        "duration_seconds": 1.33
+    }
+]

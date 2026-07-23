@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Moving towards the small handheld stapler to prepare for grasping. The stapler's initial position on the table is important for this approach.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Grasping the small handheld stapler.",
+        "start_frame": 30,
+        "end_frame": 42,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up: Lifting the small handheld stapler from the table.",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position: Carrying the small handheld stapler towards the target area, the yellow mat. The yellow mat's position is important for placing the object on it.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place: Lowering and releasing the small handheld stapler onto the yellow mat. The yellow mat's position is important.",
+        "start_frame": 105,
+        "end_frame": 152,
+        "duration_seconds": 1.57
+    }
+]

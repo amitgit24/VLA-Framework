@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach bread_piece",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up bread_piece",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position bread_piece to cracker_stack",
+        "start_frame": 126,
+        "end_frame": 180,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place bread_piece on cracker_stack",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach combined_stack",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp combined_stack",
+        "start_frame": 255,
+        "end_frame": 322,
+        "duration_seconds": 2.23
+    }
+]

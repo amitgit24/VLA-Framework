@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the blue object",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the blue object",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the blue object to the electronic scale",
+        "start_frame": 66,
+        "end_frame": 111,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the blue object on the electronic scale",
+        "start_frame": 111,
+        "end_frame": 158,
+        "duration_seconds": 1.56
+    }
+]

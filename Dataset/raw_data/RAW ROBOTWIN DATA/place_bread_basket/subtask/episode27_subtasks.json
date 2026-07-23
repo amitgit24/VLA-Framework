@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the toast located in the basket",
+        "start_frame": 75,
+        "end_frame": 122,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp the toast",
+        "start_frame": 122,
+        "end_frame": 147,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the toast from the basket",
+        "start_frame": 147,
+        "end_frame": 174,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the toast",
+        "start_frame": 174,
+        "end_frame": 204,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the toast back into the basket",
+        "start_frame": 204,
+        "end_frame": 230,
+        "duration_seconds": 0.87
+    }
+]

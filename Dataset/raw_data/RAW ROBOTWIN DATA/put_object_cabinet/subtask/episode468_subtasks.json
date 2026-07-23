@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm for grasping, ensuring correct alignment.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm to prepare for pulling.",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Change the state of the drawer from closed to open by pulling it with the right arm, positioning it to receive an object.",
+        "start_frame": 109,
+        "end_frame": 180,
+        "duration_seconds": 2.34
+    },
+    {
+        "subtask": "Move the object held by the left arm towards the open drawer, aligning it for placement.",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Place the object into the open drawer, releasing it to rest inside.",
+        "start_frame": 229,
+        "end_frame": 281,
+        "duration_seconds": 1.71
+    }
+]

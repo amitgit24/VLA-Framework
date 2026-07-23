@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Sandwich: The left robot arm moves towards the sandwich.",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Grasp Sandwich: The left robot arm grasps the sandwich.",
+        "start_frame": 66,
+        "end_frame": 78,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Sandwich: The left robot arm lifts the sandwich.",
+        "start_frame": 78,
+        "end_frame": 105,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Sandwich: The left robot arm carries the sandwich towards the orange tray.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Sandwich: The left robot arm lowers and releases the sandwich into the orange tray. The position within the tray is important.",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Burger: The right robot arm moves towards the burger.",
+        "start_frame": 153,
+        "end_frame": 186,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp Burger: The right robot arm grasps the burger.",
+        "start_frame": 186,
+        "end_frame": 204,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Burger: The right robot arm lifts the burger.",
+        "start_frame": 204,
+        "end_frame": 224,
+        "duration_seconds": 0.67
+    }
+]

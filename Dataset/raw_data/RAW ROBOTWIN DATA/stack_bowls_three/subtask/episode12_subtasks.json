@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the first bowl from the top right",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the first bowl into the second bowl on the bottom right",
+        "start_frame": 54,
+        "end_frame": 135,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Pick up the stack of two bowls",
+        "start_frame": 135,
+        "end_frame": 240,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place the stack of two bowls into the third bowl on the left",
+        "start_frame": 240,
+        "end_frame": 315,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the stack of three bowls",
+        "start_frame": 315,
+        "end_frame": 420,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Reposition the stack of three bowls to the center",
+        "start_frame": 420,
+        "end_frame": 465,
+        "duration_seconds": 1.5
+    }
+]

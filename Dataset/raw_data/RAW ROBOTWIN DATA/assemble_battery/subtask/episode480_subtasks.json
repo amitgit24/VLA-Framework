@@ -1,0 +1,476 @@
+[
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.73
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell",
+        "start_frame": 81,
+        "end_frame": 90,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell",
+        "start_frame": 90,
+        "end_frame": 94,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 94,
+        "end_frame": 109,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell into black case",
+        "start_frame": 109,
+        "end_frame": 118,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell",
+        "start_frame": 118,
+        "end_frame": 153,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell",
+        "start_frame": 153,
+        "end_frame": 160,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell",
+        "start_frame": 160,
+        "end_frame": 165,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell into black case",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell",
+        "start_frame": 189,
+        "end_frame": 220,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell",
+        "start_frame": 220,
+        "end_frame": 228,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell",
+        "start_frame": 228,
+        "end_frame": 232,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 232,
+        "end_frame": 247,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell into black case",
+        "start_frame": 247,
+        "end_frame": 256,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell",
+        "start_frame": 256,
+        "end_frame": 286,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell",
+        "start_frame": 286,
+        "end_frame": 294,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell",
+        "start_frame": 294,
+        "end_frame": 298,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 298,
+        "end_frame": 313,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell into black case",
+        "start_frame": 313,
+        "end_frame": 322,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell",
+        "start_frame": 322,
+        "end_frame": 352,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell",
+        "start_frame": 352,
+        "end_frame": 360,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell",
+        "start_frame": 360,
+        "end_frame": 364,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 364,
+        "end_frame": 379,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell into black case",
+        "start_frame": 379,
+        "end_frame": 388,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell",
+        "start_frame": 388,
+        "end_frame": 418,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell",
+        "start_frame": 418,
+        "end_frame": 426,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell",
+        "start_frame": 426,
+        "end_frame": 430,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 430,
+        "end_frame": 445,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell into black case",
+        "start_frame": 445,
+        "end_frame": 454,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches black case-top",
+        "start_frame": 454,
+        "end_frame": 493,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Left robot arm grasps black case-top",
+        "start_frame": 493,
+        "end_frame": 501,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up black case-top",
+        "start_frame": 501,
+        "end_frame": 505,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions black case-top to black case",
+        "start_frame": 505,
+        "end_frame": 522,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Left robot arm places black case-top on black case",
+        "start_frame": 522,
+        "end_frame": 534,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Right robot arm approaches black case-top",
+        "start_frame": 534,
+        "end_frame": 552,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Right robot arm grasps black case-top",
+        "start_frame": 552,
+        "end_frame": 561,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up black case-top",
+        "start_frame": 561,
+        "end_frame": 564,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions black case-top to its original stand",
+        "start_frame": 564,
+        "end_frame": 583,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Right robot arm places black case-top on its original stand",
+        "start_frame": 583,
+        "end_frame": 592,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 592,
+        "end_frame": 609,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 609,
+        "end_frame": 616,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 616,
+        "end_frame": 621,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 621,
+        "end_frame": 636,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 636,
+        "end_frame": 645,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 645,
+        "end_frame": 663,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 663,
+        "end_frame": 672,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 672,
+        "end_frame": 675,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 675,
+        "end_frame": 690,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 690,
+        "end_frame": 699,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 699,
+        "end_frame": 718,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 718,
+        "end_frame": 726,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 726,
+        "end_frame": 730,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 730,
+        "end_frame": 745,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 745,
+        "end_frame": 754,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 754,
+        "end_frame": 774,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 774,
+        "end_frame": 781,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 781,
+        "end_frame": 786,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 786,
+        "end_frame": 801,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 801,
+        "end_frame": 810,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 810,
+        "end_frame": 828,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 828,
+        "end_frame": 837,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 837,
+        "end_frame": 840,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 840,
+        "end_frame": 855,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Right robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 855,
+        "end_frame": 864,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell (in black case)",
+        "start_frame": 864,
+        "end_frame": 883,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell (in black case)",
+        "start_frame": 883,
+        "end_frame": 891,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell (from black case)",
+        "start_frame": 891,
+        "end_frame": 895,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to its original position",
+        "start_frame": 895,
+        "end_frame": 910,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell at its original position",
+        "start_frame": 910,
+        "end_frame": 919,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Left robot arm approaches yellow cylindrical cell",
+        "start_frame": 919,
+        "end_frame": 951,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Left robot arm grasps yellow cylindrical cell",
+        "start_frame": 951,
+        "end_frame": 960,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Left robot arm picks up yellow cylindrical cell",
+        "start_frame": 960,
+        "end_frame": 963,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Left robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 963,
+        "end_frame": 978,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left robot arm places yellow cylindrical cell into black case",
+        "start_frame": 978,
+        "end_frame": 987,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right robot arm approaches yellow cylindrical cell",
+        "start_frame": 987,
+        "end_frame": 1020,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Right robot arm grasps yellow cylindrical cell",
+        "start_frame": 1020,
+        "end_frame": 1027,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Right robot arm picks up yellow cylindrical cell",
+        "start_frame": 1027,
+        "end_frame": 1032,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Right robot arm moves/positions yellow cylindrical cell to black case",
+        "start_frame": 1032,
+        "end_frame": 1046,
+        "duration_seconds": 0.47
+    }
+]

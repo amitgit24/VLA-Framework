@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach yellow cube with left arm and black scanner with right arm",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp yellow cube with left arm and black scanner with right arm",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up yellow cube with left arm and move/position black scanner with right arm",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position yellow cube with left arm for scanning",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner with right arm towards the yellow cube for scanning",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch yellow cube with the black scanner using the right arm for scanning",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position black scanner with right arm away from the yellow cube",
+        "start_frame": 138,
+        "end_frame": 177,
+        "duration_seconds": 1.3
+    }
+]

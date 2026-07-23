@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the red block located on the table.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach the red block located on the table.",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.91
+    },
+    {
+        "subtask": "Grasp the red block.",
+        "start_frame": 87,
+        "end_frame": 119,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position the red block towards the leftmost target position.",
+        "start_frame": 119,
+        "end_frame": 155,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the red block in the leftmost position of the desired line arrangement.",
+        "start_frame": 155,
+        "end_frame": 165,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach the green block located on the table.",
+        "start_frame": 165,
+        "end_frame": 200,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp the green block.",
+        "start_frame": 200,
+        "end_frame": 210,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the green block towards the target position next to the red block.",
+        "start_frame": 210,
+        "end_frame": 257,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Place the green block in the middle position, adjacent to the red block.",
+        "start_frame": 257,
+        "end_frame": 275,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the blue block located on the table.",
+        "start_frame": 275,
+        "end_frame": 324,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp the blue block.",
+        "start_frame": 324,
+        "end_frame": 351,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the blue block towards the target position next to the green block.",
+        "start_frame": 351,
+        "end_frame": 408,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place the blue block in the rightmost position, adjacent to the green block.",
+        "start_frame": 408,
+        "end_frame": 425,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the arm away from the blocks.",
+        "start_frame": 425,
+        "end_frame": 442,
+        "duration_seconds": 0.57
+    }
+]

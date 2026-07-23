@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cracker: Robot moves its end effector towards the cracker which is placed on the red plate.",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up cracker: Robot grasps and lifts the cracker from the red plate.",
+        "start_frame": 54,
+        "end_frame": 114,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position cracker: Robot adjusts the position of the cracker while holding it.",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place cracker: Robot lowers the cracker onto the red plate and releases it.",
+        "start_frame": 126,
+        "end_frame": 168,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach cracker: Robot moves its end effector towards the cracker which is placed on the red plate.",
+        "start_frame": 168,
+        "end_frame": 198,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp cracker: Robot grasps the cracker from the red plate.",
+        "start_frame": 198,
+        "end_frame": 229,
+        "duration_seconds": 1.03
+    }
+]

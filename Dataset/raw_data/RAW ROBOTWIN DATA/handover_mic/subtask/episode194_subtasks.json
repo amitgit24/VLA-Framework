@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach microphone with rounded mesh head",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up microphone with rounded mesh head",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position microphone with rounded mesh head",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp microphone with rounded mesh head (transfer stage)",
+        "start_frame": 2,
+        "end_frame": 228,
+        "duration_seconds": 0.01
+    }
+]

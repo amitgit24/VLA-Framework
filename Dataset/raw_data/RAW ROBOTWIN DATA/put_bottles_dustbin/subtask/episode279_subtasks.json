@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach (Yellow bottle on table)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up (Yellow bottle)",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Yellow bottle carried to dustbin)",
+        "start_frame": 120,
+        "end_frame": 240,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place (Yellow bottle dropped in dustbin)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Blue/white bottle on table)",
+        "start_frame": 270,
+        "end_frame": 315,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up (Blue/white bottle)",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Blue/white bottle carried to dustbin)",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (Blue/white bottle dropped in dustbin)",
+        "start_frame": 360,
+        "end_frame": 375,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (Coca-Cola bottle on table)",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Coca-Cola bottle)",
+        "start_frame": 405,
+        "end_frame": 450,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up (Coca-Cola bottle)",
+        "start_frame": 450,
+        "end_frame": 465,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Coca-Cola bottle carried to dustbin)",
+        "start_frame": 465,
+        "end_frame": 525,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place (Coca-Cola bottle dropped in dustbin)",
+        "start_frame": 525,
+        "end_frame": 555,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the product_box with the left arm",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the product_box with the left arm",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the scanner with the right arm",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the scanner with the right arm",
+        "start_frame": 150,
+        "end_frame": 161,
+        "duration_seconds": 0.37
+    }
+]

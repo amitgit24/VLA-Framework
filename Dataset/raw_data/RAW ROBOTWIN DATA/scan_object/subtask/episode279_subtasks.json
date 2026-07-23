@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach green box on the table",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp green box",
+        "start_frame": 30,
+        "end_frame": 46,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up green box from the table",
+        "start_frame": 46,
+        "end_frame": 72,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position green box to the left",
+        "start_frame": 72,
+        "end_frame": 187,
+        "duration_seconds": 3.83
+    }
+]

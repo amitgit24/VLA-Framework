@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the red/black soda bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the red/black soda bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the red/black soda bottle towards the dustbin",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place the red/black soda bottle in the dustbin",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the blue/white textured bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up the blue/white textured bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the blue/white textured bottle towards the dustbin",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the blue/white textured bottle in the dustbin",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the yellow striped bottle",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up the yellow striped bottle",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the yellow striped bottle towards the dustbin",
+        "start_frame": 6,
+        "end_frame": 7,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Place the yellow striped bottle in the dustbin and retract hand",
+        "start_frame": 7,
+        "end_frame": 783,
+        "duration_seconds": 0.02
+    }
+]

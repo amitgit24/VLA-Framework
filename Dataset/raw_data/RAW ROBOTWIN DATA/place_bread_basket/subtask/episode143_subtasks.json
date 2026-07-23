@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the hotdog bun with the left robot arm.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the hotdog bun with the left robot arm.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the hotdog bun from the table.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the hotdog bun over the basket. The basket's position is important as the target.",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the hotdog bun into the basket. The basket is the target for placement.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the left robot arm away from the basket to a retracted position.",
+        "start_frame": 210,
+        "end_frame": 233,
+        "duration_seconds": 0.76
+    }
+]

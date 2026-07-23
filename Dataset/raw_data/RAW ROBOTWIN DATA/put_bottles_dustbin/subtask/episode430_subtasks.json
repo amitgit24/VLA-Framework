@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach yellow bottle and reposition hands",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Approach middle bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach black/red bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp black/red bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up black/red bottle",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position black/red bottle towards the dustbin",
+        "start_frame": 3,
+        "end_frame": 525,
+        "duration_seconds": 0.05
+    }
+]

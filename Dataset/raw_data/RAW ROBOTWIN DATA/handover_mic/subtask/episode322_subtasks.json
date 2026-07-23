@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Microphone",
+        "start_frame": 0,
+        "end_frame": 23,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Grasp Microphone",
+        "start_frame": 23,
+        "end_frame": 42,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Microphone (for transfer)",
+        "start_frame": 42,
+        "end_frame": 96,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp Microphone (Arm 2)",
+        "start_frame": 96,
+        "end_frame": 159,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "change possession of Microphone (Arm 1 release)",
+        "start_frame": 159,
+        "end_frame": 225,
+        "duration_seconds": 2.2
+    }
+]

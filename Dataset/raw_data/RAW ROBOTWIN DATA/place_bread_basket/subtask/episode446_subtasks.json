@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach crumpled paper ball (left arm) and square bread-like object (right arm) from their initial positions on the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp crumpled paper ball (left arm) and square bread-like object (right arm) with grippers.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up crumpled paper ball (left arm) and square bread-like object (right arm) from the table.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position crumpled paper ball (left arm) and square bread-like object (right arm) towards the central bowl.",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place crumpled paper ball (left arm) into the bowl.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place square bread-like object (right arm) into the bowl, on top of the crumpled paper ball.",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position both arms away from the bowl to a neutral position.",
+        "start_frame": 210,
+        "end_frame": 235,
+        "duration_seconds": 0.83
+    }
+]

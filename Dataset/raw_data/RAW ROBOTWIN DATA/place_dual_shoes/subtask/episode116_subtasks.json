@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the first shoe",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Grasp the first shoe",
+        "start_frame": 1,
+        "end_frame": 21,
+        "duration_seconds": 0.69
+    },
+    {
+        "subtask": "Move/Position the first shoe inside the box",
+        "start_frame": 21,
+        "end_frame": 122,
+        "duration_seconds": 3.34
+    },
+    {
+        "subtask": "Place the first shoe inside the box",
+        "start_frame": 122,
+        "end_frame": 127,
+        "duration_seconds": 0.18
+    },
+    {
+        "subtask": "Approach the second shoe",
+        "start_frame": 127,
+        "end_frame": 146,
+        "duration_seconds": 0.62
+    },
+    {
+        "subtask": "Grasp the second shoe",
+        "start_frame": 146,
+        "end_frame": 168,
+        "duration_seconds": 0.75
+    },
+    {
+        "subtask": "Move/Position the second shoe inside the box",
+        "start_frame": 168,
+        "end_frame": 229,
+        "duration_seconds": 2.02
+    },
+    {
+        "subtask": "Place the second shoe inside the box",
+        "start_frame": 229,
+        "end_frame": 238,
+        "duration_seconds": 0.29
+    }
+]

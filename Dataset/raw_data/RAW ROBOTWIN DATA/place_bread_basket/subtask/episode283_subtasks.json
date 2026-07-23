@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the long bread-like object, positioning the gripper to grasp it.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the long bread-like object. The robot's gripper closes around the object.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped long bread-like object. The object is lifted and carried towards the rectangular tray, with the target position being directly above the tray.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the long bread-like object. The object is lowered and released into the rectangular tray. The final position within the tray is important.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the cracker stack. The robot arm moves from the tray towards the cracker stack, positioning the gripper above it.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the cracker stack. The robot's gripper closes around the cracker stack.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped cracker stack. The cracker stack is lifted and carried towards the rectangular tray, targeting a position next to the long bread-like object.",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the cracker stack. The cracker stack is lowered and released into the rectangular tray, settling next to the long bread-like object. The relative position to the previous item is important.",
+        "start_frame": 270,
+        "end_frame": 322,
+        "duration_seconds": 1.73
+    }
+]

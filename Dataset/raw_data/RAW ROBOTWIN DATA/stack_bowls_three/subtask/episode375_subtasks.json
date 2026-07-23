@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Bowl TR (Top Right)",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Bowl TR (Top Right)",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl TR (Top Right)",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl TR (to center)",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Bowl TR (as stack base at center)",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Bowl BR (Bottom Right)",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Bowl BR (Bottom Right)",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Bowl BR (Bottom Right)",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl BR (to stack)",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl BR (onto the stack)",
+        "start_frame": 285,
+        "end_frame": 330,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Bowl BL (Bottom Left)",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl BL (Bottom Left)",
+        "start_frame": 390,
+        "end_frame": 414,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Bowl BL (Bottom Left)",
+        "start_frame": 414,
+        "end_frame": 426,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Bowl BL (to stack)",
+        "start_frame": 426,
+        "end_frame": 450,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Bowl BL (onto the stack)",
+        "start_frame": 450,
+        "end_frame": 473,
+        "duration_seconds": 0.77
+    }
+]

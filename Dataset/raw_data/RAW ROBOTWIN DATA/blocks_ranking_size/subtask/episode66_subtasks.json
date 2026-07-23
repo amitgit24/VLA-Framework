@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach light blue block",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light blue block to the left of the green block",
+        "start_frame": 135,
+        "end_frame": 225,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place light blue block on the left side, next to the green block",
+        "start_frame": 225,
+        "end_frame": 285,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach yellow block",
+        "start_frame": 285,
+        "end_frame": 330,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp yellow block",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow block to the far right end",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow block at the far right end of the table",
+        "start_frame": 420,
+        "end_frame": 469,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach green box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach barcode scanner",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp green box",
+        "start_frame": 30,
+        "end_frame": 37,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Grasp barcode scanner",
+        "start_frame": 30,
+        "end_frame": 37,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Pick up green box",
+        "start_frame": 37,
+        "end_frame": 49,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up barcode scanner",
+        "start_frame": 37,
+        "end_frame": 49,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position green box",
+        "start_frame": 49,
+        "end_frame": 79,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position barcode scanner",
+        "start_frame": 49,
+        "end_frame": 79,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch green box with barcode scanner",
+        "start_frame": 79,
+        "end_frame": 90,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position barcode scanner away",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Place barcode scanner",
+        "start_frame": 109,
+        "end_frame": 162,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Place green box",
+        "start_frame": 109,
+        "end_frame": 163,
+        "duration_seconds": 1.77
+    }
+]

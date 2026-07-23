@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach and Grasp the hamburg and the Golden fries in red carton box.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up and Move/Position the hamburg and the Golden fries towards the tray.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the hamburg on the tray while moving the Golden fries in red carton box closer to the tray.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the Golden fries in red carton box on the tray.",
+        "start_frame": 150,
+        "end_frame": 241,
+        "duration_seconds": 3.03
+    }
+]

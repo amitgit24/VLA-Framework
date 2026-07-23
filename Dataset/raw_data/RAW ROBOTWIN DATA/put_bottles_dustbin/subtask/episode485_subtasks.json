@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 54,
+        "end_frame": 90,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to dustbin and Place",
+        "start_frame": 90,
+        "end_frame": 144,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 144,
+        "end_frame": 210,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Grasp Yellow bottle (right hand)",
+        "start_frame": 210,
+        "end_frame": 245,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Approach Yellow bottle (left hand for support)",
+        "start_frame": 245,
+        "end_frame": 273,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Yellow bottle (left hand cooperative grasp)",
+        "start_frame": 273,
+        "end_frame": 351,
+        "duration_seconds": 2.63
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to dustbin and Place",
+        "start_frame": 351,
+        "end_frame": 396,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Move/Position (Return to workspace)",
+        "start_frame": 396,
+        "end_frame": 450,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Approach Grey/white bottle",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Grey/white bottle (right hand)",
+        "start_frame": 510,
+        "end_frame": 546,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach Grey/white bottle (left hand for support)",
+        "start_frame": 546,
+        "end_frame": 570,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Grey/white bottle (left hand cooperative grasp)",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Grey/white bottle to dustbin and Place",
+        "start_frame": 600,
+        "end_frame": 662,
+        "duration_seconds": 2.07
+    }
+]

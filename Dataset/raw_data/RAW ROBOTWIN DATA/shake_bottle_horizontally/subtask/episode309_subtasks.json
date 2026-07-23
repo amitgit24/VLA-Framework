@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the yellow bottle",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp the yellow bottle",
+        "start_frame": 54,
+        "end_frame": 78,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the yellow bottle",
+        "start_frame": 78,
+        "end_frame": 108,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the yellow bottle",
+        "start_frame": 108,
+        "end_frame": 278,
+        "duration_seconds": 5.67
+    }
+]

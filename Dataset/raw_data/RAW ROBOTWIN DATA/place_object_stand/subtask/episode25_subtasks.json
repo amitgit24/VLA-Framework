@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach mouse on the surface",
+        "start_frame": 0,
+        "end_frame": 89,
+        "duration_seconds": 2.97
+    },
+    {
+        "subtask": "Grasp mouse from the surface",
+        "start_frame": 89,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up mouse from the surface",
+        "start_frame": 99,
+        "end_frame": 116,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position mouse over the box",
+        "start_frame": 116,
+        "end_frame": 125,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place mouse on the box",
+        "start_frame": 125,
+        "end_frame": 139,
+        "duration_seconds": 0.47
+    }
+]

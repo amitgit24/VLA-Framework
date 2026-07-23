@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot's right arm moves towards the light wood cabinet's drawer handle.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp: Robot's right arm grasps the light wood cabinet's drawer handle.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Robot pulls the light wood cabinet's drawer open.",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position: Robot's left arm moves the Rubik's cube towards the opened light wood cabinet's drawer.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot places the Rubik's cube into the opened light wood cabinet's drawer.",
+        "start_frame": 210,
+        "end_frame": 269,
+        "duration_seconds": 1.97
+    }
+]

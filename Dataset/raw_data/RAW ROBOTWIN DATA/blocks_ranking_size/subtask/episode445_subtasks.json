@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small size block",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the small size block",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the small size block",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the small size block",
+        "start_frame": 150,
+        "end_frame": 174,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the medium size block",
+        "start_frame": 174,
+        "end_frame": 204,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the medium size block",
+        "start_frame": 204,
+        "end_frame": 234,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the medium size block",
+        "start_frame": 234,
+        "end_frame": 309,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the medium size block",
+        "start_frame": 309,
+        "end_frame": 333,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the biggest size block",
+        "start_frame": 333,
+        "end_frame": 378,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the biggest size block",
+        "start_frame": 378,
+        "end_frame": 408,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the biggest size block",
+        "start_frame": 408,
+        "end_frame": 441,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the biggest size block",
+        "start_frame": 441,
+        "end_frame": 462,
+        "duration_seconds": 0.7
+    }
+]

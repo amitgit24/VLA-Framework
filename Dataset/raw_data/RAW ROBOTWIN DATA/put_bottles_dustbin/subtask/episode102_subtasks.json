@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle",
+        "start_frame": 60,
+        "end_frame": 180,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place Coca-Cola bottle",
+        "start_frame": 180,
+        "end_frame": 270,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach Water bottle",
+        "start_frame": 270,
+        "end_frame": 345,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Water bottle",
+        "start_frame": 345,
+        "end_frame": 375,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Water bottle",
+        "start_frame": 375,
+        "end_frame": 435,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Water bottle",
+        "start_frame": 435,
+        "end_frame": 523,
+        "duration_seconds": 2.93
+    }
+]

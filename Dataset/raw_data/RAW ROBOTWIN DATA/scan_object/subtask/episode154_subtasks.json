@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the black scanner on the left side and the red box on the right side",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the black scanner with the left arm and the red box with the right arm",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the black scanner and the red box from the table",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the black scanner (left arm) towards the red box (right arm) to align for scanning; the relative position of the blue scanning area to the red box is important",
+        "start_frame": 90,
+        "end_frame": 126,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch the red box with the blue scanning area of the black scanner to simulate scanning",
+        "start_frame": 126,
+        "end_frame": 168,
+        "duration_seconds": 1.4
+    }
+]

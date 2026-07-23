@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red soda can",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up the red soda can",
+        "start_frame": 51,
+        "end_frame": 84,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the red soda can over the yellow basket",
+        "start_frame": 84,
+        "end_frame": 123,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the red soda can into the yellow basket",
+        "start_frame": 123,
+        "end_frame": 156,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move away from the yellow basket",
+        "start_frame": 156,
+        "end_frame": 248,
+        "duration_seconds": 3.03
+    }
+]

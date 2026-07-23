@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Left arm approaches the long bread, and the right arm approaches the round bread. The initial positions of both breads are important for the robot to accurately reach them.",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm grasps the long bread, and the right arm grasps the round bread. The robot needs to precisely grip each bread at its current position.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up the long bread, and the right arm picks up the round bread. Both breads are lifted from their initial positions on the table.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves the long bread, and the right arm moves the round bread towards the plate. The target area, the plate, is crucial for correctly positioning the breads.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places the long bread, and the right arm places the round bread onto the plate. The specific position of the plate is important for releasing the breads.",
+        "start_frame": 150,
+        "end_frame": 227,
+        "duration_seconds": 1.5
+    }
+]

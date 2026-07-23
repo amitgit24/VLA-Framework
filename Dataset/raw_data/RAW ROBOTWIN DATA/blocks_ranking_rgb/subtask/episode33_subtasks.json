@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Green Block",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Green Block",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Green Block",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Green Block to the middle spot next to the Red Block",
+        "start_frame": 39,
+        "end_frame": 99,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Green Block",
+        "start_frame": 99,
+        "end_frame": 111,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach Red Block",
+        "start_frame": 111,
+        "end_frame": 135,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Red Block",
+        "start_frame": 135,
+        "end_frame": 144,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Red Block",
+        "start_frame": 144,
+        "end_frame": 153,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Red Block to the leftmost position",
+        "start_frame": 153,
+        "end_frame": 213,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Red Block",
+        "start_frame": 213,
+        "end_frame": 228,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Blue Block",
+        "start_frame": 228,
+        "end_frame": 264,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Blue Block",
+        "start_frame": 264,
+        "end_frame": 273,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Blue Block",
+        "start_frame": 273,
+        "end_frame": 282,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Blue Block to the rightmost spot next to the Green Block",
+        "start_frame": 282,
+        "end_frame": 390,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Place Blue Block",
+        "start_frame": 390,
+        "end_frame": 405,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arm away from the blocks",
+        "start_frame": 405,
+        "end_frame": 460,
+        "duration_seconds": 1.83
+    }
+]

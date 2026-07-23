@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bottle 1",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp Bottle 1",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bottle 1",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bottle 1",
+        "start_frame": 99,
+        "end_frame": 204,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place Bottle 1",
+        "start_frame": 204,
+        "end_frame": 210,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position right gripper",
+        "start_frame": 210,
+        "end_frame": 351,
+        "duration_seconds": 4.7
+    },
+    {
+        "subtask": "Approach Bottle 2",
+        "start_frame": 351,
+        "end_frame": 381,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Bottle 2",
+        "start_frame": 381,
+        "end_frame": 429,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up Bottle 2",
+        "start_frame": 429,
+        "end_frame": 480,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position Bottle 2",
+        "start_frame": 480,
+        "end_frame": 615,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Place Bottle 2",
+        "start_frame": 615,
+        "end_frame": 645,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position right gripper",
+        "start_frame": 645,
+        "end_frame": 790,
+        "duration_seconds": 4.83
+    }
+]

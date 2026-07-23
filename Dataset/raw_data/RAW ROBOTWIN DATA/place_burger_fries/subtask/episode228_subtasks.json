@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Eraser and French Fries, located on the desk surface.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Eraser (Left Arm) and Grasp French Fries (Right Arm).",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Eraser towards the target Tray.",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Eraser onto the left side of the Tray.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position French Fries towards the target Tray.",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place French Fries onto the right side of the Tray.",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arms away from the workspace.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    }
+]

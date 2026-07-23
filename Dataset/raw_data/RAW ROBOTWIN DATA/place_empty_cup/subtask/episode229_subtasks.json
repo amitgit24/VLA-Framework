@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "approach the blue cup",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "pick up the blue cup",
+        "start_frame": 72,
+        "end_frame": 122,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "move the blue cup to the coaster",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "place the blue cup on the coaster",
+        "start_frame": 153,
+        "end_frame": 189,
+        "duration_seconds": 1.2
+    }
+]

@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 51,
+        "end_frame": 69,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position green block to the right end",
+        "start_frame": 90,
+        "end_frame": 141,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place green block at the right end",
+        "start_frame": 141,
+        "end_frame": 171,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 171,
+        "end_frame": 234,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 234,
+        "end_frame": 261,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up blue block",
+        "start_frame": 261,
+        "end_frame": 291,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position blue block to the middle",
+        "start_frame": 291,
+        "end_frame": 336,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place blue block in the middle",
+        "start_frame": 336,
+        "end_frame": 366,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach white block",
+        "start_frame": 366,
+        "end_frame": 414,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp white block",
+        "start_frame": 414,
+        "end_frame": 438,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up white block",
+        "start_frame": 438,
+        "end_frame": 467,
+        "duration_seconds": 0.97
+    }
+]

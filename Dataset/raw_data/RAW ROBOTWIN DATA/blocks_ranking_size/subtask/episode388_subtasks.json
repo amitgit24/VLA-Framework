@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the orange block",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the orange block",
+        "start_frame": 63,
+        "end_frame": 111,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move the orange block to the white block",
+        "start_frame": 111,
+        "end_frame": 159,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the orange block on the white block",
+        "start_frame": 159,
+        "end_frame": 216,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach the stack of white and orange blocks",
+        "start_frame": 216,
+        "end_frame": 252,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the stack of white and orange blocks",
+        "start_frame": 252,
+        "end_frame": 297,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the stack to the green block",
+        "start_frame": 297,
+        "end_frame": 339,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the stack on the green block",
+        "start_frame": 339,
+        "end_frame": 405,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Move away from the stack",
+        "start_frame": 405,
+        "end_frame": 452,
+        "duration_seconds": 1.57
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the yellow box and the red fries box simultaneously.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Pick up the yellow box (hamburger) with the left arm and pick up the red fries box with the right arm.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the yellow box and the red fries box towards the tray for carrying items.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the yellow box (hamburger) onto the tray for carrying items.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Place the red fries box onto the tray for carrying items.",
+        "start_frame": 1,
+        "end_frame": 245,
+        "duration_seconds": 0.02
+    }
+]

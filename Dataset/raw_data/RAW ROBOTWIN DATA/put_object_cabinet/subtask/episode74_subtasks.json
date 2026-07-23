@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach blue car with left arm and drawer handle of light wood cabinet with right arm",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp blue car with left arm and drawer handle of light wood cabinet with right arm",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change light wood cabinet's drawer state to open with right arm and Pick up blue car with left arm",
+        "start_frame": 90,
+        "end_frame": 165,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position blue car with left arm towards the open light wood cabinet's drawer",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place blue car with left arm into the open light wood cabinet's drawer",
+        "start_frame": 210,
+        "end_frame": 264,
+        "duration_seconds": 1.8
+    }
+]

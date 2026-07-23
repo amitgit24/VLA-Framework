@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the brown bottle with the left hand and the green bottle with the right hand",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the brown bottle with the left hand while continuing to approach the green bottle with the right hand",
+        "start_frame": 36,
+        "end_frame": 45,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the green bottle with the right hand while continuing to lift the brown bottle with the left hand",
+        "start_frame": 45,
+        "end_frame": 127,
+        "duration_seconds": 2.73
+    }
+]

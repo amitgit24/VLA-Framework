@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the baguette",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp the baguette",
+        "start_frame": 81,
+        "end_frame": 93,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the baguette",
+        "start_frame": 93,
+        "end_frame": 108,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the baguette to the rectangular basket",
+        "start_frame": 108,
+        "end_frame": 129,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place the baguette into the rectangular basket",
+        "start_frame": 129,
+        "end_frame": 144,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach the round bread",
+        "start_frame": 144,
+        "end_frame": 219,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the round bread",
+        "start_frame": 219,
+        "end_frame": 234,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the round bread",
+        "start_frame": 234,
+        "end_frame": 245,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the round bread to the rectangular basket",
+        "start_frame": 245,
+        "end_frame": 291,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the round bread into the rectangular basket",
+        "start_frame": 291,
+        "end_frame": 325,
+        "duration_seconds": 1.13
+    }
+]

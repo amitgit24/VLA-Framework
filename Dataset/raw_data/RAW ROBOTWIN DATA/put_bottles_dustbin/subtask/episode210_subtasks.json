@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the Cola bottle (center)",
+        "start_frame": 0,
+        "end_frame": 165,
+        "duration_seconds": 5.5
+    },
+    {
+        "subtask": "Pick up the Cola bottle (center)",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the Cola bottle towards the dustbin (left)",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the Cola bottle into the dustbin (left)",
+        "start_frame": 255,
+        "end_frame": 375,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach the Yellow bottle (right)",
+        "start_frame": 375,
+        "end_frame": 465,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the Yellow bottle (right)",
+        "start_frame": 465,
+        "end_frame": 510,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the Yellow bottle towards the dustbin (left)",
+        "start_frame": 510,
+        "end_frame": 555,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the Yellow bottle into the dustbin (left)",
+        "start_frame": 555,
+        "end_frame": 630,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the Blue/Clear bottle (left)",
+        "start_frame": 630,
+        "end_frame": 657,
+        "duration_seconds": 0.9
+    }
+]

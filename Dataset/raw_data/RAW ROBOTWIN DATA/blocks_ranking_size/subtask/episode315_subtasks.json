@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small blue block",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the small blue block",
+        "start_frame": 42,
+        "end_frame": 78,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the small blue block to the right end",
+        "start_frame": 78,
+        "end_frame": 135,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place the small blue block on the table",
+        "start_frame": 135,
+        "end_frame": 177,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach the medium brown block",
+        "start_frame": 177,
+        "end_frame": 222,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the medium brown block",
+        "start_frame": 222,
+        "end_frame": 255,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the medium brown block to the middle position between the large white block and the small blue block",
+        "start_frame": 255,
+        "end_frame": 297,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the medium brown block on the table",
+        "start_frame": 297,
+        "end_frame": 453,
+        "duration_seconds": 5.2
+    }
+]

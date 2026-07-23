@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Picking up the Top Right bowl and stacking it onto the Bottom Right bowl at the Bottom Right position.",
+        "start_frame": 0,
+        "end_frame": 180,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Picking up the Left bowl.",
+        "start_frame": 180,
+        "end_frame": 300,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Moving the Left bowl to the center position over the Toy Car.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Picking up the stacked Right bowls (two bowls high) from the Bottom Right position.",
+        "start_frame": 330,
+        "end_frame": 450,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Stacking the stack of two Right bowls onto the single Left bowl located at the center position.",
+        "start_frame": 450,
+        "end_frame": 485,
+        "duration_seconds": 1.17
+    }
+]

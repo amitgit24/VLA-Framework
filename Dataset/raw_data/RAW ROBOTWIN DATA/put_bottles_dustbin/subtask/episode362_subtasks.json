@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the Clear/blue patterned bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp and Pick up the Clear/blue patterned bottle",
+        "start_frame": 30,
+        "end_frame": 105,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position and Place the Clear/blue patterned bottle into the dustbin",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp and Pick up the Coca-Cola bottle",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position and Place the Coca-Cola bottle into the dustbin",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the Yellow bottle",
+        "start_frame": 255,
+        "end_frame": 315,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp and Pick up the Yellow bottle",
+        "start_frame": 315,
+        "end_frame": 360,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the Dustbin Lid",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp and Change the position of the Dustbin Lid (opening)",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position and Place the Yellow bottle into the dustbin, and Move/Position the Dustbin Lid (closing)",
+        "start_frame": 450,
+        "end_frame": 527,
+        "duration_seconds": 2.57
+    }
+]

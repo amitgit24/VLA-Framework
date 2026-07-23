@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the bowl located on the far left.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the left bowl.",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the grasped bowl near the bottom right bowl.",
+        "start_frame": 96,
+        "end_frame": 163,
+        "duration_seconds": 2.25
+    },
+    {
+        "subtask": "Place the bowl down, adjacent to the bottom right bowl.",
+        "start_frame": 163,
+        "end_frame": 180,
+        "duration_seconds": 0.55
+    },
+    {
+        "subtask": "Approach the top right bowl.",
+        "start_frame": 180,
+        "end_frame": 213,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the top right bowl.",
+        "start_frame": 213,
+        "end_frame": 240,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the top right bowl over the previously placed bowl.",
+        "start_frame": 240,
+        "end_frame": 286,
+        "duration_seconds": 1.55
+    },
+    {
+        "subtask": "Place the top right bowl onto the adjacent bowl to create a stack of two bowls.",
+        "start_frame": 286,
+        "end_frame": 306,
+        "duration_seconds": 0.65
+    },
+    {
+        "subtask": "Approach the stack of two bowls.",
+        "start_frame": 306,
+        "end_frame": 352,
+        "duration_seconds": 1.55
+    },
+    {
+        "subtask": "Grasp the stack of two bowls.",
+        "start_frame": 352,
+        "end_frame": 381,
+        "duration_seconds": 0.95
+    },
+    {
+        "subtask": "Move/Position the stack of two bowls over the remaining bottom right bowl.",
+        "start_frame": 381,
+        "end_frame": 397,
+        "duration_seconds": 0.55
+    },
+    {
+        "subtask": "Place the stack of two bowls onto the bottom right bowl to form the final stack at the center.",
+        "start_frame": 397,
+        "end_frame": 429,
+        "duration_seconds": 1.05
+    },
+    {
+        "subtask": "Move/Position the arm away from the stacked bowls.",
+        "start_frame": 429,
+        "end_frame": 459,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Bowl A (Bottom Left)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Bowl A",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up Bowl A",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl A towards Bowl C (Right)",
+        "start_frame": 120,
+        "end_frame": 230,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Place Bowl A onto Bowl C",
+        "start_frame": 230,
+        "end_frame": 249,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp Stack of two bowls (A+C)",
+        "start_frame": 249,
+        "end_frame": 270,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Stack of two bowls (A+C)",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Stack (A+C) towards Bowl B (Top Left)",
+        "start_frame": 330,
+        "end_frame": 380,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Stack (A+C) onto Bowl B",
+        "start_frame": 380,
+        "end_frame": 420,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Robot Arm (Retract)",
+        "start_frame": 420,
+        "end_frame": 487,
+        "duration_seconds": 2.23
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Top Right bowl",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Top Right bowl",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Top Right bowl onto Bottom Right bowl",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Top Right bowl onto Bottom Right bowl",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the stack of bowls (Top Right bowl on Bottom Right bowl)",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp the stack of bowls (Top Right bowl and Bottom Right bowl)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the stack of bowls (Top Right bowl and Bottom Right bowl) onto Bottom Left bowl",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the stack of bowls (Top Right bowl and Bottom Right bowl) onto Bottom Left bowl",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the resulting stack of bowls (Top Right bowl, Bottom Right bowl, and Bottom Left bowl)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp the resulting stack of bowls (Top Right bowl, Bottom Right bowl, and Bottom Left bowl)",
+        "start_frame": 3,
+        "end_frame": 4,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the resulting stack of bowls (Top Right bowl, Bottom Right bowl, and Bottom Left bowl) onto Central Bottom bowl",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place the resulting stack of bowls (Top Right bowl, Bottom Right bowl, and Bottom Left bowl) onto Central Bottom bowl at the center of the table",
+        "start_frame": 4,
+        "end_frame": 474,
+        "duration_seconds": 0.01
+    }
+]

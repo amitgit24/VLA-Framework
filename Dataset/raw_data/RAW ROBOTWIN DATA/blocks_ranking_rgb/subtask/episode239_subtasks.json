@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach and pick up the red block",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Move and place the red block to the leftmost position",
+        "start_frame": 93,
+        "end_frame": 165,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Approach and pick up the green block",
+        "start_frame": 165,
+        "end_frame": 258,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Move and place the green block in the middle position",
+        "start_frame": 258,
+        "end_frame": 315,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach and pick up the blue block",
+        "start_frame": 315,
+        "end_frame": 408,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Move and place the blue block in the rightmost position",
+        "start_frame": 408,
+        "end_frame": 461,
+        "duration_seconds": 1.77
+    }
+]

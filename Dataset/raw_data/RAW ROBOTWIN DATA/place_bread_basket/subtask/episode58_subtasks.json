@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach baguette",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp baguette",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change position of baguette",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place baguette",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arm away from container",
+        "start_frame": 150,
+        "end_frame": 162,
+        "duration_seconds": 0.4
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach white shoe and yellow cube",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp white shoe and yellow cube",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up white shoe and yellow cube",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cube towards white shoe",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Touch white shoe with yellow cube",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position yellow cube away from white shoe",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position yellow cube to original position",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place yellow cube",
+        "start_frame": 138,
+        "end_frame": 150,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position white shoe to original position",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place white shoe",
+        "start_frame": 159,
+        "end_frame": 174,
+        "duration_seconds": 0.5
+    }
+]

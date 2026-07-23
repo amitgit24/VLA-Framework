@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Pick up Red Block with Left Arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position Red Block for handover",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "change Red Block holder from Left Arm to Right Arm",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Move/Position Red Block towards blue pad",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Red Block onto blue pad",
+        "start_frame": 2,
+        "end_frame": 279,
+        "duration_seconds": 0.01
+    }
+]

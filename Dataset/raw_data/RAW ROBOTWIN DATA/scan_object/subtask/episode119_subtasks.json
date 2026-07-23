@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Left arm approaches the yellow cube. The yellow cube's initial position on the table is the target.",
+        "start_frame": 18,
+        "end_frame": 31,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Left arm grasps the yellow cube.",
+        "start_frame": 31,
+        "end_frame": 51,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Left arm picks up the yellow cube.",
+        "start_frame": 51,
+        "end_frame": 69,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Left arm moves and positions the yellow cube for scanning. The held position in the air is important for the scanning action by the right arm.",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Right arm, holding the black scanner with blue scanning area, approaches the yellow cube. The scanner needs to approach the yellow cube at the correct angle for scanning.",
+        "start_frame": 90,
+        "end_frame": 103,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Black scanner touches the yellow cube to scan it. The contact point between the scanner's blue area and the yellow cube is critical.",
+        "start_frame": 103,
+        "end_frame": 118,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves the yellow cube back towards the table. The target is the original placement area on the table.",
+        "start_frame": 118,
+        "end_frame": 126,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Left arm places the yellow cube on the table. The yellow cube is placed at its original position on the table.",
+        "start_frame": 126,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    }
+]

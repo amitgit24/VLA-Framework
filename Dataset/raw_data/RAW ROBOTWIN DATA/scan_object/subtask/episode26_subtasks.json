@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach red box with right arm from the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp red box with right arm.",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up red box with right arm from the table.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach black scanner with left arm from the left side of the table.",
+        "start_frame": 60,
+        "end_frame": 87,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp black scanner with left arm.",
+        "start_frame": 87,
+        "end_frame": 99,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up black scanner with left arm from the table.",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner held by left arm towards the red box held by right arm for scanning.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch red box with black scanner held by left arm.",
+        "start_frame": 150,
+        "end_frame": 166,
+        "duration_seconds": 0.53
+    }
+]

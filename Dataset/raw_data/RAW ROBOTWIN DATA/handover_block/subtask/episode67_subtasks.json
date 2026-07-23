@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Red Block with left arm",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Red Block with left arm",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Red Block with right arm to receive transfer",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Red Block with right arm and change/pass the block from left arm to right arm",
+        "start_frame": 150,
+        "end_frame": 284,
+        "duration_seconds": 3.0
+    }
+]

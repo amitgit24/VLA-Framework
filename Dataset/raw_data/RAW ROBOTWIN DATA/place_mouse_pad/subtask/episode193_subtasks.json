@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Computer Mouse",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Computer Mouse",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Computer Mouse",
+        "start_frame": 39,
+        "end_frame": 87,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position Computer Mouse",
+        "start_frame": 87,
+        "end_frame": 168,
+        "duration_seconds": 2.7
+    }
+]

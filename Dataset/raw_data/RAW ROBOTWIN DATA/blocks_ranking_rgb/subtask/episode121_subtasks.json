@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Pick up and release the red block",
+        "start_frame": 0,
+        "end_frame": 156,
+        "duration_seconds": 5.2
+    },
+    {
+        "subtask": "Move the green block next to the red block",
+        "start_frame": 156,
+        "end_frame": 318,
+        "duration_seconds": 5.43
+    },
+    {
+        "subtask": "Move the blue block next to the green block",
+        "start_frame": 318,
+        "end_frame": 445,
+        "duration_seconds": 4.2
+    }
+]

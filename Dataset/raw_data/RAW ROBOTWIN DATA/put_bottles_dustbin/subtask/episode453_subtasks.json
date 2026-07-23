@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the Coca-Cola Bottle",
+        "start_frame": 30,
+        "end_frame": 204,
+        "duration_seconds": 5.8
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 204,
+        "end_frame": 240,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle to the dustbin",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle in the dustbin",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow Caged Object",
+        "start_frame": 330,
+        "end_frame": 435,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp Yellow Caged Object",
+        "start_frame": 435,
+        "end_frame": 525,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Yellow Caged Object to the dustbin",
+        "start_frame": 525,
+        "end_frame": 592,
+        "duration_seconds": 2.23
+    }
+]

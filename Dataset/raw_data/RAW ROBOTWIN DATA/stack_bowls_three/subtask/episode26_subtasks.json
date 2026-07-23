@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (Bottom Right)",
+        "start_frame": 0,
+        "end_frame": 57,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 57,
+        "end_frame": 90,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 3 towards the center stacking location",
+        "start_frame": 120,
+        "end_frame": 162,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place Bowl 3 at the center stacking location",
+        "start_frame": 162,
+        "end_frame": 195,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach Bowl 2 (Bottom Left)",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Bowl 2",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Bowl 2",
+        "start_frame": 234,
+        "end_frame": 255,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Bowl 2 over Bowl 3",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bowl 2 onto Bowl 3",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Bowl 1 (Top Left)",
+        "start_frame": 315,
+        "end_frame": 375,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl 1",
+        "start_frame": 375,
+        "end_frame": 399,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 399,
+        "end_frame": 420,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Bowl 1 over the stacked bowls",
+        "start_frame": 420,
+        "end_frame": 444,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Bowl 1 onto the stack",
+        "start_frame": 444,
+        "end_frame": 464,
+        "duration_seconds": 0.67
+    }
+]

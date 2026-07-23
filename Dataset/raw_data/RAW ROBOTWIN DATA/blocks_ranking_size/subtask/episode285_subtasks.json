@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small size block with the right gripper",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the small size block with the right gripper",
+        "start_frame": 45,
+        "end_frame": 84,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move the small size block to the right end position",
+        "start_frame": 84,
+        "end_frame": 147,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the small size block on the right end",
+        "start_frame": 147,
+        "end_frame": 174,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the medium size block with the left gripper",
+        "start_frame": 174,
+        "end_frame": 216,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the medium size block with the left gripper",
+        "start_frame": 216,
+        "end_frame": 252,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the medium size block to a temporary position to clear space",
+        "start_frame": 252,
+        "end_frame": 297,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the medium size block in the temporary position",
+        "start_frame": 297,
+        "end_frame": 330,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the biggest size block with the right gripper",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the biggest size block with the right gripper",
+        "start_frame": 375,
+        "end_frame": 411,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the biggest size block to the left end position",
+        "start_frame": 411,
+        "end_frame": 441,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the biggest size block on the left end",
+        "start_frame": 441,
+        "end_frame": 477,
+        "duration_seconds": 1.2
+    }
+]

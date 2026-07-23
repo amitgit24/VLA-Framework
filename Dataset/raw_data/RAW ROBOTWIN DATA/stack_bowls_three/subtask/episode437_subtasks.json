@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach rightmost bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp rightmost bowl",
+        "start_frame": 30,
+        "end_frame": 69,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Pick up rightmost bowl",
+        "start_frame": 69,
+        "end_frame": 96,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position rightmost bowl to the central stacking location",
+        "start_frame": 96,
+        "end_frame": 163,
+        "duration_seconds": 2.27
+    },
+    {
+        "subtask": "Approach the upper bowl of the pair located on the left",
+        "start_frame": 163,
+        "end_frame": 198,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp the upper left bowl",
+        "start_frame": 198,
+        "end_frame": 222,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up the upper left bowl",
+        "start_frame": 222,
+        "end_frame": 241,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position the upper left bowl towards the central stacking location",
+        "start_frame": 241,
+        "end_frame": 267,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the upper left bowl onto the bowl previously moved to the center stack",
+        "start_frame": 267,
+        "end_frame": 300,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the remaining bottom bowl on the left",
+        "start_frame": 300,
+        "end_frame": 397,
+        "duration_seconds": 3.23
+    },
+    {
+        "subtask": "Grasp the bottom left bowl",
+        "start_frame": 397,
+        "end_frame": 406,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up the bottom left bowl",
+        "start_frame": 406,
+        "end_frame": 430,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the bottom left bowl towards the central stack of two bowls",
+        "start_frame": 430,
+        "end_frame": 450,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Place the bottom left bowl onto the stack of two bowls",
+        "start_frame": 450,
+        "end_frame": 467,
+        "duration_seconds": 0.57
+    }
+]

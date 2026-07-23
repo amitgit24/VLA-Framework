@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach: Both robots approach the square sandwich (left) and the triangular sandwich (right).",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Both robots pick up the square sandwich and the triangular sandwich from the table.",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position: Both robots move the square sandwich and the triangular sandwich towards the basket.",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place: Both robots place the square sandwich and the triangular sandwich into the basket.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Both robots retract their arms away from the basket to clear the area.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Both robots approach the square sandwich and the triangular sandwich inside the basket.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: Both robots pick up the square sandwich and the triangular sandwich from inside the basket.",
+        "start_frame": 210,
+        "end_frame": 232,
+        "duration_seconds": 0.73
+    }
+]

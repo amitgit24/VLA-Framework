@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer handle with the left arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the light wood cabinet's drawer handle with the left arm.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the light wood cabinet's drawer by pulling it open with the left arm; the open drawer position is important for the subsequent placement of the phone.",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the open light wood cabinet's drawer with the right arm holding the phone.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the phone into the open light wood cabinet's drawer with the right arm.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the phone into the light wood cabinet's drawer with the right arm.",
+        "start_frame": 240,
+        "end_frame": 275,
+        "duration_seconds": 1.17
+    }
+]

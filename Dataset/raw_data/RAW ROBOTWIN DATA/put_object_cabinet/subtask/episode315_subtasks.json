@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach mouse and drawer handle: Moving the robot's left arm towards the mouse on the table and the robot's right arm towards the handle of the light wood cabinet's drawer.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up mouse and Grasp drawer handle: The robot's left arm grasps and lifts the mouse from the table, and the robot's right arm grasps the drawer handle of the light wood cabinet.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change drawer position (open): Pulling the light wood cabinet's drawer open using the grasped handle. The picked-up mouse is held by the other arm.",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position mouse to drawer: Carrying the picked-up mouse towards and over the open drawer of the light wood cabinet.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place mouse into drawer: Lowering and releasing the mouse inside the open drawer of the light wood cabinet.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release drawer handle: Releasing the grasp on the drawer handle of the light wood cabinet.",
+        "start_frame": 240,
+        "end_frame": 274,
+        "duration_seconds": 1.13
+    }
+]

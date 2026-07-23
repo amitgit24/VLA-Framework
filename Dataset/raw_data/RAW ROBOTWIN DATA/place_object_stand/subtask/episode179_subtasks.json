@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach blue stapler: The robot moves towards the blue stapler, whose precise position on the table is important for accurate grasping.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up blue stapler: The robot grasps the blue stapler from its initial position on the table and lifts it. The initial position of the blue stapler is important for successful acquisition.",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position blue stapler: The robot carries the grasped blue stapler from its initial location to the target area above the black stand. The target area on the black stand is important for subsequent placement.",
+        "start_frame": 111,
+        "end_frame": 129,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place blue stapler: The robot lowers and releases the blue stapler onto the black stand. The specific position on the black stand where the blue stapler is placed is important.",
+        "start_frame": 129,
+        "end_frame": 147,
+        "duration_seconds": 0.3
+    }
+]

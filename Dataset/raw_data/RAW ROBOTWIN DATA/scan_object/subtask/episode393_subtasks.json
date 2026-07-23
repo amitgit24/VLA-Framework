@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach scanner and beige cube (their initial positions on the table are important)",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up beige cube (its initial position is important)",
+        "start_frame": 27,
+        "end_frame": 48,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up scanner (its initial position is important)",
+        "start_frame": 48,
+        "end_frame": 69,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position scanner to beige cube (the beige cube's held position is the target and is important)",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Touch beige cube with scanner (the relative positions are critical for contact)",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move scanner away from beige cube (maintaining a safe distance from the beige cube is important)",
+        "start_frame": 138,
+        "end_frame": 178,
+        "duration_seconds": 1.33
+    }
+]

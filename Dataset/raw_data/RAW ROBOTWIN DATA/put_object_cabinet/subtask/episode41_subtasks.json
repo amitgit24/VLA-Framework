@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer with left arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer handle with left arm",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open with left arm",
+        "start_frame": 111,
+        "end_frame": 153,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach light wood cabinet's open drawer with playing cards in right arm",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move playing cards into the light wood cabinet's open drawer with right arm",
+        "start_frame": 180,
+        "end_frame": 213,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place playing cards in the light wood cabinet's open drawer with right arm",
+        "start_frame": 213,
+        "end_frame": 261,
+        "duration_seconds": 1.6
+    }
+]

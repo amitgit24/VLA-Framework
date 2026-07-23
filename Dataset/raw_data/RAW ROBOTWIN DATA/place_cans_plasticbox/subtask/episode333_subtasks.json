@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the patterned can with the left arm and the red can with the right arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the patterned can with the left arm",
+        "start_frame": 90,
+        "end_frame": 122,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move and place the patterned can into the plastic box",
+        "start_frame": 122,
+        "end_frame": 171,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up, move, and place the red can into the plastic box",
+        "start_frame": 171,
+        "end_frame": 286,
+        "duration_seconds": 3.83
+    }
+]

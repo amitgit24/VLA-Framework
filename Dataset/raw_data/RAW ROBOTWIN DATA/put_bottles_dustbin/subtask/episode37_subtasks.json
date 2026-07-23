@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Coca-Cola bottle",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Yellow wrapped bottle",
+        "start_frame": 159,
+        "end_frame": 230,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp Yellow wrapped bottle",
+        "start_frame": 230,
+        "end_frame": 240,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Yellow wrapped bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow wrapped bottle",
+        "start_frame": 270,
+        "end_frame": 360,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Yellow wrapped bottle",
+        "start_frame": 360,
+        "end_frame": 429,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Approach White/blue speckled bottle",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp White/blue speckled bottle",
+        "start_frame": 450,
+        "end_frame": 459,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up White/blue speckled bottle",
+        "start_frame": 459,
+        "end_frame": 510,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position White/blue speckled bottle",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place White/blue speckled bottle",
+        "start_frame": 600,
+        "end_frame": 662,
+        "duration_seconds": 2.07
+    }
+]

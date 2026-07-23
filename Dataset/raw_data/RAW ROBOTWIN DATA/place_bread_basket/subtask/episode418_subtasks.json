@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the left biscuit.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the right biscuit.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp the left biscuit.",
+        "start_frame": 24,
+        "end_frame": 36,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp the right biscuit.",
+        "start_frame": 24,
+        "end_frame": 36,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the left biscuit.",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the right biscuit.",
+        "start_frame": 36,
+        "end_frame": 75,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the left biscuit to the plate.",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the left biscuit onto the plate.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the right biscuit to the plate.",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the right biscuit onto the plate.",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: The robot's right arm approaches the drawer handle of the light wood cabinet. The specific location of the drawer handle is crucial for the robot to reach and interact with it.",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Grasp: The robot's right arm grasps the drawer handle. Accurate positioning relative to the drawer handle is necessary for a successful grasp.",
+        "start_frame": 87,
+        "end_frame": 102,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change: The robot's right arm pulls the drawer of the light wood cabinet open. The drawer's opening trajectory and its fully open position are important for the subsequent object transfer.",
+        "start_frame": 102,
+        "end_frame": 177,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach: The robot's left arm approaches the block on the table. The initial position of the block is critical for the arm to correctly move towards it.",
+        "start_frame": 177,
+        "end_frame": 207,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up: The robot's left arm picks up the block. Precise positioning of the gripper is required to successfully grasp and lift the block from the table surface.",
+        "start_frame": 207,
+        "end_frame": 219,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position: The robot's left arm moves the block towards and over the open drawer. The block needs to be transported to the specific coordinates of the open drawer, avoiding collision.",
+        "start_frame": 219,
+        "end_frame": 237,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place: The robot's left arm places the block into the open drawer. The block must be lowered and released accurately inside the confines of the drawer, ensuring it rests on the bottom.",
+        "start_frame": 237,
+        "end_frame": 255,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position: The robot's right arm maintains its hold on the drawer handle to keep the drawer open, while the left arm retracts slightly after placing the block. These arm positions are the final state of the task segment.",
+        "start_frame": 255,
+        "end_frame": 274,
+        "duration_seconds": 0.63
+    }
+]

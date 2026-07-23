@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Left arm approaches the first yellow cylindrical cell (initially on the bottom-left side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 0,
+        "end_frame": 117,
+        "duration_seconds": 3.9
+    },
+    {
+        "subtask": "Right arm approaches the second yellow cylindrical cell (initially on the bottom-right side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 117,
+        "end_frame": 293,
+        "duration_seconds": 5.87
+    },
+    {
+        "subtask": "Left arm approaches the third yellow cylindrical cell (initially on the middle-left side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 293,
+        "end_frame": 450,
+        "duration_seconds": 5.23
+    },
+    {
+        "subtask": "Right arm approaches the fourth yellow cylindrical cell (initially on the middle-right side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 450,
+        "end_frame": 626,
+        "duration_seconds": 5.87
+    },
+    {
+        "subtask": "Left arm approaches the fifth yellow cylindrical cell (initially on the top-left side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 626,
+        "end_frame": 759,
+        "duration_seconds": 4.46
+    },
+    {
+        "subtask": "Right arm approaches the sixth yellow cylindrical cell (initially on the top-right side of the table), grasps it, picks it up, moves it to the black case, and places it into a slot of the black case (in the center of the table). The initial and target positions are important.",
+        "start_frame": 759,
+        "end_frame": 893,
+        "duration_seconds": 4.44
+    },
+    {
+        "subtask": "Left arm approaches the black case-top (initially on the bottom-center of the table), grasps it, picks it up, moves it over the filled black case, and places it onto the black case (in the center of the table) to secure the assembly. The initial and target positions are important.",
+        "start_frame": 893,
+        "end_frame": 1049,
+        "duration_seconds": 5.2
+    }
+]

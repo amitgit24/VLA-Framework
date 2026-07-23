@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the left can",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place the left can in the plastic box",
+        "start_frame": 84,
+        "end_frame": 156,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the right can",
+        "start_frame": 156,
+        "end_frame": 216,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the right can in the plastic box",
+        "start_frame": 216,
+        "end_frame": 286,
+        "duration_seconds": 2.33
+    }
+]

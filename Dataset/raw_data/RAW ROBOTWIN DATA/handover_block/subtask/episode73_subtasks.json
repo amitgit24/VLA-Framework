@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the red block located next to the snack cup and blue pad (Left Arm)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the red block (Left Arm)",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach the grasped red block for handoff (Right Arm)",
+        "start_frame": 39,
+        "end_frame": 50,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Change the holder of the red block from Left Arm to Right Arm",
+        "start_frame": 50,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the red block towards the blue pad (Right Arm)",
+        "start_frame": 60,
+        "end_frame": 255,
+        "duration_seconds": 6.5
+    },
+    {
+        "subtask": "Place the red block onto the blue pad",
+        "start_frame": 255,
+        "end_frame": 282,
+        "duration_seconds": 0.9
+    }
+]

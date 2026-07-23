@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bottle 1 (Blue/White) with the left arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Bottle 1 (Blue/White)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Bottle 1 towards the dustbin (includes disposal and return movement)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach Bottle 3 (Yellow) with the right arm",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp Bottle 3 (Yellow)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Bottle 3 towards the dustbin (includes disposal and return movement)",
+        "start_frame": 2,
+        "end_frame": 4,
+        "duration_seconds": 0.05
+    },
+    {
+        "subtask": "Approach Bottle 2 (Coke) with the right arm",
+        "start_frame": 4,
+        "end_frame": 5,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Grasp Bottle 2 (Coke)",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position Bottle 2 towards the dustbin (includes disposal and task conclusion)",
+        "start_frame": 5,
+        "end_frame": 664,
+        "duration_seconds": 0.03
+    }
+]

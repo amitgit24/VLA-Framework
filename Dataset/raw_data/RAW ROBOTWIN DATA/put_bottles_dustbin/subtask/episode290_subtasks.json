@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach Clear Water Bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up Clear Water Bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position Clear Water Bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.04
+    },
+    {
+        "subtask": "Place Clear Water Bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 2,
+        "end_frame": 15,
+        "duration_seconds": 0.41
+    },
+    {
+        "subtask": "Pick up Coca-Cola Bottle",
+        "start_frame": 15,
+        "end_frame": 18,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle",
+        "start_frame": 18,
+        "end_frame": 21,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Place Coca-Cola Bottle",
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Approach Yellow Caged Bottle",
+        "start_frame": 24,
+        "end_frame": 33,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Yellow Caged Bottle",
+        "start_frame": 33,
+        "end_frame": 36,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position Yellow Caged Bottle",
+        "start_frame": 36,
+        "end_frame": 39,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Grasp Yellow Caged Bottle (Left Hand)",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position Yellow Caged Bottle",
+        "start_frame": 45,
+        "end_frame": 48,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Place Yellow Caged Bottle",
+        "start_frame": 48,
+        "end_frame": 527,
+        "duration_seconds": 0.13
+    }
+]

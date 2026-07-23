@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer and gray pebble-like object",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp gray pebble-like object from the table",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position gray pebble-like object to the open drawer",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place gray pebble-like object into the light wood cabinet's drawer",
+        "start_frame": 2,
+        "end_frame": 265,
+        "duration_seconds": 0.01
+    }
+]

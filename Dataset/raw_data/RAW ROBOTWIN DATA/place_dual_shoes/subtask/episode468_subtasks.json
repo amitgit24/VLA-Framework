@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the left and right shoe with both robot arms",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up both the left and right shoes simultaneously",
+        "start_frame": 63,
+        "end_frame": 87,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move and place the left shoe inside the shoebox",
+        "start_frame": 87,
+        "end_frame": 138,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move and place the right shoe inside the shoebox",
+        "start_frame": 138,
+        "end_frame": 215,
+        "duration_seconds": 2.56
+    }
+]

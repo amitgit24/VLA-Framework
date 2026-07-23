@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the left shoe",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the left shoe",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the left shoe to the box",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the left shoe in the box",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the right shoe",
+        "start_frame": 144,
+        "end_frame": 171,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the right shoe",
+        "start_frame": 171,
+        "end_frame": 183,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move the right shoe to the box",
+        "start_frame": 183,
+        "end_frame": 198,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the right shoe in the box",
+        "start_frame": 198,
+        "end_frame": 226,
+        "duration_seconds": 0.93
+    }
+]

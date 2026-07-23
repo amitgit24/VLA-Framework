@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach black scanner and yellow box, approaching the black scanner from the left side and the yellow box from the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp black scanner and yellow box, with the left arm grasping the black scanner and the right arm grasping the yellow box at their respective approaching positions.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner and yellow box, lifting both objects from their initial positions on the table.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner to yellow box, moving the black scanner held by the left arm towards the yellow box held by the right arm to align for scanning.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch yellow box with black scanner, bringing the black scanner into contact with the yellow box's surface to perform the scanning action.",
+        "start_frame": 135,
+        "end_frame": 170,
+        "duration_seconds": 1.17
+    }
+]

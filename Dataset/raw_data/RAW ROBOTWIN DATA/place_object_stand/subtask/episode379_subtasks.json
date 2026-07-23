@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach blue car",
+        "start_frame": 0,
+        "end_frame": 69,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp blue car",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up blue car",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position blue car",
+        "start_frame": 99,
+        "end_frame": 109,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place blue car",
+        "start_frame": 109,
+        "end_frame": 142,
+        "duration_seconds": 0.67
+    }
+]

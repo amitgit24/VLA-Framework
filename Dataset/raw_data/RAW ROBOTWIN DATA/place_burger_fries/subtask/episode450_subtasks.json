@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach hamburg with left arm",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp hamburg with left arm",
+        "start_frame": 15,
+        "end_frame": 21,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Pick up hamburg with left arm",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position hamburg over the tray with left arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place hamburg onto the tray with left arm",
+        "start_frame": 45,
+        "end_frame": 54,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach Golden fries in red carton box with right arm",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Golden fries in red carton box with right arm",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Golden fries in red carton box with right arm",
+        "start_frame": 84,
+        "end_frame": 93,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box over the tray with right arm",
+        "start_frame": 93,
+        "end_frame": 108,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Golden fries in red carton box onto the tray with right arm",
+        "start_frame": 108,
+        "end_frame": 120,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position arms away from the tray",
+        "start_frame": 120,
+        "end_frame": 242,
+        "duration_seconds": 4.07
+    }
+]

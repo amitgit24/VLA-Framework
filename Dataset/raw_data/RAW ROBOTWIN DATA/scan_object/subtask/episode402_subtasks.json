@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach scanner",
+        "start_frame": 28,
+        "end_frame": 48,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp scanner",
+        "start_frame": 48,
+        "end_frame": 58,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up scanner",
+        "start_frame": 58,
+        "end_frame": 78,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach light blue box",
+        "start_frame": 28,
+        "end_frame": 48,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp light blue box",
+        "start_frame": 48,
+        "end_frame": 58,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up light blue box",
+        "start_frame": 58,
+        "end_frame": 78,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position scanner towards light blue box",
+        "start_frame": 78,
+        "end_frame": 108,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position light blue box towards scanner",
+        "start_frame": 78,
+        "end_frame": 108,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch light blue box with scanner",
+        "start_frame": 108,
+        "end_frame": 138,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner away from light blue box",
+        "start_frame": 138,
+        "end_frame": 178,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position light blue box away from scanner",
+        "start_frame": 138,
+        "end_frame": 179,
+        "duration_seconds": 1.33
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the far left bowl",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the far left bowl",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the far left bowl",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the far left bowl above the adjacent middle bowl",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the far left bowl onto the middle bowl, creating a stack of two bowls",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the right bowl",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the right bowl",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the right bowl",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the right bowl towards the existing stack of bowls at the center of the table",
+        "start_frame": 300,
+        "end_frame": 420,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the right bowl onto the stack, completing the stack of three bowls at the center",
+        "start_frame": 420,
+        "end_frame": 475,
+        "duration_seconds": 1.83
+    }
+]

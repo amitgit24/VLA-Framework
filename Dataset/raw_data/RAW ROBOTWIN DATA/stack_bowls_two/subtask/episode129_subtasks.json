@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the ceramic bowl located at the upper right position.",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the ceramic bowl.",
+        "start_frame": 9,
+        "end_frame": 15,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position the ceramic bowl towards the center table area.",
+        "start_frame": 15,
+        "end_frame": 18,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Place the ceramic bowl onto the table.",
+        "start_frame": 18,
+        "end_frame": 21,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Approach the second ceramic bowl located at the upper right position.",
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Grasp the second ceramic bowl.",
+        "start_frame": 24,
+        "end_frame": 27,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position the second ceramic bowl to stack it over the first placed ceramic bowl.",
+        "start_frame": 27,
+        "end_frame": 309,
+        "duration_seconds": 0.1
+    }
+]

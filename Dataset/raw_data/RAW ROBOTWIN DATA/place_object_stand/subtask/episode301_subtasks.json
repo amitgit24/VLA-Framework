@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach stapler located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch stapler with the gripper, precisely positioning over it for grasping.",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up stapler from its initial position on the table.",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position stapler towards the black stand.",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place stapler on the top surface of the black stand.",
+        "start_frame": 120,
+        "end_frame": 147,
+        "duration_seconds": 0.9
+    }
+]

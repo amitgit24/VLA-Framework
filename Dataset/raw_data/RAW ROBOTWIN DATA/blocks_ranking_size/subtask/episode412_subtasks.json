@@ -1,0 +1,104 @@
+[
+    {
+        "subtask": "Approach the medium beige block",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the medium beige block",
+        "start_frame": 27,
+        "end_frame": 42,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the medium beige block to a temporary location",
+        "start_frame": 42,
+        "end_frame": 57,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the medium beige block",
+        "start_frame": 57,
+        "end_frame": 78,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the small pink block",
+        "start_frame": 78,
+        "end_frame": 102,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the small pink block",
+        "start_frame": 102,
+        "end_frame": 117,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position the small pink block to the rightmost position",
+        "start_frame": 117,
+        "end_frame": 152,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Place the small pink block",
+        "start_frame": 152,
+        "end_frame": 173,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the medium beige block at its temporary location",
+        "start_frame": 173,
+        "end_frame": 210,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Pick up the medium beige block",
+        "start_frame": 210,
+        "end_frame": 227,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position the medium beige block to the middle position",
+        "start_frame": 227,
+        "end_frame": 251,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the medium beige block",
+        "start_frame": 251,
+        "end_frame": 273,
+        "duration_seconds": 0.76
+    },
+    {
+        "subtask": "Approach the large green block",
+        "start_frame": 273,
+        "end_frame": 300,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the large green block",
+        "start_frame": 300,
+        "end_frame": 318,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position the large green block to the leftmost position",
+        "start_frame": 318,
+        "end_frame": 351,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the large green block",
+        "start_frame": 351,
+        "end_frame": 378,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Retract arm",
+        "start_frame": 378,
+        "end_frame": 438,
+        "duration_seconds": 2.0
+    }
+]

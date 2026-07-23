@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the blue car on the right side of the table",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the blue car",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the blue car",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the blue car above the gray box",
+        "start_frame": 105,
+        "end_frame": 138,
+        "duration_seconds": 1.1
+    }
+]

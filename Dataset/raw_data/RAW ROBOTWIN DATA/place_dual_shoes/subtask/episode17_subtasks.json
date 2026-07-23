@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Left and Right White Shoes",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Grasp Left and Right White Shoes",
+        "start_frame": 24,
+        "end_frame": 34,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Left and Right White Shoes",
+        "start_frame": 34,
+        "end_frame": 60,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Move/Position Left White Shoe towards Orange Cardboard Shoe Box & Move/Position Right White Shoe towards Orange Cardboard Shoe Box",
+        "start_frame": 60,
+        "end_frame": 124,
+        "duration_seconds": 2.16
+    },
+    {
+        "subtask": "Place Left White Shoe into Orange Cardboard Shoe Box & Continue Move/Position Right White Shoe",
+        "start_frame": 124,
+        "end_frame": 150,
+        "duration_seconds": 0.84
+    },
+    {
+        "subtask": "Place Right White Shoe into Orange Cardboard Shoe Box",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Retract Both Arms from Orange Cardboard Shoe Box",
+        "start_frame": 180,
+        "end_frame": 224,
+        "duration_seconds": 1.46
+    }
+]

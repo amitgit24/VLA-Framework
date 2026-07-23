@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bowl R (Right)",
+        "start_frame": 0,
+        "end_frame": 104,
+        "duration_seconds": 3.47
+    },
+    {
+        "subtask": "Pick up Bowl R (Right)",
+        "start_frame": 104,
+        "end_frame": 120,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Bowl R (Right) towards the center target stack location",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place Bowl R (Right) onto the central bowl (Bowl C)",
+        "start_frame": 156,
+        "end_frame": 195,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach Bowl L (Left)",
+        "start_frame": 195,
+        "end_frame": 234,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up Bowl L (Left)",
+        "start_frame": 234,
+        "end_frame": 270,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Move/Position Bowl L (Left) towards the center stack",
+        "start_frame": 270,
+        "end_frame": 392,
+        "duration_seconds": 4.03
+    },
+    {
+        "subtask": "Place Bowl L (Left) onto the stack of two bowls",
+        "start_frame": 392,
+        "end_frame": 450,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Move/Position (Robot retraction from the stacked bowls)",
+        "start_frame": 450,
+        "end_frame": 484,
+        "duration_seconds": 1.13
+    }
+]

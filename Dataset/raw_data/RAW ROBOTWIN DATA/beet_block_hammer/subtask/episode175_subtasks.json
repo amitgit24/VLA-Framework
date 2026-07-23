@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the grippy handle of the hammer",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the grippy handle of the hammer",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the grippy handle of the hammer to hit the block",
+        "start_frame": 66,
+        "end_frame": 93,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Touch the block with the grippy handle of the hammer",
+        "start_frame": 93,
+        "end_frame": 113,
+        "duration_seconds": 0.67
+    }
+]

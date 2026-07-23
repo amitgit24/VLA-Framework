@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Robot right arm approaches the black scanner with blue scanning area, which is located on the right side of the table.",
+        "start_frame": 6,
+        "end_frame": 15,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Robot right arm grasps the black scanner with blue scanning area.",
+        "start_frame": 15,
+        "end_frame": 21,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Robot right arm picks up and lifts the black scanner with blue scanning area.",
+        "start_frame": 21,
+        "end_frame": 30,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot left arm approaches the object (light brown box), which is located on the left side of the table.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Robot left arm grasps the object (light brown box).",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Robot left arm picks up and lifts the object (light brown box).",
+        "start_frame": 45,
+        "end_frame": 51,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Both arms move the black scanner with blue scanning area and the object to bring them into proximity for scanning at the center of the table.",
+        "start_frame": 51,
+        "end_frame": 96,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "The black scanner with blue scanning area touches the object (light brown box) to perform the scanning action.",
+        "start_frame": 96,
+        "end_frame": 102,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Both arms move the black scanner with blue scanning area and the object away from each other and towards their original sides.",
+        "start_frame": 102,
+        "end_frame": 129,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Robot left arm places the object (light brown box) back to its approximate original position on the left side of the table.",
+        "start_frame": 129,
+        "end_frame": 141,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Robot right arm moves the black scanner with blue scanning area towards its original position on the right side of the table.",
+        "start_frame": 141,
+        "end_frame": 150,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Robot right arm places the black scanner with blue scanning area back to its approximate original position on the right side of the table.",
+        "start_frame": 150,
+        "end_frame": 163,
+        "duration_seconds": 0.43
+    }
+]

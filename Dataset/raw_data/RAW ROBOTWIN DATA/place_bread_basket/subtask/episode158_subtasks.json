@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach left bread roll on the table",
+        "start_frame": 45,
+        "end_frame": 90,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up left bread roll",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left bread roll to the bowl",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place left bread roll in the bowl",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left arm away from the bowl",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach right bread roll on the table",
+        "start_frame": 180,
+        "end_frame": 199,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Pick up right bread roll",
+        "start_frame": 199,
+        "end_frame": 214,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right bread roll to the bowl",
+        "start_frame": 214,
+        "end_frame": 229,
+        "duration_seconds": 0.47
+    }
+]

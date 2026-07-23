@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the water bottle (left-center).",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Pick up the water bottle.",
+        "start_frame": 18,
+        "end_frame": 48,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the water bottle over the dustbin.",
+        "start_frame": 48,
+        "end_frame": 86,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place the water bottle into the dustbin.",
+        "start_frame": 86,
+        "end_frame": 104,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the yellow bottle (far right).",
+        "start_frame": 104,
+        "end_frame": 225,
+        "duration_seconds": 4.03
+    },
+    {
+        "subtask": "Pick up the yellow bottle.",
+        "start_frame": 225,
+        "end_frame": 251,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the yellow bottle over the dustbin.",
+        "start_frame": 251,
+        "end_frame": 309,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Place the yellow bottle into the dustbin.",
+        "start_frame": 309,
+        "end_frame": 330,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle (center-right).",
+        "start_frame": 330,
+        "end_frame": 495,
+        "duration_seconds": 5.5
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle.",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle over the dustbin.",
+        "start_frame": 525,
+        "end_frame": 579,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin.",
+        "start_frame": 579,
+        "end_frame": 600,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the gripper back to rest position.",
+        "start_frame": 600,
+        "end_frame": 663,
+        "duration_seconds": 2.1
+    }
+]

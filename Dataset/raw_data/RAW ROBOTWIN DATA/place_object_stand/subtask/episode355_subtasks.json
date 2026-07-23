@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach pink toy car",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Grasp pink toy car",
+        "start_frame": 72,
+        "end_frame": 87,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up pink toy car",
+        "start_frame": 87,
+        "end_frame": 99,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position pink toy car to the black box",
+        "start_frame": 99,
+        "end_frame": 117,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place pink toy car on the black box",
+        "start_frame": 117,
+        "end_frame": 138,
+        "duration_seconds": 0.7
+    }
+]

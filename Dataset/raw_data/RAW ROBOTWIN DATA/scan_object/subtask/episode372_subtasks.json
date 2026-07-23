@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach yellow box and black scanner. The initial positions of the yellow box and black scanner on the table are the target areas.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp yellow box and black scanner.",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up yellow box and black scanner.",
+        "start_frame": 30,
+        "end_frame": 40,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position yellow box and black scanner for scanning. The relative position of the black scanner to the yellow box is critical for the scanning target area.",
+        "start_frame": 40,
+        "end_frame": 63,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Touch yellow box with black scanner. The contact point on the yellow box is the target for scanning by the black scanner.",
+        "start_frame": 63,
+        "end_frame": 69,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position yellow box and black scanner to original position. The original positions on the table are important target areas for placing the objects.",
+        "start_frame": 69,
+        "end_frame": 93,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place yellow box and black scanner. The objects are placed onto their respective original spots on the table.",
+        "start_frame": 93,
+        "end_frame": 103,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach home position. The robot arms retract to a designated home or neutral position.",
+        "start_frame": 103,
+        "end_frame": 163,
+        "duration_seconds": 0.53
+    }
+]

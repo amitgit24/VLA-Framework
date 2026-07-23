@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the red block located on the left side",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the red block",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the red block to the center of the table",
+        "start_frame": 84,
+        "end_frame": 122,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the red block on the table surface",
+        "start_frame": 122,
+        "end_frame": 153,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the green block located on the right side",
+        "start_frame": 153,
+        "end_frame": 225,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 225,
+        "end_frame": 249,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the green block directly over the red block",
+        "start_frame": 249,
+        "end_frame": 279,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the green block onto the red block to stack them",
+        "start_frame": 279,
+        "end_frame": 310,
+        "duration_seconds": 1.03
+    }
+]

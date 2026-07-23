@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the black scanner with blue scanning area",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach the small rectangular box",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp the black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp the small rectangular box",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up the black scanner with blue scanning area",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the small rectangular box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the small rectangular box to the black scanner with blue scanning area",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch the small rectangular box with the black scanner with blue scanning area",
+        "start_frame": 90,
+        "end_frame": 110,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the small rectangular box to its original position",
+        "start_frame": 110,
+        "end_frame": 140,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area to its original position",
+        "start_frame": 110,
+        "end_frame": 140,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the small rectangular box",
+        "start_frame": 140,
+        "end_frame": 159,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Place the black scanner with blue scanning area",
+        "start_frame": 140,
+        "end_frame": 176,
+        "duration_seconds": 0.66
+    }
+]

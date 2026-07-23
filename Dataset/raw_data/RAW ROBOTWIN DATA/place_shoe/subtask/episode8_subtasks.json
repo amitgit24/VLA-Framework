@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the red shoe",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp the red shoe",
+        "start_frame": 27,
+        "end_frame": 48,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up the red shoe",
+        "start_frame": 48,
+        "end_frame": 84,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move the red shoe to the blue mat",
+        "start_frame": 84,
+        "end_frame": 132,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place the red shoe on the blue mat",
+        "start_frame": 132,
+        "end_frame": 174,
+        "duration_seconds": 1.37
+    }
+]

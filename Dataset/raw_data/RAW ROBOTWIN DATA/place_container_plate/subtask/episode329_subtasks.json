@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the Cup",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Grasp and Pick up the Cup",
+        "start_frame": 72,
+        "end_frame": 96,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the Cup towards the Round Plate",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the Cup on the Round Plate",
+        "start_frame": 120,
+        "end_frame": 156,
+        "duration_seconds": 1.2
+    }
+]

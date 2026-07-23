@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach mug",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp mug",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up mug",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change mug position",
+        "start_frame": 90,
+        "end_frame": 210,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Move mug",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp mug",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release mug",
+        "start_frame": 270,
+        "end_frame": 271,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Move mug",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place mug",
+        "start_frame": 300,
+        "end_frame": 315,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Release mug",
+        "start_frame": 315,
+        "end_frame": 331,
+        "duration_seconds": 0.53
+    }
+]

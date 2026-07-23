@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach black scanner and small blue box",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp black scanner and small blue box",
+        "start_frame": 27,
+        "end_frame": 48,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up black scanner and small blue box",
+        "start_frame": 48,
+        "end_frame": 69,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position small blue box to align with black scanner",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner to align with small blue box",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch small blue box with black scanner for scanning",
+        "start_frame": 111,
+        "end_frame": 132,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner and small blue box apart",
+        "start_frame": 132,
+        "end_frame": 172,
+        "duration_seconds": 1.33
+    }
+]

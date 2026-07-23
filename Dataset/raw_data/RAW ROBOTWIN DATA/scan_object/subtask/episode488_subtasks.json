@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area with left arm and green carton with right arm",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp and pick up black scanner with blue scanning area with left arm and green carton with right arm",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area with left arm and green carton with right arm for scanning",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Touch green carton with black scanner with blue scanning area",
+        "start_frame": 135,
+        "end_frame": 174,
+        "duration_seconds": 1.3
+    }
+]

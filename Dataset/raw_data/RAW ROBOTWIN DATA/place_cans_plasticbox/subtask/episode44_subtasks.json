@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the left cylindrical can (located left of the plastic box) and the right cylindrical can (located right of the plastic box)",
+        "start_frame": 30,
+        "end_frame": 96,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the left cylindrical can and the right cylindrical can",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the left cylindrical can towards the plastic box",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the left cylindrical can into the plastic box",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the right cylindrical can towards the plastic box",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the right cylindrical can into the plastic box",
+        "start_frame": 210,
+        "end_frame": 287,
+        "duration_seconds": 0.5
+    }
+]

@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach red box",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp red box",
+        "start_frame": 15,
+        "end_frame": 36,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 15,
+        "end_frame": 36,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up red box",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black scanner",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red box",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Touch red box",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red box",
+        "start_frame": 144,
+        "end_frame": 174,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Move/Position black scanner",
+        "start_frame": 144,
+        "end_frame": 175,
+        "duration_seconds": 1.03
+    }
+]

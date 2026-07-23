@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the large green block",
+        "start_frame": 0,
+        "end_frame": 153,
+        "duration_seconds": 5.1
+    },
+    {
+        "subtask": "Grasp the large green block",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the large green block",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the large green block to the left end",
+        "start_frame": 225,
+        "end_frame": 285,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the large green block on the left end",
+        "start_frame": 285,
+        "end_frame": 324,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach the medium grey block",
+        "start_frame": 324,
+        "end_frame": 357,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the medium grey block",
+        "start_frame": 357,
+        "end_frame": 381,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the medium grey block",
+        "start_frame": 381,
+        "end_frame": 420,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position the medium grey block to the middle position",
+        "start_frame": 420,
+        "end_frame": 462,
+        "duration_seconds": 1.4
+    }
+]

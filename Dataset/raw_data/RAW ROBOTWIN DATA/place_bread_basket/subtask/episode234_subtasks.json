@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach sandwich in the basket",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp sandwich from the basket",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up sandwich from the basket",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position sandwich away from the basket",
+        "start_frame": 120,
+        "end_frame": 163,
+        "duration_seconds": 1.43
+    }
+]

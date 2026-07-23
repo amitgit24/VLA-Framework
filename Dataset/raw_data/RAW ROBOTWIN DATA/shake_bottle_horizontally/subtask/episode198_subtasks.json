@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the bottle",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the bottle",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the bottle",
+        "start_frame": 96,
+        "end_frame": 138,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Change the position of the bottle",
+        "start_frame": 138,
+        "end_frame": 183,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the bottle",
+        "start_frame": 183,
+        "end_frame": 234,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the bottle",
+        "start_frame": 234,
+        "end_frame": 275,
+        "duration_seconds": 1.36
+    }
+]

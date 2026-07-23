@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the red/black soda bottle.",
+        "start_frame": 0,
+        "end_frame": 26,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Pick up the red/black soda bottle.",
+        "start_frame": 26,
+        "end_frame": 75,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Move/Position the red/black soda bottle towards the dustbin.",
+        "start_frame": 75,
+        "end_frame": 122,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the red/black soda bottle into the dustbin.",
+        "start_frame": 122,
+        "end_frame": 159,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the yellow striped bottle.",
+        "start_frame": 159,
+        "end_frame": 201,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the yellow striped bottle.",
+        "start_frame": 201,
+        "end_frame": 239,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Move/Position the yellow striped bottle towards the dustbin.",
+        "start_frame": 239,
+        "end_frame": 266,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the yellow striped bottle into the dustbin.",
+        "start_frame": 266,
+        "end_frame": 300,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach the blue/white spotted bottle.",
+        "start_frame": 300,
+        "end_frame": 354,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Pick up the blue/white spotted bottle.",
+        "start_frame": 354,
+        "end_frame": 395,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position the blue/white spotted bottle towards the dustbin.",
+        "start_frame": 395,
+        "end_frame": 450,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Place the blue/white spotted bottle into the dustbin.",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach (retract arm).",
+        "start_frame": 480,
+        "end_frame": 527,
+        "duration_seconds": 1.53
+    }
+]

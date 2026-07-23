@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position blue block",
+        "start_frame": 60,
+        "end_frame": 144,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place blue block",
+        "start_frame": 144,
+        "end_frame": 153,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Approach green block",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green block",
+        "start_frame": 210,
+        "end_frame": 285,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 315,
+        "end_frame": 354,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp blue block",
+        "start_frame": 354,
+        "end_frame": 369,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position blue block",
+        "start_frame": 369,
+        "end_frame": 414,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place blue block",
+        "start_frame": 414,
+        "end_frame": 460,
+        "duration_seconds": 1.53
+    }
+]

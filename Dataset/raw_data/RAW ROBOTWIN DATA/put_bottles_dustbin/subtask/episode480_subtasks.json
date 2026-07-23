@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the clear bottle located on the left side of the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the clear bottle.",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the clear bottle towards the dustbin.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the clear bottle into the dustbin.",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the yellow bottle located on the right side of the table.",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the yellow bottle.",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the yellow bottle towards the dustbin.",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the yellow bottle into the dustbin.",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle located near the center of the table.",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle.",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle towards the dustbin.",
+        "start_frame": 540,
+        "end_frame": 660,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle into the dustbin.",
+        "start_frame": 660,
+        "end_frame": 713,
+        "duration_seconds": 1.77
+    }
+]

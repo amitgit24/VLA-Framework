@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach (Left robot arm approaches the Left shoe on the table, and Right robot arm approaches the Right shoe on the table)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Left shoe from its initial position on the table, and Right shoe from its initial position on the table)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Left shoe towards the cardboard shoe box, and Right shoe slightly lifted)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (Left shoe into the cardboard shoe box)",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change (Left shoe orientation to point leftward inside the cardboard shoe box)",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Left robot arm away from the cardboard shoe box, and Right shoe towards the cardboard shoe box)",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (Right shoe into the cardboard shoe box)",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change (Right shoe orientation to point leftward inside the cardboard shoe box, next to the left shoe)",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Right robot arm away from the cardboard shoe box)",
+        "start_frame": 180,
+        "end_frame": 216,
+        "duration_seconds": 1.2
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Red Block using Left Arm",
+        "start_frame": 0,
+        "end_frame": 3,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp Red Block using Left Arm",
+        "start_frame": 3,
+        "end_frame": 5,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position Red Block for handover (Target: Right Arm)",
+        "start_frame": 5,
+        "end_frame": 8,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Approach Red Block using Right Arm",
+        "start_frame": 8,
+        "end_frame": 11,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp Red Block using Right Arm",
+        "start_frame": 11,
+        "end_frame": 12,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Place Red Block (Left Arm releases to Right Arm)",
+        "start_frame": 12,
+        "end_frame": 15,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position Red Block to Blue Pad",
+        "start_frame": 15,
+        "end_frame": 24,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place Red Block onto Blue Pad",
+        "start_frame": 24,
+        "end_frame": 27,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Right Arm away from objects",
+        "start_frame": 27,
+        "end_frame": 30,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Robot Idle",
+        "start_frame": 30,
+        "end_frame": 281,
+        "duration_seconds": 8.37
+    }
+]

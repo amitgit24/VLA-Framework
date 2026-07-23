@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Cola bottle",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Cola bottle",
+        "start_frame": 27,
+        "end_frame": 57,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Cola bottle",
+        "start_frame": 57,
+        "end_frame": 84,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position Cola bottle",
+        "start_frame": 84,
+        "end_frame": 144,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Cola bottle",
+        "start_frame": 144,
+        "end_frame": 165,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Blue/White bottle",
+        "start_frame": 165,
+        "end_frame": 228,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp Blue/White bottle",
+        "start_frame": 228,
+        "end_frame": 264,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up Blue/White bottle",
+        "start_frame": 264,
+        "end_frame": 294,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Blue/White bottle",
+        "start_frame": 294,
+        "end_frame": 354,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Blue/White bottle",
+        "start_frame": 354,
+        "end_frame": 375,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach Yellow item",
+        "start_frame": 375,
+        "end_frame": 506,
+        "duration_seconds": 4.4
+    },
+    {
+        "subtask": "Grasp Yellow item",
+        "start_frame": 506,
+        "end_frame": 537,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Yellow item",
+        "start_frame": 537,
+        "end_frame": 567,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow item",
+        "start_frame": 567,
+        "end_frame": 627,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Yellow item",
+        "start_frame": 627,
+        "end_frame": 670,
+        "duration_seconds": 1.43
+    }
+]

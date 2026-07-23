@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the wooden block, whose initial position on the grid is important.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the wooden block, whose position is crucial for successful grasping.",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up the wooden block.",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the wooden block to a new location.",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place the wooden block, with its final position on the grid being important.",
+        "start_frame": 120,
+        "end_frame": 164,
+        "duration_seconds": 1.47
+    }
+]

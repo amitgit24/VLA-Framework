@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach green block",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp green block",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 51,
+        "end_frame": 60,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position green block",
+        "start_frame": 60,
+        "end_frame": 147,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 147,
+        "end_frame": 159,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 159,
+        "end_frame": 330,
+        "duration_seconds": 5.7
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 345,
+        "end_frame": 354,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position pink block",
+        "start_frame": 354,
+        "end_frame": 426,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Place pink block",
+        "start_frame": 426,
+        "end_frame": 441,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position robot arm away",
+        "start_frame": 441,
+        "end_frame": 465,
+        "duration_seconds": 0.8
+    }
+]

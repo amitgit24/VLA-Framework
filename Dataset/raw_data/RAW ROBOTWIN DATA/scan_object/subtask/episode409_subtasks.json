@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Scanner: Robot's left arm moves towards the black scanner on the left side of the table.",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Scanner: Robot's left arm grasps the black scanner.",
+        "start_frame": 39,
+        "end_frame": 48,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Scanner: Robot's left arm lifts the black scanner from its initial position on the table.",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach Blue Box: Robot's right arm moves towards the blue box in the middle of the table.",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp Blue Box: Robot's right arm grasps the blue box.",
+        "start_frame": 69,
+        "end_frame": 78,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up Blue Box: Robot's right arm lifts the blue box from its initial position on the table.",
+        "start_frame": 78,
+        "end_frame": 90,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Blue Box: Robot's right arm carries the blue box to a target area under the scanner held by the left arm for scanning.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch Blue Box: Robot's left arm moves the scanner to touch and scan the blue box held by the right arm.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Scanner: Robot's left arm carries the scanner away from the scanned blue box.",
+        "start_frame": 120,
+        "end_frame": 132,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place Blue Box: Robot's right arm lowers and releases the blue box onto the table.",
+        "start_frame": 132,
+        "end_frame": 150,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Scanner: Robot's left arm retracts the scanner out of the work area.",
+        "start_frame": 150,
+        "end_frame": 168,
+        "duration_seconds": 0.6
+    }
+]

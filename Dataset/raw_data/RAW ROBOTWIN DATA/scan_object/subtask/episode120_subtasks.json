@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach black scanner: The robot's left arm moves towards the black scanner from its initial position on the table.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Grasp black scanner: The robot's left arm grasps and slightly lifts the black scanner from its initial position.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach yellow cube: The robot's right arm moves towards the yellow cube from its initial position on the table.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp yellow cube: The robot's right arm grasps and slightly lifts the yellow cube from its initial position.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position black scanner to scan yellow cube: The robot moves the black scanner (held by the left arm) towards the yellow cube (held by the right arm) to position it for scanning. The relative position of the scanner to the cube is important for the scanning operation.",
+        "start_frame": 1,
+        "end_frame": 170,
+        "duration_seconds": 5.62
+    }
+]

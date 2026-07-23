@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the toy car",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Pick up the toy car",
+        "start_frame": 66,
+        "end_frame": 102,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the toy car to the basket",
+        "start_frame": 102,
+        "end_frame": 156,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the toy car in the basket",
+        "start_frame": 156,
+        "end_frame": 242,
+        "duration_seconds": 2.86
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer of the light wood cabinet.",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer.",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change the position of the drawer by pulling it open.",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the packet of chips on the table to the right.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the packet of chips.",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the packet of chips into the open drawer.",
+        "start_frame": 228,
+        "end_frame": 255,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the packet of chips inside the drawer.",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    }
+]

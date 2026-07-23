@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach, inspect, and retract from the left bowl",
+        "start_frame": 0,
+        "end_frame": 150,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Approach and grasp the top right bowl",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up and place the top right bowl onto the bottom right bowl",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Reposition arm, approach, and grasp the resulting stack of two bowls",
+        "start_frame": 300,
+        "end_frame": 420,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Pick up and move the stack of two bowls towards the center target (left bowl)",
+        "start_frame": 420,
+        "end_frame": 456,
+        "duration_seconds": 1.2
+    }
+]

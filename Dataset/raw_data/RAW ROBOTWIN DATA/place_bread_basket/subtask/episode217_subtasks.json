@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach toast",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up toast",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position toast to container",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place toast into container",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach away from container",
+        "start_frame": 102,
+        "end_frame": 162,
+        "duration_seconds": 2.0
+    }
+]

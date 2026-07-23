@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the rectangular plastic payment-sign located centrally.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position and change the orientation of the rectangular plastic payment-sign, rotating it so the QR code faces the robot.",
+        "start_frame": 45,
+        "end_frame": 105,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the rectangular plastic payment-sign in the standing position, ensuring the QR code remains facing the robot.",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    }
+]

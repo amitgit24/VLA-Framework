@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the can",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the can",
+        "start_frame": 63,
+        "end_frame": 105,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move the can to the basket",
+        "start_frame": 105,
+        "end_frame": 129,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the can in the basket",
+        "start_frame": 129,
+        "end_frame": 162,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the basket",
+        "start_frame": 162,
+        "end_frame": 189,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the basket",
+        "start_frame": 189,
+        "end_frame": 252,
+        "duration_seconds": 2.1
+    }
+]

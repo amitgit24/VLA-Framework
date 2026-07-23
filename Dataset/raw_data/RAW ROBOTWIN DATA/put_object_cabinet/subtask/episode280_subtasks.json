@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach drawer handle of the light wood cabinet",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp drawer handle of the light wood cabinet",
+        "start_frame": 42,
+        "end_frame": 60,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "change drawer position (open) of the light wood cabinet",
+        "start_frame": 60,
+        "end_frame": 162,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Approach Starbucks box",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp Starbucks box",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Starbucks box",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Starbucks box into the opened drawer of the light wood cabinet",
+        "start_frame": 228,
+        "end_frame": 252,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Starbucks box into the drawer of the light wood cabinet",
+        "start_frame": 252,
+        "end_frame": 273,
+        "duration_seconds": 0.7
+    }
+]

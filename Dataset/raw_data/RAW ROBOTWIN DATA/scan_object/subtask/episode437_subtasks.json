@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner and yellow box: The robot's left arm approaches the black scanner located in the lower-middle left, and its right arm approaches the yellow box located in the lower right.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner and yellow box: The robot's left arm grasps the black scanner, and its right arm grasps the yellow box.",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up black scanner and yellow box: The robot's left arm lifts the black scanner, and its right arm lifts the yellow box from the table.",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position yellow box and black scanner for scanning: The robot's right arm moves the yellow box towards the black scanner, and its left arm moves the black scanner towards the yellow box, positioning them for the scanning action.",
+        "start_frame": 75,
+        "end_frame": 114,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Touch yellow box with black scanner: The black scanner, held by the left arm, touches the yellow box, held by the right arm, simulating a scan.",
+        "start_frame": 114,
+        "end_frame": 135,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position yellow box and black scanner apart: The robot's right arm moves the yellow box away from the black scanner, and its left arm moves the black scanner away from the yellow box, separating them after the scan.",
+        "start_frame": 135,
+        "end_frame": 169,
+        "duration_seconds": 1.13
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach both toasts",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp both toasts",
+        "start_frame": 39,
+        "end_frame": 49,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up both toasts",
+        "start_frame": 49,
+        "end_frame": 79,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the left toast towards the basket",
+        "start_frame": 79,
+        "end_frame": 120,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the left toast into the basket",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position the right toast towards the basket",
+        "start_frame": 159,
+        "end_frame": 199,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place the right toast into the basket",
+        "start_frame": 199,
+        "end_frame": 232,
+        "duration_seconds": 1.07
+    }
+]

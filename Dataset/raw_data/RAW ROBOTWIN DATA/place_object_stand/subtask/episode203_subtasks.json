@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the toy car from the right side of the table.",
+        "start_frame": 27,
+        "end_frame": 60,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the toy car.",
+        "start_frame": 60,
+        "end_frame": 66,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up the toy car from the table.",
+        "start_frame": 66,
+        "end_frame": 75,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the toy car to above the black stand.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the toy car onto the black stand. The position on the black stand is important.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (move away) from the black stand.",
+        "start_frame": 120,
+        "end_frame": 139,
+        "duration_seconds": 0.63
+    }
+]

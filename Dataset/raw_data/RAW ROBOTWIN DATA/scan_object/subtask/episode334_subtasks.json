@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area and tea box",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area and tea box",
+        "start_frame": 18,
+        "end_frame": 36,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area and tea box",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position tea box towards black scanner with blue scanning area",
+        "start_frame": 54,
+        "end_frame": 87,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Touch tea box with black scanner with blue scanning area",
+        "start_frame": 87,
+        "end_frame": 117,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position tea box away from black scanner with blue scanning area",
+        "start_frame": 117,
+        "end_frame": 166,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach bottom drawer",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp bottom drawer handle",
+        "start_frame": 96,
+        "end_frame": 111,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change bottom drawer position (open)",
+        "start_frame": 111,
+        "end_frame": 165,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position object into bottom drawer",
+        "start_frame": 165,
+        "end_frame": 234,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place object in bottom drawer",
+        "start_frame": 234,
+        "end_frame": 285,
+        "duration_seconds": 1.7
+    }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the black scanner with blue scanning area",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the black scanner with blue scanning area",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the green rectangle object",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the green rectangle object",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the green rectangle object",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area towards the green rectangle object",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch the green rectangle object with the black scanner with blue scanning area (scanning action)",
+        "start_frame": 150,
+        "end_frame": 165,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area away from the green rectangle object",
+        "start_frame": 165,
+        "end_frame": 183,
+        "duration_seconds": 0.6
+    }
+]

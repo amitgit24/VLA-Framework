@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach: Robot arm approaches the sandwich on the left.",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp: Robot grasps the sandwich on the left.",
+        "start_frame": 21,
+        "end_frame": 42,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up: Robot picks up the sandwich on the left.",
+        "start_frame": 42,
+        "end_frame": 63,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Robot moves the sandwich on the left towards the bowl. The position (into the bowl) is important.",
+        "start_frame": 63,
+        "end_frame": 88,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place: Robot places the sandwich on the left into the bowl.",
+        "start_frame": 88,
+        "end_frame": 105,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach: Robot arm approaches the sandwich on the right.",
+        "start_frame": 105,
+        "end_frame": 136,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp: Robot grasps the sandwich on the right.",
+        "start_frame": 136,
+        "end_frame": 154,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up: Robot picks up the sandwich on the right.",
+        "start_frame": 154,
+        "end_frame": 172,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position: Robot moves the sandwich on the right towards the bowl. The position (on top of the first sandwich in the bowl) is important.",
+        "start_frame": 172,
+        "end_frame": 190,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place: Robot places the sandwich on the right on top of the first sandwich in the bowl.",
+        "start_frame": 190,
+        "end_frame": 210,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach: Robot arm retracts from the bowl.",
+        "start_frame": 210,
+        "end_frame": 226,
+        "duration_seconds": 0.5
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the cylindrical bottle (orange cap)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the cylindrical bottle (orange cap)",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the cylindrical bottle (orange cap)",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the cylindrical bottle (orange cap) to the blue pad",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the cylindrical bottle (orange cap) onto the blue pad",
+        "start_frame": 135,
+        "end_frame": 157,
+        "duration_seconds": 0.73
+    }
+]

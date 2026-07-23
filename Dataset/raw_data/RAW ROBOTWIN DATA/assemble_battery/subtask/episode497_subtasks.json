@@ -1,0 +1,170 @@
+[
+    {
+        "subtask": "Left arm approaches the yellow cylindrical cell at its initial leftmost position.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm grasps the yellow cylindrical cell (leftmost).",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left arm moves and positions the yellow cylindrical cell (leftmost) to the black case.",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places the yellow cylindrical cell (leftmost) on the black case.",
+        "start_frame": 69,
+        "end_frame": 80,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Left arm approaches the yellow cylindrical cell at its initial left-middle position.",
+        "start_frame": 80,
+        "end_frame": 120,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Left arm grasps the yellow cylindrical cell (left-middle).",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left arm moves and positions the yellow cylindrical cell (left-middle) to the black case.",
+        "start_frame": 129,
+        "end_frame": 159,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places the yellow cylindrical cell (left-middle) on the black case.",
+        "start_frame": 159,
+        "end_frame": 170,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Left arm approaches the yellow cylindrical cell at its initial left-back position.",
+        "start_frame": 170,
+        "end_frame": 200,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm grasps the yellow cylindrical cell (left-back).",
+        "start_frame": 200,
+        "end_frame": 210,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Left arm moves and positions the yellow cylindrical cell (left-back) to the black case.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm places the yellow cylindrical cell (left-back) on the black case.",
+        "start_frame": 240,
+        "end_frame": 249,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm approaches the yellow cylindrical cell at its initial rightmost position.",
+        "start_frame": 249,
+        "end_frame": 300,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Right arm grasps the yellow cylindrical cell (rightmost).",
+        "start_frame": 300,
+        "end_frame": 309,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm moves and positions the yellow cylindrical cell (rightmost) to the black case.",
+        "start_frame": 309,
+        "end_frame": 339,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places the yellow cylindrical cell (rightmost) on the black case.",
+        "start_frame": 339,
+        "end_frame": 350,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Right arm approaches the yellow cylindrical cell at its initial right-middle position.",
+        "start_frame": 350,
+        "end_frame": 390,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Right arm grasps the yellow cylindrical cell (right-middle).",
+        "start_frame": 390,
+        "end_frame": 399,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm moves and positions the yellow cylindrical cell (right-middle) to the black case.",
+        "start_frame": 399,
+        "end_frame": 429,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places the yellow cylindrical cell (right-middle) on the black case.",
+        "start_frame": 429,
+        "end_frame": 440,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Right arm approaches the yellow cylindrical cell at its initial right-back position.",
+        "start_frame": 440,
+        "end_frame": 480,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Right arm grasps the yellow cylindrical cell (right-back).",
+        "start_frame": 480,
+        "end_frame": 489,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Right arm moves and positions the yellow cylindrical cell (right-back) to the black case.",
+        "start_frame": 489,
+        "end_frame": 519,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places the yellow cylindrical cell (right-back) on the black case.",
+        "start_frame": 519,
+        "end_frame": 530,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Left arm approaches the black case-top at its initial position in front of the black case.",
+        "start_frame": 530,
+        "end_frame": 579,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Left arm grasps the black case-top.",
+        "start_frame": 579,
+        "end_frame": 600,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Left arm moves and positions the black case-top over the black case assembly.",
+        "start_frame": 600,
+        "end_frame": 660,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Left arm places the black case-top on the black case assembly.",
+        "start_frame": 660,
+        "end_frame": 1052,
+        "duration_seconds": 0.33
+    }
+]

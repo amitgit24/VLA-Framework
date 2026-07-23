@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the object (red box) and the black scanner with blue scanning area",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the object (red box) and the black scanner with blue scanning area",
+        "start_frame": 27,
+        "end_frame": 60,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the object (red box) and the black scanner with blue scanning area into scanning position (relative positions of objects are important)",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch the object (red box) with the black scanner with blue scanning area (scanning action, physical contact/proximity is important)",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area away from the object (red box)",
+        "start_frame": 135,
+        "end_frame": 167,
+        "duration_seconds": 1.07
+    }
+]

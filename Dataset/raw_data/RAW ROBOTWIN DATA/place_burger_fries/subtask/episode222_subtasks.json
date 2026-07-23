@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Eraser/Small box and Golden fries in red carton box simultaneously. Grasp Eraser/Small box and Golden fries in red carton box simultaneously. Pick up Eraser/Small box and Golden fries in red carton box simultaneously.",
+        "start_frame": 0,
+        "end_frame": 6,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position Eraser/Small box to the Tray. Place Eraser/Small box on the Tray.",
+        "start_frame": 6,
+        "end_frame": 12,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box next to the Eraser/Small box on the Tray.",
+        "start_frame": 12,
+        "end_frame": 21,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place Golden fries in red carton box on the Tray.",
+        "start_frame": 21,
+        "end_frame": 241,
+        "duration_seconds": 0.2
+    }
+]

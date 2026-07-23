@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the white bottle",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move the white bottle to the left",
+        "start_frame": 72,
+        "end_frame": 111,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up the compact rectangular phone",
+        "start_frame": 111,
+        "end_frame": 189,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place the phone onto the light brown phone-stand",
+        "start_frame": 189,
+        "end_frame": 244,
+        "duration_seconds": 1.8
+    }
+]

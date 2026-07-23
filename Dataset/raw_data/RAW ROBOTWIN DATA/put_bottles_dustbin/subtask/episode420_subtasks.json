@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the Red-capped bottle",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the Red-capped bottle",
+        "start_frame": 21,
+        "end_frame": 38,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Pick up the Red-capped bottle",
+        "start_frame": 38,
+        "end_frame": 48,
+        "duration_seconds": 0.36
+    },
+    {
+        "subtask": "Move/Position the Red-capped bottle towards the dustbin",
+        "start_frame": 48,
+        "end_frame": 120,
+        "duration_seconds": 2.37
+    },
+    {
+        "subtask": "Place the Red-capped bottle in the dustbin",
+        "start_frame": 120,
+        "end_frame": 240,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach the Blue/White bottle",
+        "start_frame": 240,
+        "end_frame": 303,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Grasp the Blue/White bottle",
+        "start_frame": 303,
+        "end_frame": 360,
+        "duration_seconds": 1.87
+    },
+    {
+        "subtask": "Pick up the Blue/White bottle",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Blue/White bottle towards the dustbin",
+        "start_frame": 390,
+        "end_frame": 450,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the Blue/White bottle in the dustbin",
+        "start_frame": 450,
+        "end_frame": 529,
+        "duration_seconds": 2.63
+    }
+]

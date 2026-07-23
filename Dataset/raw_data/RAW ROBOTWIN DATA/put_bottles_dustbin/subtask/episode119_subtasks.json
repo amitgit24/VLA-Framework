@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Red-capped soda bottle",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp Red-capped soda bottle",
+        "start_frame": 9,
+        "end_frame": 39,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up and Move/Position Red-capped soda bottle toward dustbin",
+        "start_frame": 39,
+        "end_frame": 150,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Approach Yellow striped bottle",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Yellow striped bottle",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up and Move/Position Yellow striped bottle toward dustbin",
+        "start_frame": 300,
+        "end_frame": 420,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach White/Blue patterned bottle",
+        "start_frame": 420,
+        "end_frame": 540,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp White/Blue patterned bottle",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up and Move/Position White/Blue patterned bottle toward dustbin",
+        "start_frame": 600,
+        "end_frame": 665,
+        "duration_seconds": 2.17
+    }
+]

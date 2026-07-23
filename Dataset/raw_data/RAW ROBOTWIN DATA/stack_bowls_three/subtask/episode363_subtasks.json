@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Bowl (Top Left)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp Bowl (Top Left)",
+        "start_frame": 39,
+        "end_frame": 65,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position Bowl (Top Left) over Bowl (Bottom Left)",
+        "start_frame": 65,
+        "end_frame": 126,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Place Bowl (Top Left) onto Bowl (Bottom Left)",
+        "start_frame": 126,
+        "end_frame": 183,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach Stacked Bowls (Bottom Left)",
+        "start_frame": 183,
+        "end_frame": 243,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Bowl (Bottom Left) carrying the upper Bowl (Top Left)",
+        "start_frame": 243,
+        "end_frame": 275,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position Stack towards final stacking location (Bowl Center Right)",
+        "start_frame": 275,
+        "end_frame": 383,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Place Stacked Bowls onto Bowl (Center Right) at the center of the table",
+        "start_frame": 383,
+        "end_frame": 429,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Move/Position Gripper Away",
+        "start_frame": 429,
+        "end_frame": 457,
+        "duration_seconds": 0.9
+    }
+]

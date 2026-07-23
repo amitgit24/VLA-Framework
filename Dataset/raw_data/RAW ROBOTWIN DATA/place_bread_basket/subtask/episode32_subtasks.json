@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach left hot dog bun with left arm and right hot dog bun with right arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp left hot dog bun with left arm and right hot dog bun with right arm",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up left hot dog bun with left arm and right hot dog bun with right arm",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left hot dog bun towards the plate with left arm, Right arm holds right hot dog bun",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place left hot dog bun onto the plate with left arm, Right arm holds right hot dog bun",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left arm away from the plate, Right arm repositions right hot dog bun",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right hot dog bun towards the plate with right arm",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right hot dog bun onto the plate with right arm",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position right arm away from the plate",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Soda Bottle",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up Soda Bottle",
+        "start_frame": 9,
+        "end_frame": 24,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Soda Bottle",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Soda Bottle into dustbin",
+        "start_frame": 39,
+        "end_frame": 50,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 50,
+        "end_frame": 75,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Yellow Bottle into dustbin",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Water Bottle",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Water Bottle",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Water Bottle",
+        "start_frame": 195,
+        "end_frame": 240,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Water Bottle into dustbin",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm towards Dustbin Lid",
+        "start_frame": 270,
+        "end_frame": 315,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Dustbin Lid",
+        "start_frame": 315,
+        "end_frame": 345,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change (Close Dustbin Lid)",
+        "start_frame": 345,
+        "end_frame": 375,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm to resting position",
+        "start_frame": 375,
+        "end_frame": 525,
+        "duration_seconds": 5.0
+    }
+]

@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Speckled Bottle",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp Speckled Bottle",
+        "start_frame": 9,
+        "end_frame": 39,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Speckled Bottle towards dustbin",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Speckled Bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Dark Brown Bottle",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Dark Brown Bottle",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Dark Brown Bottle towards dustbin",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Dark Brown Bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow Mesh Bottle",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Yellow Mesh Bottle",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Mesh Bottle towards dustbin",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Yellow Mesh Bottle",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Dustbin Lid mechanism",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch Dustbin Lid mechanism",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change Dustbin Lid position",
+        "start_frame": 435,
+        "end_frame": 480,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Retract arm",
+        "start_frame": 480,
+        "end_frame": 520,
+        "duration_seconds": 1.33
+    }
+]

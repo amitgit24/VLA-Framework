@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the brown rectangular object to clear the stacking area",
+        "start_frame": 0,
+        "end_frame": 119,
+        "duration_seconds": 3.97
+    },
+    {
+        "subtask": "Grasp the brown rectangular object",
+        "start_frame": 119,
+        "end_frame": 137,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the brown rectangular object away from the center stacking position",
+        "start_frame": 137,
+        "end_frame": 168,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place the brown rectangular object on the table",
+        "start_frame": 168,
+        "end_frame": 180,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach the bowl on the left side (Bowl A)",
+        "start_frame": 180,
+        "end_frame": 219,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up Bowl A",
+        "start_frame": 219,
+        "end_frame": 240,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position Bowl A towards the center stacking position",
+        "start_frame": 240,
+        "end_frame": 282,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place Bowl A at the center position to form the stack base",
+        "start_frame": 282,
+        "end_frame": 333,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Approach the top bowl (Bowl C) of the stack on the right side",
+        "start_frame": 333,
+        "end_frame": 377,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Pick up Bowl C",
+        "start_frame": 377,
+        "end_frame": 392,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl C towards the center stack (Bowl A)",
+        "start_frame": 392,
+        "end_frame": 426,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place Bowl C onto Bowl A at the center stacking position",
+        "start_frame": 426,
+        "end_frame": 453,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Approach the remaining bowl (Bowl B) on the right side to continue stacking",
+        "start_frame": 453,
+        "end_frame": 490,
+        "duration_seconds": 1.23
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Move/Position bread slice",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place bread slice into cup",
+        "start_frame": 66,
+        "end_frame": 135,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move/Position cracker",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place cracker onto bread slice in cup",
+        "start_frame": 165,
+        "end_frame": 231,
+        "duration_seconds": 2.2
+    }
+]

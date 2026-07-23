@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach clear bottle (left)",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Grasp clear bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position clear bottle (to dustbin)",
+        "start_frame": 3,
+        "end_frame": 8,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Place clear bottle (into dustbin)",
+        "start_frame": 8,
+        "end_frame": 9,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach dark bottle (center)",
+        "start_frame": 9,
+        "end_frame": 12,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Grasp dark bottle",
+        "start_frame": 12,
+        "end_frame": 14,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position dark bottle (to dustbin)",
+        "start_frame": 14,
+        "end_frame": 18,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Place dark bottle (into dustbin)",
+        "start_frame": 18,
+        "end_frame": 20,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach yellow bottle (right)",
+        "start_frame": 20,
+        "end_frame": 27,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 27,
+        "end_frame": 29,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position yellow bottle (to dustbin)",
+        "start_frame": 29,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place yellow bottle (into dustbin)",
+        "start_frame": 39,
+        "end_frame": 40,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach dustbin lid",
+        "start_frame": 39,
+        "end_frame": 80,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp dustbin lid",
+        "start_frame": 80,
+        "end_frame": 120,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "change dustbin lid position (closing the lid)",
+        "start_frame": 120,
+        "end_frame": 201,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Move/Position (robot retreats)",
+        "start_frame": 201,
+        "end_frame": 523,
+        "duration_seconds": 10.73
+    }
+]

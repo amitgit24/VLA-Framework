@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the smooth ceramic mug with the left arm",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the smooth ceramic mug with the left arm",
+        "start_frame": 33,
+        "end_frame": 84,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "change the orientation of the mug to be upside down",
+        "start_frame": 84,
+        "end_frame": 159,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the inverted smooth ceramic mug on the table",
+        "start_frame": 159,
+        "end_frame": 219,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the inverted smooth ceramic mug with the right arm",
+        "start_frame": 219,
+        "end_frame": 249,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the inverted smooth ceramic mug with the right arm",
+        "start_frame": 249,
+        "end_frame": 291,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the smooth ceramic mug towards the metallic rack",
+        "start_frame": 291,
+        "end_frame": 332,
+        "duration_seconds": 1.36
+    }
+]

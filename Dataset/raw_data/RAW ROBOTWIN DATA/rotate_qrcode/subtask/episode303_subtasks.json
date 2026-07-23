@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the rectangular plastic payment-sign",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp the rectangular plastic payment-sign",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the rectangular plastic payment-sign",
+        "start_frame": 51,
+        "end_frame": 71,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "change the orientation of the rectangular plastic payment-sign so the qr-code faces forward",
+        "start_frame": 71,
+        "end_frame": 114,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Move/Position the rectangular plastic payment-sign to raise it to the required viewing height",
+        "start_frame": 114,
+        "end_frame": 158,
+        "duration_seconds": 1.47
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bowl C (rightmost bowl)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Bowl C",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl C towards Bowl B location",
+        "start_frame": 99,
+        "end_frame": 134,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place Bowl C next to Bowl B (repositioning base arrangement)",
+        "start_frame": 134,
+        "end_frame": 150,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach Bowl A (top left bowl)",
+        "start_frame": 150,
+        "end_frame": 194,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp Bowl A",
+        "start_frame": 194,
+        "end_frame": 204,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bowl A over Bowl B",
+        "start_frame": 204,
+        "end_frame": 266,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "Place Bowl A onto Bowl B",
+        "start_frame": 266,
+        "end_frame": 279,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Approach Bowl C (rightmost bowl now lower right)",
+        "start_frame": 279,
+        "end_frame": 369,
+        "duration_seconds": 2.97
+    },
+    {
+        "subtask": "Grasp Bowl C",
+        "start_frame": 369,
+        "end_frame": 384,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Bowl C over stacked bowls A/B",
+        "start_frame": 384,
+        "end_frame": 425,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place Bowl C onto Bowl A to complete the stack",
+        "start_frame": 425,
+        "end_frame": 456,
+        "duration_seconds": 1.03
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach red label bottle",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp red label bottle",
+        "start_frame": 33,
+        "end_frame": 63,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red label bottle towards disposal area",
+        "start_frame": 63,
+        "end_frame": 114,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move/Position red label bottle (disposal and return trip)",
+        "start_frame": 114,
+        "end_frame": 294,
+        "duration_seconds": 6.0
+    },
+    {
+        "subtask": "Approach Yellow cage bottle",
+        "start_frame": 294,
+        "end_frame": 336,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach Blue/White painted bottle",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Yellow cage bottle",
+        "start_frame": 360,
+        "end_frame": 384,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Yellow cage bottle",
+        "start_frame": 384,
+        "end_frame": 420,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp Blue/White painted bottle",
+        "start_frame": 420,
+        "end_frame": 444,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Blue/White painted bottle",
+        "start_frame": 444,
+        "end_frame": 538,
+        "duration_seconds": 3.13
+    }
+]

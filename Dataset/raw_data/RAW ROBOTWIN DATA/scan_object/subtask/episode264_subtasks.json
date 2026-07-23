@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach green box",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach scanner",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp green box",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp scanner",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up green box",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up scanner",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position green box towards scanner",
+        "start_frame": 54,
+        "end_frame": 81,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position scanner towards green box",
+        "start_frame": 54,
+        "end_frame": 81,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Touch green box with scanner",
+        "start_frame": 81,
+        "end_frame": 105,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position green box away from scanner",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner away from green box",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place green box",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position scanner",
+        "start_frame": 150,
+        "end_frame": 162,
+        "duration_seconds": 0.4
+    }
+]

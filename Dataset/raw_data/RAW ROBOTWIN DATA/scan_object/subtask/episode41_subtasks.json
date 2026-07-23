@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach blue box",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp blue box",
+        "start_frame": 27,
+        "end_frame": 48,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up blue box",
+        "start_frame": 48,
+        "end_frame": 60,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position blue box",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place blue box on remote control",
+        "start_frame": 90,
+        "end_frame": 163,
+        "duration_seconds": 2.43
+    }
+]

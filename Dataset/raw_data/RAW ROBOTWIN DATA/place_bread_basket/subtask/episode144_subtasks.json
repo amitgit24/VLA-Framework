@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach cracker and croissant",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp cracker and croissant",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cracker and croissant",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position cracker and croissant to the tray",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place cracker and croissant into the tray",
+        "start_frame": 150,
+        "end_frame": 228,
+        "duration_seconds": 2.0
+    }
+]

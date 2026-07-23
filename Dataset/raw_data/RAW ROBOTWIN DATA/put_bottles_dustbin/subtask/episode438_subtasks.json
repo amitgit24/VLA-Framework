@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Yellow Bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle (towards dustbin)",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Blue Bottle",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Blue Bottle",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Blue Bottle (towards dustbin, involving bimanual coordination for disposal)",
+        "start_frame": 240,
+        "end_frame": 360,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola Bottle (towards dustbin, involving bimanual coordination for disposal)",
+        "start_frame": 480,
+        "end_frame": 600,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach (Arms retracting to rest position)",
+        "start_frame": 600,
+        "end_frame": 660,
+        "duration_seconds": 2.0
+    }
+]

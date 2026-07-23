@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach drawer handle with right arm",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Grasp drawer handle with right arm",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "change drawer position (open) with right arm, drawer position is important",
+        "start_frame": 114,
+        "end_frame": 186,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move/Position Rubik's cube with left arm to open drawer, open drawer is the target area",
+        "start_frame": 186,
+        "end_frame": 216,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Rubik's cube in open drawer with left arm, position inside the drawer is important",
+        "start_frame": 216,
+        "end_frame": 278,
+        "duration_seconds": 2.07
+    }
+]

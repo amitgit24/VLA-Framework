@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach mouse",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp mouse",
+        "start_frame": 27,
+        "end_frame": 42,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position mouse to tray",
+        "start_frame": 42,
+        "end_frame": 66,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place mouse in tray",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position robot arm away",
+        "start_frame": 96,
+        "end_frame": 162,
+        "duration_seconds": 2.2
+    }
+]

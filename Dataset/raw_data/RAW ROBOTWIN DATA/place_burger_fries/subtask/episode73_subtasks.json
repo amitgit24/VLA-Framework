@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Yellow package (Hamburg) using the left arm",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Grasp Yellow package (Hamburg) using the left arm",
+        "start_frame": 21,
+        "end_frame": 39,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Yellow package (Hamburg) over the tray",
+        "start_frame": 39,
+        "end_frame": 62,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Place Yellow package (Hamburg) onto the tray",
+        "start_frame": 62,
+        "end_frame": 84,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Approach Red carton (Golden Fries) using the right arm",
+        "start_frame": 84,
+        "end_frame": 149,
+        "duration_seconds": 2.17
+    },
+    {
+        "subtask": "Grasp Red carton (Golden Fries) using the right arm",
+        "start_frame": 149,
+        "end_frame": 165,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Red carton (Golden Fries) over the tray, next to the Yellow package",
+        "start_frame": 165,
+        "end_frame": 207,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place Red carton (Golden Fries) onto the tray next to the Yellow package",
+        "start_frame": 207,
+        "end_frame": 246,
+        "duration_seconds": 1.3
+    }
+]

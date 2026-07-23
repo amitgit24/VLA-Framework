@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the laptop with the right arm.",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Touch the laptop screen with the gripper.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the edge of the laptop screen.",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "change the laptop's state by opening its screen.",
+        "start_frame": 120,
+        "end_frame": 222,
+        "duration_seconds": 3.4
+    }
+]

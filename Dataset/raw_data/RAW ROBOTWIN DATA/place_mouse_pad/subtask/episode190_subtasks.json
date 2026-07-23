@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the computer mouse located on the table.",
+        "start_frame": 0,
+        "end_frame": 3,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Grasp the computer mouse.",
+        "start_frame": 3,
+        "end_frame": 10,
+        "duration_seconds": 0.26
+    },
+    {
+        "subtask": "Pick up the computer mouse from the table.",
+        "start_frame": 10,
+        "end_frame": 18,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position the computer mouse towards the Cyan mat.",
+        "start_frame": 18,
+        "end_frame": 69,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Approach the target placement position (Cyan mat) while holding the computer mouse.",
+        "start_frame": 69,
+        "end_frame": 87,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the computer mouse onto the Cyan mat.",
+        "start_frame": 87,
+        "end_frame": 99,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the arm away from the placed computer mouse.",
+        "start_frame": 99,
+        "end_frame": 148,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the green box",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp the green box",
+        "start_frame": 18,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the green box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the green box for scanning",
+        "start_frame": 60,
+        "end_frame": 161,
+        "duration_seconds": 3.37
+    }
+]

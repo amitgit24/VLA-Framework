@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach yellow bottle",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 75,
+        "end_frame": 80,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Move/Position yellow bottle towards dustbin",
+        "start_frame": 80,
+        "end_frame": 120,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place yellow bottle in dustbin",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 210,
+        "end_frame": 219,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards dustbin",
+        "start_frame": 219,
+        "end_frame": 309,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin",
+        "start_frame": 309,
+        "end_frame": 330,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach textured bottle",
+        "start_frame": 330,
+        "end_frame": 429,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Grasp textured bottle",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position textured bottle towards dustbin",
+        "start_frame": 450,
+        "end_frame": 540,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place textured bottle in dustbin",
+        "start_frame": 540,
+        "end_frame": 549,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach dustbin lid",
+        "start_frame": 549,
+        "end_frame": 570,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp dustbin lid",
+        "start_frame": 570,
+        "end_frame": 594,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "change dustbin lid position (closing lid)",
+        "start_frame": 594,
+        "end_frame": 659,
+        "duration_seconds": 2.17
+    }
+]

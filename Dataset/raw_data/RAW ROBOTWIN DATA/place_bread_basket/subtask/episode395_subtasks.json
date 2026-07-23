@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach yellow object",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp yellow object",
+        "start_frame": 19,
+        "end_frame": 36,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up yellow object",
+        "start_frame": 36,
+        "end_frame": 60,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position yellow object to cup",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place yellow object into cup",
+        "start_frame": 96,
+        "end_frame": 161,
+        "duration_seconds": 0.73
+    }
+]

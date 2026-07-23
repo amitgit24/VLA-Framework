@@ -1,0 +1,152 @@
+[
+    {
+        "subtask": "Approach (Right Arm, 1st yellow cell)",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp (Right Arm, 1st yellow cell)",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Right Arm, 1st yellow cell)",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Right Arm, 1st yellow cell) to black case",
+        "start_frame": 105,
+        "end_frame": 147,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place (Right Arm, 1st yellow cell) into black case",
+        "start_frame": 147,
+        "end_frame": 255,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Approach (Left Arm, 2nd yellow cell)",
+        "start_frame": 255,
+        "end_frame": 330,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp (Left Arm, 2nd yellow cell)",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Left Arm, 2nd yellow cell)",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Left Arm, 2nd yellow cell) to black case",
+        "start_frame": 360,
+        "end_frame": 405,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Left Arm, 2nd yellow cell) into black case",
+        "start_frame": 405,
+        "end_frame": 495,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach (Right Arm, 3rd yellow cell)",
+        "start_frame": 495,
+        "end_frame": 525,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Right Arm, 3rd yellow cell)",
+        "start_frame": 525,
+        "end_frame": 540,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Right Arm, 3rd yellow cell)",
+        "start_frame": 540,
+        "end_frame": 555,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Right Arm, 3rd yellow cell) to black case",
+        "start_frame": 555,
+        "end_frame": 600,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Right Arm, 3rd yellow cell) into black case",
+        "start_frame": 600,
+        "end_frame": 705,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach (Left Arm, 4th yellow cell)",
+        "start_frame": 705,
+        "end_frame": 735,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Left Arm, 4th yellow cell)",
+        "start_frame": 735,
+        "end_frame": 750,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Left Arm, 4th yellow cell)",
+        "start_frame": 750,
+        "end_frame": 765,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Left Arm, 4th yellow cell) to black case",
+        "start_frame": 765,
+        "end_frame": 810,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Left Arm, 4th yellow cell) into black case",
+        "start_frame": 810,
+        "end_frame": 915,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach (Right Arm, 5th yellow cell)",
+        "start_frame": 915,
+        "end_frame": 945,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (Right Arm, 5th yellow cell)",
+        "start_frame": 945,
+        "end_frame": 960,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up (Right Arm, 5th yellow cell)",
+        "start_frame": 960,
+        "end_frame": 975,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Right Arm, 5th yellow cell) to black case",
+        "start_frame": 975,
+        "end_frame": 1020,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Right Arm, 5th yellow cell) into black case",
+        "start_frame": 1020,
+        "end_frame": 1058,
+        "duration_seconds": 1.27
+    }
+]

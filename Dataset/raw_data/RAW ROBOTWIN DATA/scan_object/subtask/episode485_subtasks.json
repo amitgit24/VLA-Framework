@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Tissues Box and black scanner with blue scanning area",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp Tissues Box and black scanner with blue scanning area",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Tissues Box and black scanner with blue scanning area for scanning",
+        "start_frame": 60,
+        "end_frame": 114,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Touch Tissues Box with black scanner with blue scanning area",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Tissues Box and black scanner with blue scanning area after scanning",
+        "start_frame": 144,
+        "end_frame": 164,
+        "duration_seconds": 0.67
+    }
+]

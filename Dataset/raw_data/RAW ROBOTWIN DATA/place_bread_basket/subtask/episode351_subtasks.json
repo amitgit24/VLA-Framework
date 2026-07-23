@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cracker",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp cracker",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up cracker",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position cracker to cup",
+        "start_frame": 75,
+        "end_frame": 124,
+        "duration_seconds": 1.66
+    },
+    {
+        "subtask": "Place cracker in cup",
+        "start_frame": 124,
+        "end_frame": 174,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position arm away from cup",
+        "start_frame": 174,
+        "end_frame": 239,
+        "duration_seconds": 2.13
+    }
+]

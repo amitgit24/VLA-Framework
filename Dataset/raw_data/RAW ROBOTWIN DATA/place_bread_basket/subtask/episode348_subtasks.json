@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Robot left arm approaches the bread on the left.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot right arm approaches the bread on the right.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot left arm grasps the bread on the left.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot right arm grasps the bread on the right.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot left arm picks up the bread on the left.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot right arm picks up the bread on the right.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot left arm moves and positions the bread towards the basket. The basket's position is important.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot right arm moves and positions the bread towards the red scoop. The red scoop's position is important.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot left arm places the bread into the basket. The basket's position is important.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot right arm places the bread next to the red scoop. The red scoop's position is important.",
+        "start_frame": 120,
+        "end_frame": 230,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the pink block",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the pink block",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the pink block to a temporary position on the left",
+        "start_frame": 122,
+        "end_frame": 177,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the pink block in the temporary position",
+        "start_frame": 177,
+        "end_frame": 207,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the purple block",
+        "start_frame": 207,
+        "end_frame": 255,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up the purple block",
+        "start_frame": 255,
+        "end_frame": 279,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move the purple block to the middle position",
+        "start_frame": 279,
+        "end_frame": 306,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the purple block in the middle position",
+        "start_frame": 306,
+        "end_frame": 339,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the yellow block",
+        "start_frame": 339,
+        "end_frame": 372,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the yellow block",
+        "start_frame": 372,
+        "end_frame": 399,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the yellow block to the left position",
+        "start_frame": 399,
+        "end_frame": 444,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the yellow block in the left position",
+        "start_frame": 444,
+        "end_frame": 477,
+        "duration_seconds": 1.1
+    }
+]

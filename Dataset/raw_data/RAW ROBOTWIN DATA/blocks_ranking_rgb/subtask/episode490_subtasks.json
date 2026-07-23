@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the blocks and change the positions of the red block and green block so they are side by side.",
+        "start_frame": 0,
+        "end_frame": 300,
+        "duration_seconds": 10.0
+    },
+    {
+        "subtask": "Approach the blue block and Pick up the blue block.",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the blue block to the right of the green block and Place it.",
+        "start_frame": 360,
+        "end_frame": 420,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the workspace.",
+        "start_frame": 420,
+        "end_frame": 453,
+        "duration_seconds": 1.1
+    }
+]

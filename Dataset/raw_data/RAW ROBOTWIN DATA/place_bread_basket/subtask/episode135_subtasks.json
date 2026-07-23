@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach toast: The robot arm moves towards the toast, which is on the table next to the empty container.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp toast: The robot grasps the toast from its initial position on the table.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up toast: The robot lifts the toast from the table.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position toast: The robot carries the toast to the target area, which is directly over the empty container.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place toast: The robot lowers and releases the toast into the container.",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach croissant: The robot arm moves towards the croissant, which is on the table next to the container (now containing the toast).",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp croissant: The robot grasps the croissant from its initial position on the table.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up croissant: The robot lifts the croissant from the table.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position croissant: The robot carries the croissant towards the target area, which is over the container. The video ends during this movement.",
+        "start_frame": 225,
+        "end_frame": 238,
+        "duration_seconds": 0.43
+    }
+]

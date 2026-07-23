@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach: Moving the left arm towards the left cylindrical can.",
+        "start_frame": 0,
+        "end_frame": 84,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp: Grasping the left cylindrical can.",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up: Lifting the left cylindrical can.",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position: Carrying the left cylindrical can to the plastic box (position of the plastic box is important as a target).",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Lowering and releasing the left cylindrical can into the plastic box (position within the plastic box is important).",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach: Moving the right arm towards the right cylindrical can (position of the right cylindrical can is important).",
+        "start_frame": 150,
+        "end_frame": 204,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp: Grasping the right cylindrical can.",
+        "start_frame": 204,
+        "end_frame": 216,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up: Lifting the right cylindrical can.",
+        "start_frame": 216,
+        "end_frame": 225,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position: Carrying the right cylindrical can to the plastic box (position of the plastic box is important as a target).",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Lowering and releasing the right cylindrical can into the plastic box, next to the first can (position within the plastic box relative to the first can is important).",
+        "start_frame": 255,
+        "end_frame": 289,
+        "duration_seconds": 1.13
+    }
+]

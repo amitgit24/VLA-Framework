@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red can with the left gripper and the brown can with the right gripper",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move and place the red can into the blue box",
+        "start_frame": 105,
+        "end_frame": 153,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move and place the brown can into the blue box",
+        "start_frame": 153,
+        "end_frame": 252,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Retract grippers from the box",
+        "start_frame": 252,
+        "end_frame": 287,
+        "duration_seconds": 1.16
+    }
+]

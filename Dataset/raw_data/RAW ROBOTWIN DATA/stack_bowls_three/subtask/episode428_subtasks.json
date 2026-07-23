@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the right bowl (Bowl 1)",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach the right bowl (Bowl 1)",
+        "start_frame": 0,
+        "end_frame": 87,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Pick up Bowl 1",
+        "start_frame": 87,
+        "end_frame": 103,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Bowl 1 to the center stacking location",
+        "start_frame": 103,
+        "end_frame": 153,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Bowl 1 at the center stacking location",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Approach the left bowl (Bowl 2)",
+        "start_frame": 180,
+        "end_frame": 228,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Pick up Bowl 2",
+        "start_frame": 228,
+        "end_frame": 240,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position Bowl 2 over the stacked Bowl 1",
+        "start_frame": 240,
+        "end_frame": 316,
+        "duration_seconds": 2.53
+    },
+    {
+        "subtask": "Place Bowl 2 onto Bowl 1",
+        "start_frame": 316,
+        "end_frame": 351,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Approach the remaining right bowl (Bowl 3)",
+        "start_frame": 351,
+        "end_frame": 388,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 388,
+        "end_frame": 408,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Bowl 3 over the existing stack",
+        "start_frame": 408,
+        "end_frame": 448,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place Bowl 3 onto the stack",
+        "start_frame": 448,
+        "end_frame": 469,
+        "duration_seconds": 0.67
+    }
+]

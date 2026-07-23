@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right arm",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right arm",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the drawer position to open with the right arm",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the open drawer with the blue stapler held by the left arm",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the blue stapler into the open drawer with the left arm",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the left arm away from the drawer",
+        "start_frame": 240,
+        "end_frame": 265,
+        "duration_seconds": 0.83
+    }
+]

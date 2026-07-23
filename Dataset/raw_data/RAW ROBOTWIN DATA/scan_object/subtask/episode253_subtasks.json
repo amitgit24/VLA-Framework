@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach beige box",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp beige box",
+        "start_frame": 39,
+        "end_frame": 54,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up beige box",
+        "start_frame": 54,
+        "end_frame": 90,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach black scanner",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp black scanner",
+        "start_frame": 105,
+        "end_frame": 114,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up black scanner",
+        "start_frame": 114,
+        "end_frame": 129,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position black scanner to beige box",
+        "start_frame": 129,
+        "end_frame": 150,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "change (scan) beige box with black scanner",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position black scanner away from beige box",
+        "start_frame": 159,
+        "end_frame": 178,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle of the light wood cabinet with the right arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle of the light wood cabinet with the right arm.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change the position of the light wood cabinet drawer by pulling it open with the right arm. The opened drawer is important for placing the object.",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the game box on the surface with the left arm.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the game box with the left arm.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the game box with the left arm towards the open drawer. The open drawer is the target area.",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the game box into the open drawer with the left arm. The drawer is the final resting place.",
+        "start_frame": 255,
+        "end_frame": 271,
+        "duration_seconds": 0.53
+    }
+]

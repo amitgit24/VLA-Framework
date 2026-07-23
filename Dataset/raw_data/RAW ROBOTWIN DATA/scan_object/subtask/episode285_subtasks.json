@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Robot approaches the light yellow cube with the left arm and the black scanner with the right arm on the table, moving towards their initial positions.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot grasps the light yellow cube with the left arm from its initial position and grasps the black scanner with the right arm from its initial position.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot picks up the light yellow cube with the left arm, lifting it from its initial position.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot moves the light yellow cube with the left arm towards the black scanner (held by the right arm), positioning it for scanning.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot touches the light yellow cube with the black scanner, using the scanner to perform the scanning action on the cube's surface.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot moves the light yellow cube with the left arm away from the black scanner and carries it back to its original location on the table.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot places the light yellow cube down onto its original position with the left arm and places the black scanner down onto its original position with the right arm, releasing both objects.",
+        "start_frame": 135,
+        "end_frame": 164,
+        "duration_seconds": 0.97
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach yellow block with left arm and black scanner with right arm",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp yellow block with left arm and black scanner with right arm",
+        "start_frame": 27,
+        "end_frame": 45,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow block with left arm and black scanner with right arm",
+        "start_frame": 45,
+        "end_frame": 63,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow block with left arm and black scanner with right arm for scanning",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Touch yellow block with black scanner",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position black scanner away from yellow block",
+        "start_frame": 122,
+        "end_frame": 138,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place yellow block",
+        "start_frame": 138,
+        "end_frame": 147,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Release yellow block and black scanner",
+        "start_frame": 147,
+        "end_frame": 163,
+        "duration_seconds": 0.53
+    }
+]

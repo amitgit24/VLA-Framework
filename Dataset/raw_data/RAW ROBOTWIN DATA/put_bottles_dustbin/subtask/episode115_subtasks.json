@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach (yellow bottle on table, importance: left position)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp (yellow bottle)",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up (yellow bottle)",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (yellow bottle, importance: moving towards dustbin with lid)",
+        "start_frame": 90,
+        "end_frame": 129,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place (yellow bottle, importance: inside dustbin with lid)",
+        "start_frame": 129,
+        "end_frame": 159,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Coca-Cola bottle on table, importance: right position)",
+        "start_frame": 159,
+        "end_frame": 240,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Grasp (Coca-Cola bottle)",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (Coca-Cola bottle)",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Coca-Cola bottle, importance: moving towards dustbin with lid)",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place (Coca-Cola bottle, importance: inside dustbin with lid)",
+        "start_frame": 360,
+        "end_frame": 399,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach (frosted bottle on table, importance: middle position)",
+        "start_frame": 399,
+        "end_frame": 480,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Grasp (frosted bottle)",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up (frosted bottle)",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (frosted bottle, importance: moving towards dustbin with lid)",
+        "start_frame": 540,
+        "end_frame": 609,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Place (frosted bottle, importance: inside dustbin with lid)",
+        "start_frame": 609,
+        "end_frame": 670,
+        "duration_seconds": 2.0
+    }
+]

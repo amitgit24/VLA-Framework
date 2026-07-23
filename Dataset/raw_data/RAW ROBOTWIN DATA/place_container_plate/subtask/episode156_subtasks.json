@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the blue bowl (cup with round base) located near the right edge of the table.",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the blue bowl.",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the blue bowl above the round plate.",
+        "start_frame": 99,
+        "end_frame": 129,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the blue bowl onto the round plate.",
+        "start_frame": 129,
+        "end_frame": 155,
+        "duration_seconds": 0.83
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Yellow bottle on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to the dustbin",
+        "start_frame": 69,
+        "end_frame": 270,
+        "duration_seconds": 6.67
+    },
+    {
+        "subtask": "Approach White/Blue patterned bottle on the right side of the table",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp White/Blue patterned bottle",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position White/Blue patterned bottle to the dustbin",
+        "start_frame": 330,
+        "end_frame": 465,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Approach Dark Red bottle in the center of the table",
+        "start_frame": 465,
+        "end_frame": 491,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp Dark Red bottle",
+        "start_frame": 491,
+        "end_frame": 532,
+        "duration_seconds": 1.33
+    }
+]

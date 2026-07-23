@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach both shoes (left and right)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp both shoes (left and right)",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up both shoes (left and right)",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left shoe into the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place left shoe into the cardboard shoe box",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right shoe into the cardboard shoe box with its tip pointing leftward",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place right shoe into the cardboard shoe box",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position both robot arms to home position",
+        "start_frame": 195,
+        "end_frame": 216,
+        "duration_seconds": 0.7
+    }
+]

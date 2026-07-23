@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach brown block with left arm. The initial position of the brown block on the table is important.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp brown block with left arm.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up brown block with left arm. The brown block is lifted from its initial position on the table.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach black scanner with right arm. The initial position of the black scanner on the table is important.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp black scanner with right arm.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black scanner with right arm. The black scanner is lifted from its initial position on the table.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position brown block (held by left arm) and black scanner (held by right arm) to bring them into a relative position suitable for scanning. The relative position of the brown block to the black scanner is important.",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Touch brown block with black scanner (scanning action). The relative position of the black scanner on the brown block is important for the scanning action to occur.",
+        "start_frame": 135,
+        "end_frame": 176,
+        "duration_seconds": 1.37
+    }
+]

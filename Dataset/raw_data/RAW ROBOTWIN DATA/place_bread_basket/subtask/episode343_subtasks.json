@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach the orange bread on the table.",
+        "start_frame": 0,
+        "end_frame": 64,
+        "duration_seconds": 2.17
+    },
+    {
+        "subtask": "Grasp the orange bread.",
+        "start_frame": 64,
+        "end_frame": 79,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the orange bread from the table.",
+        "start_frame": 79,
+        "end_frame": 93,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move the orange bread towards the container.",
+        "start_frame": 93,
+        "end_frame": 118,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the orange bread inside the container, next to the long bread.",
+        "start_frame": 118,
+        "end_frame": 151,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach the long bread inside the container.",
+        "start_frame": 151,
+        "end_frame": 207,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp the long bread.",
+        "start_frame": 207,
+        "end_frame": 222,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the long bread slightly from the container for repositioning.",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Change the position of the long bread within the container.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the long bread back into the container, next to the orange bread.",
+        "start_frame": 270,
+        "end_frame": 317,
+        "duration_seconds": 1.57
+    }
+]

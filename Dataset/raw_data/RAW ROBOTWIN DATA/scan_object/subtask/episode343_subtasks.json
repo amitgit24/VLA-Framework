@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Left arm approaches the wooden box.",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up: Left arm picks up the wooden box.",
+        "start_frame": 21,
+        "end_frame": 51,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm moves the wooden box to a holding position.",
+        "start_frame": 51,
+        "end_frame": 111,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach: Right arm approaches the black scanner.",
+        "start_frame": 111,
+        "end_frame": 141,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Right arm grasps the black scanner.",
+        "start_frame": 141,
+        "end_frame": 171,
+        "duration_seconds": 1.0
+    }
+]

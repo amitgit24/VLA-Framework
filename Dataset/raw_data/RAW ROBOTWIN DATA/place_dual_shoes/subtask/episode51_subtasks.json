@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach left white shoe and right white shoe",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp left white shoe and right white shoe",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up left white shoe and right white shoe",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position left white shoe into cardboard shoe box and Move/Position right white shoe towards cardboard shoe box; ensuring tips point leftward is important for arrangement",
+        "start_frame": 90,
+        "end_frame": 135,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place left white shoe into cardboard shoe box and Move/Position right white shoe within cardboard shoe box; ensuring tips point leftward is important for arrangement",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position right white shoe within cardboard shoe box; ensuring tip points leftward is important for arrangement",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place right white shoe into cardboard shoe box; final tip leftward position is important for arrangement",
+        "start_frame": 180,
+        "end_frame": 229,
+        "duration_seconds": 1.0
+    }
+]

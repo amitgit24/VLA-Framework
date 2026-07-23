@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle to the dustbin",
+        "start_frame": 75,
+        "end_frame": 150,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle in the dustbin",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the textured blue bottle",
+        "start_frame": 180,
+        "end_frame": 285,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Grasp the textured blue bottle",
+        "start_frame": 285,
+        "end_frame": 330,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the textured blue bottle",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the textured blue bottle to the dustbin",
+        "start_frame": 375,
+        "end_frame": 435,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the textured blue bottle in the dustbin",
+        "start_frame": 435,
+        "end_frame": 522,
+        "duration_seconds": 1.5
+    }
+]

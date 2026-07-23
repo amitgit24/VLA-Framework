@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach and pick up the pink block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move and place the pink block slightly to the right",
+        "start_frame": 90,
+        "end_frame": 174,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Approach and pick up the yellow block",
+        "start_frame": 174,
+        "end_frame": 240,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Move and place the yellow block to the left, closer to the brown block",
+        "start_frame": 240,
+        "end_frame": 324,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Approach and pick up the brown block",
+        "start_frame": 324,
+        "end_frame": 396,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Move and place the brown block to the left of the yellow block",
+        "start_frame": 396,
+        "end_frame": 438,
+        "duration_seconds": 1.4
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach cracker",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up cracker",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position cracker to bowl",
+        "start_frame": 96,
+        "end_frame": 135,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place cracker into bowl",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp cracker in bowl",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cracker from bowl",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place cracker back into bowl",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    }
+]

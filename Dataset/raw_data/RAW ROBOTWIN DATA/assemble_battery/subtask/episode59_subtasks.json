@@ -1,0 +1,218 @@
+[
+    {
+        "subtask": "Approach (right arm to rightmost yellow peg)",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp (right arm, rightmost yellow peg)",
+        "start_frame": 45,
+        "end_frame": 53,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up (right arm, rightmost yellow peg)",
+        "start_frame": 53,
+        "end_frame": 62,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (right arm, rightmost yellow peg to slotted tray)",
+        "start_frame": 62,
+        "end_frame": 84,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (right arm, rightmost yellow peg into slotted tray)",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach (left arm to leftmost yellow peg)",
+        "start_frame": 96,
+        "end_frame": 126,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp (left arm, leftmost yellow peg)",
+        "start_frame": 126,
+        "end_frame": 135,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (left arm, leftmost yellow peg)",
+        "start_frame": 135,
+        "end_frame": 146,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position (left arm, leftmost yellow peg to slotted tray)",
+        "start_frame": 146,
+        "end_frame": 167,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place (left arm, leftmost yellow peg into slotted tray)",
+        "start_frame": 167,
+        "end_frame": 180,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach (right arm to second right yellow peg)",
+        "start_frame": 180,
+        "end_frame": 212,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Grasp (right arm, second right yellow peg)",
+        "start_frame": 212,
+        "end_frame": 221,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up (right arm, second right yellow peg)",
+        "start_frame": 221,
+        "end_frame": 231,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (right arm, second right yellow peg to slotted tray)",
+        "start_frame": 231,
+        "end_frame": 252,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (right arm, second right yellow peg into slotted tray)",
+        "start_frame": 252,
+        "end_frame": 266,
+        "duration_seconds": 0.44
+    },
+    {
+        "subtask": "Approach (left arm to second left yellow peg)",
+        "start_frame": 266,
+        "end_frame": 300,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp (left arm, second left yellow peg)",
+        "start_frame": 300,
+        "end_frame": 309,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (left arm, second left yellow peg)",
+        "start_frame": 309,
+        "end_frame": 320,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Move/Position (left arm, second left yellow peg to slotted tray)",
+        "start_frame": 320,
+        "end_frame": 342,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Place (left arm, second left yellow peg into slotted tray)",
+        "start_frame": 342,
+        "end_frame": 354,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach (right arm to third right yellow peg)",
+        "start_frame": 354,
+        "end_frame": 389,
+        "duration_seconds": 1.14
+    },
+    {
+        "subtask": "Grasp (right arm, third right yellow peg)",
+        "start_frame": 389,
+        "end_frame": 399,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (right arm, third right yellow peg)",
+        "start_frame": 399,
+        "end_frame": 408,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (right arm, third right yellow peg to slotted tray)",
+        "start_frame": 408,
+        "end_frame": 431,
+        "duration_seconds": 0.74
+    },
+    {
+        "subtask": "Place (right arm, third right yellow peg into slotted tray)",
+        "start_frame": 431,
+        "end_frame": 444,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach (left arm to third left yellow peg)",
+        "start_frame": 444,
+        "end_frame": 479,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Grasp (left arm, third left yellow peg)",
+        "start_frame": 479,
+        "end_frame": 489,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (left arm, third left yellow peg)",
+        "start_frame": 489,
+        "end_frame": 498,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (left arm, third left yellow peg to slotted tray)",
+        "start_frame": 498,
+        "end_frame": 521,
+        "duration_seconds": 0.74
+    },
+    {
+        "subtask": "Place (left arm, third left yellow peg into slotted tray)",
+        "start_frame": 521,
+        "end_frame": 534,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach (left arm to slotted tray with yellow pegs)",
+        "start_frame": 534,
+        "end_frame": 579,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Grasp (left arm, slotted tray with yellow pegs)",
+        "start_frame": 579,
+        "end_frame": 590,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "Pick up (left arm, slotted tray with yellow pegs)",
+        "start_frame": 590,
+        "end_frame": 600,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position (left arm, slotted tray with yellow pegs to base)",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (left arm, slotted tray with yellow pegs onto base)",
+        "start_frame": 630,
+        "end_frame": 650,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position (left arm retracting from assembled object)",
+        "start_frame": 650,
+        "end_frame": 1059,
+        "duration_seconds": 0.33
+    }
+]

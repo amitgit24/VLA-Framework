@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the Blue Toy Car",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Blue Toy Car",
+        "start_frame": 60,
+        "end_frame": 81,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the Blue Toy Car to the Black Stand",
+        "start_frame": 81,
+        "end_frame": 105,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the Blue Toy Car on the Black Stand",
+        "start_frame": 105,
+        "end_frame": 138,
+        "duration_seconds": 0.7
+    }
+]

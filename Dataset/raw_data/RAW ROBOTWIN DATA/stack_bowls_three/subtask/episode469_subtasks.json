@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the top-right bowl (first bowl to be moved)",
+        "start_frame": 0,
+        "end_frame": 25,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Grasp the top-right bowl",
+        "start_frame": 25,
+        "end_frame": 33,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position the top-right bowl towards the bottom-right bowl",
+        "start_frame": 33,
+        "end_frame": 127,
+        "duration_seconds": 3.13
+    },
+    {
+        "subtask": "Place the top-right bowl onto the bottom-right bowl to start the stack",
+        "start_frame": 127,
+        "end_frame": 150,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach the central/left bowl (second bowl to be moved)",
+        "start_frame": 150,
+        "end_frame": 208,
+        "duration_seconds": 1.93
+    },
+    {
+        "subtask": "Grasp the central/left bowl",
+        "start_frame": 208,
+        "end_frame": 214,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the central/left bowl towards the existing stack of two bowls",
+        "start_frame": 214,
+        "end_frame": 324,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Place the central/left bowl onto the stack to complete the three-bowl stack",
+        "start_frame": 324,
+        "end_frame": 360,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the stacked bowls",
+        "start_frame": 360,
+        "end_frame": 473,
+        "duration_seconds": 3.77
+    }
+]

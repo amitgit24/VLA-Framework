@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Bottle 1",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Bottle 1",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up Bottle 1",
+        "start_frame": 48,
+        "end_frame": 63,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position Bottle 1 towards the dustbin",
+        "start_frame": 63,
+        "end_frame": 147,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "change Dustbin Lid state (Open)",
+        "start_frame": 147,
+        "end_frame": 210,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place Bottle 1 into the dustbin",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm away from dustbin and change Dustbin Lid state (Close)",
+        "start_frame": 240,
+        "end_frame": 360,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Approach Bottle 2",
+        "start_frame": 360,
+        "end_frame": 450,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Bottle 2",
+        "start_frame": 450,
+        "end_frame": 480,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bottle 2",
+        "start_frame": 480,
+        "end_frame": 506,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position Bottle 2 towards the dustbin",
+        "start_frame": 506,
+        "end_frame": 665,
+        "duration_seconds": 5.3
+    }
+]

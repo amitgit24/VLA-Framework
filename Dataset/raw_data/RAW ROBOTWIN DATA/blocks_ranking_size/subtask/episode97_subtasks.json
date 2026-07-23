@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach purple block",
+        "start_frame": 18,
+        "end_frame": 54,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position purple block to middle position",
+        "start_frame": 96,
+        "end_frame": 135,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place purple block",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach yellow block",
+        "start_frame": 153,
+        "end_frame": 204,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp yellow block",
+        "start_frame": 204,
+        "end_frame": 222,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position yellow block to left end",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place yellow block",
+        "start_frame": 273,
+        "end_frame": 291,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach red block",
+        "start_frame": 291,
+        "end_frame": 336,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp red block",
+        "start_frame": 336,
+        "end_frame": 354,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up red block",
+        "start_frame": 354,
+        "end_frame": 369,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red block to right end",
+        "start_frame": 369,
+        "end_frame": 405,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place red block",
+        "start_frame": 405,
+        "end_frame": 465,
+        "duration_seconds": 0.7
+    }
+]

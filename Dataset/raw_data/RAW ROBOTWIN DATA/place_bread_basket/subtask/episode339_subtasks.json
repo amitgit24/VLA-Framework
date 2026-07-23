@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the liquid in the bowl with the cracker",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Touch the liquid in the bowl with the cracker",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Change the cracker by soaking it in the liquid in the bowl",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the cracker out of the liquid in the bowl",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach the liquid in the bowl with the cracker for a second time",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Touch the liquid in the bowl with the cracker for a second time",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Change the cracker by soaking it in the liquid in the bowl for a second time",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position the cracker out of the liquid in the bowl for the second time",
+        "start_frame": 2,
+        "end_frame": 227,
+        "duration_seconds": 0.01
+    }
+]

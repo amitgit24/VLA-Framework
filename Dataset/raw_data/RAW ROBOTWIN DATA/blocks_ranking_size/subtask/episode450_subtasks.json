@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 0,
+        "end_frame": 51,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 51,
+        "end_frame": 126,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position pink block to the middle of the table",
+        "start_frame": 126,
+        "end_frame": 195,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place pink block",
+        "start_frame": 195,
+        "end_frame": 273,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Approach tan block",
+        "start_frame": 273,
+        "end_frame": 318,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up tan block",
+        "start_frame": 318,
+        "end_frame": 363,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position tan block to the left of pink block",
+        "start_frame": 363,
+        "end_frame": 402,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place tan block",
+        "start_frame": 402,
+        "end_frame": 442,
+        "duration_seconds": 1.33
+    }
+]

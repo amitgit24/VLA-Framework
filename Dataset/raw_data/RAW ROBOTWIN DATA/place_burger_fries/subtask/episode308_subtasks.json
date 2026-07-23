@@ -1,0 +1,140 @@
+[
+    {
+        "subtask": "Approach (Green/blue box)",
+        "start_frame": 0,
+        "end_frame": 2,
+        "duration_seconds": 0.08
+    },
+    {
+        "subtask": "Grasp (Green/blue box)",
+        "start_frame": 2,
+        "end_frame": 8,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up (Green/blue box)",
+        "start_frame": 8,
+        "end_frame": 12,
+        "duration_seconds": 0.15
+    },
+    {
+        "subtask": "Move/Position (Green/blue box)",
+        "start_frame": 12,
+        "end_frame": 20,
+        "duration_seconds": 0.25
+    },
+    {
+        "subtask": "Place (Green/blue box on tray)",
+        "start_frame": 20,
+        "end_frame": 36,
+        "duration_seconds": 0.52
+    },
+    {
+        "subtask": "Approach (Fries carton box)",
+        "start_frame": 36,
+        "end_frame": 51,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp (Fries carton box)",
+        "start_frame": 51,
+        "end_frame": 65,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up (Fries carton box)",
+        "start_frame": 65,
+        "end_frame": 73,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position (Fries carton box)",
+        "start_frame": 73,
+        "end_frame": 83,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place (Fries carton box on tray)",
+        "start_frame": 83,
+        "end_frame": 96,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach (Hamburg component)",
+        "start_frame": 96,
+        "end_frame": 104,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Grasp (Hamburg component)",
+        "start_frame": 104,
+        "end_frame": 110,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up (Hamburg component)",
+        "start_frame": 110,
+        "end_frame": 113,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position (Hamburg component)",
+        "start_frame": 113,
+        "end_frame": 122,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place (Hamburg component on tray)",
+        "start_frame": 122,
+        "end_frame": 134,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach (Scraper/Stamp tool)",
+        "start_frame": 134,
+        "end_frame": 146,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp (Scraper/Stamp tool)",
+        "start_frame": 146,
+        "end_frame": 150,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Pick up (Scraper/Stamp tool)",
+        "start_frame": 150,
+        "end_frame": 155,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position (Scraper/Stamp tool)",
+        "start_frame": 155,
+        "end_frame": 168,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Touch (Hamburg components using Scraper/Stamp tool)",
+        "start_frame": 168,
+        "end_frame": 186,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position (Scraper/Stamp tool)",
+        "start_frame": 186,
+        "end_frame": 210,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place (Scraper/Stamp tool on table)",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position (Robot arms)",
+        "start_frame": 225,
+        "end_frame": 241,
+        "duration_seconds": 0.53
+    }
+]

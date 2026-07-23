@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bottle 1 (Clear/Blue)",
+        "start_frame": 0,
+        "end_frame": 99,
+        "duration_seconds": 3.33
+    },
+    {
+        "subtask": "Pick up Bottle 1 (Clear/Blue)",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Bottle 1 (Clear/Blue) to dustbin",
+        "start_frame": 120,
+        "end_frame": 230,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Place Bottle 1 (Clear/Blue) in dustbin",
+        "start_frame": 230,
+        "end_frame": 270,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Bottle 2 (Coke/Red)",
+        "start_frame": 270,
+        "end_frame": 290,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Bottle 2 (Coke/Red)",
+        "start_frame": 290,
+        "end_frame": 300,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Bottle 2 (Coke/Red) to dustbin",
+        "start_frame": 300,
+        "end_frame": 350,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Bottle 2 (Coke/Red) in dustbin",
+        "start_frame": 350,
+        "end_frame": 390,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Bottle 3 (Yellow)",
+        "start_frame": 390,
+        "end_frame": 429,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up Bottle 3 (Yellow)",
+        "start_frame": 429,
+        "end_frame": 450,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Bottle 3 (Yellow) to dustbin",
+        "start_frame": 450,
+        "end_frame": 500,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place Bottle 3 (Yellow) in dustbin",
+        "start_frame": 500,
+        "end_frame": 525,
+        "duration_seconds": 0.83
+    }
+]

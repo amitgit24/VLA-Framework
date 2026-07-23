@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach bread on the left and bread on the right",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp bread on the left and bread on the right",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up bread on the left and bread on the right",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position bread on the left into the bowl and bread on the right towards the bowl",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place bread on the left into the bowl while continuing to Move/Position bread on the right above the bowl",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position bread on the right above the bread in the bowl",
+        "start_frame": 135,
+        "end_frame": 235,
+        "duration_seconds": 3.33
+    }
+]

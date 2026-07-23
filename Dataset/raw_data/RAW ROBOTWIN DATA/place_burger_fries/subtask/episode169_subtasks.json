@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Left arm approaches the hamburg on the table and right arm approaches the Golden fries in red carton box on the table",
+        "start_frame": 0,
+        "end_frame": 6,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Left arm grasps the hamburg and right arm grasps the Golden fries in red carton box",
+        "start_frame": 6,
+        "end_frame": 12,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Left arm moves/positions the grasped hamburg towards the tray while right arm holds the Golden fries in red carton box",
+        "start_frame": 12,
+        "end_frame": 132,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Left arm places the hamburg onto the tray",
+        "start_frame": 132,
+        "end_frame": 150,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Right arm moves/positions the grasped Golden fries in red carton box towards the center of the tray",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm places the Golden fries in red carton box onto the tray",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Right arm retracts from the tray area",
+        "start_frame": 192,
+        "end_frame": 239,
+        "duration_seconds": 1.57
+    }
+]

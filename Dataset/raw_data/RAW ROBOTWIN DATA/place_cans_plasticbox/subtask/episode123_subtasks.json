@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach red cylindrical can (left): Robot's left arm moves towards the red cylindrical can located on the left of the plastic box.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp red cylindrical can (left): Robot's left arm grasps the red cylindrical can.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up red cylindrical can (left): Robot's left arm lifts the red cylindrical can.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red cylindrical can (left) to plastic box: Robot's left arm carries the red cylindrical can towards the plastic box, which is the target container for placement.",
+        "start_frame": 120,
+        "end_frame": 144,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place red cylindrical can (left) in plastic box: Robot's left arm lowers and releases the red cylindrical can into the plastic box.",
+        "start_frame": 144,
+        "end_frame": 174,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach red cylindrical can (right): Robot's right arm moves towards the red cylindrical can located on the right of the plastic box.",
+        "start_frame": 174,
+        "end_frame": 201,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp red cylindrical can (right): Robot's right arm grasps the red cylindrical can.",
+        "start_frame": 201,
+        "end_frame": 216,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up red cylindrical can (right): Robot's right arm lifts the red cylindrical can.",
+        "start_frame": 216,
+        "end_frame": 231,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position red cylindrical can (right) to plastic box: Robot's right arm carries the red cylindrical can towards the plastic box, which is the target container for placement.",
+        "start_frame": 231,
+        "end_frame": 249,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place red cylindrical can (right) in plastic box: Robot's right arm lowers and releases the red cylindrical can into the plastic box.",
+        "start_frame": 249,
+        "end_frame": 290,
+        "duration_seconds": 1.37
+    }
+]

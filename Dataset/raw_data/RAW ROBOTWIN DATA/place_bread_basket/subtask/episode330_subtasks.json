@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach orange square object: Robot arm approaches the orange square object which is on the table.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp orange square object: Robot grasps the orange square object.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up orange square object: Robot lifts the orange square object from the table.",
+        "start_frame": 60,
+        "end_frame": 84,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position orange square object: Robot carries the orange square object towards the square tray. The target position is inside the square tray.",
+        "start_frame": 84,
+        "end_frame": 126,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place orange square object: Robot places the orange square object inside the square tray. The object's final position is at the bottom of the square tray.",
+        "start_frame": 126,
+        "end_frame": 153,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position robot arm: Robot moves its arm away from the square tray and repositions to approach the bread bun.",
+        "start_frame": 153,
+        "end_frame": 225,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Approach bread bun: Robot arm approaches the bread bun which is on the table.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp bread bun: Robot grasps the bread bun.",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up bread bun: Robot lifts the bread bun from the table.",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position bread bun: Robot carries the bread bun towards the square tray. The target position is above the orange square object already in the tray.",
+        "start_frame": 270,
+        "end_frame": 297,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place bread bun: Robot places the bread bun into the square tray, on top of the orange square object. The final position of the bread bun is on the orange square object within the square tray.",
+        "start_frame": 297,
+        "end_frame": 312,
+        "duration_seconds": 0.5
+    }
+]

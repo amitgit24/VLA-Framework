@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach left toast and right toast. The initial positions of the toasts on the table are important.",
+        "start_frame": 0,
+        "end_frame": 22,
+        "duration_seconds": 0.75
+    },
+    {
+        "subtask": "Grasp left toast and right toast. The initial positions of the toasts are important for precise grasping.",
+        "start_frame": 22,
+        "end_frame": 37,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up left toast and right toast. The initial positions of the toasts on the table are important for lifting them.",
+        "start_frame": 37,
+        "end_frame": 67,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left toast and right toast to the plate. The plate is an important other item involved as the target area.",
+        "start_frame": 67,
+        "end_frame": 112,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place left toast and right toast on the plate. The plate is an important other item involved as the target area for placement.",
+        "start_frame": 112,
+        "end_frame": 142,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position both robot arms away from the plate. The plate and the placed toasts define the area from which to move away.",
+        "start_frame": 142,
+        "end_frame": 230,
+        "duration_seconds": 2.92
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle with the right gripper.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp the drawer handle with the right gripper.",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Change the drawer's position by pulling it open.",
+        "start_frame": 39,
+        "end_frame": 153,
+        "duration_seconds": 3.77
+    },
+    {
+        "subtask": "Approach the blue car with the left gripper.",
+        "start_frame": 153,
+        "end_frame": 175,
+        "duration_seconds": 0.76
+    },
+    {
+        "subtask": "Pick up the blue car by grasping and lifting it.",
+        "start_frame": 175,
+        "end_frame": 207,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position the blue car over the open drawer.",
+        "start_frame": 207,
+        "end_frame": 222,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the blue car into the drawer by lowering and releasing it.",
+        "start_frame": 222,
+        "end_frame": 263,
+        "duration_seconds": 1.33
+    }
+]

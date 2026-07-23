@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Scanner",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp Scanner",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up Scanner",
+        "start_frame": 30,
+        "end_frame": 48,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach Green Tea Box",
+        "start_frame": 48,
+        "end_frame": 63,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Green Tea Box",
+        "start_frame": 63,
+        "end_frame": 71,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up Green Tea Box",
+        "start_frame": 71,
+        "end_frame": 81,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position Scanner to Green Tea Box",
+        "start_frame": 81,
+        "end_frame": 102,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch Green Tea Box with Scanner",
+        "start_frame": 102,
+        "end_frame": 111,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Scanner away from Green Tea Box",
+        "start_frame": 111,
+        "end_frame": 126,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Green Tea Box",
+        "start_frame": 126,
+        "end_frame": 137,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Scanner",
+        "start_frame": 137,
+        "end_frame": 153,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Robot Arm away",
+        "start_frame": 153,
+        "end_frame": 169,
+        "duration_seconds": 0.53
+    }
+]

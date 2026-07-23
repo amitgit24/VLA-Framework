@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the red package",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the red package",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the light wood cabinet's drawer",
+        "start_frame": 60,
+        "end_frame": 96,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Touch the light wood cabinet's drawer handle",
+        "start_frame": 96,
+        "end_frame": 102,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "change the light wood cabinet's drawer to open",
+        "start_frame": 102,
+        "end_frame": 165,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move/Position the red package towards the open drawer",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the red package into the open drawer",
+        "start_frame": 210,
+        "end_frame": 277,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,140 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 15,
+        "end_frame": 36,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Yellow bottle (to dustbin and return)",
+        "start_frame": 54,
+        "end_frame": 167,
+        "duration_seconds": 3.73
+    },
+    {
+        "subtask": "Approach Red/Black soda bottle",
+        "start_frame": 167,
+        "end_frame": 188,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp Red/Black soda bottle",
+        "start_frame": 188,
+        "end_frame": 203,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Red/Black soda bottle",
+        "start_frame": 203,
+        "end_frame": 219,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Red/Black soda bottle and Approach dustbin lid mechanism",
+        "start_frame": 219,
+        "end_frame": 261,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Grasp dustbin lid mechanism",
+        "start_frame": 261,
+        "end_frame": 275,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position Red/Black soda bottle above dustbin",
+        "start_frame": 275,
+        "end_frame": 329,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place Red/Black soda bottle",
+        "start_frame": 329,
+        "end_frame": 333,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "change (Close dustbin lid)",
+        "start_frame": 333,
+        "end_frame": 359,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position arms (return)",
+        "start_frame": 359,
+        "end_frame": 417,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Approach Patterned water bottle",
+        "start_frame": 417,
+        "end_frame": 468,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp Patterned water bottle",
+        "start_frame": 468,
+        "end_frame": 495,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up Patterned water bottle",
+        "start_frame": 495,
+        "end_frame": 512,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Patterned water bottle towards dustbin",
+        "start_frame": 512,
+        "end_frame": 528,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach dustbin lid mechanism",
+        "start_frame": 528,
+        "end_frame": 546,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp dustbin lid mechanism",
+        "start_frame": 546,
+        "end_frame": 566,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position Patterned water bottle above dustbin",
+        "start_frame": 566,
+        "end_frame": 594,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Patterned water bottle",
+        "start_frame": 594,
+        "end_frame": 608,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "change (Close dustbin lid)",
+        "start_frame": 608,
+        "end_frame": 627,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position arms (end task)",
+        "start_frame": 627,
+        "end_frame": 666,
+        "duration_seconds": 1.3
+    }
+]

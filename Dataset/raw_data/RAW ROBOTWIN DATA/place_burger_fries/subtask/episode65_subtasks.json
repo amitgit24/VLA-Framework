@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Move/Position (Hamburger)",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place (Hamburger)",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position (Golden fries)",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place (Golden fries)",
+        "start_frame": 195,
+        "end_frame": 244,
+        "duration_seconds": 1.63
+    }
+]

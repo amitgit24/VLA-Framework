@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach scanner and blue box",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up scanner and blue box",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position blue box for scanning",
+        "start_frame": 120,
+        "end_frame": 141,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Touch blue box with scanner",
+        "start_frame": 141,
+        "end_frame": 172,
+        "duration_seconds": 1.03
+    }
+]

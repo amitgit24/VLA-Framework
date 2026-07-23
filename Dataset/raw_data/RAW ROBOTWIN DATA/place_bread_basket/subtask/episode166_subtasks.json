@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach (small square object)",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Grasp (small square object)",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up (small square object)",
+        "start_frame": 60,
+        "end_frame": 107,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Move/Position (small square object to container)",
+        "start_frame": 107,
+        "end_frame": 137,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place (small square object into container)",
+        "start_frame": 137,
+        "end_frame": 176,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Approach (neutral position)",
+        "start_frame": 176,
+        "end_frame": 226,
+        "duration_seconds": 1.67
+    }
+]

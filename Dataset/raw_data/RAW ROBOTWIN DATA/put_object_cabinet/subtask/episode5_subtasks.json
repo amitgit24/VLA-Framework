@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach drawer handle of the light wood cabinet",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp drawer handle of the light wood cabinet",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change drawer position of the light wood cabinet (open)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position bun towards the open drawer",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place bun into the open drawer",
+        "start_frame": 210,
+        "end_frame": 262,
+        "duration_seconds": 1.73
+    }
+]

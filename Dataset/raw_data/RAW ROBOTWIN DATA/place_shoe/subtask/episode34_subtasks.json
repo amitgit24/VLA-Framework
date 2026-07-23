@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the brown shoe with the left arm",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp the brown shoe",
+        "start_frame": 63,
+        "end_frame": 78,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the brown shoe",
+        "start_frame": 78,
+        "end_frame": 93,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move the brown shoe to the blue mat",
+        "start_frame": 93,
+        "end_frame": 132,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the brown shoe on the blue mat",
+        "start_frame": 132,
+        "end_frame": 175,
+        "duration_seconds": 1.43
+    }
+]

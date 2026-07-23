@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.23
+    },
+    {
+        "subtask": "Grasp light wood cabinet's drawer",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "change light wood cabinet's drawer position to open",
+        "start_frame": 120,
+        "end_frame": 189,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach Rubik's cube",
+        "start_frame": 189,
+        "end_frame": 222,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp Rubik's cube",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Rubik's cube to the open drawer",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Place Rubik's cube into the open drawer",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.57
+    }
+]

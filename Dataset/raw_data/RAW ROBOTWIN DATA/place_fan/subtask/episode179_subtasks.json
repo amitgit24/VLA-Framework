@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the fan",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the fan",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up the fan",
+        "start_frame": 54,
+        "end_frame": 75,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move the fan to the Olive mat",
+        "start_frame": 75,
+        "end_frame": 122,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the fan on the Olive mat",
+        "start_frame": 122,
+        "end_frame": 159,
+        "duration_seconds": 1.2
+    }
+]

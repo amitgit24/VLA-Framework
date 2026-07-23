@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the cube object",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the cube object",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position the cube object to the black platform",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the cube object onto the black platform",
+        "start_frame": 93,
+        "end_frame": 138,
+        "duration_seconds": 1.5
+    }
+]

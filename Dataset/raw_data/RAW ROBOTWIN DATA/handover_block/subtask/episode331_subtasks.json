@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Left arm approaches the red block.",
+        "start_frame": 0,
+        "end_frame": 105,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Left arm picks up the red block.",
+        "start_frame": 105,
+        "end_frame": 210,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Right arm approaches the red block held by the left arm.",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm grasps the red block from the left arm.",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    }
+]

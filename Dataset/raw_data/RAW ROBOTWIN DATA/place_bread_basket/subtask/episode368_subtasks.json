@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach bread loaf",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp bread loaf",
+        "start_frame": 24,
+        "end_frame": 36,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up bread loaf",
+        "start_frame": 36,
+        "end_frame": 45,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position bread loaf to bowl",
+        "start_frame": 45,
+        "end_frame": 135,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place bread loaf into the bowl",
+        "start_frame": 135,
+        "end_frame": 156,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach square bread",
+        "start_frame": 156,
+        "end_frame": 204,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp square bread",
+        "start_frame": 204,
+        "end_frame": 216,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up square bread",
+        "start_frame": 216,
+        "end_frame": 225,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position square bread to bowl",
+        "start_frame": 225,
+        "end_frame": 294,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place square bread into the bowl",
+        "start_frame": 294,
+        "end_frame": 326,
+        "duration_seconds": 1.07
+    }
+]

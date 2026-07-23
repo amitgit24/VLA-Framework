@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach drawer handle and brown bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp drawer handle and brown bottle",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Change drawer position (open) and pick up brown bottle",
+        "start_frame": 105,
+        "end_frame": 180,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position brown bottle into drawer",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place brown bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Withdraw arms",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    }
+]

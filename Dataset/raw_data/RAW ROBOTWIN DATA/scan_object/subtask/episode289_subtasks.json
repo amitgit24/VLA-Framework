@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach scanner and white/gold box",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp scanner and white/gold box",
+        "start_frame": 18,
+        "end_frame": 30,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up scanner and white/gold box",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position scanner towards white/gold box (held by other arm)",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch white/gold box with scanner (held by other arm)",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position scanner away from white/gold box (held by other arm)",
+        "start_frame": 69,
+        "end_frame": 75,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position scanner and white/gold box (to table for placement)",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Place scanner and white/gold box",
+        "start_frame": 84,
+        "end_frame": 174,
+        "duration_seconds": 0.7
+    }
+]

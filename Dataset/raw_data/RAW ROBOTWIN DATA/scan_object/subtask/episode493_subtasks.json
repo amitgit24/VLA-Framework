@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach (black scanner)",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp (black scanner)",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach (green cube)",
+        "start_frame": 69,
+        "end_frame": 84,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp (green cube)",
+        "start_frame": 84,
+        "end_frame": 96,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (black scanner and green cube for scanning)",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Touch (scan green cube with black scanner)",
+        "start_frame": 120,
+        "end_frame": 168,
+        "duration_seconds": 1.6
+    }
+]

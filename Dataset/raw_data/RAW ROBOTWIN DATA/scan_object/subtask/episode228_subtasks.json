@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach yellow cube and black scanner",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up yellow cube and black scanner",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position yellow cube and black scanner for scanning",
+        "start_frame": 69,
+        "end_frame": 109,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Touch yellow cube with black scanner",
+        "start_frame": 109,
+        "end_frame": 120,
+        "duration_seconds": 0.34
+    },
+    {
+        "subtask": "change state of black scanner to scan",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position yellow cube and black scanner to return to original positions",
+        "start_frame": 129,
+        "end_frame": 159,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place yellow cube and black scanner",
+        "start_frame": 159,
+        "end_frame": 171,
+        "duration_seconds": 0.34
+    }
+]

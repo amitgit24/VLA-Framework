@@ -1,0 +1,152 @@
+[
+    {
+        "subtask": "Approach two yellow cells (leftmost and rightmost) with both arms",
+        "start_frame": 21,
+        "end_frame": 64,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp two yellow cells with both arms",
+        "start_frame": 64,
+        "end_frame": 75,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position two yellow cells to the black case",
+        "start_frame": 75,
+        "end_frame": 147,
+        "duration_seconds": 2.43
+    },
+    {
+        "subtask": "Place two yellow cells into the black case",
+        "start_frame": 147,
+        "end_frame": 153,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach the next yellow cell with the right arm",
+        "start_frame": 153,
+        "end_frame": 195,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the yellow cell with the right arm",
+        "start_frame": 195,
+        "end_frame": 205,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the yellow cell to the black case with the right arm",
+        "start_frame": 205,
+        "end_frame": 241,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the yellow cell into the black case with the right arm",
+        "start_frame": 241,
+        "end_frame": 249,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach the next yellow cell with the left arm",
+        "start_frame": 249,
+        "end_frame": 345,
+        "duration_seconds": 3.23
+    },
+    {
+        "subtask": "Grasp the yellow cell with the left arm",
+        "start_frame": 345,
+        "end_frame": 354,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the yellow cell to the black case with the left arm",
+        "start_frame": 354,
+        "end_frame": 396,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place the yellow cell into the black case with the left arm",
+        "start_frame": 396,
+        "end_frame": 402,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach the next yellow cell with the right arm",
+        "start_frame": 402,
+        "end_frame": 477,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp the yellow cell with the right arm",
+        "start_frame": 477,
+        "end_frame": 486,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position the yellow cell to the black case with the right arm",
+        "start_frame": 486,
+        "end_frame": 511,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the yellow cell into the black case with the right arm",
+        "start_frame": 511,
+        "end_frame": 519,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach the next yellow cell with the left arm",
+        "start_frame": 519,
+        "end_frame": 627,
+        "duration_seconds": 3.6
+    },
+    {
+        "subtask": "Grasp the yellow cell with the left arm",
+        "start_frame": 627,
+        "end_frame": 636,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the yellow cell to the black case with the left arm",
+        "start_frame": 636,
+        "end_frame": 676,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place the yellow cell into the black case with the left arm",
+        "start_frame": 676,
+        "end_frame": 682,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach the black case-top with the left arm",
+        "start_frame": 682,
+        "end_frame": 727,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the black case-top with the left arm",
+        "start_frame": 727,
+        "end_frame": 738,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the black case-top to the black case with the left arm",
+        "start_frame": 738,
+        "end_frame": 792,
+        "duration_seconds": 1.77
+    },
+    {
+        "subtask": "Place the black case-top on the black case with the left arm",
+        "start_frame": 792,
+        "end_frame": 825,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Move/Position the left arm to its home position",
+        "start_frame": 825,
+        "end_frame": 1058,
+        "duration_seconds": 7.73
+    }
+]

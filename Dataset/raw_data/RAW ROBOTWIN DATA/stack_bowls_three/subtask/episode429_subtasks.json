@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Top-Left Bowl",
+        "start_frame": 0,
+        "end_frame": 89,
+        "duration_seconds": 2.97
+    },
+    {
+        "subtask": "Pick up Top-Left Bowl",
+        "start_frame": 89,
+        "end_frame": 104,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Top-Left Bowl towards the Center Bowl",
+        "start_frame": 104,
+        "end_frame": 155,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Place Top-Left Bowl onto the Center Bowl",
+        "start_frame": 155,
+        "end_frame": 185,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Top-Right Bowl",
+        "start_frame": 185,
+        "end_frame": 255,
+        "duration_seconds": 2.37
+    },
+    {
+        "subtask": "Pick up Top-Right Bowl",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Top-Right Bowl towards the stacked bowls",
+        "start_frame": 273,
+        "end_frame": 341,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Place Top-Right Bowl onto the stack of bowls",
+        "start_frame": 341,
+        "end_frame": 381,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach the Stacked Bowls",
+        "start_frame": 381,
+        "end_frame": 420,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the Stacked Bowls",
+        "start_frame": 420,
+        "end_frame": 441,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the Stacked Bowls to the center of the table",
+        "start_frame": 441,
+        "end_frame": 465,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the Stacked Bowls",
+        "start_frame": 465,
+        "end_frame": 495,
+        "duration_seconds": 0.97
+    }
+]

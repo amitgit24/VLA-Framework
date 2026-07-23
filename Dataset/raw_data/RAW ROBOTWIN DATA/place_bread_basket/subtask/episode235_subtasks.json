@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach cracker: The robot moves its gripper towards the cracker, which is on the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cracker: The robot grasps and lifts the cracker from the table.",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position cracker: The robot carries the grasped cracker to position it over the cup.",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place cracker: The robot lowers and releases the cracker into the cup.",
+        "start_frame": 96,
+        "end_frame": 144,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach orange object: The robot moves its gripper away from the cup and towards the orange object, which is on the table.",
+        "start_frame": 144,
+        "end_frame": 174,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up orange object: The robot grasps and lifts the orange object from the table.",
+        "start_frame": 174,
+        "end_frame": 210,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position orange object: The robot carries the grasped orange object to position it over the cup.",
+        "start_frame": 210,
+        "end_frame": 245,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place orange object: The robot lowers and releases the orange object into the cup, which now contains the cracker.",
+        "start_frame": 245,
+        "end_frame": 319,
+        "duration_seconds": 2.43
+    }
+]

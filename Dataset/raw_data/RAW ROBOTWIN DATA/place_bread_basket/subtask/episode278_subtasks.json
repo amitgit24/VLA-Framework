@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Robot approaches the square bread located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up: Robot grasps and lifts the square bread from the right side of the table.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot carries the grasped square bread towards the plate in the center.",
+        "start_frame": 90,
+        "end_frame": 108,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the square bread onto the plate in the center.",
+        "start_frame": 108,
+        "end_frame": 126,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach: Robot approaches the long bread located on the right side of the table.",
+        "start_frame": 126,
+        "end_frame": 210,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Pick up: Robot grasps and lifts the long bread from the right side of the table.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Robot carries the grasped long bread towards the plate, positioning it above the square bread.",
+        "start_frame": 240,
+        "end_frame": 270,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the long bread onto the square bread on the plate.",
+        "start_frame": 270,
+        "end_frame": 311,
+        "duration_seconds": 1.37
+    }
+]

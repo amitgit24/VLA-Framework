@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the small pink block with the left gripper",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the small pink block with the left gripper",
+        "start_frame": 72,
+        "end_frame": 99,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the small pink block to the right-most position",
+        "start_frame": 99,
+        "end_frame": 153,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the small pink block on the table",
+        "start_frame": 153,
+        "end_frame": 180,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach the medium white block with the left gripper",
+        "start_frame": 180,
+        "end_frame": 213,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up the medium white block with the left gripper",
+        "start_frame": 213,
+        "end_frame": 245,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the medium white block to the middle position",
+        "start_frame": 245,
+        "end_frame": 279,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the medium white block in the middle",
+        "start_frame": 279,
+        "end_frame": 315,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the large light-blue block with the right gripper",
+        "start_frame": 315,
+        "end_frame": 366,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Pick up the large light-blue block with the right gripper",
+        "start_frame": 366,
+        "end_frame": 399,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the large light-blue block to the left-most position",
+        "start_frame": 399,
+        "end_frame": 438,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Place the large light-blue block on the left end",
+        "start_frame": 438,
+        "end_frame": 466,
+        "duration_seconds": 0.93
+    }
+]

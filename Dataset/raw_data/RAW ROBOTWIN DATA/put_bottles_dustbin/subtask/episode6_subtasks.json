@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the Coca-cola bottle on the table",
+        "start_frame": 0,
+        "end_frame": 165,
+        "duration_seconds": 5.5
+    },
+    {
+        "subtask": "Pick up the Coca-cola bottle",
+        "start_frame": 165,
+        "end_frame": 180,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the Coca-cola bottle towards the dustbin",
+        "start_frame": 180,
+        "end_frame": 234,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place the Coca-cola bottle in the dustbin",
+        "start_frame": 234,
+        "end_frame": 270,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach the water bottle on the table",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the water bottle",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the water bottle towards the dustbin",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the water bottle in the dustbin",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the yellow bottle on the table",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the yellow bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow bottle towards the dustbin",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    }
+]

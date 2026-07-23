@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the small yellow cube",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up the small yellow cube",
+        "start_frame": 42,
+        "end_frame": 90,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move the small yellow cube to the right side",
+        "start_frame": 90,
+        "end_frame": 204,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Place the small yellow cube on the table",
+        "start_frame": 204,
+        "end_frame": 264,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the large pink cube",
+        "start_frame": 264,
+        "end_frame": 369,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Pick up the large pink cube",
+        "start_frame": 369,
+        "end_frame": 414,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the large pink cube to the left of the medium purple cube",
+        "start_frame": 414,
+        "end_frame": 438,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the large pink cube on the table",
+        "start_frame": 438,
+        "end_frame": 466,
+        "duration_seconds": 0.93
+    }
+]

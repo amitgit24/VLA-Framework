@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach orange and toast",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp orange and toast",
+        "start_frame": 45,
+        "end_frame": 52,
+        "duration_seconds": 0.25
+    },
+    {
+        "subtask": "Pick up orange and toast",
+        "start_frame": 52,
+        "end_frame": 75,
+        "duration_seconds": 0.75
+    },
+    {
+        "subtask": "Move/Position orange and toast to basket",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place orange into basket",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place toast into basket",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arm to retract",
+        "start_frame": 180,
+        "end_frame": 228,
+        "duration_seconds": 1.6
+    }
+]

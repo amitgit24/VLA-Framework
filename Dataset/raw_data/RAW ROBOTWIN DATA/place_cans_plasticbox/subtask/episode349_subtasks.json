@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Left robot: Pick up the left red can",
+        "start_frame": 3,
+        "end_frame": 66,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Right robot: Pick up the right red can",
+        "start_frame": 66,
+        "end_frame": 93,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Left robot: Place the left red can into the blue box",
+        "start_frame": 93,
+        "end_frame": 144,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Right robot: Place the right red can into the blue box",
+        "start_frame": 144,
+        "end_frame": 287,
+        "duration_seconds": 3.3
+    }
+]

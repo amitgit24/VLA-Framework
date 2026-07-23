@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach: Robot arm (left) moves towards the light wood cabinet's drawer. The initial position of the drawer (closed) is important for this subtask.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "change: Robot arm (left) grasps and pulls the light wood cabinet's drawer open. The action changes the drawer's position from closed to open.",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Approach: Robot arm (right) moves towards the object (a small box) located on the table to the right of the cabinet. The object's initial position on the table is important.",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Pick up: Robot arm (right) grasps and lifts the object (small box) from the table. The object's position on the table is important for picking it up.",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position: Robot arm (right) carries the object (small box) towards the open drawer of the light wood cabinet. The target position of the open drawer is important.",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.0
+    },
+    {
+        "subtask": "Place: Robot arm (right) lowers and releases the object (small box) into the open drawer of the light wood cabinet. The final position inside the open drawer is important.",
+        "start_frame": 2,
+        "end_frame": 269,
+        "duration_seconds": 0.01
+    }
+]

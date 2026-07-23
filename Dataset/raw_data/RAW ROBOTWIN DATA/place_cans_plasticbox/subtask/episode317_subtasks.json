@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red can on the left and the red can on the right simultaneously",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the red can on the left and the red can on the right simultaneously",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move both red cans to a position above the blue box",
+        "start_frame": 105,
+        "end_frame": 150,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place both red cans inside the blue box",
+        "start_frame": 150,
+        "end_frame": 287,
+        "duration_seconds": 4.57
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the car located on the right side of the table.",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the car from its initial position.",
+        "start_frame": 63,
+        "end_frame": 99,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the car towards the black platform.",
+        "start_frame": 99,
+        "end_frame": 117,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the car onto the black platform.",
+        "start_frame": 117,
+        "end_frame": 141,
+        "duration_seconds": 0.8
+    }
+]

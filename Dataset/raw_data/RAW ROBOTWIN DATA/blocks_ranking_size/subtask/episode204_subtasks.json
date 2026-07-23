@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach small light purple block",
+        "start_frame": 0,
+        "end_frame": 114,
+        "duration_seconds": 3.8
+    },
+    {
+        "subtask": "Pick up small light purple block",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position small light purple block",
+        "start_frame": 144,
+        "end_frame": 168,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place small light purple block",
+        "start_frame": 168,
+        "end_frame": 195,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach medium purple block",
+        "start_frame": 195,
+        "end_frame": 222,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up medium purple block",
+        "start_frame": 222,
+        "end_frame": 249,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position medium purple block next to small light purple block",
+        "start_frame": 249,
+        "end_frame": 279,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place medium purple block",
+        "start_frame": 279,
+        "end_frame": 312,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach yellow block",
+        "start_frame": 312,
+        "end_frame": 354,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up yellow block",
+        "start_frame": 354,
+        "end_frame": 402,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move/Position yellow block to the left of the other two blocks",
+        "start_frame": 402,
+        "end_frame": 444,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place yellow block",
+        "start_frame": 444,
+        "end_frame": 487,
+        "duration_seconds": 1.43
+    }
+]

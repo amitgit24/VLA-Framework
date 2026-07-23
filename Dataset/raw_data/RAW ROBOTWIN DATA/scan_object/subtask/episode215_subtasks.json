@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach yellow box with left arm and black scanner with right arm.",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp yellow box with left arm and black scanner with right arm.",
+        "start_frame": 33,
+        "end_frame": 48,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up yellow box with left arm and black scanner with right arm.",
+        "start_frame": 48,
+        "end_frame": 69,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position black scanner (held by right arm) towards the yellow box (held by left arm).",
+        "start_frame": 69,
+        "end_frame": 113,
+        "duration_seconds": 1.44
+    },
+    {
+        "subtask": "Touch yellow box with black scanner to scan it. The position of the yellow box is important as it is the target for scanning.",
+        "start_frame": 113,
+        "end_frame": 138,
+        "duration_seconds": 0.86
+    },
+    {
+        "subtask": "Move/Position black scanner (held by right arm) away from the yellow box (held by left arm).",
+        "start_frame": 138,
+        "end_frame": 159,
+        "duration_seconds": 0.67
+    }
+]

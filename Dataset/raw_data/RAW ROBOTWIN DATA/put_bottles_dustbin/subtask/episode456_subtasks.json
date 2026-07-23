@@ -1,0 +1,176 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 15,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 15,
+        "end_frame": 18,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle to Dustbin",
+        "start_frame": 18,
+        "end_frame": 24,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into Dustbin",
+        "start_frame": 24,
+        "end_frame": 29,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach Frosted bottle",
+        "start_frame": 29,
+        "end_frame": 45,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up Frosted bottle",
+        "start_frame": 45,
+        "end_frame": 54,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Frosted bottle to Dustbin",
+        "start_frame": 54,
+        "end_frame": 65,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Frosted bottle into Dustbin",
+        "start_frame": 65,
+        "end_frame": 69,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 69,
+        "end_frame": 75,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up Yellow bottle",
+        "start_frame": 75,
+        "end_frame": 84,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position Yellow bottle to Dustbin",
+        "start_frame": 84,
+        "end_frame": 95,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Yellow bottle into Dustbin",
+        "start_frame": 95,
+        "end_frame": 101,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach Lid/Pusher near Dustbin",
+        "start_frame": 101,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp Lid/Pusher",
+        "start_frame": 120,
+        "end_frame": 125,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Pick up Lid/Pusher",
+        "start_frame": 125,
+        "end_frame": 135,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position Lid/Pusher over Dustbin",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place Lid/Pusher onto Dustbin",
+        "start_frame": 150,
+        "end_frame": 161,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach Lid/Pusher for adjustment",
+        "start_frame": 161,
+        "end_frame": 180,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp Lid/Pusher for adjustment",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "change position of Lid/Pusher",
+        "start_frame": 192,
+        "end_frame": 210,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Approach Dustbin for position check",
+        "start_frame": 210,
+        "end_frame": 234,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp Dustbin",
+        "start_frame": 234,
+        "end_frame": 245,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "change position of Dustbin (nudge)",
+        "start_frame": 245,
+        "end_frame": 255,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Dustbin (release and retract)",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach Ice/Residue on table",
+        "start_frame": 270,
+        "end_frame": 336,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Grasp Ice/Residue",
+        "start_frame": 336,
+        "end_frame": 360,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up Ice/Residue",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Ice/Residue to Dustbin",
+        "start_frame": 390,
+        "end_frame": 480,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Ice/Residue into Dustbin",
+        "start_frame": 480,
+        "end_frame": 530,
+        "duration_seconds": 1.67
+    }
+]

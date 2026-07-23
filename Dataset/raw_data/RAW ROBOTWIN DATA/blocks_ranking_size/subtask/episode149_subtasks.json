@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach pink block, located at the right end",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up pink block, from its position at the right end",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position pink block, to confirm its placement at the right end",
+        "start_frame": 90,
+        "end_frame": 170,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Place pink block, back at the right end of the line of blocks",
+        "start_frame": 170,
+        "end_frame": 210,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach yellow block, located at the left end",
+        "start_frame": 210,
+        "end_frame": 339,
+        "duration_seconds": 4.33
+    },
+    {
+        "subtask": "Pick up yellow block, from its position at the left end",
+        "start_frame": 339,
+        "end_frame": 390,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Move/Position yellow block, from the left end (towards its target location)",
+        "start_frame": 390,
+        "end_frame": 448,
+        "duration_seconds": 1.93
+    }
+]

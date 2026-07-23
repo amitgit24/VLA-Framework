@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach yellow bottle (leftmost bottle on the table)",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Grasp yellow bottle",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position yellow bottle to dustbin area",
+        "start_frame": 90,
+        "end_frame": 159,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Place yellow bottle into dustbin",
+        "start_frame": 159,
+        "end_frame": 210,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "change dustbin lid position (lid assumed to be closed after placing the bottle, preparing for next bottle)",
+        "start_frame": 210,
+        "end_frame": 363,
+        "duration_seconds": 5.1
+    },
+    {
+        "subtask": "Approach Coke bottle (middle bottle on the table)",
+        "start_frame": 363,
+        "end_frame": 450,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Pick up Coke bottle",
+        "start_frame": 450,
+        "end_frame": 510,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Coke bottle to dustbin area",
+        "start_frame": 510,
+        "end_frame": 585,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Coke bottle into dustbin",
+        "start_frame": 585,
+        "end_frame": 665,
+        "duration_seconds": 2.67
+    }
+]

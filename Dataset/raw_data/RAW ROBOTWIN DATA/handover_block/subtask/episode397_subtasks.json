@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the block",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the arm",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position the arms",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position the arms",
+        "start_frame": 2,
+        "end_frame": 290,
+        "duration_seconds": 0.03
+    }
+]

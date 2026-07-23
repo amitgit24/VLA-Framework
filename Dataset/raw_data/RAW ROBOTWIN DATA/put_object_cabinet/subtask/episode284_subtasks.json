@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach: Robot approaches the blue soap with its right arm.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the blue soap with its right arm.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach: Robot approaches the light wood cabinet's drawer handle with its left arm.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Robot grasps the light wood cabinet's drawer handle with its left arm.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Robot pulls the light wood cabinet's drawer open with its left arm. The drawer's open position is important for placing an object inside.",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot releases the drawer handle with its left arm.",
+        "start_frame": 180,
+        "end_frame": 189,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position: Robot carries the grasped blue soap with its right arm towards the open drawer. The target area, inside the open drawer, is important.",
+        "start_frame": 189,
+        "end_frame": 219,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the blue soap inside the light wood cabinet's drawer with its right arm. The soap's final position inside the drawer is important.",
+        "start_frame": 219,
+        "end_frame": 279,
+        "duration_seconds": 1.97
+    }
+]

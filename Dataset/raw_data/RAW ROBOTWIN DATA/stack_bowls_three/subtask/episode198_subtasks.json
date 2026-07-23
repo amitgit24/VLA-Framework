@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the bowl located on the left side of the table",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the bowl on the left side",
+        "start_frame": 36,
+        "end_frame": 105,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Move/Position and Place the bowl at the center table location to establish the stack base",
+        "start_frame": 105,
+        "end_frame": 177,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Approach the upper bowl located on the right side of the table",
+        "start_frame": 177,
+        "end_frame": 222,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the upper bowl on the right side",
+        "start_frame": 222,
+        "end_frame": 255,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position the bowl above the stack located at the center",
+        "start_frame": 255,
+        "end_frame": 297,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the bowl onto the base bowl at the center stack",
+        "start_frame": 297,
+        "end_frame": 315,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach the lower bowl located on the right side of the table",
+        "start_frame": 315,
+        "end_frame": 384,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up the lower bowl on the right side",
+        "start_frame": 384,
+        "end_frame": 420,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position the bowl above the stack located at the center",
+        "start_frame": 420,
+        "end_frame": 438,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the bowl onto the stack of two bowls at the center",
+        "start_frame": 438,
+        "end_frame": 455,
+        "duration_seconds": 0.57
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach blue soap with left arm",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up blue soap with left arm",
+        "start_frame": 20,
+        "end_frame": 39,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Approach drawer handle with right arm",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp drawer handle with right arm",
+        "start_frame": 90,
+        "end_frame": 128,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Change drawer position to open with right arm",
+        "start_frame": 128,
+        "end_frame": 198,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Move blue soap to drawer with left arm",
+        "start_frame": 198,
+        "end_frame": 234,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place blue soap into drawer with left arm",
+        "start_frame": 234,
+        "end_frame": 295,
+        "duration_seconds": 2.0
+    }
+]

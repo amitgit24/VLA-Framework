@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Scanner",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Scanner",
+        "start_frame": 19,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach Green Box",
+        "start_frame": 30,
+        "end_frame": 37,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Pick up Green Box",
+        "start_frame": 37,
+        "end_frame": 49,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position Green Box and Scanner for Scan",
+        "start_frame": 49,
+        "end_frame": 60,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Touch Green Box with Scanner",
+        "start_frame": 60,
+        "end_frame": 79,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move Scanner from Green Box",
+        "start_frame": 79,
+        "end_frame": 90,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place Green Box",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position Scanner to original location",
+        "start_frame": 109,
+        "end_frame": 129,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place Scanner",
+        "start_frame": 129,
+        "end_frame": 172,
+        "duration_seconds": 0.67
+    }
+]

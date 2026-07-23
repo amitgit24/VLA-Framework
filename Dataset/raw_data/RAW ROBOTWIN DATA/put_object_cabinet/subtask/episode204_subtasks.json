@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach Rubik's cube",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Pick up Rubik's cube",
+        "start_frame": 39,
+        "end_frame": 69,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 69,
+        "end_frame": 90,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 90,
+        "end_frame": 99,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "change drawer position",
+        "start_frame": 99,
+        "end_frame": 139,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Rubik's cube",
+        "start_frame": 139,
+        "end_frame": 219,
+        "duration_seconds": 2.67
+    },
+    {
+        "subtask": "Place Rubik's cube",
+        "start_frame": 219,
+        "end_frame": 229,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Release drawer handle",
+        "start_frame": 229,
+        "end_frame": 270,
+        "duration_seconds": 1.34
+    }
+]

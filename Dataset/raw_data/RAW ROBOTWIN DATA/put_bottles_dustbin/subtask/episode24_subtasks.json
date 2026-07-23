@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach clear/blue patterned bottle located center-left on the table",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp clear/blue patterned bottle",
+        "start_frame": 42,
+        "end_frame": 54,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up clear/blue patterned bottle",
+        "start_frame": 54,
+        "end_frame": 72,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position clear/blue patterned bottle towards the dustbin",
+        "start_frame": 72,
+        "end_frame": 149,
+        "duration_seconds": 2.54
+    },
+    {
+        "subtask": "Place clear/blue patterned bottle into the dustbin with lid",
+        "start_frame": 149,
+        "end_frame": 213,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Approach yellow patterned bottle located center-right on the table",
+        "start_frame": 213,
+        "end_frame": 257,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Grasp yellow patterned bottle",
+        "start_frame": 257,
+        "end_frame": 270,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up yellow patterned bottle",
+        "start_frame": 270,
+        "end_frame": 291,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position yellow patterned bottle towards the dustbin",
+        "start_frame": 291,
+        "end_frame": 351,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Place yellow patterned bottle into the dustbin with lid",
+        "start_frame": 351,
+        "end_frame": 419,
+        "duration_seconds": 2.24
+    },
+    {
+        "subtask": "Approach red label/dark bottle located far right on the table",
+        "start_frame": 419,
+        "end_frame": 483,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Grasp red label/dark bottle",
+        "start_frame": 483,
+        "end_frame": 498,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up red label/dark bottle",
+        "start_frame": 498,
+        "end_frame": 512,
+        "duration_seconds": 0.44
+    },
+    {
+        "subtask": "Move/Position red label/dark bottle towards the dustbin",
+        "start_frame": 512,
+        "end_frame": 582,
+        "duration_seconds": 2.36
+    },
+    {
+        "subtask": "Place red label/dark bottle into the dustbin with lid",
+        "start_frame": 582,
+        "end_frame": 655,
+        "duration_seconds": 2.4
+    }
+]

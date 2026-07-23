@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach the green block",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the green block",
+        "start_frame": 36,
+        "end_frame": 54,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the green block to the rightmost end",
+        "start_frame": 84,
+        "end_frame": 156,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Place the green block at the rightmost end",
+        "start_frame": 156,
+        "end_frame": 180,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the purple block",
+        "start_frame": 180,
+        "end_frame": 222,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the purple block",
+        "start_frame": 222,
+        "end_frame": 240,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the purple block",
+        "start_frame": 240,
+        "end_frame": 264,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the purple block to the leftmost end",
+        "start_frame": 264,
+        "end_frame": 312,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the purple block at the leftmost end",
+        "start_frame": 312,
+        "end_frame": 336,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach the brown block",
+        "start_frame": 336,
+        "end_frame": 372,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the brown block",
+        "start_frame": 372,
+        "end_frame": 390,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the brown block",
+        "start_frame": 390,
+        "end_frame": 414,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the brown block to the middle position",
+        "start_frame": 414,
+        "end_frame": 450,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the brown block at the middle position",
+        "start_frame": 450,
+        "end_frame": 461,
+        "duration_seconds": 0.37
+    }
+]

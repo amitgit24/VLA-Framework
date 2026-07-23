@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Pick up the large block",
+        "start_frame": 0,
+        "end_frame": 117,
+        "duration_seconds": 3.9
+    },
+    {
+        "subtask": "Place the large block on the left",
+        "start_frame": 117,
+        "end_frame": 198,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Pick up the medium block",
+        "start_frame": 198,
+        "end_frame": 261,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Place the medium block in the middle",
+        "start_frame": 261,
+        "end_frame": 315,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Pick up the large block to adjust its position",
+        "start_frame": 315,
+        "end_frame": 408,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Place the large block in its final position on the left",
+        "start_frame": 408,
+        "end_frame": 467,
+        "duration_seconds": 1.96
+    }
+]

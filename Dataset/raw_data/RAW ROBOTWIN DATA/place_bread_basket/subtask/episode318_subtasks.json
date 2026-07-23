@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach brown object",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp brown object",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up brown object",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position brown object to container",
+        "start_frame": 90,
+        "end_frame": 126,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place brown object into container",
+        "start_frame": 126,
+        "end_frame": 163,
+        "duration_seconds": 1.23
+    }
+]

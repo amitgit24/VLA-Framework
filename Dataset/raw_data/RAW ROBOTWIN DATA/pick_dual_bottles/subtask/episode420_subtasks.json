@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "approach_left_arm_coke_bottle_and_right_arm_green_bottle",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "grasp_left_arm_coke_bottle_and_right_arm_green_bottle",
+        "start_frame": 27,
+        "end_frame": 51,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "pick_up_left_arm_coke_bottle_and_right_arm_green_bottle",
+        "start_frame": 51,
+        "end_frame": 123,
+        "duration_seconds": 2.4
+    }
+]

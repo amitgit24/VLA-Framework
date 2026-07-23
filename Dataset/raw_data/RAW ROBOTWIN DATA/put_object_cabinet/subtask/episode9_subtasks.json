@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Right arm approaches the drawer handle on the light wood cabinet.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp: Right arm grasps the drawer handle on the light wood cabinet.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change: Right arm pulls the light wood cabinet's drawer open.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position: Left arm moves the black object towards the open drawer of the light wood cabinet.",
+        "start_frame": 150,
+        "end_frame": 210,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place: Left arm places the black object inside the open drawer of the light wood cabinet.",
+        "start_frame": 210,
+        "end_frame": 272,
+        "duration_seconds": 1.0
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Robot approaches the red cylindrical can on the left.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Robot grasps the red cylindrical can on the left.",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot picks up the red cylindrical can on the left.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot moves the red cylindrical can to the plastic box.",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot places the red cylindrical can into the plastic box.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot approaches the red cylindrical can on the right.",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Robot grasps the red cylindrical can on the right.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot picks up the red cylindrical can on the right.",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot moves the red cylindrical can to the plastic box.",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot places the red cylindrical can into the plastic box.",
+        "start_frame": 240,
+        "end_frame": 291,
+        "duration_seconds": 1.7
+    }
+]

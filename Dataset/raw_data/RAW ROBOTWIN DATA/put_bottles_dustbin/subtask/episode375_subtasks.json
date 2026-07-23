@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach the speckled bottle",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the speckled bottle",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up the speckled bottle",
+        "start_frame": 63,
+        "end_frame": 75,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the speckled bottle to the dustbin",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the speckled bottle in the dustbin",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle",
+        "start_frame": 120,
+        "end_frame": 206,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Grasp the Coca-Cola bottle",
+        "start_frame": 206,
+        "end_frame": 222,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Pick up the Coca-Cola bottle",
+        "start_frame": 222,
+        "end_frame": 233,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position the Coca-Cola bottle to the dustbin",
+        "start_frame": 233,
+        "end_frame": 263,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Coca-Cola bottle in the dustbin",
+        "start_frame": 263,
+        "end_frame": 273,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach the yellow object",
+        "start_frame": 273,
+        "end_frame": 465,
+        "duration_seconds": 6.4
+    },
+    {
+        "subtask": "Grasp the yellow object",
+        "start_frame": 465,
+        "end_frame": 504,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Pick up the yellow object",
+        "start_frame": 504,
+        "end_frame": 522,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the yellow object to the dustbin",
+        "start_frame": 522,
+        "end_frame": 597,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place the yellow object in the dustbin",
+        "start_frame": 597,
+        "end_frame": 627,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the dustbin",
+        "start_frame": 627,
+        "end_frame": 659,
+        "duration_seconds": 1.03
+    }
+]

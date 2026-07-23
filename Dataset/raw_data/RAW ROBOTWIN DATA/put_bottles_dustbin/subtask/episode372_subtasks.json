@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Yellow Bottle",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.13
+    },
+    {
+        "subtask": "Pick up Yellow Bottle",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position Yellow Bottle to dustbin",
+        "start_frame": 90,
+        "end_frame": 201,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Place Yellow Bottle in dustbin",
+        "start_frame": 201,
+        "end_frame": 231,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach Marbled Bottle",
+        "start_frame": 231,
+        "end_frame": 316,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Pick up Marbled Bottle",
+        "start_frame": 316,
+        "end_frame": 361,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Coca-Cola Bottle",
+        "start_frame": 361,
+        "end_frame": 396,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Grasp Coca-Cola Bottle",
+        "start_frame": 396,
+        "end_frame": 436,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Marbled Bottle to dustbin",
+        "start_frame": 436,
+        "end_frame": 469,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place Marbled Bottle in dustbin",
+        "start_frame": 469,
+        "end_frame": 526,
+        "duration_seconds": 1.87
+    }
+]

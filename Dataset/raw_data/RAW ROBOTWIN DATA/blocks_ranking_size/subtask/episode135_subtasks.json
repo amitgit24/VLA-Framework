@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Cyan block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Cyan block",
+        "start_frame": 90,
+        "end_frame": 126,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up Cyan block",
+        "start_frame": 126,
+        "end_frame": 150,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Cyan block to be next to Pink block",
+        "start_frame": 150,
+        "end_frame": 234,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Place Cyan block",
+        "start_frame": 234,
+        "end_frame": 264,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release Cyan block",
+        "start_frame": 264,
+        "end_frame": 300,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach Yellow block",
+        "start_frame": 300,
+        "end_frame": 354,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp Yellow block",
+        "start_frame": 354,
+        "end_frame": 387,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Pick up Yellow block",
+        "start_frame": 387,
+        "end_frame": 420,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position Yellow block",
+        "start_frame": 420,
+        "end_frame": 452,
+        "duration_seconds": 1.07
+    }
+]

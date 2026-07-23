@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the Left bowl",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the Left bowl",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the Left bowl",
+        "start_frame": 102,
+        "end_frame": 132,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Left bowl over the Center bowl",
+        "start_frame": 132,
+        "end_frame": 143,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Place the Left bowl onto the Center bowl",
+        "start_frame": 143,
+        "end_frame": 152,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the arm away from the stack",
+        "start_frame": 152,
+        "end_frame": 197,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the Right bowl",
+        "start_frame": 197,
+        "end_frame": 240,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Grasp the Right bowl",
+        "start_frame": 240,
+        "end_frame": 252,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up the Right bowl",
+        "start_frame": 252,
+        "end_frame": 270,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the Right bowl over the stacked bowls",
+        "start_frame": 270,
+        "end_frame": 294,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the Right bowl onto the stack",
+        "start_frame": 294,
+        "end_frame": 302,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position the arm away from the stack",
+        "start_frame": 302,
+        "end_frame": 469,
+        "duration_seconds": 5.57
+    }
+]

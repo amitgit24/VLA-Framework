@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach laptop",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Touch laptop screen",
+        "start_frame": 42,
+        "end_frame": 51,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp laptop screen",
+        "start_frame": 51,
+        "end_frame": 63,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Change laptop screen position to open the laptop",
+        "start_frame": 63,
+        "end_frame": 219,
+        "duration_seconds": 5.2
+    },
+    {
+        "subtask": "Grasp laptop screen",
+        "start_frame": 219,
+        "end_frame": 261,
+        "duration_seconds": 1.4
+    }
+]

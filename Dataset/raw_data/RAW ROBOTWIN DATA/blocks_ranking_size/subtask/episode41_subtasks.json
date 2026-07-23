@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach teal block (small) on the right.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp teal block (small).",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up teal block (small).",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position teal block (small) to the right end of the arrangement area.",
+        "start_frame": 90,
+        "end_frame": 140,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Place teal block (small) on the right end.",
+        "start_frame": 140,
+        "end_frame": 153,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach green block (medium) on the left.",
+        "start_frame": 153,
+        "end_frame": 213,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp green block (medium).",
+        "start_frame": 213,
+        "end_frame": 243,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up green block (medium).",
+        "start_frame": 243,
+        "end_frame": 273,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position green block (medium) to the middle of the arrangement area, next to the teal block (small).",
+        "start_frame": 273,
+        "end_frame": 333,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place green block (medium) in the middle.",
+        "start_frame": 333,
+        "end_frame": 363,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach purple block (large) on the top-right.",
+        "start_frame": 363,
+        "end_frame": 390,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp purple block (large).",
+        "start_frame": 390,
+        "end_frame": 414,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up purple block (large).",
+        "start_frame": 414,
+        "end_frame": 426,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position purple block (large) towards the left end of the arrangement area, next to the green block (medium).",
+        "start_frame": 426,
+        "end_frame": 464,
+        "duration_seconds": 1.27
+    }
+]

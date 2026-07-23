@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Bottle 1 (patterned bottle)",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Bottle 1 (patterned bottle)",
+        "start_frame": 45,
+        "end_frame": 105,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Bottle 1 towards Dustbin",
+        "start_frame": 105,
+        "end_frame": 135,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bottle 1 into Dustbin",
+        "start_frame": 135,
+        "end_frame": 180,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Bottle 2 (red cap bottle)",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up Bottle 2 (red cap bottle)",
+        "start_frame": 225,
+        "end_frame": 300,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move/Position Bottle 2 towards Dustbin",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Bottle 2 into Dustbin",
+        "start_frame": 330,
+        "end_frame": 360,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Yellow Object",
+        "start_frame": 360,
+        "end_frame": 495,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Pick up Yellow Object",
+        "start_frame": 495,
+        "end_frame": 585,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position Yellow Object towards Dustbin",
+        "start_frame": 585,
+        "end_frame": 630,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow Object into Dustbin",
+        "start_frame": 630,
+        "end_frame": 666,
+        "duration_seconds": 1.2
+    }
+]

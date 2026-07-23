@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach Bowl (Right)",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "Grasp Bowl (Right)",
+        "start_frame": 93,
+        "end_frame": 120,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Pick up Bowl (Right)",
+        "start_frame": 120,
+        "end_frame": 138,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Bowl (Right) over Bowl (Center-Front)",
+        "start_frame": 138,
+        "end_frame": 162,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Place Bowl (Right) onto Bowl (Center-Front) to start the stack",
+        "start_frame": 162,
+        "end_frame": 189,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach Bowl (Left)",
+        "start_frame": 189,
+        "end_frame": 264,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Bowl (Left)",
+        "start_frame": 264,
+        "end_frame": 288,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up Bowl (Left)",
+        "start_frame": 288,
+        "end_frame": 303,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Bowl (Left) over the stack",
+        "start_frame": 303,
+        "end_frame": 321,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Place Bowl (Left) onto the existing stack (Center-Front)",
+        "start_frame": 321,
+        "end_frame": 353,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach the stacked bowls (Center-Front) for adjustment",
+        "start_frame": 353,
+        "end_frame": 429,
+        "duration_seconds": 2.53
+    },
+    {
+        "subtask": "Grasp the top bowl of the stack",
+        "start_frame": 429,
+        "end_frame": 453,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the top bowl",
+        "start_frame": 453,
+        "end_frame": 464,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position the top bowl slightly",
+        "start_frame": 464,
+        "end_frame": 476,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Place the top bowl, completing adjustment",
+        "start_frame": 476,
+        "end_frame": 498,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Approach",
+        "start_frame": 498,
+        "end_frame": 518,
+        "duration_seconds": 0.63
+    }
+]

@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the cup",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp the cup",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up the cup",
+        "start_frame": 60,
+        "end_frame": 68,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position the cup towards the round plate",
+        "start_frame": 68,
+        "end_frame": 102,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place the cup onto the round plate",
+        "start_frame": 102,
+        "end_frame": 128,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position the hand away from the plate",
+        "start_frame": 128,
+        "end_frame": 166,
+        "duration_seconds": 1.27
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the black mug",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp the black mug",
+        "start_frame": 36,
+        "end_frame": 66,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Pick up the black mug",
+        "start_frame": 66,
+        "end_frame": 120,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position the black mug",
+        "start_frame": 120,
+        "end_frame": 261,
+        "duration_seconds": 4.7
+    },
+    {
+        "subtask": "Place the black mug",
+        "start_frame": 261,
+        "end_frame": 374,
+        "duration_seconds": 3.76
+    }
+]

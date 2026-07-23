@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the first bowl to reposition it for the base stack layer",
+        "start_frame": 0,
+        "end_frame": 62,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "Grasp the first bowl",
+        "start_frame": 62,
+        "end_frame": 90,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the first bowl to the center target location",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Place the first bowl as the base layer",
+        "start_frame": 150,
+        "end_frame": 164,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Approach the second bowl",
+        "start_frame": 164,
+        "end_frame": 198,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp the second bowl",
+        "start_frame": 198,
+        "end_frame": 221,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the second bowl over the third bowl",
+        "start_frame": 221,
+        "end_frame": 248,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the second bowl onto the third bowl to form a stack of two",
+        "start_frame": 248,
+        "end_frame": 267,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the temporary stacked bowls",
+        "start_frame": 267,
+        "end_frame": 351,
+        "duration_seconds": 2.8
+    },
+    {
+        "subtask": "Grasp the stacked bowls",
+        "start_frame": 351,
+        "end_frame": 384,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position the stack of two bowls onto the base bowl",
+        "start_frame": 384,
+        "end_frame": 408,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the stack of two bowls onto the base bowl to complete the task",
+        "start_frame": 408,
+        "end_frame": 438,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Retreat from the final stack)",
+        "start_frame": 438,
+        "end_frame": 454,
+        "duration_seconds": 0.53
+    }
+]

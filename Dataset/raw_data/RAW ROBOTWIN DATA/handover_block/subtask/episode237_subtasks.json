@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the Red block with the left arm.",
+        "start_frame": 0,
+        "end_frame": 42,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the Red block with the left arm.",
+        "start_frame": 42,
+        "end_frame": 63,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the Red block for handover to the right arm.",
+        "start_frame": 63,
+        "end_frame": 96,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the Red block with the right arm.",
+        "start_frame": 96,
+        "end_frame": 125,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "change the hold by releasing the Red block with the left arm.",
+        "start_frame": 125,
+        "end_frame": 180,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Move/Position the Red block towards the Blue pad.",
+        "start_frame": 180,
+        "end_frame": 278,
+        "duration_seconds": 3.27
+    }
+]

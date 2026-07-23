@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach scanner and yellow box",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Grasp scanner and yellow box",
+        "start_frame": 19,
+        "end_frame": 39,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up scanner and yellow box",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position scanner and yellow box for scanning",
+        "start_frame": 60,
+        "end_frame": 79,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Touch yellow box with scanner to scan it",
+        "start_frame": 79,
+        "end_frame": 99,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position scanner and yellow box to original areas",
+        "start_frame": 99,
+        "end_frame": 139,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place scanner and yellow box",
+        "start_frame": 139,
+        "end_frame": 166,
+        "duration_seconds": 0.87
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach small bread",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp small bread",
+        "start_frame": 30,
+        "end_frame": 39,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up small bread",
+        "start_frame": 39,
+        "end_frame": 50,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Approach bun",
+        "start_frame": 50,
+        "end_frame": 69,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp bun",
+        "start_frame": 69,
+        "end_frame": 80,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up bun",
+        "start_frame": 80,
+        "end_frame": 90,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position small bread to brown tray",
+        "start_frame": 90,
+        "end_frame": 110,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place small bread in brown tray",
+        "start_frame": 110,
+        "end_frame": 120,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position bun to brown tray",
+        "start_frame": 120,
+        "end_frame": 140,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place bun in brown tray",
+        "start_frame": 140,
+        "end_frame": 239,
+        "duration_seconds": 0.67
+    }
+]

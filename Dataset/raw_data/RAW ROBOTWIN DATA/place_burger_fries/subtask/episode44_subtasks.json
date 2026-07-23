@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Left robot approaches and picks up the hamburg box with light brown top, while the right robot approaches and picks up the Golden fries in red carton box",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Left robot moves and places the hamburg box with light brown top onto the tray",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Right robot moves and places the Golden fries in red carton box onto the tray",
+        "start_frame": 150,
+        "end_frame": 243,
+        "duration_seconds": 3.1
+    }
+]

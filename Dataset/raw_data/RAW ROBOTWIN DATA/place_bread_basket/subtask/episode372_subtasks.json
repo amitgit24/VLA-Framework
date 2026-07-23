@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach 'Loaf of bread' and 'Cracker stack'",
+        "start_frame": 0,
+        "end_frame": 48,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp 'Loaf of bread' and 'Cracker stack'",
+        "start_frame": 48,
+        "end_frame": 66,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up 'Loaf of bread' and 'Cracker stack'",
+        "start_frame": 66,
+        "end_frame": 84,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position 'Loaf of bread' and 'Cracker stack' to the 'Bowl'",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place 'Loaf of bread' into the 'Bowl'",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place 'Cracker stack' on top of the 'Loaf of bread' in the 'Bowl'",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position arms away from the 'Bowl'",
+        "start_frame": 180,
+        "end_frame": 237,
+        "duration_seconds": 1.9
+    }
+]

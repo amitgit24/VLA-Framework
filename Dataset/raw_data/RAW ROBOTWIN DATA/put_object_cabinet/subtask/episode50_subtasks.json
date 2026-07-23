@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach light wood cabinet drawer handle with right arm",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp light wood cabinet drawer handle with right arm",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change light wood cabinet drawer state to open with right arm",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach black book with gold logo with left arm",
+        "start_frame": 120,
+        "end_frame": 135,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black book with gold logo with left arm from the table",
+        "start_frame": 135,
+        "end_frame": 150,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position black book with gold logo to the open drawer with left arm",
+        "start_frame": 150,
+        "end_frame": 195,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place black book with gold logo into the open drawer with left arm",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Change light wood cabinet drawer state to closed with right arm",
+        "start_frame": 210,
+        "end_frame": 273,
+        "duration_seconds": 2.1
+    }
+]

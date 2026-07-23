@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach the bowl located on the bottom right of the table",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp the bottom right bowl",
+        "start_frame": 9,
+        "end_frame": 11,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position the bowl towards the center of the table",
+        "start_frame": 11,
+        "end_frame": 17,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place the bowl at the center of the table to serve as the stack base",
+        "start_frame": 17,
+        "end_frame": 21,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach the bowl located on the left of the table",
+        "start_frame": 21,
+        "end_frame": 24,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Grasp the left bowl",
+        "start_frame": 24,
+        "end_frame": 27,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Move/Position the bowl over the stack base at the center",
+        "start_frame": 27,
+        "end_frame": 35,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Place the bowl onto the first bowl, creating a stack of two",
+        "start_frame": 35,
+        "end_frame": 39,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Approach the bowl located on the top right of the table",
+        "start_frame": 39,
+        "end_frame": 44,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Grasp the top right bowl",
+        "start_frame": 44,
+        "end_frame": 47,
+        "duration_seconds": 0.1
+    },
+    {
+        "subtask": "Move/Position the bowl towards the center stack",
+        "start_frame": 47,
+        "end_frame": 483,
+        "duration_seconds": 14.53
+    }
+]

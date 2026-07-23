@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the block with the left arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the block with the left arm.",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Move/Position the block held by the left arm towards the right arm for transfer.",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the block with the right arm from the left arm.",
+        "start_frame": 240,
+        "end_frame": 285,
+        "duration_seconds": 1.5
+    }
+]

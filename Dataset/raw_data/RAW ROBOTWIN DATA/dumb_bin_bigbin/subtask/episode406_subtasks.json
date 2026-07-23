@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the small white bin",
+        "start_frame": 0,
+        "end_frame": 36,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up the small white bin",
+        "start_frame": 36,
+        "end_frame": 63,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the small white bin to the left",
+        "start_frame": 63,
+        "end_frame": 90,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Dump the contents from the small white bin",
+        "start_frame": 90,
+        "end_frame": 168,
+        "duration_seconds": 2.6
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the microphone located amidst clutter on the table (using the left arm)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the microphone, disentangling it from surrounding fixtures",
+        "start_frame": 30,
+        "end_frame": 126,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Move/Position the microphone held by the left arm towards the expected transfer location",
+        "start_frame": 126,
+        "end_frame": 174,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the microphone using the right arm (receiving arm)",
+        "start_frame": 174,
+        "end_frame": 186,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp the microphone with the right arm, completing the transfer",
+        "start_frame": 186,
+        "end_frame": 228,
+        "duration_seconds": 1.4
+    }
+]

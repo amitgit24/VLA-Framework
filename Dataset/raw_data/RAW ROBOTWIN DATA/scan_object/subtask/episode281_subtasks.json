@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area and beige block",
+        "start_frame": 0,
+        "end_frame": 18,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area and beige block",
+        "start_frame": 18,
+        "end_frame": 36,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area near beige block",
+        "start_frame": 36,
+        "end_frame": 48,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Touch beige block with black scanner with blue scanning area",
+        "start_frame": 48,
+        "end_frame": 69,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position black scanner with blue scanning area and beige block to original spots",
+        "start_frame": 69,
+        "end_frame": 97,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Place black scanner with blue scanning area and beige block",
+        "start_frame": 97,
+        "end_frame": 164,
+        "duration_seconds": 0.77
+    }
+]

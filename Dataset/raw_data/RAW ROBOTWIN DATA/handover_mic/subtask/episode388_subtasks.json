@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach (Microphone)",
+        "start_frame": 0,
+        "end_frame": 29,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Grasp (Microphone)",
+        "start_frame": 29,
+        "end_frame": 38,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (Microphone towards Right Arm)",
+        "start_frame": 38,
+        "end_frame": 86,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp (Microphone, by Right Arm)",
+        "start_frame": 86,
+        "end_frame": 96,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place (Microphone, released by Left Arm)",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position (Microphone, held by Right Arm)",
+        "start_frame": 105,
+        "end_frame": 221,
+        "duration_seconds": 3.87
+    }
+]

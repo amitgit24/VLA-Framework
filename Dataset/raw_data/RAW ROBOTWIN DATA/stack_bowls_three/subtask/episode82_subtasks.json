@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach Workspace/Bowls",
+        "start_frame": 0,
+        "end_frame": 210,
+        "duration_seconds": 7.0
+    },
+    {
+        "subtask": "Grasp Bowl A (Left bowl)",
+        "start_frame": 210,
+        "end_frame": 270,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Bowl A over Bowl B (Center bowl)",
+        "start_frame": 270,
+        "end_frame": 330,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place Bowl A onto Bowl B to form stack",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Gripper away from the stack",
+        "start_frame": 390,
+        "end_frame": 449,
+        "duration_seconds": 1.97
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Red block",
+        "start_frame": 114,
+        "end_frame": 138,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place Red block",
+        "start_frame": 138,
+        "end_frame": 155,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 155,
+        "end_frame": 225,
+        "duration_seconds": 2.33
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 225,
+        "end_frame": 240,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 240,
+        "end_frame": 257,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Green block",
+        "start_frame": 257,
+        "end_frame": 288,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place Green block",
+        "start_frame": 288,
+        "end_frame": 302,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 302,
+        "end_frame": 383,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 383,
+        "end_frame": 396,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 396,
+        "end_frame": 411,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Blue block",
+        "start_frame": 411,
+        "end_frame": 435,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Place Blue block",
+        "start_frame": 435,
+        "end_frame": 461,
+        "duration_seconds": 0.87
+    }
+]

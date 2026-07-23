@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach red block",
+        "start_frame": 0,
+        "end_frame": 9,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up red block",
+        "start_frame": 9,
+        "end_frame": 15,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position red block to the left position",
+        "start_frame": 15,
+        "end_frame": 18,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Place red block",
+        "start_frame": 18,
+        "end_frame": 24,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach green block",
+        "start_frame": 24,
+        "end_frame": 33,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Pick up green block",
+        "start_frame": 33,
+        "end_frame": 39,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position green block next to red block",
+        "start_frame": 39,
+        "end_frame": 45,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Place green block",
+        "start_frame": 45,
+        "end_frame": 51,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach blue block",
+        "start_frame": 51,
+        "end_frame": 71,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up blue block",
+        "start_frame": 71,
+        "end_frame": 77,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position blue block next to green block",
+        "start_frame": 77,
+        "end_frame": 87,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place blue block",
+        "start_frame": 87,
+        "end_frame": 93,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position robot arm to resting position",
+        "start_frame": 93,
+        "end_frame": 469,
+        "duration_seconds": 12.53
+    }
+]

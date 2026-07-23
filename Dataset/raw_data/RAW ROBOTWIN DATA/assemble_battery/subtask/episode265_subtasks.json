@@ -1,0 +1,176 @@
+[
+    {
+        "subtask": "Approach first yellow cell with left arm",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up first yellow cell with left arm from its initial position",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position first yellow cell with left arm to the black case",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place first yellow cell into a slot of the black case with left arm",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach second yellow cell with left arm",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up second yellow cell with left arm from its initial position",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position second yellow cell with left arm to the black case",
+        "start_frame": 240,
+        "end_frame": 255,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place second yellow cell into a slot of the black case with left arm",
+        "start_frame": 255,
+        "end_frame": 270,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach third yellow cell with left arm",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up third yellow cell with left arm from its initial position",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position third yellow cell with left arm to the black case",
+        "start_frame": 330,
+        "end_frame": 345,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place third yellow cell into a slot of the black case with left arm",
+        "start_frame": 345,
+        "end_frame": 360,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach fourth yellow cell with right arm",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up fourth yellow cell with right arm from its initial position",
+        "start_frame": 390,
+        "end_frame": 435,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position fourth yellow cell with right arm to the black case",
+        "start_frame": 435,
+        "end_frame": 450,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place fourth yellow cell into a slot of the black case with right arm",
+        "start_frame": 450,
+        "end_frame": 465,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Approach fifth yellow cell with left arm",
+        "start_frame": 465,
+        "end_frame": 480,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up fifth yellow cell with left arm from its initial position",
+        "start_frame": 480,
+        "end_frame": 525,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position fifth yellow cell with left arm to the black case",
+        "start_frame": 525,
+        "end_frame": 540,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place fifth yellow cell into a slot of the black case with left arm",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach sixth yellow cell with right arm",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up sixth yellow cell with right arm from its initial position",
+        "start_frame": 600,
+        "end_frame": 645,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position sixth yellow cell with right arm to the black case",
+        "start_frame": 645,
+        "end_frame": 660,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place sixth yellow cell into a slot of the black case with right arm",
+        "start_frame": 660,
+        "end_frame": 690,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach black case-top with left arm",
+        "start_frame": 690,
+        "end_frame": 720,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up black case-top with left arm from its initial position",
+        "start_frame": 720,
+        "end_frame": 780,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position black case-top with left arm to the black case",
+        "start_frame": 780,
+        "end_frame": 810,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place black case-top on the black case with left arm",
+        "start_frame": 810,
+        "end_frame": 840,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position left arm away from the assembled case",
+        "start_frame": 840,
+        "end_frame": 1051,
+        "duration_seconds": 7.03
+    }
+]

@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the green mug with the left arm. The mug is initially on the table.",
+        "start_frame": 0,
+        "end_frame": 33,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Grasp the green mug with the left arm.",
+        "start_frame": 33,
+        "end_frame": 51,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the green mug with the left arm.",
+        "start_frame": 51,
+        "end_frame": 75,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change the orientation of the green mug with the left arm.",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the green mug back on the table with the left arm. The mug is placed on the table where it was initially.",
+        "start_frame": 105,
+        "end_frame": 126,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the green mug with the right arm. The mug is on the table.",
+        "start_frame": 126,
+        "end_frame": 183,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Grasp the green mug with the right arm.",
+        "start_frame": 183,
+        "end_frame": 210,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the green mug with the right arm.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the green mug with the right arm towards the metallic rack.",
+        "start_frame": 240,
+        "end_frame": 342,
+        "duration_seconds": 3.4
+    }
+]

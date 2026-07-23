@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach the water bottle (white and blue) on the table.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the water bottle (white and blue).",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the water bottle towards the dustbin with lid.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the water bottle inside the dustbin with lid.",
+        "start_frame": 120,
+        "end_frame": 210,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the black/red bottle (soda bottle) on the table.",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the black/red bottle.",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the black/red bottle.",
+        "start_frame": 300,
+        "end_frame": 330,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black/red bottle towards the dustbin with lid.",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the black/red bottle inside the dustbin with lid.",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach the yellow mesh bottle on the table.",
+        "start_frame": 420,
+        "end_frame": 480,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the yellow mesh bottle.",
+        "start_frame": 480,
+        "end_frame": 570,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the yellow mesh bottle.",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the yellow mesh bottle towards the dustbin with lid.",
+        "start_frame": 600,
+        "end_frame": 630,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow mesh bottle inside the dustbin with lid.",
+        "start_frame": 630,
+        "end_frame": 658,
+        "duration_seconds": 0.9
+    }
+]

@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the water bottle with the left hand",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the position of the water bottle and Coca-Cola bottle by pushing them with the left hand",
+        "start_frame": 30,
+        "end_frame": 120,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the Coca-Cola bottle with the left hand for further repositioning",
+        "start_frame": 120,
+        "end_frame": 198,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Change the position of the Coca-Cola bottle by pushing it with the left hand",
+        "start_frame": 198,
+        "end_frame": 231,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the left hand away from the bottles to a neutral position",
+        "start_frame": 231,
+        "end_frame": 330,
+        "duration_seconds": 3.3
+    },
+    {
+        "subtask": "Approach the gray object with the right hand",
+        "start_frame": 330,
+        "end_frame": 390,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up the gray object",
+        "start_frame": 390,
+        "end_frame": 435,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position the gray object away from the table surface",
+        "start_frame": 435,
+        "end_frame": 532,
+        "duration_seconds": 3.23
+    }
+]

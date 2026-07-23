@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the toast. The robot moves its arm towards the toast on the table, which is the object of interaction. Its final position is important to allow for grasping.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the toast. The robot's end-effector closes around the toast. The position of the toast is critical for a successful grasp.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the toast. The robot lifts the grasped toast from the table. The initial position on the table is relevant as the toast is being lifted from it.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the toast. The robot carries the toast and moves it towards the target area, which is the bowl. The position of the bowl is important as the toast needs to be moved above it.",
+        "start_frame": 60,
+        "end_frame": 105,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the toast. The robot lowers and releases the toast into the bowl. The position inside the bowl is important for the final placement.",
+        "start_frame": 105,
+        "end_frame": 166,
+        "duration_seconds": 2.03
+    }
+]

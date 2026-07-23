@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the stapler on the right side of the red mat",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the stapler",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the stapler",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the stapler over the red mat",
+        "start_frame": 126,
+        "end_frame": 140,
+        "duration_seconds": 0.47
+    }
+]

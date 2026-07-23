@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the white and red can and the brown can",
+        "start_frame": 6,
+        "end_frame": 36,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the white and red can and the brown can",
+        "start_frame": 36,
+        "end_frame": 68,
+        "duration_seconds": 1.04
+    },
+    {
+        "subtask": "Move the white and red can to the blue box",
+        "start_frame": 68,
+        "end_frame": 123,
+        "duration_seconds": 1.86
+    },
+    {
+        "subtask": "Place the white and red can in the blue box",
+        "start_frame": 123,
+        "end_frame": 152,
+        "duration_seconds": 0.94
+    },
+    {
+        "subtask": "Move the brown can to the blue box",
+        "start_frame": 152,
+        "end_frame": 204,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Place the brown can in the blue box",
+        "start_frame": 204,
+        "end_frame": 290,
+        "duration_seconds": 1.63
+    }
+]

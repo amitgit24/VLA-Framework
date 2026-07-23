@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach (Yellow Bottle)",
+        "start_frame": 0,
+        "end_frame": 28,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Pick up (Yellow Bottle)",
+        "start_frame": 28,
+        "end_frame": 84,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Move/Position (Yellow Bottle) towards Dustbin",
+        "start_frame": 84,
+        "end_frame": 127,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place (Yellow Bottle in Dustbin)",
+        "start_frame": 127,
+        "end_frame": 132,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach (Black/Red Bottle)",
+        "start_frame": 132,
+        "end_frame": 174,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Pick up (Black/Red Bottle)",
+        "start_frame": 174,
+        "end_frame": 237,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Move/Position (Black/Red Bottle) towards Dustbin",
+        "start_frame": 237,
+        "end_frame": 312,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place (Black/Red Bottle in Dustbin)",
+        "start_frame": 312,
+        "end_frame": 354,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Approach (Grey/Blue Bottle)",
+        "start_frame": 354,
+        "end_frame": 465,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Pick up (Grey/Blue Bottle)",
+        "start_frame": 465,
+        "end_frame": 526,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "Move/Position (Grey/Blue Bottle) towards Dustbin",
+        "start_frame": 526,
+        "end_frame": 609,
+        "duration_seconds": 2.73
+    },
+    {
+        "subtask": "Place (Grey/Blue Bottle in Dustbin)",
+        "start_frame": 609,
+        "end_frame": 652,
+        "duration_seconds": 1.43
+    }
+]

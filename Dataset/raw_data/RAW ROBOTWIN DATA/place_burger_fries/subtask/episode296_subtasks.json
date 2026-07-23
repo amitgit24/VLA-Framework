@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach Hamburger with light brown top and Golden fries in red carton box",
+        "start_frame": 0,
+        "end_frame": 58,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Grasp Hamburger with light brown top",
+        "start_frame": 58,
+        "end_frame": 60,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Pick up Hamburger with light brown top",
+        "start_frame": 60,
+        "end_frame": 61,
+        "duration_seconds": 0.07
+    },
+    {
+        "subtask": "Grasp Golden fries in red carton box",
+        "start_frame": 61,
+        "end_frame": 75,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position Hamburger with light brown top to the tray",
+        "start_frame": 75,
+        "end_frame": 111,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place Hamburger with light brown top on the tray",
+        "start_frame": 111,
+        "end_frame": 126,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Golden fries in red carton box to the tray",
+        "start_frame": 126,
+        "end_frame": 186,
+        "duration_seconds": 1.97
+    },
+    {
+        "subtask": "Place Golden fries in red carton box on the tray",
+        "start_frame": 186,
+        "end_frame": 201,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position arms away from the tray",
+        "start_frame": 201,
+        "end_frame": 242,
+        "duration_seconds": 1.37
+    }
+]

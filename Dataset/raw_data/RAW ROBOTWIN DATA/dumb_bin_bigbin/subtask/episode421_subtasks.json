@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up the red balls from the small bin",
+        "start_frame": 0,
+        "end_frame": 120,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place the red balls back into the small bin",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up the small trash-bin",
+        "start_frame": 165,
+        "end_frame": 240,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Move the small trash-bin to the left",
+        "start_frame": 240,
+        "end_frame": 338,
+        "duration_seconds": 3.27
+    }
+]

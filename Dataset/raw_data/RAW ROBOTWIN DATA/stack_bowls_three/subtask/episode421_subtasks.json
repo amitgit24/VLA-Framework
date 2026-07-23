@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach (Leftmost Bowl)",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp (Leftmost Bowl)",
+        "start_frame": 20,
+        "end_frame": 30,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (Leftmost Bowl)",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position (Leftmost Bowl)",
+        "start_frame": 60,
+        "end_frame": 99,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place (Leftmost Bowl)",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach (Middle Bowl)",
+        "start_frame": 120,
+        "end_frame": 239,
+        "duration_seconds": 3.97
+    },
+    {
+        "subtask": "Grasp (Middle Bowl)",
+        "start_frame": 239,
+        "end_frame": 249,
+        "duration_seconds": 0.36
+    },
+    {
+        "subtask": "Pick up (Middle Bowl)",
+        "start_frame": 249,
+        "end_frame": 270,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position (Middle Bowl)",
+        "start_frame": 270,
+        "end_frame": 380,
+        "duration_seconds": 3.67
+    },
+    {
+        "subtask": "Place (Middle Bowl)",
+        "start_frame": 380,
+        "end_frame": 420,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position (Retraction/Preparation)",
+        "start_frame": 420,
+        "end_frame": 446,
+        "duration_seconds": 0.87
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "pick_up_mug_with_left_arm",
+        "start_frame": 0,
+        "end_frame": 93,
+        "duration_seconds": 3.1
+    },
+    {
+        "subtask": "place_mug_on_table_with_left_arm",
+        "start_frame": 93,
+        "end_frame": 162,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "pick_up_mug_with_right_arm",
+        "start_frame": 162,
+        "end_frame": 240,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "place_mug_on_rack_with_right_arm",
+        "start_frame": 240,
+        "end_frame": 332,
+        "duration_seconds": 3.06
+    }
+]

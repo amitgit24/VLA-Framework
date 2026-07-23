@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach cracker on table",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up cracker from table",
+        "start_frame": 30,
+        "end_frame": 66,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position cracker to pink tray",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place cracker into pink tray",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach cracker in pink tray",
+        "start_frame": 144,
+        "end_frame": 174,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change cracker position in pink tray",
+        "start_frame": 174,
+        "end_frame": 227,
+        "duration_seconds": 1.77
+    }
+]

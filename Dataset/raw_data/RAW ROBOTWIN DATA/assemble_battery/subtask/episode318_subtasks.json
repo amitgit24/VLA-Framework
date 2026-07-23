@@ -1,0 +1,212 @@
+[
+    {
+        "subtask": "Robot arms are idle.",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach the first yellow cylindrical cell on the right with the right arm.",
+        "start_frame": 39,
+        "end_frame": 58,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Grasp the first yellow cylindrical cell with the right arm.",
+        "start_frame": 58,
+        "end_frame": 75,
+        "duration_seconds": 0.54
+    },
+    {
+        "subtask": "Pick up the first yellow cylindrical cell with the right arm.",
+        "start_frame": 75,
+        "end_frame": 93,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the first yellow cylindrical cell to the top row of the black case with the right arm.",
+        "start_frame": 93,
+        "end_frame": 153,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the first yellow cylindrical cell into the top row of the black case with the right arm.",
+        "start_frame": 153,
+        "end_frame": 183,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Release the first yellow cylindrical cell with the right arm.",
+        "start_frame": 183,
+        "end_frame": 204,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the second yellow cylindrical cell on the right with the right arm.",
+        "start_frame": 204,
+        "end_frame": 255,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Grasp the second yellow cylindrical cell with the right arm.",
+        "start_frame": 255,
+        "end_frame": 273,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the second yellow cylindrical cell with the right arm.",
+        "start_frame": 273,
+        "end_frame": 294,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the second yellow cylindrical cell to the top row of the black case with the right arm.",
+        "start_frame": 294,
+        "end_frame": 354,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the second yellow cylindrical cell into the top row of the black case with the right arm.",
+        "start_frame": 354,
+        "end_frame": 378,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Release the second yellow cylindrical cell with the right arm.",
+        "start_frame": 378,
+        "end_frame": 399,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the third yellow cylindrical cell on the right with the right arm.",
+        "start_frame": 399,
+        "end_frame": 447,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Grasp the third yellow cylindrical cell with the right arm.",
+        "start_frame": 447,
+        "end_frame": 465,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the third yellow cylindrical cell with the right arm.",
+        "start_frame": 465,
+        "end_frame": 486,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the third yellow cylindrical cell to the top row of the black case with the right arm.",
+        "start_frame": 486,
+        "end_frame": 546,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the third yellow cylindrical cell into the top row of the black case with the right arm.",
+        "start_frame": 546,
+        "end_frame": 570,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Release the third yellow cylindrical cell with the right arm.",
+        "start_frame": 570,
+        "end_frame": 591,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the first yellow cylindrical cell on the left with the left arm.",
+        "start_frame": 591,
+        "end_frame": 627,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Grasp the first yellow cylindrical cell with the left arm.",
+        "start_frame": 627,
+        "end_frame": 645,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the first yellow cylindrical cell with the left arm.",
+        "start_frame": 645,
+        "end_frame": 666,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the first yellow cylindrical cell to the bottom row of the black case with the left arm.",
+        "start_frame": 666,
+        "end_frame": 726,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the first yellow cylindrical cell into the bottom row of the black case with the left arm.",
+        "start_frame": 726,
+        "end_frame": 750,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Release the first yellow cylindrical cell with the left arm.",
+        "start_frame": 750,
+        "end_frame": 771,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the second yellow cylindrical cell on the left with the left arm.",
+        "start_frame": 771,
+        "end_frame": 816,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the second yellow cylindrical cell with the left arm.",
+        "start_frame": 816,
+        "end_frame": 834,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the second yellow cylindrical cell with the left arm.",
+        "start_frame": 834,
+        "end_frame": 855,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the second yellow cylindrical cell to the bottom row of the black case with the left arm.",
+        "start_frame": 855,
+        "end_frame": 915,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the second yellow cylindrical cell into the bottom row of the black case with the left arm.",
+        "start_frame": 915,
+        "end_frame": 939,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Release the second yellow cylindrical cell with the left arm.",
+        "start_frame": 939,
+        "end_frame": 960,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Approach the third yellow cylindrical cell on the left with the left arm.",
+        "start_frame": 960,
+        "end_frame": 1002,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the third yellow cylindrical cell with the left arm.",
+        "start_frame": 1002,
+        "end_frame": 1020,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Pick up the third yellow cylindrical cell with the left arm.",
+        "start_frame": 1020,
+        "end_frame": 1041,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the third yellow cylindrical cell to the bottom row of the black case with the left arm.",
+        "start_frame": 1041,
+        "end_frame": 1056,
+        "duration_seconds": 0.5
+    }
+]

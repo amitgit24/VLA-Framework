@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 66,
+        "end_frame": 96,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 96,
+        "end_frame": 120,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Change drawer position (open)",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position package",
+        "start_frame": 150,
+        "end_frame": 216,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Place package",
+        "start_frame": 216,
+        "end_frame": 280,
+        "duration_seconds": 0.8
+    }
+]

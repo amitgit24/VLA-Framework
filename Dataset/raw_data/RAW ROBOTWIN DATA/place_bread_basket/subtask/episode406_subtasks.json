@@ -1,0 +1,98 @@
+[
+    {
+        "subtask": "Approach cracker (left)",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Approach cracker (right)",
+        "start_frame": 0,
+        "end_frame": 27,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Grasp cracker (left)",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Grasp cracker (right)",
+        "start_frame": 27,
+        "end_frame": 39,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position cracker (left) to cup",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position cracker (right) to cup",
+        "start_frame": 39,
+        "end_frame": 75,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place cracker (left) into cup",
+        "start_frame": 75,
+        "end_frame": 111,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move/Position cracker (right) into cup",
+        "start_frame": 75,
+        "end_frame": 111,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place cracker (right) into cup",
+        "start_frame": 111,
+        "end_frame": 135,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position arm (left) away from cup",
+        "start_frame": 111,
+        "end_frame": 135,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Approach cracker in cup (left arm)",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position arm (right) to idle position",
+        "start_frame": 135,
+        "end_frame": 153,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp cracker in cup (left arm)",
+        "start_frame": 153,
+        "end_frame": 165,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "change cracker position in cup (left arm)",
+        "start_frame": 165,
+        "end_frame": 201,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place cracker into cup (left arm)",
+        "start_frame": 201,
+        "end_frame": 210,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position arm away from cup (left arm)",
+        "start_frame": 210,
+        "end_frame": 230,
+        "duration_seconds": 0.67
+    }
+]

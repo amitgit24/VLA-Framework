@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the light wood cabinet's drawer",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the handle of the light wood cabinet's drawer",
+        "start_frame": 90,
+        "end_frame": 111,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Change the position of the light wood cabinet's drawer by pulling it open from the cabinet",
+        "start_frame": 111,
+        "end_frame": 180,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Approach the chocolate box on the left side of the frame",
+        "start_frame": 180,
+        "end_frame": 195,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up the chocolate box",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the chocolate box towards the open light wood cabinet's drawer",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place the chocolate box inside the light wood cabinet's drawer",
+        "start_frame": 225,
+        "end_frame": 261,
+        "duration_seconds": 1.2
+    }
+]

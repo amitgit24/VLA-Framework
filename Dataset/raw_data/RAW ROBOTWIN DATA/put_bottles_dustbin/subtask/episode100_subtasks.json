@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Grasp and Pick up Coca-Cola bottle",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.02
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards dustbin",
+        "start_frame": 0,
+        "end_frame": 1,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Place Coca-Cola bottle in dustbin with lid",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Approach and Grasp Grey/White Speckled Bottle",
+        "start_frame": 1,
+        "end_frame": 2,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "change position of Grey/White Speckled Bottle (knocking it over)",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.01
+    },
+    {
+        "subtask": "Move/Position hand away from bottle",
+        "start_frame": 2,
+        "end_frame": 3,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Approach Yellow cage/bottle",
+        "start_frame": 3,
+        "end_frame": 5,
+        "duration_seconds": 0.05
+    },
+    {
+        "subtask": "Grasp and Pick up Yellow cage/bottle",
+        "start_frame": 5,
+        "end_frame": 6,
+        "duration_seconds": 0.03
+    },
+    {
+        "subtask": "Move/Position Yellow cage/bottle towards dustbin",
+        "start_frame": 6,
+        "end_frame": 663,
+        "duration_seconds": 0.02
+    }
+]

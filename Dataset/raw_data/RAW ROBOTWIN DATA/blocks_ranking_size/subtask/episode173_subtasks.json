@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the smallest block with the right arm",
+        "start_frame": 0,
+        "end_frame": 72,
+        "duration_seconds": 2.4
+    },
+    {
+        "subtask": "Pick up the smallest block with the right arm",
+        "start_frame": 72,
+        "end_frame": 108,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Move the smallest block to the rightmost position",
+        "start_frame": 108,
+        "end_frame": 153,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the smallest block",
+        "start_frame": 153,
+        "end_frame": 234,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Approach the largest block with the left arm",
+        "start_frame": 234,
+        "end_frame": 336,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Pick up the largest block with the left arm",
+        "start_frame": 336,
+        "end_frame": 384,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move and place the largest block in the leftmost position",
+        "start_frame": 384,
+        "end_frame": 448,
+        "duration_seconds": 2.13
+    }
+]

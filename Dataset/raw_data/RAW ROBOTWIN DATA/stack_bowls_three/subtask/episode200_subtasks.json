@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach Bowl 1 located at the center-left position.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Bowl 1.",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position and Place Bowl 1 to define the central stacking location.",
+        "start_frame": 90,
+        "end_frame": 180,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach Bowl 2 (the upper bowl of the pair on the right).",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Pick up Bowl 2.",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Bowl 2 towards Bowl 1.",
+        "start_frame": 300,
+        "end_frame": 405,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Place Bowl 2 onto Bowl 1, stacking them at the center of the table.",
+        "start_frame": 405,
+        "end_frame": 466,
+        "duration_seconds": 2.03
+    }
+]

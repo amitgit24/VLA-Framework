@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach (Left Arm toward Tray center with white/green block)",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place (Left Arm releases white/green block onto tray)",
+        "start_frame": 21,
+        "end_frame": 54,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Approach (Right Arm approaches the Tray with Golden fries in red carton box)",
+        "start_frame": 54,
+        "end_frame": 120,
+        "duration_seconds": 2.2
+    },
+    {
+        "subtask": "Move/Position (Right Arm positioning Golden fries in red carton box over Tray)",
+        "start_frame": 120,
+        "end_frame": 180,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place (Right Arm releases Golden fries in red carton box onto tray)",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Right Arm retracting)",
+        "start_frame": 210,
+        "end_frame": 241,
+        "duration_seconds": 1.03
+    }
+]

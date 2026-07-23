@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach: Robot arm moves towards the toast.",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp: Robot's grippers close around the toast.",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up: Robot lifts the toast.",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position: Robot carries the toast towards the basket. The positioning relative to the basket is important.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place: Robot lowers and releases the toast into the basket. The final position inside the basket is important.",
+        "start_frame": 90,
+        "end_frame": 166,
+        "duration_seconds": 2.53
+    }
+]

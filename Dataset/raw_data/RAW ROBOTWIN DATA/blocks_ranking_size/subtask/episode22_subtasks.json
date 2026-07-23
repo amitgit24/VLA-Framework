@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach pink block",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp pink block",
+        "start_frame": 54,
+        "end_frame": 90,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up pink block",
+        "start_frame": 90,
+        "end_frame": 114,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position pink block to the left end",
+        "start_frame": 114,
+        "end_frame": 144,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place pink block",
+        "start_frame": 144,
+        "end_frame": 180,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach light blue block",
+        "start_frame": 180,
+        "end_frame": 225,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 225,
+        "end_frame": 261,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 261,
+        "end_frame": 288,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position light blue block to the middle",
+        "start_frame": 288,
+        "end_frame": 324,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place light blue block",
+        "start_frame": 324,
+        "end_frame": 360,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach dark blue block",
+        "start_frame": 360,
+        "end_frame": 390,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp dark blue block",
+        "start_frame": 390,
+        "end_frame": 420,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up dark blue block",
+        "start_frame": 420,
+        "end_frame": 458,
+        "duration_seconds": 1.27
+    }
+]

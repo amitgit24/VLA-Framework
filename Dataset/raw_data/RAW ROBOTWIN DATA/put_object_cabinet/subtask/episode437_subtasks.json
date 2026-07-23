@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach drawer handle of the light wood cabinet",
+        "start_frame": 66,
+        "end_frame": 90,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp drawer handle of the light wood cabinet",
+        "start_frame": 90,
+        "end_frame": 105,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "change (open) the drawer of the light wood cabinet",
+        "start_frame": 105,
+        "end_frame": 165,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach the yellow cube object",
+        "start_frame": 165,
+        "end_frame": 210,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the yellow cube object",
+        "start_frame": 210,
+        "end_frame": 225,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the yellow cube object towards the open drawer",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the yellow cube object into the drawer of the light wood cabinet",
+        "start_frame": 255,
+        "end_frame": 278,
+        "duration_seconds": 0.77
+    }
+]

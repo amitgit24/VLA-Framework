@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach blue patterned bottle",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Grasp blue patterned bottle",
+        "start_frame": 24,
+        "end_frame": 45,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position blue patterned bottle towards dustbin",
+        "start_frame": 45,
+        "end_frame": 99,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Place blue patterned bottle in dustbin",
+        "start_frame": 99,
+        "end_frame": 144,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Coke bottle",
+        "start_frame": 144,
+        "end_frame": 200,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp Coke bottle",
+        "start_frame": 200,
+        "end_frame": 225,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position Coke bottle towards dustbin",
+        "start_frame": 225,
+        "end_frame": 300,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Place Coke bottle in dustbin",
+        "start_frame": 300,
+        "end_frame": 360,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach yellow object",
+        "start_frame": 360,
+        "end_frame": 480,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp yellow object",
+        "start_frame": 480,
+        "end_frame": 540,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position yellow object towards dustbin",
+        "start_frame": 540,
+        "end_frame": 600,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place yellow object in dustbin",
+        "start_frame": 600,
+        "end_frame": 667,
+        "duration_seconds": 2.23
+    }
+]

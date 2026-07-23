@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the breadstick",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the breadstick",
+        "start_frame": 30,
+        "end_frame": 57,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Pick up the breadstick",
+        "start_frame": 57,
+        "end_frame": 75,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position the breadstick to the tray",
+        "start_frame": 75,
+        "end_frame": 102,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place the breadstick into the tray",
+        "start_frame": 102,
+        "end_frame": 162,
+        "duration_seconds": 0.6
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach black scanner and red box. The initial positions of the black scanner and the red box on the table are important for the robot to navigate towards them.",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp black scanner and red box. The precise grasping points on both the black scanner and the red box are important for a secure hold.",
+        "start_frame": 75,
+        "end_frame": 96,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up black scanner and red box. Lifting both objects clear of the table surface is important.",
+        "start_frame": 96,
+        "end_frame": 105,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position black scanner and red box. The relative positioning of the black scanner's blue scanning area towards the red box is important for preparing the scan.",
+        "start_frame": 105,
+        "end_frame": 120,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Touch red box with black scanner (blue scanning area). The contact between the blue scanning area of the black scanner and the red box is important to perform the scanning task.",
+        "start_frame": 120,
+        "end_frame": 168,
+        "duration_seconds": 1.6
+    }
+]

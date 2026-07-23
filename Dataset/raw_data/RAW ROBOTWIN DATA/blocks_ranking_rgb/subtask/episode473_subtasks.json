@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 54,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 54,
+        "end_frame": 84,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position Red block to the starting left position",
+        "start_frame": 84,
+        "end_frame": 120,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place Red block",
+        "start_frame": 120,
+        "end_frame": 153,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 153,
+        "end_frame": 222,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 222,
+        "end_frame": 245,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position Green block next to Red block",
+        "start_frame": 245,
+        "end_frame": 275,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Green block adjacent to Red block",
+        "start_frame": 275,
+        "end_frame": 315,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 315,
+        "end_frame": 354,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 354,
+        "end_frame": 372,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Blue block next to Green block",
+        "start_frame": 372,
+        "end_frame": 399,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Place Blue block adjacent to Green block",
+        "start_frame": 399,
+        "end_frame": 420,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position arm away from arranged objects (Task completion)",
+        "start_frame": 420,
+        "end_frame": 463,
+        "duration_seconds": 1.4
+    }
+]

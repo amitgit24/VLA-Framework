@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Rubik's cube",
+        "start_frame": 0,
+        "end_frame": 50,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Pick up Rubik's cube",
+        "start_frame": 50,
+        "end_frame": 69,
+        "duration_seconds": 0.66
+    },
+    {
+        "subtask": "Move Rubik's cube to the grey box",
+        "start_frame": 69,
+        "end_frame": 105,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place Rubik's cube on the grey box",
+        "start_frame": 105,
+        "end_frame": 141,
+        "duration_seconds": 1.2
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the playingcards case",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the playingcards case",
+        "start_frame": 75,
+        "end_frame": 99,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Move/Position the playingcards case to the basket",
+        "start_frame": 99,
+        "end_frame": 135,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Place the playingcards case in the basket",
+        "start_frame": 135,
+        "end_frame": 274,
+        "duration_seconds": 4.63
+    }
+]

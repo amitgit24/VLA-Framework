@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach scanner and red cube",
+        "start_frame": 29,
+        "end_frame": 54,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Pick up scanner and red cube",
+        "start_frame": 54,
+        "end_frame": 69,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position scanner to red cube",
+        "start_frame": 69,
+        "end_frame": 120,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Touch red cube with scanner",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position scanner away from red cube",
+        "start_frame": 150,
+        "end_frame": 167,
+        "duration_seconds": 0.57
+    }
+]

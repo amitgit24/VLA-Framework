@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach the Eraser located outside the tray on the left.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the Eraser.",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the Eraser over the Tray.",
+        "start_frame": 60,
+        "end_frame": 120,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Place the Eraser inside the Tray.",
+        "start_frame": 120,
+        "end_frame": 150,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the Golden fries carton located outside the tray on the right.",
+        "start_frame": 150,
+        "end_frame": 171,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Grasp the Golden fries carton.",
+        "start_frame": 171,
+        "end_frame": 180,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position the Golden fries carton to position it next to the Eraser inside the Tray.",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the Golden fries carton inside the Tray.",
+        "start_frame": 210,
+        "end_frame": 241,
+        "duration_seconds": 1.03
+    }
+]

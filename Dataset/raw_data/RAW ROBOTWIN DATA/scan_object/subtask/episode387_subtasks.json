@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Right arm approaches the green box on the table.",
+        "start_frame": 0,
+        "end_frame": 19,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Right arm grasps the green box.",
+        "start_frame": 19,
+        "end_frame": 36,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Right arm picks up the green box from the table.",
+        "start_frame": 36,
+        "end_frame": 57,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Right arm moves the green box towards the white plate.",
+        "start_frame": 57,
+        "end_frame": 76,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Right arm places the green box onto the white plate.",
+        "start_frame": 76,
+        "end_frame": 96,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Left arm approaches the scanner on the table.",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Left arm grasps the scanner.",
+        "start_frame": 122,
+        "end_frame": 136,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Left arm picks up the scanner from the table.",
+        "start_frame": 136,
+        "end_frame": 144,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Right arm approaches the mirror cube on the table.",
+        "start_frame": 144,
+        "end_frame": 153,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Right arm grasps the mirror cube.",
+        "start_frame": 153,
+        "end_frame": 159,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Right arm picks up the mirror cube from the table.",
+        "start_frame": 159,
+        "end_frame": 167,
+        "duration_seconds": 0.23
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach long bread",
+        "start_frame": 30,
+        "end_frame": 60,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp long bread",
+        "start_frame": 60,
+        "end_frame": 69,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up long bread",
+        "start_frame": 69,
+        "end_frame": 79,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position long bread to bowl (bowl's position is important)",
+        "start_frame": 79,
+        "end_frame": 114,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Place long bread into bowl (bowl's position is important)",
+        "start_frame": 114,
+        "end_frame": 150,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach square bread",
+        "start_frame": 150,
+        "end_frame": 159,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Grasp square bread",
+        "start_frame": 159,
+        "end_frame": 169,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up square bread",
+        "start_frame": 169,
+        "end_frame": 180,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Move/Position square bread to bowl (bowl's position and the presence of long bread are important)",
+        "start_frame": 180,
+        "end_frame": 204,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place square bread into bowl (bowl's position and the presence of long bread are important)",
+        "start_frame": 204,
+        "end_frame": 226,
+        "duration_seconds": 0.73
+    }
+]

@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach (Moving towards the round plate area while holding the metal cup)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the metal cup above the round plate",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the metal cup onto the round plate",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach (Moving away from the round plate area)",
+        "start_frame": 120,
+        "end_frame": 157,
+        "duration_seconds": 1.23
+    }
+]

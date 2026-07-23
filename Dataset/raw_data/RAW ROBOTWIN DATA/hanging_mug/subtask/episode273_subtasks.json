@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Pick up small object from inside the mug",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place small object back into the mug",
+        "start_frame": 90,
+        "end_frame": 165,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up the mug",
+        "start_frame": 165,
+        "end_frame": 245,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Move the mug towards the metallic rack",
+        "start_frame": 245,
+        "end_frame": 336,
+        "duration_seconds": 3.0
+    }
+]

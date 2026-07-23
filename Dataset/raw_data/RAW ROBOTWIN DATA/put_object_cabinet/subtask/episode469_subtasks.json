@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach phone",
+        "start_frame": 0,
+        "end_frame": 75,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp phone",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach drawer handle",
+        "start_frame": 105,
+        "end_frame": 114,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Grasp drawer handle",
+        "start_frame": 114,
+        "end_frame": 126,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Change drawer state (open)",
+        "start_frame": 126,
+        "end_frame": 180,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Move/Position phone (to drawer)",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place phone (into drawer)",
+        "start_frame": 210,
+        "end_frame": 259,
+        "duration_seconds": 1.63
+    }
+]

@@ -1,0 +1,62 @@
+[
+    {
+        "subtask": "Approach Crinkled plastic water bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Crinkled plastic water bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Crinkled plastic water bottle",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Crinkled plastic water bottle towards the dustbin",
+        "start_frame": 120,
+        "end_frame": 270,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Place Crinkled plastic water bottle into the dustbin",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach Coca-Cola bottle",
+        "start_frame": 300,
+        "end_frame": 375,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp Coca-Cola bottle",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Coca-Cola bottle",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Coca-Cola bottle towards the dustbin",
+        "start_frame": 435,
+        "end_frame": 480,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Coca-Cola bottle into the dustbin",
+        "start_frame": 480,
+        "end_frame": 532,
+        "duration_seconds": 1.73
+    }
+]

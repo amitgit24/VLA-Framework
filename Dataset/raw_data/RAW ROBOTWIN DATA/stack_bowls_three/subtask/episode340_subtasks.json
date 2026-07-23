@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the top right bowl",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the top right bowl",
+        "start_frame": 96,
+        "end_frame": 122,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Move/Position the top right bowl over the bottom right bowl",
+        "start_frame": 122,
+        "end_frame": 155,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the bowl onto the bottom right bowl",
+        "start_frame": 155,
+        "end_frame": 180,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Approach the left bowl",
+        "start_frame": 180,
+        "end_frame": 240,
+        "duration_seconds": 2.03
+    },
+    {
+        "subtask": "Pick up the left bowl",
+        "start_frame": 240,
+        "end_frame": 273,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position the left bowl to the center stacking location",
+        "start_frame": 273,
+        "end_frame": 315,
+        "duration_seconds": 1.43
+    },
+    {
+        "subtask": "Place the left bowl at the center stacking location",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Approach the bowl stacked on the right (top bowl)",
+        "start_frame": 330,
+        "end_frame": 392,
+        "duration_seconds": 2.07
+    },
+    {
+        "subtask": "Grasp the top bowl from the right stack",
+        "start_frame": 392,
+        "end_frame": 420,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the grasped bowl towards the center stack",
+        "start_frame": 420,
+        "end_frame": 446,
+        "duration_seconds": 0.87
+    },
+    {
+        "subtask": "Place the bowl onto the center stack base",
+        "start_frame": 446,
+        "end_frame": 482,
+        "duration_seconds": 1.2
+    }
+]

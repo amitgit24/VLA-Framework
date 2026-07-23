@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the green block",
+        "start_frame": 0,
+        "end_frame": 96,
+        "duration_seconds": 3.2
+    },
+    {
+        "subtask": "Pick up the green block",
+        "start_frame": 96,
+        "end_frame": 144,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Move the green block over the blue block",
+        "start_frame": 144,
+        "end_frame": 201,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place the green block on top of the blue block",
+        "start_frame": 201,
+        "end_frame": 264,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Approach the pink block",
+        "start_frame": 264,
+        "end_frame": 321,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Pick up the pink block",
+        "start_frame": 321,
+        "end_frame": 366,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move the pink block over the stack of blue and green blocks",
+        "start_frame": 366,
+        "end_frame": 443,
+        "duration_seconds": 2.57
+    }
+]

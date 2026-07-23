@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach red objects inside the small bin",
+        "start_frame": 0,
+        "end_frame": 81,
+        "duration_seconds": 2.7
+    },
+    {
+        "subtask": "Pick up red objects",
+        "start_frame": 81,
+        "end_frame": 156,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Approach the small bin",
+        "start_frame": 156,
+        "end_frame": 225,
+        "duration_seconds": 2.3
+    },
+    {
+        "subtask": "Pick up the small bin",
+        "start_frame": 225,
+        "end_frame": 258,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move the small bin",
+        "start_frame": 258,
+        "end_frame": 328,
+        "duration_seconds": 2.33
+    }
+]

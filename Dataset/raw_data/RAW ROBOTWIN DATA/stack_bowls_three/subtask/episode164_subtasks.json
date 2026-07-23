@@ -1,0 +1,68 @@
+[
+    {
+        "subtask": "Approach Bowl 3 (Top Right)",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Bowl 3",
+        "start_frame": 30,
+        "end_frame": 72,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Pick up Bowl 3",
+        "start_frame": 72,
+        "end_frame": 102,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Bowl 3 over Bowl 2 (Bottom Right)",
+        "start_frame": 102,
+        "end_frame": 180,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Place Bowl 3 onto Bowl 2",
+        "start_frame": 180,
+        "end_frame": 192,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Approach Stack of two bowls (B2/B3)",
+        "start_frame": 192,
+        "end_frame": 239,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Grasp Stack of two bowls (B2/B3)",
+        "start_frame": 239,
+        "end_frame": 252,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up Stack of two bowls (B2/B3)",
+        "start_frame": 252,
+        "end_frame": 270,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position Stack (B2/B3) over Bowl 1 (Left Center)",
+        "start_frame": 270,
+        "end_frame": 300,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Stack (B2/B3) onto Bowl 1",
+        "start_frame": 300,
+        "end_frame": 312,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (Retraction/Exit)",
+        "start_frame": 312,
+        "end_frame": 472,
+        "duration_seconds": 5.33
+    }
+]

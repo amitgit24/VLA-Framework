@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach remote control.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp remote control.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up remote control.",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position remote control towards the black stand.",
+        "start_frame": 75,
+        "end_frame": 90,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Place remote control onto the black stand.",
+        "start_frame": 90,
+        "end_frame": 96,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach small bread.",
+        "start_frame": 96,
+        "end_frame": 114,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp small bread.",
+        "start_frame": 114,
+        "end_frame": 120,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Pick up small bread.",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Move/Position small bread.",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.33
+    }
+]

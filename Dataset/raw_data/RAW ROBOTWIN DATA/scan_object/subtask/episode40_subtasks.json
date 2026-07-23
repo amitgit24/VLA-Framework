@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach black scanner with blue scanning area with one arm and beige box with the other arm. The initial positions of both objects are important for the robot to approach them accurately.",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp black scanner with blue scanning area with one arm and beige box with the other arm.",
+        "start_frame": 30,
+        "end_frame": 45,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up black scanner with blue scanning area with one arm and beige box with the other arm.",
+        "start_frame": 45,
+        "end_frame": 60,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the beige box to align it for scanning with the black scanner with blue scanning area. The relative position of the beige box to the scanner is important for the subsequent scanning action.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the black scanner with blue scanning area over the beige box to scan it. The path and position of the scanner over the beige box are important for performing a proper scan.",
+        "start_frame": 90,
+        "end_frame": 167,
+        "duration_seconds": 2.57
+    }
+]

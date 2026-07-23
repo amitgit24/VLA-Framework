@@ -1,0 +1,218 @@
+[
+    {
+        "subtask": "Robot left arm approaches the first yellow cylindrical cell.",
+        "start_frame": 0,
+        "end_frame": 12,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot left arm grasps the first yellow cylindrical cell.",
+        "start_frame": 12,
+        "end_frame": 24,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Robot left arm picks up the first yellow cylindrical cell.",
+        "start_frame": 24,
+        "end_frame": 30,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Robot left arm moves and positions the first yellow cylindrical cell towards the black case.",
+        "start_frame": 30,
+        "end_frame": 84,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Robot left arm places the first yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 84,
+        "end_frame": 105,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Robot right arm approaches the first yellow cylindrical cell.",
+        "start_frame": 105,
+        "end_frame": 144,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Robot right arm grasps the first yellow cylindrical cell.",
+        "start_frame": 144,
+        "end_frame": 159,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot right arm picks up the first yellow cylindrical cell.",
+        "start_frame": 159,
+        "end_frame": 168,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot right arm moves and positions the first yellow cylindrical cell towards the black case.",
+        "start_frame": 168,
+        "end_frame": 210,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Robot right arm places the first yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 210,
+        "end_frame": 228,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot left arm approaches the second yellow cylindrical cell.",
+        "start_frame": 228,
+        "end_frame": 288,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Robot left arm grasps the second yellow cylindrical cell.",
+        "start_frame": 288,
+        "end_frame": 303,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot left arm picks up the second yellow cylindrical cell.",
+        "start_frame": 303,
+        "end_frame": 312,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot left arm moves and positions the second yellow cylindrical cell towards the black case.",
+        "start_frame": 312,
+        "end_frame": 354,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Robot left arm places the second yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 354,
+        "end_frame": 375,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Robot right arm approaches the second yellow cylindrical cell.",
+        "start_frame": 375,
+        "end_frame": 423,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Robot right arm grasps the second yellow cylindrical cell.",
+        "start_frame": 423,
+        "end_frame": 438,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot right arm picks up the second yellow cylindrical cell.",
+        "start_frame": 438,
+        "end_frame": 447,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot right arm moves and positions the second yellow cylindrical cell towards the black case.",
+        "start_frame": 447,
+        "end_frame": 495,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Robot right arm places the second yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 495,
+        "end_frame": 516,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Robot left arm approaches the third yellow cylindrical cell.",
+        "start_frame": 516,
+        "end_frame": 579,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Robot left arm grasps the third yellow cylindrical cell.",
+        "start_frame": 579,
+        "end_frame": 594,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot left arm picks up the third yellow cylindrical cell.",
+        "start_frame": 594,
+        "end_frame": 603,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot left arm moves and positions the third yellow cylindrical cell towards the black case.",
+        "start_frame": 603,
+        "end_frame": 651,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Robot left arm places the third yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 651,
+        "end_frame": 672,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Robot right arm approaches the third yellow cylindrical cell.",
+        "start_frame": 672,
+        "end_frame": 729,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Robot right arm grasps the third yellow cylindrical cell.",
+        "start_frame": 729,
+        "end_frame": 744,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot right arm picks up the third yellow cylindrical cell.",
+        "start_frame": 744,
+        "end_frame": 753,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot right arm moves and positions the third yellow cylindrical cell towards the black case.",
+        "start_frame": 753,
+        "end_frame": 801,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Robot right arm places the third yellow cylindrical cell into a slot of the black case; the specific slot position in the black case is important.",
+        "start_frame": 801,
+        "end_frame": 819,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Robot left arm approaches the black case-top.",
+        "start_frame": 819,
+        "end_frame": 906,
+        "duration_seconds": 2.9
+    },
+    {
+        "subtask": "Robot left arm grasps the black case-top.",
+        "start_frame": 906,
+        "end_frame": 921,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Robot left arm picks up the black case-top.",
+        "start_frame": 921,
+        "end_frame": 930,
+        "duration_seconds": 0.3
+    },
+    {
+        "subtask": "Robot left arm moves and positions the black case-top towards the black case.",
+        "start_frame": 930,
+        "end_frame": 981,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Robot left arm places the black case-top on the black case, securing the assembly; the position on the black case is important to cover the yellow cylindrical cells.",
+        "start_frame": 981,
+        "end_frame": 1005,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Robot left arm moves away after completing the task.",
+        "start_frame": 1005,
+        "end_frame": 1053,
+        "duration_seconds": 1.6
+    }
+]

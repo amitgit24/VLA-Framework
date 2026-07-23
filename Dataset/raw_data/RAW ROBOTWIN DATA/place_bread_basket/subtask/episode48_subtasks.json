@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the orange object on the table.",
+        "start_frame": 0,
+        "end_frame": 20,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Grasp the orange object.",
+        "start_frame": 20,
+        "end_frame": 39,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Pick up the orange object from its current position on the table.",
+        "start_frame": 39,
+        "end_frame": 62,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the orange object towards the basket.",
+        "start_frame": 62,
+        "end_frame": 107,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place the orange object into the basket, where its position inside the basket is important.",
+        "start_frame": 107,
+        "end_frame": 126,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "Move/Position the arm away from the basket.",
+        "start_frame": 126,
+        "end_frame": 163,
+        "duration_seconds": 1.23
+    }
+]

@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach the upper right bowl",
+        "start_frame": 0,
+        "end_frame": 86,
+        "duration_seconds": 2.87
+    },
+    {
+        "subtask": "Grasp the upper right bowl",
+        "start_frame": 86,
+        "end_frame": 101,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the upper right bowl to the far right temporary position",
+        "start_frame": 101,
+        "end_frame": 125,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the upper right bowl at the far right temporary position",
+        "start_frame": 125,
+        "end_frame": 153,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Approach the left bowl",
+        "start_frame": 153,
+        "end_frame": 207,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Grasp the left bowl",
+        "start_frame": 207,
+        "end_frame": 227,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position the left bowl towards the lower right bowl",
+        "start_frame": 227,
+        "end_frame": 275,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the left bowl onto the lower right bowl",
+        "start_frame": 275,
+        "end_frame": 332,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Approach the bowl at the far right temporary position",
+        "start_frame": 332,
+        "end_frame": 408,
+        "duration_seconds": 2.53
+    },
+    {
+        "subtask": "Grasp the bowl at the far right temporary position",
+        "start_frame": 408,
+        "end_frame": 429,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position the bowl towards the stacked bowls",
+        "start_frame": 429,
+        "end_frame": 465,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place the bowl onto the stack of bowls",
+        "start_frame": 465,
+        "end_frame": 480,
+        "duration_seconds": 0.47
+    }
+]

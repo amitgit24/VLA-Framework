@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the red block located at the left side of the table using the left arm",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Pick up the red block using the left arm",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position the grasped red block from the left arm towards the right arm for transfer",
+        "start_frame": 150,
+        "end_frame": 240,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Approach the red block held by the left arm using the right arm to initiate the transfer",
+        "start_frame": 240,
+        "end_frame": 299,
+        "duration_seconds": 1.97
+    }
+]

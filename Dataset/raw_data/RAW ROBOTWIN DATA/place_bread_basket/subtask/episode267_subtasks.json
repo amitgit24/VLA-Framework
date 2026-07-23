@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach muffin (left arm) and toast (right arm)",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Grasp muffin (left arm) and toast (right arm)",
+        "start_frame": 24,
+        "end_frame": 39,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up muffin (left arm) and toast (right arm)",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Move/Position muffin (left arm) and toast (right arm) to tray",
+        "start_frame": 60,
+        "end_frame": 117,
+        "duration_seconds": 1.9
+    },
+    {
+        "subtask": "Place muffin (left arm) and toast (right arm) into tray",
+        "start_frame": 117,
+        "end_frame": 153,
+        "duration_seconds": 1.2
+    },
+    {
+        "subtask": "Approach (retract) arms from tray",
+        "start_frame": 153,
+        "end_frame": 239,
+        "duration_seconds": 2.87
+    }
+]

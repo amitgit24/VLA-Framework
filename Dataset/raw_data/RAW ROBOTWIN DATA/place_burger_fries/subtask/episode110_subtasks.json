@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach and Grasp Hamburg (Left Arm) and Approach and Grasp Fries (Right Arm)",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Hamburg (Left Arm) to tray area",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place Hamburg (Left Arm) onto the tray",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Fries (Right Arm) (Holding/Staging)",
+        "start_frame": 120,
+        "end_frame": 159,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Fries (Right Arm) to tray area",
+        "start_frame": 159,
+        "end_frame": 200,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place Fries (Right Arm) onto the tray",
+        "start_frame": 200,
+        "end_frame": 241,
+        "duration_seconds": 1.37
+    }
+]

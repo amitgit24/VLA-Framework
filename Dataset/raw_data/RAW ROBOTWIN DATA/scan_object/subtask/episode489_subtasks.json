@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach the green box",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the green box",
+        "start_frame": 30,
+        "end_frame": 51,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up the green box",
+        "start_frame": 51,
+        "end_frame": 66,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the green box towards the white stand",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Place the green box on the white stand",
+        "start_frame": 114,
+        "end_frame": 163,
+        "duration_seconds": 1.63
+    }
+]

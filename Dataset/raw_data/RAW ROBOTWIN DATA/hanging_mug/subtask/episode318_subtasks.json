@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the black mug with the left arm",
+        "start_frame": 0,
+        "end_frame": 77,
+        "duration_seconds": 2.57
+    },
+    {
+        "subtask": "Pick up the black mug with the left arm",
+        "start_frame": 77,
+        "end_frame": 119,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Move/Position the black mug by turning it with the left arm",
+        "start_frame": 119,
+        "end_frame": 163,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place the black mug on the table with the left arm",
+        "start_frame": 163,
+        "end_frame": 211,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "Approach the black mug with the right arm",
+        "start_frame": 211,
+        "end_frame": 255,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Pick up the black mug with the right arm",
+        "start_frame": 255,
+        "end_frame": 284,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move and place the black mug on the metallic rack with the right arm",
+        "start_frame": 284,
+        "end_frame": 337,
+        "duration_seconds": 1.75
+    }
+]

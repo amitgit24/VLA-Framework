@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the laptop",
+        "start_frame": 0,
+        "end_frame": 66,
+        "duration_seconds": 2.23
+    },
+    {
+        "subtask": "Grasp the laptop lid",
+        "start_frame": 66,
+        "end_frame": 114,
+        "duration_seconds": 1.6
+    },
+    {
+        "subtask": "change the state of the laptop to open",
+        "start_frame": 114,
+        "end_frame": 227,
+        "duration_seconds": 3.74
+    },
+    {
+        "subtask": "Move away from the laptop",
+        "start_frame": 227,
+        "end_frame": 271,
+        "duration_seconds": 1.46
+    }
+]

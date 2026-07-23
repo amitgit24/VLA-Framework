@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach drawer handle (right arm)",
+        "start_frame": 0,
+        "end_frame": 102,
+        "duration_seconds": 3.4
+    },
+    {
+        "subtask": "Grasp drawer handle (right arm)",
+        "start_frame": 102,
+        "end_frame": 114,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Change drawer position to open (right arm)",
+        "start_frame": 114,
+        "end_frame": 174,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach bun (left arm)",
+        "start_frame": 174,
+        "end_frame": 192,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Grasp bun (left arm)",
+        "start_frame": 192,
+        "end_frame": 210,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position bun to drawer (left arm)",
+        "start_frame": 210,
+        "end_frame": 231,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place bun in drawer (left arm)",
+        "start_frame": 231,
+        "end_frame": 267,
+        "duration_seconds": 1.2
+    }
+]

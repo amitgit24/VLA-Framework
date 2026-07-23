@@ -1,0 +1,128 @@
+[
+    {
+        "subtask": "Approach (Pink block)",
+        "start_frame": 18,
+        "end_frame": 44,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Grasp (Pink block)",
+        "start_frame": 44,
+        "end_frame": 60,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up (Pink block)",
+        "start_frame": 60,
+        "end_frame": 68,
+        "duration_seconds": 0.27
+    },
+    {
+        "subtask": "Move/Position (Pink block)",
+        "start_frame": 68,
+        "end_frame": 101,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "change (Position of Purple and Cyan blocks)",
+        "start_frame": 101,
+        "end_frame": 123,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Grasp (Purple and Cyan blocks)",
+        "start_frame": 123,
+        "end_frame": 134,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Pick up (Pink, Purple, and Cyan blocks)",
+        "start_frame": 134,
+        "end_frame": 153,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position (Pink, Purple, and Cyan blocks)",
+        "start_frame": 153,
+        "end_frame": 174,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Place (Pink, Purple, and Cyan blocks)",
+        "start_frame": 174,
+        "end_frame": 189,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position (Robot arm away from blocks)",
+        "start_frame": 189,
+        "end_frame": 234,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Approach (Purple and Cyan blocks)",
+        "start_frame": 234,
+        "end_frame": 257,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Grasp (Purple and Cyan blocks)",
+        "start_frame": 257,
+        "end_frame": 270,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up (Purple and Cyan blocks)",
+        "start_frame": 270,
+        "end_frame": 287,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position (Purple and Cyan blocks)",
+        "start_frame": 287,
+        "end_frame": 300,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Place (Purple and Cyan blocks)",
+        "start_frame": 300,
+        "end_frame": 306,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach (Cyan block)",
+        "start_frame": 306,
+        "end_frame": 344,
+        "duration_seconds": 1.27
+    },
+    {
+        "subtask": "Grasp (Cyan block)",
+        "start_frame": 344,
+        "end_frame": 360,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Pick up (Cyan block)",
+        "start_frame": 360,
+        "end_frame": 372,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Move/Position (Cyan block)",
+        "start_frame": 372,
+        "end_frame": 408,
+        "duration_seconds": 1.17
+    },
+    {
+        "subtask": "Place (Cyan block)",
+        "start_frame": 408,
+        "end_frame": 422,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Move/Position (Robot arm away from blocks)",
+        "start_frame": 422,
+        "end_frame": 473,
+        "duration_seconds": 1.7
+    }
+]

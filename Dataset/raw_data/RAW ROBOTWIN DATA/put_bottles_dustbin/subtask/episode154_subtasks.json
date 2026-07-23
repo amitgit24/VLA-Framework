@@ -1,0 +1,74 @@
+[
+    {
+        "subtask": "Approach Yellow bottle",
+        "start_frame": 0,
+        "end_frame": 45,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Yellow bottle",
+        "start_frame": 45,
+        "end_frame": 75,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Yellow bottle towards dustbin",
+        "start_frame": 75,
+        "end_frame": 120,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Place Yellow bottle into dustbin",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach Clear/White mottled bottle",
+        "start_frame": 165,
+        "end_frame": 225,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Clear/White mottled bottle",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position Clear/White mottled bottle towards dustbin",
+        "start_frame": 255,
+        "end_frame": 345,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place Clear/White mottled bottle into dustbin",
+        "start_frame": 345,
+        "end_frame": 405,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach Brown/Red cap bottle",
+        "start_frame": 405,
+        "end_frame": 450,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp Brown/Red cap bottle",
+        "start_frame": 450,
+        "end_frame": 495,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position Brown/Red cap bottle towards dustbin",
+        "start_frame": 495,
+        "end_frame": 615,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place Brown/Red cap bottle into dustbin",
+        "start_frame": 615,
+        "end_frame": 681,
+        "duration_seconds": 2.2
+    }
+]

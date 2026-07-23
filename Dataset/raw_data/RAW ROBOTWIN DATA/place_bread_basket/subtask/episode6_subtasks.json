@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the block in the bowl.",
+        "start_frame": 18,
+        "end_frame": 60,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the block.",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the block from the bowl.",
+        "start_frame": 90,
+        "end_frame": 102,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position the block to the left.",
+        "start_frame": 102,
+        "end_frame": 162,
+        "duration_seconds": 2.0
+    }
+]

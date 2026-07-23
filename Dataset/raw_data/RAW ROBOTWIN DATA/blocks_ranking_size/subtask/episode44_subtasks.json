@@ -1,0 +1,86 @@
+[
+    {
+        "subtask": "Approach light green block, position is important to reach the block",
+        "start_frame": 0,
+        "end_frame": 78,
+        "duration_seconds": 2.6
+    },
+    {
+        "subtask": "Grasp light green block",
+        "start_frame": 78,
+        "end_frame": 91,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up light green block",
+        "start_frame": 91,
+        "end_frame": 102,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Move/Position light green block to the right end, position is important for arranging",
+        "start_frame": 102,
+        "end_frame": 151,
+        "duration_seconds": 1.63
+    },
+    {
+        "subtask": "Place light green block",
+        "start_frame": 151,
+        "end_frame": 169,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach light blue block, position is important to reach the block",
+        "start_frame": 169,
+        "end_frame": 225,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "Grasp light blue block",
+        "start_frame": 225,
+        "end_frame": 246,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up light blue block",
+        "start_frame": 246,
+        "end_frame": 258,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position light blue block to the middle, position is important for arranging",
+        "start_frame": 258,
+        "end_frame": 295,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Place light blue block",
+        "start_frame": 295,
+        "end_frame": 312,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Approach purple block, position is important to reach the block",
+        "start_frame": 312,
+        "end_frame": 360,
+        "duration_seconds": 1.57
+    },
+    {
+        "subtask": "Grasp purple block",
+        "start_frame": 360,
+        "end_frame": 376,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Pick up purple block",
+        "start_frame": 376,
+        "end_frame": 406,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position purple block to the left end, position is important for arranging",
+        "start_frame": 406,
+        "end_frame": 464,
+        "duration_seconds": 1.9
+    }
+]

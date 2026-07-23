@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the blue bell",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp the blue bell",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position the blue bell to the black rectangular pad",
+        "start_frame": 75,
+        "end_frame": 105,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "change the position of the blue bell onto the black rectangular pad",
+        "start_frame": 105,
+        "end_frame": 144,
+        "duration_seconds": 1.3
+    }
+]

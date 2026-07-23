@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach frosted bottle",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp frosted bottle",
+        "start_frame": 60,
+        "end_frame": 90,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position frosted bottle",
+        "start_frame": 90,
+        "end_frame": 210,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Place frosted bottle in dustbin",
+        "start_frame": 210,
+        "end_frame": 360,
+        "duration_seconds": 5.0
+    },
+    {
+        "subtask": "Approach red-capped soda bottle",
+        "start_frame": 360,
+        "end_frame": 480,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp red-capped soda bottle",
+        "start_frame": 480,
+        "end_frame": 510,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position red-capped soda bottle",
+        "start_frame": 510,
+        "end_frame": 600,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Place red-capped soda bottle in dustbin",
+        "start_frame": 600,
+        "end_frame": 678,
+        "duration_seconds": 2.6
+    }
+]

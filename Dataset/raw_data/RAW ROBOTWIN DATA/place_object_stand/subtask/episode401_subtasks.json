@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Remote Control",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Remote Control",
+        "start_frame": 60,
+        "end_frame": 72,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Pick up Remote Control",
+        "start_frame": 72,
+        "end_frame": 87,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Move/Position Remote Control",
+        "start_frame": 87,
+        "end_frame": 138,
+        "duration_seconds": 1.7
+    }
+]

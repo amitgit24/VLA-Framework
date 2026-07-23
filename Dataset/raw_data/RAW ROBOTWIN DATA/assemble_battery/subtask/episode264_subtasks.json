@@ -1,0 +1,176 @@
+[
+    {
+        "subtask": "Left arm approaches the bottom-left yellow cylindrical cell on the table.",
+        "start_frame": 0,
+        "end_frame": 60,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Left arm picks up the bottom-left yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 60,
+        "end_frame": 75,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves and positions the bottom-left yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 75,
+        "end_frame": 135,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Left arm places the bottom-left yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 135,
+        "end_frame": 165,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches the top-left yellow cylindrical cell on the table.",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up the top-left yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 195,
+        "end_frame": 210,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves and positions the top-left yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm places the top-left yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 255,
+        "end_frame": 285,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches the middle-left yellow cylindrical cell on the table.",
+        "start_frame": 285,
+        "end_frame": 315,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm picks up the middle-left yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 315,
+        "end_frame": 330,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Left arm moves and positions the middle-left yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 330,
+        "end_frame": 375,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm places the middle-left yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 375,
+        "end_frame": 405,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm approaches the bottom-right yellow cylindrical cell on the table.",
+        "start_frame": 405,
+        "end_frame": 435,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm picks up the bottom-right yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 435,
+        "end_frame": 465,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves and positions the bottom-right yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 465,
+        "end_frame": 510,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm places the bottom-right yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 510,
+        "end_frame": 540,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm approaches the top-right yellow cylindrical cell on the table.",
+        "start_frame": 540,
+        "end_frame": 570,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm picks up the top-right yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 570,
+        "end_frame": 600,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves and positions the top-right yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 600,
+        "end_frame": 645,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm places the top-right yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 645,
+        "end_frame": 675,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm approaches the middle-right yellow cylindrical cell on the table.",
+        "start_frame": 675,
+        "end_frame": 705,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm picks up the middle-right yellow cylindrical cell from its initial position on the table.",
+        "start_frame": 705,
+        "end_frame": 735,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Right arm moves and positions the middle-right yellow cylindrical cell over a slot in the black case.",
+        "start_frame": 735,
+        "end_frame": 780,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Right arm places the middle-right yellow cylindrical cell into a slot of the black case.",
+        "start_frame": 780,
+        "end_frame": 810,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm approaches the black case-top, which is positioned on the table.",
+        "start_frame": 810,
+        "end_frame": 855,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm picks up the black case-top from the table.",
+        "start_frame": 855,
+        "end_frame": 885,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Left arm moves and positions the black case-top over the black case assembly, which now contains the yellow cylindrical cells.",
+        "start_frame": 885,
+        "end_frame": 930,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm places the black case-top onto the black case, securing the assembly.",
+        "start_frame": 930,
+        "end_frame": 975,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Left arm moves to a neutral position, retracting from the work area.",
+        "start_frame": 975,
+        "end_frame": 1048,
+        "duration_seconds": 2.43
+    }
+]

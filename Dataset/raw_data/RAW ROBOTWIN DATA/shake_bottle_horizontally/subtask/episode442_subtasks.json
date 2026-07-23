@@ -1,0 +1,20 @@
+[
+    {
+        "subtask": "Approach the orange bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the orange bottle",
+        "start_frame": 30,
+        "end_frame": 84,
+        "duration_seconds": 1.83
+    },
+    {
+        "subtask": "change the position of the orange bottle by shaking it horizontally",
+        "start_frame": 84,
+        "end_frame": 271,
+        "duration_seconds": 6.2
+    }
+]

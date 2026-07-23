@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach Microphone with Arm 1",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up Microphone with Arm 1",
+        "start_frame": 30,
+        "end_frame": 90,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Move/Position Microphone held by Arm 1 towards Arm 2",
+        "start_frame": 90,
+        "end_frame": 150,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Grasp Microphone with Arm 2 and release with Arm 1 (Transfer)",
+        "start_frame": 150,
+        "end_frame": 225,
+        "duration_seconds": 2.5
+    }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach computer mouse",
+        "start_frame": 0,
+        "end_frame": 21,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up computer mouse",
+        "start_frame": 21,
+        "end_frame": 39,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Move/Position computer mouse towards the target mat",
+        "start_frame": 39,
+        "end_frame": 90,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Place computer mouse on the target mat",
+        "start_frame": 90,
+        "end_frame": 123,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Move/Position gripper away from the placement area",
+        "start_frame": 123,
+        "end_frame": 160,
+        "duration_seconds": 1.2
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the drawer handle of the light wood cabinet with the right arm.",
+        "start_frame": 0,
+        "end_frame": 90,
+        "duration_seconds": 3.0
+    },
+    {
+        "subtask": "Grasp the drawer handle of the light wood cabinet with the right arm.",
+        "start_frame": 90,
+        "end_frame": 120,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Change the drawer position by pulling open the drawer of the light wood cabinet with the grasped handle using the right arm.",
+        "start_frame": 120,
+        "end_frame": 165,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Approach the cube object on the table with the left arm.",
+        "start_frame": 165,
+        "end_frame": 195,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Grasp the cube object from the table with the left arm.",
+        "start_frame": 195,
+        "end_frame": 225,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position the grasped cube object towards the open drawer of the light wood cabinet with the left arm.",
+        "start_frame": 225,
+        "end_frame": 255,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place the cube object into the open drawer of the light wood cabinet by lowering and releasing it with the left arm.",
+        "start_frame": 255,
+        "end_frame": 281,
+        "duration_seconds": 0.87
+    }
+]

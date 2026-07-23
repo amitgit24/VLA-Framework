@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach can_left and can_right",
+        "start_frame": 0,
+        "end_frame": 25,
+        "duration_seconds": 0.86
+    },
+    {
+        "subtask": "Pick up can_left and can_right from their initial positions",
+        "start_frame": 25,
+        "end_frame": 57,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Move/Position can_left and can_right towards the plastic_box",
+        "start_frame": 57,
+        "end_frame": 97,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Place can_left into the plastic_box",
+        "start_frame": 97,
+        "end_frame": 120,
+        "duration_seconds": 0.74
+    },
+    {
+        "subtask": "Move/Position can_right into the plastic_box",
+        "start_frame": 120,
+        "end_frame": 162,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place can_right into the plastic_box",
+        "start_frame": 162,
+        "end_frame": 180,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Approach (retract arms from plastic_box)",
+        "start_frame": 180,
+        "end_frame": 285,
+        "duration_seconds": 3.5
+    }
+]

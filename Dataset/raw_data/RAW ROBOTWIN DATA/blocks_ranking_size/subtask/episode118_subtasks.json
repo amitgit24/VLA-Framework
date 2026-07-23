@@ -1,0 +1,50 @@
+[
+    {
+        "subtask": "Approach magenta cube",
+        "start_frame": 30,
+        "end_frame": 150,
+        "duration_seconds": 4.0
+    },
+    {
+        "subtask": "Grasp magenta cube",
+        "start_frame": 150,
+        "end_frame": 180,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up magenta cube",
+        "start_frame": 180,
+        "end_frame": 210,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move/Position magenta cube",
+        "start_frame": 210,
+        "end_frame": 240,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Place magenta cube",
+        "start_frame": 240,
+        "end_frame": 300,
+        "duration_seconds": 2.0
+    },
+    {
+        "subtask": "Approach blue cube",
+        "start_frame": 300,
+        "end_frame": 375,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Grasp blue cube",
+        "start_frame": 375,
+        "end_frame": 420,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up blue cube",
+        "start_frame": 420,
+        "end_frame": 459,
+        "duration_seconds": 1.3
+    }
+]

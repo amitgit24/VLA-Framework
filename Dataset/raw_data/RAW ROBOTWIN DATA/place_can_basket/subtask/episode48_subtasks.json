@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the lightweight cylindrical metal can",
+        "start_frame": 84,
+        "end_frame": 129,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp the lightweight cylindrical metal can",
+        "start_frame": 129,
+        "end_frame": 140,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Pick up the lightweight cylindrical metal can",
+        "start_frame": 140,
+        "end_frame": 162,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Move/Position the lightweight cylindrical metal can to the yellow rectangular basket",
+        "start_frame": 162,
+        "end_frame": 195,
+        "duration_seconds": 1.07
+    },
+    {
+        "subtask": "Place the lightweight cylindrical metal can into the yellow rectangular basket",
+        "start_frame": 195,
+        "end_frame": 222,
+        "duration_seconds": 0.93
+    },
+    {
+        "subtask": "Move/Position the robot arm away from the yellow rectangular basket",
+        "start_frame": 222,
+        "end_frame": 264,
+        "duration_seconds": 1.37
+    }
+]

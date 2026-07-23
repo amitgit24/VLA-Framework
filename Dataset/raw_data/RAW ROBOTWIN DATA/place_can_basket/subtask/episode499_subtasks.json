@@ -1,0 +1,44 @@
+[
+    {
+        "subtask": "Approach the red can with the right hand",
+        "start_frame": 0,
+        "end_frame": 63,
+        "duration_seconds": 2.1
+    },
+    {
+        "subtask": "Pick up the red can with the right hand",
+        "start_frame": 63,
+        "end_frame": 93,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Move the red can over the basket",
+        "start_frame": 93,
+        "end_frame": 117,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Place the red can inside the basket",
+        "start_frame": 117,
+        "end_frame": 147,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach the basket handle with the left hand",
+        "start_frame": 147,
+        "end_frame": 189,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Grasp the basket handle with the left hand",
+        "start_frame": 189,
+        "end_frame": 219,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the basket",
+        "start_frame": 219,
+        "end_frame": 246,
+        "duration_seconds": 0.9
+    }
+]

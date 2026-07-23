@@ -1,0 +1,80 @@
+[
+    {
+        "subtask": "Approach the rightmost bowl (Bowl R)",
+        "start_frame": 84,
+        "end_frame": 98,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Pick up Bowl R",
+        "start_frame": 98,
+        "end_frame": 102,
+        "duration_seconds": 0.13
+    },
+    {
+        "subtask": "Move/Position Bowl R onto the middle bowl (Bowl M)",
+        "start_frame": 102,
+        "end_frame": 114,
+        "duration_seconds": 0.43
+    },
+    {
+        "subtask": "Place Bowl R on Bowl M",
+        "start_frame": 114,
+        "end_frame": 120,
+        "duration_seconds": 0.17
+    },
+    {
+        "subtask": "Approach the leftmost bowl (Bowl L)",
+        "start_frame": 120,
+        "end_frame": 231,
+        "duration_seconds": 3.7
+    },
+    {
+        "subtask": "Pick up Bowl L",
+        "start_frame": 231,
+        "end_frame": 237,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Move/Position Bowl L onto the stack of two bowls",
+        "start_frame": 237,
+        "end_frame": 290,
+        "duration_seconds": 1.73
+    },
+    {
+        "subtask": "Place Bowl L on the stack",
+        "start_frame": 290,
+        "end_frame": 300,
+        "duration_seconds": 0.37
+    },
+    {
+        "subtask": "Approach the stacked bowls",
+        "start_frame": 300,
+        "end_frame": 386,
+        "duration_seconds": 2.83
+    },
+    {
+        "subtask": "Pick up the stacked bowls",
+        "start_frame": 386,
+        "end_frame": 392,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Move/Position the stacked bowls to the center of the table",
+        "start_frame": 392,
+        "end_frame": 425,
+        "duration_seconds": 1.1
+    },
+    {
+        "subtask": "Place the stacked bowls",
+        "start_frame": 425,
+        "end_frame": 437,
+        "duration_seconds": 0.4
+    },
+    {
+        "subtask": "Move/Position (retract arm)",
+        "start_frame": 437,
+        "end_frame": 463,
+        "duration_seconds": 0.87
+    }
+]

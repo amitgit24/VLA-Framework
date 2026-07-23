@@ -1,0 +1,140 @@
+[
+    {
+        "subtask": "Approach Yellow striped bottle",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Yellow striped bottle",
+        "start_frame": 39,
+        "end_frame": 63,
+        "duration_seconds": 0.77
+    },
+    {
+        "subtask": "Pick up Yellow striped bottle",
+        "start_frame": 63,
+        "end_frame": 102,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Move/Position Yellow striped bottle towards dustbin",
+        "start_frame": 102,
+        "end_frame": 147,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Place Yellow striped bottle in dustbin",
+        "start_frame": 147,
+        "end_frame": 153,
+        "duration_seconds": 0.2
+    },
+    {
+        "subtask": "Approach Red/Black bottle",
+        "start_frame": 153,
+        "end_frame": 183,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Grasp Red/Black bottle",
+        "start_frame": 183,
+        "end_frame": 198,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up Red/Black bottle",
+        "start_frame": 198,
+        "end_frame": 215,
+        "duration_seconds": 0.53
+    },
+    {
+        "subtask": "Move/Position Red/Black bottle towards dustbin",
+        "start_frame": 215,
+        "end_frame": 255,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place Red/Black bottle in dustbin",
+        "start_frame": 255,
+        "end_frame": 263,
+        "duration_seconds": 0.23
+    },
+    {
+        "subtask": "Approach dustbin lid",
+        "start_frame": 263,
+        "end_frame": 297,
+        "duration_seconds": 1.13
+    },
+    {
+        "subtask": "Grasp dustbin lid",
+        "start_frame": 297,
+        "end_frame": 306,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "change position of dustbin lid (Open lid)",
+        "start_frame": 306,
+        "end_frame": 351,
+        "duration_seconds": 1.47
+    },
+    {
+        "subtask": "Move/Position hand away from opened lid",
+        "start_frame": 351,
+        "end_frame": 381,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Approach White/Blue bottle",
+        "start_frame": 381,
+        "end_frame": 431,
+        "duration_seconds": 1.67
+    },
+    {
+        "subtask": "Grasp White/Blue bottle",
+        "start_frame": 431,
+        "end_frame": 453,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up White/Blue bottle",
+        "start_frame": 453,
+        "end_frame": 491,
+        "duration_seconds": 1.3
+    },
+    {
+        "subtask": "Move/Position White/Blue bottle towards opened dustbin",
+        "start_frame": 491,
+        "end_frame": 522,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Place White/Blue bottle in dustbin",
+        "start_frame": 522,
+        "end_frame": 569,
+        "duration_seconds": 1.53
+    },
+    {
+        "subtask": "Approach dustbin lid",
+        "start_frame": 569,
+        "end_frame": 584,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp dustbin lid",
+        "start_frame": 584,
+        "end_frame": 603,
+        "duration_seconds": 0.63
+    },
+    {
+        "subtask": "change position of dustbin lid (Close lid)",
+        "start_frame": 603,
+        "end_frame": 630,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move/Position arms away from table",
+        "start_frame": 630,
+        "end_frame": 666,
+        "duration_seconds": 1.2
+    }
+]

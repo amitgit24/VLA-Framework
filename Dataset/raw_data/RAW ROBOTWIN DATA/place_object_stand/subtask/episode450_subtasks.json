@@ -1,0 +1,32 @@
+[
+    {
+        "subtask": "Approach silver cube",
+        "start_frame": 39,
+        "end_frame": 84,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Grasp silver cube",
+        "start_frame": 84,
+        "end_frame": 99,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Pick up silver cube",
+        "start_frame": 99,
+        "end_frame": 120,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Move/Position silver cube to black stand",
+        "start_frame": 120,
+        "end_frame": 129,
+        "duration_seconds": 0.33
+    },
+    {
+        "subtask": "Place silver cube on black stand",
+        "start_frame": 129,
+        "end_frame": 139,
+        "duration_seconds": 0.3
+    }
+]

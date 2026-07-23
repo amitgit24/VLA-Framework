@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach white/blue bottle",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up white/blue bottle",
+        "start_frame": 30,
+        "end_frame": 75,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position white/blue bottle to dustbin",
+        "start_frame": 75,
+        "end_frame": 210,
+        "duration_seconds": 4.5
+    },
+    {
+        "subtask": "Approach black/red bottle",
+        "start_frame": 210,
+        "end_frame": 255,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Pick up black/red bottle",
+        "start_frame": 255,
+        "end_frame": 300,
+        "duration_seconds": 1.5
+    },
+    {
+        "subtask": "Move/Position black/red bottle to dustbin",
+        "start_frame": 300,
+        "end_frame": 405,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Approach yellow slatted bottle",
+        "start_frame": 405,
+        "end_frame": 480,
+        "duration_seconds": 2.5
+    },
+    {
+        "subtask": "Pick up yellow slatted bottle",
+        "start_frame": 480,
+        "end_frame": 585,
+        "duration_seconds": 3.5
+    },
+    {
+        "subtask": "Move/Position yellow slatted bottle to dustbin",
+        "start_frame": 585,
+        "end_frame": 655,
+        "duration_seconds": 2.33
+    }
+]

@@ -1,0 +1,92 @@
+[
+    {
+        "subtask": "Approach Red block",
+        "start_frame": 0,
+        "end_frame": 39,
+        "duration_seconds": 1.33
+    },
+    {
+        "subtask": "Grasp Red block",
+        "start_frame": 39,
+        "end_frame": 60,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Pick up Red block",
+        "start_frame": 60,
+        "end_frame": 78,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Red block (to leftmost target position)",
+        "start_frame": 78,
+        "end_frame": 107,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Place Red block (at the left side of the arrangement)",
+        "start_frame": 107,
+        "end_frame": 126,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach Green block",
+        "start_frame": 126,
+        "end_frame": 164,
+        "duration_seconds": 1.23
+    },
+    {
+        "subtask": "Grasp Green block",
+        "start_frame": 164,
+        "end_frame": 183,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Pick up Green block",
+        "start_frame": 183,
+        "end_frame": 201,
+        "duration_seconds": 0.57
+    },
+    {
+        "subtask": "Move/Position Green block (to middle target position next to Red block)",
+        "start_frame": 201,
+        "end_frame": 305,
+        "duration_seconds": 3.47
+    },
+    {
+        "subtask": "Place Green block (in the middle of the arrangement, next to Red)",
+        "start_frame": 305,
+        "end_frame": 336,
+        "duration_seconds": 1.03
+    },
+    {
+        "subtask": "Approach Blue block",
+        "start_frame": 336,
+        "end_frame": 351,
+        "duration_seconds": 0.5
+    },
+    {
+        "subtask": "Grasp Blue block",
+        "start_frame": 351,
+        "end_frame": 372,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Pick up Blue block",
+        "start_frame": 372,
+        "end_frame": 395,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position Blue block (to rightmost target position next to Green block)",
+        "start_frame": 395,
+        "end_frame": 416,
+        "duration_seconds": 0.7
+    },
+    {
+        "subtask": "Place Blue block (at the right side of the arrangement, next to Green)",
+        "start_frame": 416,
+        "end_frame": 455,
+        "duration_seconds": 1.3
+    }
+]

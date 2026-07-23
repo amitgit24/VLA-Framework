@@ -1,0 +1,26 @@
+[
+    {
+        "subtask": "Approach the shoe",
+        "start_frame": 0,
+        "end_frame": 30,
+        "duration_seconds": 1.0
+    },
+    {
+        "subtask": "Pick up the shoe",
+        "start_frame": 30,
+        "end_frame": 54,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move the shoe to the mat",
+        "start_frame": 54,
+        "end_frame": 96,
+        "duration_seconds": 1.37
+    },
+    {
+        "subtask": "Place the shoe on the mat",
+        "start_frame": 96,
+        "end_frame": 179,
+        "duration_seconds": 2.77
+    }
+]

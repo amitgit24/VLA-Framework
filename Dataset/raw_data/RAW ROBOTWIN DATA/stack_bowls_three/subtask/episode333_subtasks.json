@@ -1,0 +1,56 @@
+[
+    {
+        "subtask": "Approach the right bowl (B3)",
+        "start_frame": 0,
+        "end_frame": 13,
+        "duration_seconds": 0.47
+    },
+    {
+        "subtask": "Pick up the right bowl (B3)",
+        "start_frame": 13,
+        "end_frame": 36,
+        "duration_seconds": 0.73
+    },
+    {
+        "subtask": "Move/Position B3 towards the center left bowl (B2)",
+        "start_frame": 36,
+        "end_frame": 90,
+        "duration_seconds": 1.8
+    },
+    {
+        "subtask": "Place B3 onto B2 (forming a stack)",
+        "start_frame": 90,
+        "end_frame": 109,
+        "duration_seconds": 0.67
+    },
+    {
+        "subtask": "Approach the top left bowl (B1)",
+        "start_frame": 109,
+        "end_frame": 225,
+        "duration_seconds": 3.83
+    },
+    {
+        "subtask": "Pick up the top left bowl (B1)",
+        "start_frame": 225,
+        "end_frame": 253,
+        "duration_seconds": 0.97
+    },
+    {
+        "subtask": "Move/Position B1 towards the existing stack (B2+B3)",
+        "start_frame": 253,
+        "end_frame": 405,
+        "duration_seconds": 5.03
+    },
+    {
+        "subtask": "Place B1 onto the stack",
+        "start_frame": 405,
+        "end_frame": 429,
+        "duration_seconds": 0.83
+    },
+    {
+        "subtask": "Move/Position arm away (Withdrawal)",
+        "start_frame": 429,
+        "end_frame": 454,
+        "duration_seconds": 0.8
+    }
+]

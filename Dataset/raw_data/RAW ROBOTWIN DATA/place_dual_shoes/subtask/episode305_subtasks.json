@@ -1,0 +1,38 @@
+[
+    {
+        "subtask": "Approach the left shoe with the left arm and the right shoe with the right arm",
+        "start_frame": 0,
+        "end_frame": 24,
+        "duration_seconds": 0.8
+    },
+    {
+        "subtask": "Pick up the left shoe with the left arm and the right shoe with the right arm",
+        "start_frame": 24,
+        "end_frame": 51,
+        "duration_seconds": 0.9
+    },
+    {
+        "subtask": "Move the left shoe and position it over the shoebox",
+        "start_frame": 51,
+        "end_frame": 93,
+        "duration_seconds": 1.4
+    },
+    {
+        "subtask": "Place the left shoe inside the shoebox with its tip pointing left",
+        "start_frame": 93,
+        "end_frame": 144,
+        "duration_seconds": 1.7
+    },
+    {
+        "subtask": "Move the right shoe and position it over the shoebox",
+        "start_frame": 144,
+        "end_frame": 162,
+        "duration_seconds": 0.6
+    },
+    {
+        "subtask": "Place the right shoe inside the shoebox with its tip pointing left",
+        "start_frame": 162,
+        "end_frame": 217,
+        "duration_seconds": 1.83
+    }
+]
