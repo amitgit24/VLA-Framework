@@ -80,7 +80,11 @@ Dataset/
 
 > The actual data is **not stored in git** (it is large and transferred separately). Only
 > the folder skeleton and README are tracked; place real data into the matching folders as
-> described in [`Dataset/README.md`](Dataset/README.md).
+> described in [`Dataset/README.md`](Dataset/README.md). **Exception:** for
+> `raw_data/RAW ROBOTWIN DATA/`, each task's lightweight `subtask/` folder and
+> `instruction.json` (the custom-curated instructions used by BFL_policy_01/Pi_05) **are**
+> tracked in git — only the heavy `data/`, `video/`, `scene_info.json`, `seed.txt` stay
+> out. See [`Dataset/raw_data/README.md`](Dataset/raw_data/README.md).
 
 ### Policy
 [`Policy/`](Policy/) holds the policies. Each lives in its own folder with its own

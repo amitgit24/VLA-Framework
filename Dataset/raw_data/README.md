@@ -6,6 +6,13 @@
 > Pi_05 → LeRobot v2.x via `Policy/Pi_05/examples/convert_robotwin/`). Changes to this
 > folder's layout affect both.
 
+> **What's actually in git:** `Dataset/` is normally gitignored (data is large and
+> transferred separately). As an exception, every task's `subtask/` folder and
+> `instruction.json` under `RAW ROBOTWIN DATA/` **are committed to this repo** — they're
+> small and both policies need them to run their conversion pipelines out of the box.
+> The heavy `data/`, `video/`, `scene_info.json`, and `seed.txt` are **not** in git; you
+> still need to provide those separately per the main [`README.md`](../../README.md).
+
 ## Layout
 
 ```
